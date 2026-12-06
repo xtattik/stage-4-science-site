@@ -1,0 +1,409 @@
+# Atoms and elements
+
+**Everything is made of tiny pieces called atoms.** There are only about 118 kinds of atom (the elements), and when atoms join together they make molecules and compounds. Atoms are like the Lego blocks of the universe.
+
+!!! info "Before you start"
+    - **Matter** is anything that has mass and takes up space.
+    - All matter is made of tiny **particles**.
+    - A **pure substance** is made of only one kind of particle. A **mixture** is two or more substances mixed together but not joined. You can read more on the [Mixtures](mixtures.md) page.
+
+## What is an atom?
+
+Matter is anything that has mass and takes up space. But what is it made of? What *is* mass?
+
+A Greek philosopher called Democritus thought about this long ago. He knew that if you took a rock and cut it in half, you had two smaller rocks. If you broke one of those in half again, you had two even smaller rocks. He reasoned that if you kept going, you would eventually reach the smallest bit of rock that could exist. It couldn't be cut any more. He called these bits **"atomos"**, which means **"uncuttable"** or **"indivisible"**.
+
+That is the basic idea of an atom: the smallest part of matter that can't be broken down any further. (Well, we *can* break it down, but then it changes what it is. That gets complicated, so we will look at it below.)
+
+### Everything is made of atoms
+
+Your desk, your lunch, the air, your body: **everything** is made of tiny pieces called **atoms**. When we talked about "particles" on the [States of matter](states-of-matter.md) and [Mixtures](mixtures.md) pages, those particles are atoms (or small groups of atoms joined together).
+
+*Think of it like this:* 🧱 **Lego.** With a big enough box of Lego, you can build anything: a car, a castle, a spaceship. There are only a few different *kinds* of Lego brick, but you can put them together in millions of ways. Atoms are the same! There are only about **118 kinds of atoms**, but they join together in different ways to make **everything** in the universe.
+
+### How small is an atom?
+
+Atoms are **far** too small to see, even with the microscopes we use at school.
+
+- About **half a million** carbon atoms lined up side by side would only be as wide as one human hair.
+- A single grain of sand contains more atoms than there are grains of sand on every beach on Earth!
+
+## Inside an atom
+
+Democritus thought atoms couldn't be cut. Around 2000 years later, scientists found out that atoms are actually made of **even smaller particles**. There are **three** of them:
+
+| Particle | Charge | Where is it? | Mass (weight) |
+| --- | --- | --- | --- |
+| **Proton** | Positive ( + ) | In the **nucleus** (the centre) | Heavy |
+| **Neutron** | No charge (neutral) | In the **nucleus** (the centre) | Heavy (about the same as a proton) |
+| **Electron** | Negative ( − ) | Zooming around **outside** the nucleus, in **shells** | Super light (about 2000 times lighter than a proton) |
+
+**Memory tricks**
+
+- **P**rotons are **P**ositive.
+- **N**eutrons are **N**eutral (no charge).
+- That leaves **electrons** as the negative ones.
+
+### What does an atom look like?
+
+We usually draw atoms like this (this is called the **Bohr model**):
+
+- A **nucleus** in the middle, holding the protons and neutrons.
+- Circles around the nucleus called **shells** (or energy levels).
+- The electrons sit on the shells and zoom around the nucleus.
+
+<!-- DIAGRAM TODO: a labelled diagram of a helium or carbon atom in the Bohr model: the nucleus in the middle with protons and neutrons labelled, shells drawn as circles around it, and electrons on the shells. -->
+
+*Think of it like this:*
+
+- 🏟️ **A footy stadium.** If an atom was blown up to the size of a huge stadium, the nucleus would be about the size of a **marble** sitting on the centre of the field. The electrons would be like tiny specks of dust flying around the very top row of seats. Everything in between is **empty space**! So atoms are mostly empty space.
+- ☀️ **A mini solar system.** The nucleus is like the Sun in the middle, and the electrons zoom around it a bit like planets.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Atoms are solid little balls.
+
+    **Actually:** Atoms are **mostly empty space**. Nearly all the mass is packed into the tiny nucleus in the middle.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Electrons travel in neat circles, like planets.
+
+    **Actually:** The Bohr model is a helpful **picture**, but real electrons move more like a buzzing cloud around the nucleus.
+
+### Why don't atoms fly apart?
+
+Opposites attract! The **positive** protons in the nucleus pull on the **negative** electrons, a bit like magnets. That keeps the electrons zooming around the nucleus instead of flying away.
+
+## Atomic number: an atom's ID card
+
+What makes a gold atom different from a carbon atom? **The number of protons!**
+
+- Every atom of carbon has **6 protons**.
+- Every atom of oxygen has **8 protons**.
+- Every atom of gold has **79 protons**.
+
+The number of protons is called the **atomic number**. If you change the number of protons, you change what the atom *is*. (This is the "it changes what it is" bit from the start of the page!)
+
+*Think of it like this:* 💳 The atomic number is like your **student ID number**. Nobody else in the school has your number. If you swapped it, the school would think you were a completely different person!
+
+### Three steps to work out what's inside an atom
+
+| To find... | Do this... |
+| --- | --- |
+| **Protons** | = the **atomic number** |
+| **Electrons** | = the same as the protons (so the + and − charges balance out) |
+| **Neutrons** | = **mass number** − atomic number |
+
+The **mass number** is the number of protons + neutrons added together (the heavy stuff in the nucleus). On most periodic tables it's the bigger number, and it often has decimals. Just **round it** to the nearest whole number.
+
+**Worked example: carbon**
+
+- Atomic number = **6**, so carbon has **6 protons**.
+- Protons = electrons, so carbon has **6 electrons**.
+- Mass number = **12** (12.01 rounded). Neutrons = 12 − 6 = **6 neutrons**.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Neutrons = atomic number.
+
+    **Actually:** Protons and electrons match the atomic number. To find neutrons, you need to do **mass number − atomic number**.
+
+### Stretch: filling the shells
+
+Electrons fill up the shells from the inside out. For the first 20 elements:
+
+- 1st shell holds up to **2** electrons
+- 2nd shell holds up to **8** electrons
+- 3rd shell holds up to **8** electrons
+
+So sodium (11 electrons) is written as **2, 8, 1**. Think of it like filling the seats on a bus: the front row fills first before anyone sits further back.
+
+## Elements
+
+### What is an element?
+
+An **element** is a pure substance made of **only one type of atom**. Every atom in it has the **same number of protons**.
+
+- A gold bar is made only of gold atoms.
+- The oxygen we breathe is made only of oxygen atoms.
+- Pencil "lead" (graphite) is made only of carbon atoms.
+
+Elements **can't be broken down** into simpler substances by normal chemical reactions. They are the simplest kinds of matter.
+
+| An element: every atom is the same kind. |
+| --- |
+| ●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;● |
+
+*Think of it like this:* 🧱 If atoms are Lego bricks, an **element** is a big tub of bricks that are **all the same colour and shape**. All red 2×4 bricks = one element. All blue 2×2 bricks = a different element.
+
+**How many elements are there?**
+
+- Scientists know of **118 elements**.
+- About **90** are found in nature. The rest have been made by scientists in labs, and many only last for a fraction of a second!
+- Just a few elements make up most of you: **oxygen, carbon, hydrogen and nitrogen**.
+
+Remember **pure substances**? Elements are one kind of pure substance. Compounds are the other kind (see [Compounds](#compounds) below).
+
+## The periodic table
+
+### Putting the elements in order
+
+The **periodic table** is a chart of every element. A Russian scientist named **Dmitri Mendeleev** made the first version in 1869. He was so clever that he left gaps for elements nobody had discovered yet, and he was right!
+
+Today the elements are lined up in order of their **atomic number** (number of protons): hydrogen is 1, helium is 2, lithium is 3, and so on.
+
+*Think of it like this:* 🛒 The periodic table is like a **supermarket**. Things that are alike are kept in the same aisle (all the cereals together, all the drinks together). In the periodic table, elements that behave alike are kept in the same column.
+
+### Rows and columns
+
+- **Periods** are the **rows** (going across →).
+- **Groups** are the **columns** (going down ↓). Elements in the same group are like a **family**, because they behave in similar ways.
+
+Some famous groups:
+
+- **Group 1, the alkali metals:** soft metals that react wildly with water (sodium, potassium).
+- **Group 17, the halogens:** very reactive non-metals (chlorine, fluorine).
+- **Group 18, the noble gases:** gases that hardly react with anything (helium, neon, argon). They're the "too cool to join in" group!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Groups go across and periods go down.
+
+    **Actually:** It's the other way: **periods** are rows (across), **groups** are columns (down).
+
+### Reading an element's box
+
+Each box on the periodic table usually shows:
+
+- the **atomic number** (number of protons): the small whole number
+- the **symbol**: one or two letters
+- the **name**
+- the **atomic mass**: the bigger number, often with decimals
+
+<!-- DIAGRAM TODO: one element box from the periodic table, for example carbon, with each part labelled: atomic number (6), symbol (C), name (carbon) and atomic mass (12.01). -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The atomic number is the big number.
+
+    **Actually:** The atomic number is the **smaller whole number**. The bigger number (often with decimals) is the atomic mass.
+
+### Chemical symbols
+
+Every element has a **symbol**: a short code of one or two letters. The first letter is **always a capital**. The second letter is **always lower case**.
+
+Most symbols make sense: **H** = hydrogen, **O** = oxygen, **C** = carbon, **Ca** = calcium. But some come from old **Latin** names:
+
+| Element | Symbol | Latin name |
+| --- | --- | --- |
+| Sodium | **Na** | Natrium |
+| Potassium | **K** | Kalium |
+| Iron | **Fe** | Ferrum |
+| Copper | **Cu** | Cuprum |
+| Silver | **Ag** | Argentum |
+| Gold | **Au** | Aurum |
+| Lead | **Pb** | Plumbum (that's where "plumber" comes from: old pipes were made of lead!) |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Co and CO are the same thing.
+
+    **Actually:** Capitals matter! **Co** is cobalt (one element). **CO** is carbon monoxide (carbon + oxygen joined together).
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** "N is sodium" or "K is krypton."
+
+    **Actually:** **N** is nitrogen and **Na** is sodium. **K** is potassium and **Kr** is krypton. The Latin names catch lots of people out.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Pencils have lead in them.
+
+    **Actually:** Pencil "lead" is actually **graphite**, which is a form of carbon. There's no lead (Pb) in it.
+
+### Metals and non-metals
+
+There's a **staircase line** on the right side of the periodic table. Elements to the **left** of it are **metals** (most elements!). Elements to the **right** are **non-metals**. Elements touching the line are **metalloids**, a bit of both. (Hydrogen is the odd one out: it sits on the left, but it is a non-metal.)
+
+| Metals | Non-metals |
+| --- | --- |
+| Shiny | Dull |
+| Conduct heat and electricity well | Don't conduct well (insulators) |
+| Can be bent or hammered into shape (malleable) | Brittle (snap or crumble) if solid |
+| Almost all solid at room temperature (except mercury) | Many are gases (oxygen, nitrogen) |
+| Examples: iron, copper, gold, aluminium | Examples: oxygen, carbon, sulfur, chlorine |
+
+**Fun fact: where do the names come from?** Elements are named after all sorts of things: **planets** (uranium, neptunium, plutonium), **places** (americium, francium after France, germanium after Germany), **scientists** (einsteinium, curium) and **myths** (titanium, after the Titans).
+
+### Stretch: isotopes
+
+We know the number of **protons** decides which element an atom is. But the number of **neutrons** can change! Atoms of the same element with **different numbers of neutrons** are called **isotopes**.
+
+- **Carbon-12:** 6 protons + 6 neutrons (the most common kind)
+- **Carbon-13:** 6 protons + 7 neutrons
+- **Carbon-14:** 6 protons + 8 neutrons
+
+They are **all carbon** (6 protons), just with different weights. The number after the name is the **mass number** (protons + neutrons).
+
+*Think of it like this:* 🎒 **Same student, different backpack.** You are still *you* whether your backpack is empty or full of textbooks. You just weigh more with the full one. Isotopes are the same atom carrying a few extra neutrons.
+
+**Why does the periodic table have decimals?**
+
+Chlorine's atomic mass is about **35.5**. You can't have half a neutron! The number is an **average**, because some chlorine atoms are chlorine-35 and some are chlorine-37.
+
+**Isotopes in real life**
+
+- **Carbon dating:** carbon-14 slowly breaks down over thousands of years. Scientists measure how much is left in old bones, wood or cloth to work out how old they are.
+- **Medicine:** some isotopes give off radiation that doctors can track, to take pictures inside the body or to treat cancer.
+- **Smoke detectors:** many contain a tiny amount of an isotope called americium-241.
+
+Australia makes medical isotopes at the **OPAL reactor** at Lucas Heights, in Sydney's south.
+
+## Compounds
+
+### What is a compound?
+
+A **compound** is a pure substance made when **two or more different elements** are **chemically joined** (bonded) together.
+
+| A compound: different atoms locked together in the same pattern every time. |
+| --- |
+| ●○&emsp;●○&emsp;●○<br>●○&emsp;●○&emsp;●○ |
+
+When elements join to make a compound, the compound is **completely different** from the elements it was made from:
+
+| Element 1 | Element 2 | Compound |
+| --- | --- | --- |
+| **Sodium**: a soft metal that explodes in water! | **Chlorine**: a poisonous green gas | **Sodium chloride**: table salt, which we put on our chips! |
+| **Hydrogen**: a gas that burns very easily | **Oxygen**: the gas that things need to burn | **Water**: a liquid we use to put out fires! |
+
+### Compound or mixture?
+
+|  | Mixture | Compound |
+| --- | --- | --- |
+| **Are the parts joined?** | No, just mixed | Yes, chemically bonded |
+| **Do the parts keep their properties?** | Yes | No, it's a new substance |
+| **Can the amounts change?** | Yes, any amount | No, always the same recipe |
+| **How do you separate it?** | Physical methods (filtering, evaporating...) | Only with a chemical reaction |
+| **Example** | Salt water | Water (\(\ce{H2O}\)) |
+
+*Think of it like this:*
+
+- 🍎 A **mixture** is like a **fruit salad**. You can still pick out the bits.
+- 🎂 A **compound** is like a **baked cake**. Once the eggs, flour and sugar are baked, they've changed into something new. You can't pick the eggs back out of a cake!
+- 🧱 In Lego terms: a **mixture** is a pile of loose bricks of different colours. A **compound** is bricks of different colours **clicked together** into the same model, following the same instructions every time.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Salt and salt water are both compounds.
+
+    **Actually:** **Salt** (sodium chloride) is a compound. **Salt water** is a **mixture** of that compound with water. You can separate them by evaporation.
+
+## Molecules and chemical formulas
+
+### What is a molecule?
+
+A **molecule** is a group of **two or more atoms joined together**.
+
+- The atoms can be the **same element**: oxygen gas is made of molecules of **2 oxygen atoms** stuck together (\(\ce{O2}\)).
+- Or **different elements**: a water molecule is **2 hydrogen atoms** joined to **1 oxygen atom** (\(\ce{H2O}\)). Because it has different elements, water is also a **compound**.
+
+*Think of it like this:* 👫 A molecule is like a group of friends holding hands. It could be twins holding hands (same element, like \(\ce{O2}\)), or a group of different people (different elements, like \(\ce{H2O}\)).
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** All molecules are compounds.
+
+    **Actually:** \(\ce{O2}\) is a molecule but **not a compound**, because it only has one element. \(\ce{H2O}\) is both. Ask yourself: *"Are the atoms joined?"* means it is a molecule. *"Are they different elements?"* means it is a compound.
+
+### Chemical formulas: the recipe for a molecule
+
+A **chemical formula** tells you which atoms are in a molecule and how many of each.
+
+- The **symbols** tell you which elements are in it.
+- The **small number** written low after a symbol tells you **how many** of that atom there are.
+- **No number** means there's just **one**.
+
+| Formula | Name | What's in it | Total atoms |
+| --- | --- | --- | --- |
+| **\(\ce{O2}\)** | Oxygen gas | 2 oxygen | 2 |
+| **\(\ce{H2O}\)** | Water | 2 hydrogen + 1 oxygen | 3 |
+| **\(\ce{CO2}\)** | Carbon dioxide | 1 carbon + 2 oxygen | 3 |
+| **\(\ce{CH4}\)** | Methane (natural gas) | 1 carbon + 4 hydrogen | 5 |
+| **\(\ce{NH3}\)** | Ammonia | 1 nitrogen + 3 hydrogen | 4 |
+| **\(\ce{C6H12O6}\)** | Glucose (sugar) | 6 carbon + 12 hydrogen + 6 oxygen | 24 |
+
+<!-- DIAGRAM TODO: ball-and-stick pictures of a water molecule (H2O: one oxygen ball joined to two hydrogen balls) and a carbon dioxide molecule (CO2: one carbon ball joined to two oxygen balls), with the atoms labelled. -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** In \(\ce{H2O}\), the 2 belongs to the oxygen.
+
+    **Actually:** The small number belongs to the symbol **right before it**. So \(\ce{H2O}\) has 2 hydrogens and 1 oxygen.
+
+## Making compounds
+
+### Chemical reactions
+
+Compounds are made in **chemical reactions**. In a chemical reaction, atoms **break apart and rearrange** to make **new substances**. No atoms are made or destroyed. They just swap partners!
+
+*Think of it like this:* 💃 A school dance where everyone **swaps partners**. The same people are on the dance floor at the end; they're just paired up differently.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** In a reaction, the old substances get destroyed.
+
+    **Actually:** The **atoms** are never destroyed. They just rearrange into new substances.
+
+**How can you tell a chemical reaction has happened?**
+
+- 🌈 A **colour change** (like a nail going rusty)
+- 🫧 **Bubbles** of gas
+- 🔥 **Heat or light** is given off (like burning)
+- 👃 A new **smell**
+- ☁️ A **solid forms** when two liquids are mixed
+
+You can learn much more about these clues on the [Chemical reactions](chemical-reactions.md) page.
+
+### Word equations
+
+Scientists write reactions like a recipe. The **reactants** (what you start with) go on the left, and the **products** (what you make) go on the right:
+
+- iron + oxygen → iron oxide *(rust)*
+- carbon + oxygen → carbon dioxide *(burning charcoal)*
+- magnesium + oxygen → magnesium oxide *(a bright white flash)*
+
+The arrow means **"makes"** or **"turns into"**.
+
+### Naming simple compounds
+
+- When two elements join, the second name usually changes its ending to **-ide**: oxygen → ox**ide**, chlorine → chlor**ide**, sulfur → sulf**ide**.
+- Sometimes a prefix tells you how many: **mono** = 1, **di** = 2, **tri** = 3. So carbon **di**oxide (\(\ce{CO2}\)) has **2** oxygens, and carbon **mon**oxide (\(\ce{CO}\)) has **1**.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Atom | The smallest piece of an element that still acts like that element. |
+| Proton | A positive particle in the nucleus. |
+| Neutron | A particle with no charge in the nucleus. |
+| Electron | A tiny negative particle that moves around the nucleus. |
+| Nucleus | The tiny, heavy centre of an atom. |
+| Shell | A path around the nucleus where electrons are found. |
+| Charge | Positive (+), negative (−) or neutral (no charge). |
+| Atomic number | The number of protons in an atom. |
+| Mass number | The number of protons + neutrons in an atom. |
+| Element | A pure substance made of only one type of atom. |
+| Periodic table | A chart of all the elements, in order of atomic number. |
+| Period | A row on the periodic table. |
+| Group | A column on the periodic table. A "family" of similar elements. |
+| Symbol | A one- or two-letter code for an element. |
+| Metal | An element on the left of the staircase line: usually shiny, a good conductor and malleable. |
+| Non-metal | An element on the right of the staircase line: usually dull, and often a gas or a brittle solid. |
+| Metalloid | An element touching the staircase line, which is a bit like a metal and a bit like a non-metal. |
+| Malleable | Can be hammered or bent into shape. |
+| Conductor | Lets heat or electricity through easily. |
+| Insulator | Doesn't let heat or electricity through easily. |
+| Isotope | Atoms of the same element with different numbers of neutrons. |
+| Compound | A pure substance made of two or more different elements chemically joined. |
+| Bond | The link that holds atoms together. |
+| Molecule | Two or more atoms joined together. |
+| Chemical formula | Symbols and numbers showing which atoms are in a substance, and how many. |
+| Chemical reaction | A change where atoms rearrange to make new substances. |
+| Reactants | The substances you start with in a reaction. |
+| Products | The new substances made in a reaction. |
+| Word equation | A reaction written in words: reactants → products. |
+
+## Explore more
+
+- 🖥️ PhET: [Build an Atom](https://phet.colorado.edu/en/simulations/build-an-atom). Drag protons, neutrons and electrons in to build your own atoms. Watch the name of the element change every time you add a proton!
+- 🖥️ Interactive: [Interactive periodic table (ptable.com)](https://ptable.com). Explore every element.

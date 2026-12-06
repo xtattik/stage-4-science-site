@@ -1,0 +1,243 @@
+# Chemical reactions
+
+**The big question is always: "Has a new substance been made?"** If **no**, it's a physical change. If **yes**, it's a chemical change (a chemical reaction).
+
+!!! info "Before you start"
+    - Everything is made of **matter**, and matter can be a **solid, liquid or gas**.
+    - Substances can **change state**: melting, freezing, evaporating, condensing. You can read more on the [States of matter](states-of-matter.md) page.
+    - Some substances **dissolve** in water to make a solution. You can read more on the [Mixtures](mixtures.md) page.
+    - Every substance has its own **properties** (colour, smell, hardness, state and so on).
+    - You've seen things burn, rust and cook. These are the kind of changes this page is about!
+
+## Physical changes
+
+### Same stuff, new look
+
+A **physical change** is when a substance changes its **shape, size or state**, but it is **still the same substance**. **No new substance is made.**
+
+Ice, liquid water and steam look very different, but they're **all water**. Melting ice is a physical change.
+
+*Think of it like this:*
+
+- 👕 **Changing your clothes or your hairstyle.** You might look completely different, but underneath you're still *you*. A physical change is a substance getting a "new look".
+- 📄 **Scrunching up a piece of paper.** It looks different, but it's still paper. You could even flatten it out again.
+
+### Types of physical change
+
+| Type | What happens | Examples |
+| --- | --- | --- |
+| **Change of state** | Solid, liquid or gas changes into another state | Ice melting, water boiling, chocolate melting, butter going hard in the fridge |
+| **Change of shape or size** | The substance is cut, bent, crushed, torn or stretched | Cutting paper, crushing a can, sharpening a pencil, breaking a glass, chopping carrots |
+| **Dissolving** | A substance spreads out into a liquid | Sugar in tea, salt in water, cordial in water |
+| **Mixing** | Substances are combined but not joined | Sand and water, a fruit salad, trail mix |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Ice turning into water makes a new substance.
+
+    **Actually:** Ice, water and steam are all the **same substance** (water) in different states. Changes of state are **physical**.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** When sugar dissolves it's gone, so it must be a chemical change.
+
+    **Actually:** The sugar is still there. You can taste it, and you can get it back by evaporating the water. Dissolving is a **physical** change.
+
+### Physical changes are usually easy to reverse
+
+- Melt ice → freeze it again.
+- Dissolve salt in water → evaporate the water to get the salt back.
+- Mix sand and iron filings → separate them with a magnet.
+
+Some physical changes are hard to undo (you can't easily un-cut paper or un-smash a glass). But the pieces are **still the same substance**, so it's still a physical change.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** If you can't undo it, it must be chemical.
+
+    **Actually:** A smashed glass can't be put back together, but it's still glass. Ask "is it a **new substance**?", not just "can I undo it?".
+
+*See the [States of matter](states-of-matter.md) and [Mixtures](mixtures.md) pages for more on changes of state, dissolving and separating mixtures.*
+
+## Chemical changes
+
+### Something brand new
+
+A **chemical change** is when substances change into **one or more brand new substances**. The new substance has **different properties** from what you started with. Another name for a chemical change is a **chemical reaction**.
+
+*Think of it like this:*
+
+- 🎂 **Baking a cake.** You start with flour, eggs, sugar and milk. After baking, you've got cake: something totally new, with a different taste, texture and look. And you can't "un-bake" it to get your eggs back!
+- 📄 **Burning paper.** Remember scrunching paper was a physical change? **Burning** paper is different. You end up with ash and smoke, which are new substances. There's no way to turn the ash back into paper.
+
+### Reactants and products
+
+- **Reactants** are the substances you **start** with.
+- **Products** are the new substances that are **made**.
+
+We can write this as: **reactants → products**. The arrow means **"turns into"**.
+
+For example: *wood + oxygen → ash + smoke + carbon dioxide + water vapour*
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** In a reaction, the stuff just disappears.
+
+    **Actually:** It doesn't vanish. It **turns into** new substances. When wood burns, it becomes ash, smoke and gases that float away into the air.
+
+### Chemical changes are usually hard to reverse
+
+Once a new substance has been made, you usually **can't** get the starting substances back by simple methods like freezing, filtering or evaporating. You can't un-cook an egg, un-burn toast or un-rust a nail.
+
+### Chemical changes all around you
+
+| Where | Examples |
+| --- | --- |
+| 🍳 **Kitchen** | Cooking an egg, toasting bread, baking a cake, a BBQ sausage browning, milk going sour |
+| 🔥 **Burning** | A campfire, a candle flame, gas on the stove, a car engine burning petrol |
+| 🌳 **Nature** | Plants making food from sunlight (photosynthesis), leaves rotting, a cut apple going brown |
+| 🧍 **Your body** | Digesting food, your cells using food for energy |
+| 🏠 **Around the house** | A rusty gate, a glow stick, fireworks, bicarb soda and vinegar fizzing |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Chemical reactions only happen in a science lab.
+
+    **Actually:** They happen **everywhere**: every time you cook, every time something burns or rusts, and inside your body right now!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Chemical reactions are always dangerous or explosive.
+
+    **Actually:** Some are (like fireworks), but most are quiet and slow, like a banana going brown or bread rising.
+
+## Signs of a reaction
+
+We can't see particles, so we can't actually *watch* new substances forming. So how do we know a reaction has happened? We look for **clues**!
+
+*Think of it like this:* 🕵️ **Be a detective.** A detective doesn't see the crime happen. They look for clues like fingerprints and footprints. Scientists do the same thing: we can't see the new substance being made, so we look for clues that tell us it happened.
+
+### The clues
+
+| Sign | What you notice | Examples |
+| --- | --- | --- |
+| 🌈 **Colour change** | A new colour appears that wasn't there before | Toast going brown, a nail going rusty orange, a cut apple browning, leaves changing colour |
+| 🫧 **Gas (fizzing or bubbles)** | Bubbles, fizzing or foaming appear when substances are mixed | Bicarb soda and vinegar, a fizzy vitamin tablet in water, sherbet fizzing on your tongue |
+| 🔥 **Heat given off** | The mixture gets warmer or hot | A campfire, a hand warmer pack, a match |
+| ❄️ **Getting cold** | The mixture takes in heat and feels colder | Bicarb soda and vinegar: the cup gets a little colder as it fizzes |
+| 💡 **Light given off** | A glow, a flame or a flash | A candle flame, fireworks, a glow stick |
+| 💥 **Sound** | A pop, bang, crackle or fizz | Fireworks banging, a campfire crackling, the "pop" of a hydrogen gas test |
+| 👃 **New smell** | A smell that wasn't there before | Burnt toast, rotten eggs, sour milk, a cake baking |
+| ☁️ **A solid forms** | Two liquids are mixed and a cloudy solid appears (called a **precipitate**) | Milk curdling when lemon juice is added; soap scum in hard water |
+| ↩️ **Hard to reverse** | You can't get the starting substances back | A cooked egg can't go back to runny |
+
+<!-- DIAGRAM TODO: a set of photos, one for each sign of a reaction: colour change (for example a rusty nail), gas bubbles (bicarb soda and vinegar), heat (a campfire), light (a glow stick), sound (fireworks), a new smell (burnt toast), and a solid forming (milk curdling), each with a short label. -->
+
+**Memory helper**
+
+Use your senses! You can **see** it (colour, light, bubbles, solid), **hear** it (pop, bang, fizz), **feel** it (hot or cold) and **smell** it (new smell). *(But never taste or touch chemicals in a science lab!)*
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Reactions always get hot.
+
+    **Actually:** Some reactions take in heat and get **colder**. Any temperature change (hot *or* cold) can be a sign.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** If I can't see anything happening, there's no reaction.
+
+    **Actually:** Some reactions are very slow (like rusting, which takes days) and some give off clues you can only smell or feel.
+
+### Careful: clues aren't proof!
+
+Some **physical** changes show these signs too! A good detective doesn't jump to conclusions from one clue.
+
+| Looks like a sign... | But it's actually physical, because... |
+| --- | --- |
+| 🫧 **Bubbles** in boiling water | The bubbles are just water turning into a gas. It's still water. |
+| 🫧 **Fizz** when you open a soft drink | The gas was already dissolved in the drink. It's just escaping. |
+| 🌈 **Colour change** when you add cordial to water | The coloured cordial is just mixing and spreading out. |
+| 💡 **Light** from a light bulb | Electricity makes the bulb glow, but the bulb doesn't turn into a new substance. |
+| 🔥 **Heat** from a hot pan | The pan is just getting hot. It's still the same metal. |
+
+**The detective's rule**
+
+- Look for **more than one sign**. The more clues, the stronger the case.
+- Always come back to the big question: **"Has a new substance been made?"**
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Bubbles always mean a chemical reaction.
+
+    **Actually:** Boiling water and opening a soft drink both make bubbles, but no new substance is made. Bubbles are a clue, not proof.
+
+## Physical or chemical?
+
+### Side by side
+
+|  | Physical change | Chemical change |
+| --- | --- | --- |
+| **New substance made?** | ❌ No | ✅ Yes |
+| **What changes?** | Shape, size or state | What the substance actually *is* |
+| **Properties** | Stay the same (it's still the same stuff) | New properties (new colour, smell, texture...) |
+| **Easy to reverse?** | Usually yes | Usually no |
+| **Signs** | Usually none (or only one, like bubbles when boiling) | Often several: colour, gas, heat, light, sound, smell, solid |
+| **Examples** | Melting ice, cutting paper, dissolving sugar | Burning wood, cooking an egg, rusting |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Melting is a chemical change because the solid turns into something different.
+
+    **Actually:** It *looks* different, but it's the same substance in a different state. All changes of state are **physical**.
+
+### How to decide: 3 questions
+
+1. **Has a new substance been made?** Does it look, smell or behave like something completely different?
+2. **Are there signs of a reaction?** Colour change, gas, heat or cold, light, sound, smell, a solid forming?
+3. **Can you easily get back what you started with?**
+
+New substance + signs + hard to reverse = **chemical**. Same substance + easy to reverse = **physical**.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Anything that gets hot is a chemical reaction.
+
+    **Actually:** Heating a pan of water is a physical change. Heat is only a sign when it's **given off by** a change, like a fire burning.
+
+### Everyday pairs
+
+The same thing can go through a physical change **or** a chemical change, depending on what happens to it:
+
+| Physical | Chemical |
+| --- | --- |
+| 📄 Tearing paper | 🔥 Burning paper |
+| 🍞 Slicing bread | 🍞 Toasting bread until it goes brown |
+| 🍫 Melting chocolate | 🎂 Baking a chocolate cake |
+| 🥚 Cracking an egg | 🍳 Frying an egg |
+| 🍎 Cutting an apple | 🍎 The cut apple going brown |
+| 🔩 Bending an iron nail | 🔩 An iron nail going rusty |
+| 🥤 Dissolving sugar in water | 🍬 Heating sugar until it turns into brown caramel |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Cooking is just heating, so it's a physical change.
+
+    **Actually:** Some cooking is physical (melting butter), but a lot of cooking is **chemical**. The egg, toast or cake turns into something new that you can't change back.
+
+**Tricky one: a burning candle**
+
+A candle does **both**! The wax near the flame **melts** (a physical change: it's still wax and goes hard again). But the wax that **burns** in the flame turns into new substances like carbon dioxide and water vapour, giving off heat and light (a chemical change).
+
+**Tricky one: dry ice "smoke"**
+
+Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice is just frozen carbon dioxide turning straight into a gas (sublimation). It's still carbon dioxide, so it's a **physical** change.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Physical change | A change in shape, size or state where no new substance is made. It is usually easy to reverse. |
+| Substance | A particular kind of matter (for example water, salt, iron). |
+| Change of state | Changing between solid, liquid and gas. |
+| Dissolve | When a substance spreads out into a liquid and seems to disappear. |
+| Reversible | Can be changed back again. |
+| Chemical change | A change where one or more new substances are made. It is usually hard to reverse. |
+| Chemical reaction | Another name for a chemical change. |
+| Reactants | The substances you start with in a reaction. |
+| Products | The new substances made in a reaction. |
+| Irreversible | Can't easily be changed back. |
+| Properties | What a substance is like (colour, smell, texture, state). |
+| Observation | Something you notice using your senses. |
+| Evidence | Clues that help show something is true. |
+| Gas | A substance with no fixed shape or volume. A gas is often given off as bubbles or fizzing in a reaction. |
+| Energy | Can be given off as heat, light or sound in a reaction. |
+| Precipitate | A solid that forms when two liquids are mixed. |

@@ -63,7 +63,11 @@ nav:
   - Biology: biology/index.md
   - Chemistry:
       - chemistry/index.md
+      - States of matter: chemistry/states-of-matter.md
+      - Atoms and elements: chemistry/atoms-and-elements.md
+      - Mixtures: chemistry/mixtures.md
       - Density: chemistry/density.md
+      - Chemical reactions: chemistry/chemical-reactions.md
   - Physics: physics/index.md
   - Earth and Space: earth-and-space/index.md
   - Resources: resources/index.md
