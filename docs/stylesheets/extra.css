@@ -134,3 +134,9 @@
   height: 100%;
   border: 0;
 }
+
+/* Circuit diagrams and symbols are black line art on a transparent background, so in dark
+   mode they would vanish. Invert them to light lines (<img> SVGs can't be styled directly). */
+[data-md-color-scheme="slate"] .md-typeset img[src*="images/physics/electrical-circuits/"] {
+  filter: invert(0.9);
+}

@@ -75,6 +75,9 @@ nav:
       - Mixtures: chemistry/mixtures.md
       - Density: chemistry/density.md
       - Chemical reactions: chemistry/chemical-reactions.md
-  - Physics: physics/index.md
+  - Physics:
+      - physics/index.md
+      - Forces: physics/forces.md
+      - Electrical circuits: physics/electrical-circuits.md
   - Earth and Space: earth-and-space/index.md
   - Resources: resources/index.md

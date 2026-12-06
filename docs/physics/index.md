@@ -1,3 +1,6 @@
 # Physics
 
-Pages coming soon.
+Physics is the study of **forces, energy and how things move**. Work through the pages in this order, because each one builds on the one before.
+
+- [Forces](forces.md): pushes, pulls and twists, balanced and unbalanced forces, and the contact and non-contact forces around us.
+- [Electrical circuits](electrical-circuits.md): static electricity, how current flows around a circuit, circuit symbols, series and parallel circuits, and current, voltage and resistance.
