@@ -1,0 +1,308 @@
+# Stars, galaxies and exploring space
+
+**Stars, galaxies and black holes are far too distant to visit, so we learn about them by collecting light with telescopes.** To get up close to our own Solar System, we send robot probes and rovers.
+
+!!! info "Before you start"
+    - The Sun is a **star**. Stars give off their own light, but planets and moons only reflect it.
+    - **Gravity** pulls objects with mass together (see the [Gravity, Earth, Moon and Sun](space.md) page).
+    - Light travels incredibly fast, but not instantly.
+    - Lenses and mirrors can bend or reflect light.
+    - The Solar System contains planets, moons, asteroids and comets (see the [Solar System](solar-system.md) page).
+
+## Stars
+
+A **star** is a giant ball of hot gas that makes its own light and heat. Deep in its core, **nuclear fusion** squeezes hydrogen into helium. This is when small atoms join together to make bigger ones, and it releases enormous energy.
+
+### A star's colour tells you its temperature
+
+| Colour | Surface temperature | Example |
+| --- | --- | --- |
+| 🔴 Red | Coolest, around 3000°C | Red dwarfs (the most common stars); Betelgeuse (a red supergiant) |
+| 🟡 Yellow | Medium, around 5500°C | Our **Sun** |
+| ⚪ White | Hotter, around 10,000°C | Sirius, the brightest star in our night sky |
+| 🔵 Blue | Hottest, 20,000°C or more | Rigel (in the constellation Orion) |
+
+*Think of it like this:* 🔥 Taps use red for hot and blue for cold, but stars work the other way round! In a gas stove flame, the hottest part is **blue**. Stars are the same.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Red stars are the hottest.
+
+    **Actually:** **Blue** stars are the hottest. Red stars are the coolest.
+
+### Types of stars
+
+- **Red dwarfs** are small, cool, dim and very long-lived. Most stars are red dwarfs, including our nearest neighbour, **Proxima Centauri**.
+- **Sun-like stars** (yellow dwarfs) are medium-sized, like our Sun.
+- **Giants and supergiants** are enormous stars near the end of their lives. If Betelgeuse replaced the Sun, it would swallow Mars!
+- **White dwarfs** are the small, hot, leftover cores of dead Sun-like stars.
+- **Neutron stars** are the crushed cores of exploded giant stars. A teaspoon of neutron star would weigh about a billion tonnes!
+
+## The life of a star
+
+Stars are born, live for millions or billions of years, and die. How a star lives and dies depends on its **mass**.
+
+### 1. Birth: nebulae
+
+A **nebula** is a giant cloud of gas and dust in space. Gravity pulls clumps of it together until they get so hot and squashed that fusion starts, and a **star is born**. Nebulae are called "star nurseries". You can see the **Orion Nebula** and the **Carina Nebula** from Australia with binoculars.
+
+### 2. Life
+
+For most of its life, a star steadily fuses hydrogen. Our Sun is about halfway through its life of roughly 10 billion years.
+
+### 3. Death
+
+| Sun-like star | Massive star (much bigger than the Sun) |
+| --- | --- |
+| Swells into a **red giant**, then gently puffs off its outer layers (a glowing *planetary nebula*), and leaves a **white dwarf** | Swells into a **red supergiant**, then explodes as a **supernova**, and leaves a **neutron star** or a **black hole** |
+
+<!-- DIAGRAM TODO: star life cycle diagram. A nebula at the start, then two branches: a Sun-like star going through main sequence, red giant, planetary nebula and white dwarf; and a massive star going through main sequence, red supergiant, supernova and then a neutron star or black hole. -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The Sun will explode as a supernova.
+
+    **Actually:** The Sun is not massive enough. It will become a red giant and then a white dwarf, in about 5 billion years.
+
+### Supernovae
+
+A **supernova** is the gigantic explosion of a massive star. For a few weeks it can shine brighter than an entire galaxy of billions of stars! Supernovae spread elements like carbon, oxygen and iron across space, and these end up in new stars, planets and people. The iron in your blood was made inside stars. You are literally made of **star stuff**!
+
+## Black holes
+
+A **black hole** forms when a huge amount of mass is crushed into a tiny space. Its gravity is so strong that **nothing can escape, not even light**. That is why it is black.
+
+- Some black holes form when giant stars collapse after a supernova.
+- **Supermassive** black holes, millions or billions of times the mass of the Sun, sit at the centres of most galaxies. Ours is called **Sagittarius A\***.
+- In 2019, scientists released the **first ever image** of a black hole (in a galaxy called M87), taken by linking radio telescopes around the world. In 2022, they imaged Sagittarius A\* too.
+
+*Think of it like this:* 🌊 A black hole is like a **waterfall** in a river. Far upstream, boats are fine. But past a certain point (called the **event horizon**), the current is too strong and no boat can paddle back out.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Black holes suck everything in like a vacuum cleaner.
+
+    **Actually:** A black hole's gravity is only overwhelming when you get very close. If the Sun were replaced by a black hole of the same mass, Earth would keep orbiting just the same (though it would get very cold!).
+
+## Galaxies and light-years
+
+A **galaxy** is a huge collection of stars, gas, dust and dark matter, held together by gravity. There are probably **hundreds of billions** of galaxies in the universe.
+
+### Types of galaxy
+
+- **Spiral**: a flat disc with curving arms (like the Milky Way).
+- **Elliptical**: a smooth oval or ball shape.
+- **Irregular**: no clear shape.
+
+### The Milky Way
+
+Our Sun is one of **100 to 400 billion** stars in the **Milky Way**, a spiral galaxy. On a dark night away from city lights, you can see it as a glowing band across the sky. That is you looking along the disc of our own galaxy.
+
+From the Southern Hemisphere we can also see two small irregular galaxies with the naked eye: the **Large and Small Magellanic Clouds**.
+
+### The Emu in the Sky
+
+Aboriginal and Torres Strait Islander peoples have been observing the night sky for tens of thousands of years, and are often described as the world's first astronomers. Many Aboriginal communities see the **Emu in the Sky** in the dark dust lanes of the Milky Way, with its head near the Southern Cross. The Emu's position in the evening sky changes through the year, and for many communities it signals seasonal events, such as when emus lay their eggs.
+
+### Light-years
+
+Space is so big that kilometres become useless. Instead, astronomers use the **light-year**. It is the **distance** light travels in one year:
+
+\[ 1\ \text{light-year} \approx 9.5 \times 10^{12}\ \text{km} \]
+
+That is about 9.5 trillion km. Here are some distances in light-years:
+
+- The nearest star after the Sun, **Proxima Centauri**, is about **4.2 light-years** away.
+- The Milky Way is about **100,000 light-years** across.
+- The nearest big galaxy, **Andromeda**, is about **2.5 million light-years** away.
+
+**Looking back in time:** because light takes time to travel, we see objects as they **were** when the light left them. When you look at Andromeda, you are seeing light that left it 2.5 million years ago!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A light-year is a measure of time.
+
+    **Actually:** It is a **distance**: how far light travels in a year.
+
+## Telescopes
+
+A **telescope** collects light from distant objects and makes them look bigger and brighter. The **bigger** the telescope, the more light it collects, and the fainter the objects it can see.
+
+*Think of it like this:* 🪣 A telescope is like a **bucket in the rain**. A bigger bucket catches more raindrops, and a bigger telescope catches more light.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A telescope's main job is to magnify.
+
+    **Actually:** Its most important job is to **collect light**. That is why astronomers always want bigger mirrors.
+
+### Optical telescopes: a short history
+
+| When | What happened |
+| --- | --- |
+| **1608** | The first telescopes are made in the Netherlands, using glass lenses. |
+| **1609 to 1610** | **Galileo Galilei** builds his own telescope and points it at the sky. He discovers craters on the Moon, four moons orbiting Jupiter, and the phases of Venus. This was evidence that the planets orbit the Sun, not the Earth. |
+| **1668** | **Isaac Newton** builds the first practical **reflecting** telescope, using a curved **mirror** instead of a lens. |
+| **1900s** | Giant reflecting telescopes are built on mountaintops, revealing that the universe is full of galaxies beyond our own. |
+| **Today** | Huge telescopes with mirrors many metres wide, often made of many segments, in remote, dark, high places. Australia's largest optical telescopes are at **Siding Spring Observatory**, near Coonabarabran in NSW. |
+
+### Refracting and reflecting telescopes
+
+| Refracting telescope | Reflecting telescope |
+| --- | --- |
+| Uses **lenses** to bend (refract) light | Uses curved **mirrors** to reflect light |
+| Galileo's type | Newton's type |
+| Big lenses are very heavy and sag, so they cannot be made very large | Mirrors can be supported from behind, so they can be made **huge**. All big modern telescopes are reflectors. |
+
+### Light we can't see
+
+Visible light is only a tiny part of the **electromagnetic spectrum**. Objects in space also give off **radio waves, microwaves, infrared, ultraviolet, X-rays** and **gamma rays**. Each one shows us something different, so astronomers build different telescopes to "see" each type.
+
+**Infrared** is light just beyond red that we feel as heat.
+
+| Type of light | What it helps us see |
+| --- | --- |
+| **Radio** | Cold gas clouds, pulsars, the centres of galaxies, black hole jets |
+| **Infrared** | Cool objects, stars forming inside dusty nebulae, the most distant galaxies |
+| **Visible** | Stars, planets, galaxies (what our eyes see) |
+| **X-ray** | Super-hot gas, material swirling around black holes |
+
+*Think of it like this:* 🎹 Only seeing visible light is like listening to a song with only **one piano key**. Using all types of light lets astronomers hear the whole song.
+
+### Radio telescopes and Parkes
+
+A **radio telescope** uses a big curved **dish** to collect radio waves from space and focus them onto a receiver, like a giant satellite dish. Radio waves pass through clouds, so radio telescopes can work in cloudy weather, and even during the day!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Radio telescopes listen to sounds from space.
+
+    **Actually:** Radio waves are a type of **light**, not sound. Sound cannot travel through empty space.
+
+**The Parkes Radio Telescope: "The Dish"**
+
+- It is located near **Parkes in central NSW**, and is run by Australia's science agency, CSIRO.
+- Its dish is **64 metres** wide, wider than an Olympic swimming pool is long. It opened in **1961**.
+- In **1969**, Parkes received the TV pictures of **Apollo 11**'s Moon landing, helping beam Neil Armstrong's first steps to around 600 million people worldwide. (The Honeysuckle Creek station near Canberra helped too.) The story inspired the Australian film *The Dish*.
+- It helped discover hundreds of **pulsars** (rapidly spinning neutron stars that send out beams of radio waves). Data from Parkes also led to the discovery of mysterious **fast radio bursts**, which are brief, powerful flashes of radio waves from distant galaxies.
+- In 2020, it was given a Wiradjuri name, **Murriyang**, meaning "Skyworld". The name recognises the Wiradjuri people, the Traditional Owners of the land it stands on.
+
+<!-- DIAGRAM TODO: a photo of the Parkes radio telescope (Murriyang), showing the large white dish on its tower in the paddocks. -->
+
+**The future: the SKA**
+
+Australia is co-hosting the **Square Kilometre Array (SKA)**, which will be one of the biggest radio telescopes ever built. Part of it, made of over 100,000 antennas, is being built in remote **Western Australia**, where there is very little radio interference from phones and TV.
+
+### Space telescopes: Hubble and James Webb
+
+**Why put a telescope in space?**
+
+- Earth's **atmosphere** blurs light. It is what makes stars twinkle. Above the atmosphere, images are crystal clear.
+- The atmosphere **blocks** some types of light (like most infrared, ultraviolet and X-rays) from reaching the ground.
+
+|  | Hubble Space Telescope | James Webb Space Telescope (JWST) |
+| --- | --- | --- |
+| **Launched** | 1990 | 25 December 2021 |
+| **Mirror** | 2.4 m wide | 6.5 m wide, made of 18 gold-coated hexagon segments |
+| **Sees mainly** | Visible and ultraviolet light | **Infrared** light |
+| **Where** | Orbits about 500 km above Earth | About **1.5 million km** from Earth (four times further than the Moon) |
+| **Famous for** | Stunning images of nebulae and galaxies; the "Hubble Deep Field"; helping measure the age of the universe. Astronauts visited it five times to repair and upgrade it. | Seeing the **first galaxies** that formed after the Big Bang, peering inside dusty star nurseries, and studying the atmospheres of planets around other stars. |
+
+**Why infrared for JWST?**
+
+Light from the most distant galaxies has been stretched on its long journey across the expanding universe, turning it into **infrared**. Infrared also passes through dust clouds that block visible light. Because infrared is heat, JWST has to stay super cold. It hides behind a five-layer **sunshield** about the size of a tennis court.
+
+<!-- DIAGRAM TODO: photos of the Hubble Space Telescope and the James Webb Space Telescope (showing its gold mirror segments and sunshield), plus one JWST image such as the Carina Nebula "Cosmic Cliffs". -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Space telescopes are in space so they can get closer to the stars.
+
+    **Actually:** Hubble is only about 500 km up, which is a tiny step compared with the distance to the stars. The point is to get **above the atmosphere**.
+
+## Probes and rovers
+
+Telescopes can only see so much. To get up close, we send robotic **space probes**. They are cheaper and safer than sending people, and they can travel for decades.
+
+### Types of spacecraft
+
+| Type | What it does | Example |
+| --- | --- | --- |
+| 🚀 **Flyby probe** | Zooms past a planet or object, taking photos and measurements on the way | Voyager 1 and 2, New Horizons |
+| 🛰️ **Orbiter** | Goes into orbit around a planet or moon to study it for a long time | Cassini (Saturn), Juno (Jupiter) |
+| 🛬 **Lander** | Lands on the surface and stays in one spot | Philae (on a comet), Chandrayaan-3 (Moon) |
+| 🚙 **Rover** | Lands, then **drives around** the surface exploring | Curiosity and Perseverance (Mars) |
+| 🪨 **Sample return** | Collects material and brings it back to Earth for study | Hayabusa2 (asteroid Ryugu) |
+
+*Think of it like this:* 🏖️ Exploring a new beach: a flyby is driving past it, an orbiter is circling it in a helicopter, a lander is parking on the sand, a rover is walking up and down it, and a sample return is bringing a bucket of sand home.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Probes are the same as satellites.
+
+    **Actually:** Satellites usually orbit Earth (for GPS, weather, TV). Probes travel out to explore other parts of space.
+
+### Famous missions
+
+| Mission | What it did |
+| --- | --- |
+| **Apollo 11** (1969) | Crewed mission: the first humans walked on the Moon (Neil Armstrong and Buzz Aldrin). |
+| **Voyager 1 and 2** (launched 1977) | Between them, they flew past Jupiter, Saturn, Uranus and Neptune (Voyager 2 visited all four). Both have now left the Sun's influence and entered **interstellar space**, the space between stars. Voyager 1 is the most distant human-made object, so far away that its radio signals take about a day to reach us. Each carries a **Golden Record** of sounds and pictures from Earth, in case aliens ever find it! |
+| **Cassini** (1997 to 2017) | Orbited Saturn for 13 years, studying its rings and moons. Found jets of water spraying from the moon Enceladus. Ended its mission by diving into Saturn. |
+| **New Horizons** (launched 2006) | First close-up pictures of **Pluto** (2015), then flew past the Kuiper Belt object Arrokoth (2019). |
+| **Rosetta and Philae** (2014) | Rosetta orbited a comet, and its lander, Philae, made the first ever landing on a comet. |
+| **Parker Solar Probe** (launched 2018) | Flying closer to the Sun than any spacecraft before, through the Sun's outer atmosphere. The fastest human-made object ever. |
+| **Hayabusa2** (Japan) | Collected samples from the asteroid Ryugu. Its sample capsule landed in **Woomera, South Australia**, in December 2020! |
+| **Chandrayaan-3** (India, 2023) | Landed near the Moon's south pole, where scientists hope to find frozen water. |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Voyager has left the Solar System.
+
+    **Actually:** The Voyagers have entered **interstellar space** (beyond the Sun's solar wind), but they are still deep inside the Sun's gravitational reach. It will take them tens of thousands of years to pass through the Oort Cloud.
+
+### Mars rovers
+
+Mars is the most explored planet after Earth. Rovers are like robotic geologists, searching for signs of **water** and **past life**.
+
+| Rover | Landed | Highlights |
+| --- | --- | --- |
+| **Sojourner** | 1997 | The first Mars rover, about the size of a microwave oven. |
+| **Spirit and Opportunity** | 2004 | Twin rovers designed to last 90 days. Opportunity kept going for nearly **15 years**! Found strong evidence that Mars once had liquid water. |
+| **Curiosity** | 2012 | Car-sized, nuclear-powered rover with a laser that zaps rocks to find out what they are made of. Found that ancient Mars could have supported microbes. |
+| **Perseverance** | 2021 | Collecting rock samples in tubes for a future mission to bring back to Earth. It carried **Ingenuity**, a small helicopter that made the **first powered flight on another planet**. |
+| **Zhurong** (China) | 2021 | China's first Mars rover, which studied the ground beneath the surface with radar. |
+
+**Why is driving on Mars so hard?**
+
+Radio signals take between about 3 and 22 minutes to travel between Earth and Mars, depending on where the planets are. So you cannot drive a rover with a joystick in real time! Rovers have to be partly **self-driving**, using cameras and computers to spot hazards and plan their own path. (Sound familiar, robotics fans?)
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Mars rovers are driven live with a remote control.
+
+    **Actually:** Signals take minutes to reach Mars, so rovers get instructions in advance and partly drive themselves.
+
+### Australia in space
+
+Australia set up the **Australian Space Agency** in 2018. Australian scientists and engineers work on many international missions. Tracking stations like the **Canberra Deep Space Communication Complex** help talk to probes all over the Solar System, including the Voyagers.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Nuclear fusion | Joining small atoms into bigger ones, releasing huge energy (powers stars). |
+| Nebula | A cloud of gas and dust where stars are born. |
+| Red giant / supergiant | A huge, cool star near the end of its life. |
+| White dwarf | The leftover core of a Sun-like star. |
+| Supernova | The explosion of a massive star. |
+| Neutron star | The super-dense core left after a supernova. |
+| Black hole | An object with gravity so strong that not even light can escape. |
+| Event horizon | The boundary around a black hole beyond which nothing can escape. |
+| Galaxy | A huge system of stars, gas and dust held together by gravity. |
+| Light-year | The distance light travels in one year. |
+| Telescope | An instrument that collects light (or other radiation) to see distant objects. |
+| Refracting telescope | A telescope that uses lenses. |
+| Reflecting telescope | A telescope that uses curved mirrors. |
+| Electromagnetic spectrum | The full range of light, from radio waves to gamma rays. |
+| Infrared | Light just beyond red that we feel as heat. |
+| Radio telescope | A telescope that uses a dish to collect radio waves from space. |
+| Pulsar | A rapidly spinning neutron star that sends out beams of radio waves. |
+| Space telescope | A telescope in orbit above Earth's atmosphere. |
+| Space probe | A robotic spacecraft sent to explore space. |
+| Flyby | A probe that passes by an object without stopping. |
+| Orbiter | A probe that orbits a planet or moon. |
+| Lander | A probe that lands and stays in one place. |
+| Rover | A robotic vehicle that drives across a surface. |
+| Sample return | A mission that brings material back to Earth. |
+| Interstellar space | The space between stars, beyond the Sun's influence. |

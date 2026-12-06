@@ -79,5 +79,13 @@ nav:
       - physics/index.md
       - Forces: physics/forces.md
       - Electrical circuits: physics/electrical-circuits.md
-  - Earth and Space: earth-and-space/index.md
+  - Earth and Space:
+      - earth-and-space/index.md
+      - Gravity, Earth, Moon and Sun: earth-and-space/space.md
+      - The Solar System: earth-and-space/solar-system.md
+      - Stars and exploring space: earth-and-space/stars-and-exploration.md
+      - Rock cycle: earth-and-space/rock-cycle.md
+      - Water cycle: earth-and-space/water-cycle.md
+      - Climate: earth-and-space/climate.md
+      - Biomes: earth-and-space/biomes.md
   - Resources: resources/index.md
