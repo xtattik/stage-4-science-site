@@ -121,3 +121,14 @@ def test_custom_hooks_receive_tag_and_children_renderer():
     html = '<p><a href="u"><strong>go</strong></a> <img src="i.png" alt="pic"></p>'
     assert html_to_md(html, hooks=hooks) == "[**go**](u) <!-- pic -->"
     assert seen == ["u"]
+
+
+def test_backslash_in_text_is_escaped():
+    assert html_to_md("<p>a" + BS + "(x" + BS + ")</p>") == "a" + BS * 2 + "(x" + BS * 2 + ")"
+
+
+def test_entity_lookalike_ampersand_is_escaped_but_bare_ampersand_is_not():
+    assert html_to_md("<p>&amp;copy; &amp;#169; &amp;#xA9; Q&amp;A AT&amp;T; x &amp; y</p>") == (
+        "&amp;copy; &amp;#169; &amp;#xA9; Q&A AT&amp;T; x & y"
+    )
+    assert html_to_md("<p>&lt;b&gt;</p>") == "&lt;b>"

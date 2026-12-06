@@ -44,7 +44,9 @@ _BLOCK_TAGS = _HEADINGS | {
 }
 _MONOSPACE = re.compile(r"font-family\s*:[^;]*(monospace|courier|consolas)", re.I)
 _WS = re.compile(r"[\s\xa0]+")
-_TEXT_ESCAPE = re.compile("([" + BS + r"*_`\[\]])")
+_TEXT_ESCAPE = re.compile("([" + BS + BS + r"*_`\[\]])")
+# an ampersand that Markdown would read as the start of an entity (&copy; &#169; &#xA9;)
+_ENTITY_AMP = re.compile(r"&(?=(?:[A-Za-z][A-Za-z0-9]*|#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6});)")
 
 
 def md_escape_cell(text: str) -> str:
@@ -64,6 +66,7 @@ def html_to_md(fragment: str, *, heading_offset: int = 0, hooks: Optional[Hooks]
 
 def _escape_text(text: str) -> str:
     text = _TEXT_ESCAPE.sub(lambda m: BS + m.group(1), text)
+    text = _ENTITY_AMP.sub("&amp;", text)
     return text.replace("<", "&lt;")
 
 
