@@ -1,0 +1,561 @@
+# Body systems
+
+**Your body is built in levels: cells, then tissues, then organs, then systems, then the whole organism.** Each body system has its own job, but they all depend on each other to keep you alive.
+
+!!! info "Before you start"
+    - All living things are made of **cells**. Cells have parts that do different jobs, like the nucleus, cell membrane and mitochondria (see the [Cells](cells.md) page).
+    - You are **multicellular**: made of about 30 trillion cells!
+    - Every cell needs **oxygen** and **food** (glucose) for **respiration**, which releases energy from food. Respiration makes **carbon dioxide** as a waste product, and cells need to get rid of their waste.
+    - Living things have **sensitivity**: they detect and respond to changes (the S in MRS GREN). You have five senses: sight, hearing, touch, taste and smell.
+    - **Pathogens** (like bacteria and viruses) cause infectious diseases (see the [Microbes and disease](microbes-and-disease.md) page).
+    - You can feel your heartbeat in your chest and your pulse in your wrist.
+
+## Levels of organisation
+
+### From cells to systems
+
+Your body is organised in **levels**, from the smallest to the biggest:
+
+| Level | What it is | Example |
+| --- | --- | --- |
+| **1. Cell** | The smallest unit of life | A muscle cell |
+| **2. Tissue** | A group of the **same type of cell** working together | Muscle tissue |
+| **3. Organ** | A group of **different tissues** working together to do a job | The heart (made of muscle, nerve and other tissues) |
+| **4. Organ system** | A group of **organs** working together | The circulatory system (heart, blood vessels, blood) |
+| **5. Organism** | A whole living thing, made of all its systems | You! |
+
+<!-- DIAGRAM TODO: the levels of organisation in the human body, shown as a sequence from left to right: a cell, a tissue, an organ (for example the heart), an organ system (for example the circulatory system) and the whole organism (a person), each labelled with an arrow to the next. -->
+
+*Think of it like this:*
+
+- 📖 **Building a book.** Letters (cells) make words (tissues). Words make sentences (organs). Sentences make chapters (systems). Chapters make the whole book (the organism).
+- 🏫 **A school.** Each student is a cell. Students in the same class form a tissue. Different classes in the same faculty (like Science) form an organ. All the faculties together run the school system. And the whole school is the organism.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Getting the order wrong (for example "organ, then tissue, then cell").
+
+    **Actually:** Smallest to biggest: **cell, tissue, organ, system, organism**. Memory trick: "**C**ats **T**ake **O**ur **S**ocks **O**ften."
+
+### Types of tissue
+
+Your body has four main types of tissue:
+
+| Tissue | Job | Found in |
+| --- | --- | --- |
+| **Muscle** | Contracts (shortens) to cause movement | Arm and leg muscles, heart, stomach walls |
+| **Nervous** | Carries messages around the body | Brain, spinal cord, nerves |
+| **Epithelial** | Covers and lines surfaces, protecting them | Skin, lining of the stomach and mouth |
+| **Connective** | Supports, connects and holds things together | Bone, cartilage, fat, blood |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** An organ is made of just one type of cell.
+
+    **Actually:** That's a **tissue**. An organ is made of **several different tissues**.
+
+**Cells are specialised**
+
+Different cells have different **shapes** to suit their job. Nerve cells are long and thin (like wires) to carry messages. Red blood cells are small and flexible to squeeze through tiny blood vessels. This is called being **specialised**.
+
+*Plants are organised the same way! See the [Plant systems](plant-systems.md) page.*
+
+## The circulatory system
+
+### The body's delivery network
+
+The **circulatory system** carries blood all around the body. It **delivers** oxygen and food to every cell, and **collects** waste (like carbon dioxide) to be removed.
+
+It has three main parts: the **heart**, the **blood vessels** and the **blood**.
+
+*Think of it like this:* 🚚 The circulatory system is like a **delivery company**. The heart is the depot that sends trucks out, the blood vessels are the roads, and the blood is the trucks carrying the parcels (oxygen and food) to every house (cell), and picking up the rubbish on the way back.
+
+### The heart
+
+- A muscular **pump** about the size of your fist, in the middle of your chest.
+- It has **two sides**: the **right side** pumps blood to the **lungs** to pick up oxygen; the **left side** pumps oxygen-rich blood to the **rest of the body**.
+- Each side has two chambers (four chambers in total), with **valves** that stop blood flowing backwards.
+- It beats about **100,000 times a day**, without ever taking a break!
+
+<!-- DIAGRAM TODO: a simple labelled diagram of the heart showing the four chambers (left and right atria and ventricles), the valves, and the main blood vessels going to and from the lungs and the body, with arrows for the direction of blood flow. -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Your heart is on the left side of your chest.
+
+    **Actually:** It's near the **middle**, tilted slightly to the left.
+
+### Blood vessels
+
+| Vessel | What it does | Features |
+| --- | --- | --- |
+| **Arteries** | Carry blood **away** from the heart | Thick, stretchy walls to handle high pressure. This is where you feel your **pulse**. |
+| **Veins** | Carry blood **back** to the heart | Thinner walls, with **valves** to stop blood flowing backwards |
+| **Capillaries** | Swap oxygen, food and waste with the cells | Tiny, with walls only one cell thick, so things can pass through easily |
+
+Memory trick: **A**rteries carry blood **A**way from the heart.
+
+If all your blood vessels were laid end to end, they'd stretch about **100,000 km**, which is more than twice around the Earth!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Blood in your veins is blue.
+
+    **Actually:** Blood is **always red**. Blood with less oxygen is a darker red. Veins just *look* blue through your skin because of the way light travels through it.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Arteries carry oxygen-rich blood and veins carry oxygen-poor blood.
+
+    **Actually:** That is usually true, but the real rule is about **direction**: arteries go **away** from the heart, veins go **back** to it.
+
+### Blood
+
+| Part of blood | Job |
+| --- | --- |
+| 🔴 **Red blood cells** | Carry **oxygen** from the lungs to the body. They contain a red substance (haemoglobin) that grabs onto oxygen. |
+| ⚪ **White blood cells** | **Fight disease** by attacking pathogens (you will meet them again in the immune system section). |
+| 🩹 **Platelets** | Tiny cell pieces that help blood **clot** to stop bleeding and form scabs. |
+| 💧 **Plasma** | The yellowish **liquid** part of blood. Carries food, waste, and the blood cells. |
+
+**Your pulse**
+
+Every time your heart beats, it pushes a surge of blood through your arteries. You can feel this as your **pulse** in your wrist or neck. A resting heart rate for most teenagers is around **60 to 100 beats per minute**. It goes up when you exercise, because your muscles need more oxygen.
+
+## The respiratory system
+
+### The airways and lungs
+
+The **respiratory system** (also called the **pulmonary** system, because *pulmo* means "lung") gets **oxygen into** your blood and **carbon dioxide out**.
+
+**The path air takes**
+
+1. **Nose and mouth.** Air comes in. Hairs and mucus in your nose trap dust and germs, and the air is warmed and moistened.
+2. **Trachea** (windpipe). A tube held open by rings of cartilage.
+3. **Bronchi.** The trachea splits into two tubes, one going into each lung.
+4. **Bronchioles.** The bronchi branch into smaller and smaller tubes.
+5. **Alveoli.** Tiny air sacs at the end of the bronchioles, where gases are swapped with the blood.
+
+<!-- DIAGRAM TODO: a labelled diagram of the respiratory system showing the nose and mouth, trachea, bronchi, bronchioles, lungs and diaphragm, with a close-up of a cluster of alveoli wrapped in capillaries. -->
+
+*Think of it like this:* 🌳 Your airways are like an **upside-down tree**. The trachea is the trunk, the bronchi are the big branches, the bronchioles are the twigs, and the alveoli are like bunches of tiny leaves (or grapes) at the ends.
+
+### Gas exchange
+
+The **alveoli** are where the magic happens. Each one is wrapped in a net of tiny **capillaries**.
+
+- **Oxygen** moves from the air in the alveoli **into the blood**.
+- **Carbon dioxide** moves from the blood **into the alveoli**, ready to be breathed out.
+
+Alveoli are perfect for this because they are:
+
+- **Tiny and numerous.** You have hundreds of millions of them. Spread flat, they'd cover about the area of a **badminton court**!
+- **Very thin-walled.** They are only one cell thick, so gases pass through easily.
+- **Moist.** Gases dissolve and pass through more easily.
+- **Surrounded by capillaries.** Blood is always flowing past to collect oxygen.
+
+*Think of it like this:* 🛍️ Think of **bubble wrap**. A sheet of bubble wrap has much more surface area than a flat sheet of plastic the same size. Alveoli are like millions of tiny bubbles, giving a huge area for gases to pass through.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** We breathe out only carbon dioxide.
+
+    **Actually:** The air we breathe out is still mostly nitrogen, with some oxygen. It just has **more carbon dioxide** and less oxygen than the air we breathe in.
+
+### How breathing works
+
+Your lungs have no muscles of their own. Breathing is done by the **diaphragm** (a sheet of muscle under your lungs) and the muscles between your **ribs**.
+
+| Breathing in (inhaling) | Breathing out (exhaling) |
+| --- | --- |
+| Diaphragm **contracts** and moves **down** | Diaphragm **relaxes** and moves back **up** |
+| Ribs move **up and out** | Ribs move **down and in** |
+| Chest gets **bigger**, so air rushes **in** | Chest gets **smaller**, so air is pushed **out** |
+
+*Think of it like this:* 💉 Pulling back the plunger of a **syringe** makes more space inside, so air rushes in. Pushing it in squeezes the air out. Your diaphragm works like the plunger.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The lungs suck air in by themselves.
+
+    **Actually:** The **diaphragm** and rib muscles do the work. The lungs just fill up.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Breathing and respiration are the same thing.
+
+    **Actually:** **Breathing** moves air in and out of the lungs. **Respiration** happens inside every cell, using oxygen to release energy from food.
+
+**Keeping your lungs healthy**
+
+Smoking and vaping damage the airways and alveoli, making it harder to get oxygen into the blood. Regular exercise helps keep your lungs and breathing muscles strong.
+
+## The digestive system
+
+### Breaking food down
+
+The food you eat is made of big pieces (and big molecules) that are far too large to get into your blood. The **digestive system** breaks food down into tiny pieces that can be **absorbed** into the blood and carried to your cells.
+
+*Think of it like this:* 🧱 Imagine you need to send a big LEGO model through the mail slot of every house in your street. It won't fit! So you pull it apart into single bricks, which slip through easily. Digestion pulls food apart into "single bricks" small enough to get into your blood.
+
+**Two types of digestion**
+
+- **Mechanical digestion:** physically breaking food into smaller pieces (chewing with your teeth, churning in your stomach).
+- **Chemical digestion:** using chemicals called **enzymes** (and stomach acid) to break food down into tiny molecules.
+
+### The journey of food
+
+| Organ | What happens |
+| --- | --- |
+| 👄 **Mouth** | Teeth chew food into small pieces (mechanical). **Saliva** wets the food and starts breaking down starch (chemical). The tongue rolls food into a ball to swallow. |
+| ⬇️ **Oesophagus** (food pipe) | Muscles squeeze the food down to the stomach in waves. This is called **peristalsis**, like squeezing toothpaste along a tube. |
+| 🫙 **Stomach** | A stretchy muscular bag. It **churns** food and mixes it with **acid** and enzymes. The acid also kills most germs. |
+| 〰️ **Small intestine** | About **6 metres** long! Most digestion finishes here, and the nutrients are **absorbed into the blood**. Its walls are covered in millions of tiny finger-like bumps called **villi**, giving a huge surface area. |
+| 💧 **Large intestine** | **Water** is absorbed back into the body. Lots of helpful gut bacteria live here. What's left becomes solid waste (faeces). |
+| 🚽 **Rectum and anus** | Faeces are stored in the rectum and leave the body through the anus. |
+
+<!-- DIAGRAM TODO: a labelled diagram of the digestive system showing the mouth, oesophagus, stomach, small intestine, large intestine, rectum and anus, plus the liver, gall bladder and pancreas. -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Most digestion happens in the stomach.
+
+    **Actually:** The stomach does some, but **most** digestion and nearly all absorption happens in the **small intestine**.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The small intestine is small because it's short.
+
+    **Actually:** It's actually longer than the large intestine! It's called "small" because it's **narrower**.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Food falls down to your stomach because of gravity.
+
+    **Actually:** Muscles push it down (peristalsis). That's why astronauts can still swallow in space, and you could even swallow upside down!
+
+**The helpers**
+
+Some organs help digestion without food passing through them:
+
+- **Liver:** makes **bile**, which helps break down fats.
+- **Gall bladder:** stores the bile until it's needed.
+- **Pancreas:** makes enzymes that go into the small intestine.
+
+The whole journey from mouth to toilet usually takes about **1 to 3 days**.
+
+## The skeletal and muscular systems
+
+### The skeleton
+
+An adult skeleton has **206 bones**. (Babies are born with around 300, but some join together as they grow.)
+
+**Five jobs of the skeleton**
+
+| Job | Example |
+| --- | --- |
+| 🏗️ **Support** | Holds your body up and gives it shape, like the frame of a house |
+| 🛡️ **Protection** | The skull protects the brain; the ribs protect the heart and lungs |
+| 🏃 **Movement** | Muscles pull on bones to move them |
+| 🩸 **Making blood cells** | Soft **bone marrow** inside some bones makes new blood cells |
+| 🥛 **Storing minerals** | Bones store calcium, which keeps them strong |
+
+The **biggest** bone is the **femur** (thigh bone). The **smallest** is the **stapes**, a tiny bone in your ear about the size of a grain of rice.
+
+<!-- DIAGRAM TODO: a labelled diagram of the human skeleton showing the skull, ribs, backbone (vertebrae), pelvis, femur and the other main bones. -->
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Bones are dead and dry.
+
+    **Actually:** The bones in your body are **living** tissue, with blood vessels and nerves. They grow, and they can repair themselves when broken.
+
+**Joints**
+
+A **joint** is where two bones meet. Different joints allow different movements:
+
+| Joint | Movement | Example |
+| --- | --- | --- |
+| **Hinge** | Back and forth in one direction, like a door | Elbow, knee |
+| **Ball and socket** | Movement in almost every direction | Shoulder, hip |
+| **Pivot** | Turning or twisting | Neck (turning your head) |
+| **Fixed** | No movement | Skull |
+
+- **Cartilage:** smooth, rubbery tissue on the ends of bones that stops them grinding together.
+- **Ligaments:** strong straps that hold **bone to bone** at a joint.
+
+### Muscles
+
+You have **over 600 muscles**. Muscles work by **contracting** (getting shorter and fatter), which pulls on whatever they are attached to.
+
+**Three types of muscle**
+
+| Type | Where | Control |
+| --- | --- | --- |
+| **Skeletal muscle** | Attached to bones | **Voluntary**: you choose when to move them |
+| **Cardiac muscle** | Only in the heart | **Involuntary**: works on its own and never gets tired |
+| **Smooth muscle** | Walls of the stomach, intestines and blood vessels | **Involuntary**: works without you thinking about it |
+
+**Tendons**
+
+**Tendons** are tough cords that attach **muscle to bone**. You can feel your Achilles tendon at the back of your ankle.
+
+Memory trick: **T**endons join muscle **T**o bone. **L**igaments **L**ink bone to bone.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Mixing up tendons and ligaments.
+
+    **Actually:** **T**endons: muscle **T**o bone. **L**igaments: **L**ink bone to bone.
+
+**Muscles work in pairs**
+
+Muscles can only **pull**. They can never push. So they work in **pairs**: one muscle pulls a bone one way, and its partner pulls it back.
+
+- To **bend** your arm, your **biceps** (front of upper arm) contracts and the triceps relaxes.
+- To **straighten** your arm, your **triceps** (back of upper arm) contracts and the biceps relaxes.
+
+*Think of it like this:* 🪆 Muscles are like the **strings on a puppet**. You can pull a string to lift the puppet's arm, but you can't push with a string. You need a second string to pull it back down.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Muscles push bones to straighten your arm.
+
+    **Actually:** Muscles can only **pull**. The triceps pulls your arm straight.
+
+## The nervous system
+
+### The control centre
+
+The **nervous system** is your body's **control and communication** system. It detects what's happening around you, decides what to do, and tells your body how to respond, all in a fraction of a second.
+
+**Two main parts**
+
+- **Central nervous system (CNS):** the **brain** and **spinal cord**. This is where decisions are made.
+- **Peripheral nervous system:** all the **nerves** that branch out from the CNS to every part of your body.
+
+*Think of it like this:* 📱 The brain is the **head office**, the spinal cord is the **main cable** running down from it, and the nerves are the **phone lines** connecting head office to every room in the building.
+
+**Neurons**
+
+Nerves are made of special cells called **neurons**. They are long and thin, like wires, and carry messages as tiny **electrical signals**. The fastest signals travel at over **400 km/h**, faster than a racing car!
+
+<!-- DIAGRAM TODO: a labelled diagram of a neuron showing the cell body with its nucleus, the dendrites, the long axon, and arrows showing the direction the electrical signal travels. -->
+
+**Stimulus and response**
+
+1. **Stimulus:** a change that your body detects (for example a ball flying towards you).
+2. **Receptors** detect the stimulus (for example your eyes).
+3. A message travels along nerves to the **brain**, which decides what to do.
+4. A message travels to your **muscles**.
+5. **Response:** your body reacts (you catch the ball, or duck!).
+
+### The brain
+
+Your brain weighs about **1.4 kg** and contains around **86 billion** neurons. It has three main parts:
+
+| Part | What it does |
+| --- | --- |
+| **Cerebrum** (the big wrinkly part) | Thinking, memory, learning, speech, the senses and voluntary movement |
+| **Cerebellum** (at the back, underneath) | Balance and coordination, keeping your movements smooth |
+| **Brain stem** (connects to the spinal cord) | Automatic jobs you don't think about: heartbeat, breathing, swallowing |
+
+The brain is protected by the **skull**, and the spinal cord by the bones of the **backbone** (vertebrae). Wearing a helmet for riding and sport helps protect your brain from injury.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** We only use 10% of our brain.
+
+    **Actually:** This is a myth! Brain scans show we use **all parts** of our brain, just for different jobs at different times.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Mixing up cerebrum and cerebellum.
+
+    **Actually:** The **cerebrum** is the big thinking part. The **cerebellum** is the smaller part at the back that controls balance.
+
+### Reflexes
+
+A **reflex** is a super-fast, **automatic** response that happens **without thinking**. Examples: pulling your hand away from something hot, blinking when something flies at your eye, your knee kicking when a doctor taps it.
+
+Reflexes are fast because the message goes only as far as the **spinal cord** (or, for some reflexes like blinking, the brain stem) and straight back out to the muscles. It doesn't wait for the brain to decide. Your brain only finds out (and you feel the pain) a moment later.
+
+*Think of it like this:* 🚨 A reflex is like a **fire alarm** that automatically turns on the sprinklers. It doesn't wait for the boss to approve it. The boss just gets told afterwards.
+
+Reflexes protect you from harm because they're so quick.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The brain controls reflexes.
+
+    **Actually:** Most reflexes go through the **spinal cord**, which is why they're so fast. The brain finds out afterwards.
+
+## The immune and lymphatic systems
+
+### The immune system
+
+The **immune system** defends your body against pathogens. Unlike most systems, it isn't in one place. It's spread throughout your whole body.
+
+*Think of it like this:* 🏰 Your body is a **castle** with three lines of defence:
+
+| Line of defence | Castle | Your body |
+| --- | --- | --- |
+| **1st: Barriers** | The walls and moat | Skin, mucus and hairs in the nose, tears, saliva, stomach acid |
+| **2nd: General attack** | The guards who attack any intruder | White blood cells that swallow and destroy any pathogen; inflammation (redness, swelling) and fever |
+| **3rd: Targeted attack** | Special forces who know exactly who the enemy is, and never forget a face | White blood cells that make **antibodies** for one particular pathogen, and **memory cells** that remember it for next time |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The immune system is one organ.
+
+    **Actually:** It's spread all over the body: skin, blood, lymph nodes, spleen, bone marrow and more.
+
+**Immunity and vaccines**
+
+Thanks to memory cells, once you've fought off a pathogen your body can recognise it and destroy it quickly if it comes back. You are **immune**. **Vaccines** give you immunity without getting sick, by showing your immune system a harmless version of the pathogen first.
+
+### The lymphatic system
+
+The **lymphatic system** works closely with the immune system and the circulatory system. It is a network of thin tubes (**lymph vessels**) that run all through your body.
+
+**What it does**
+
+- 💧 **Drains extra fluid.** Some liquid leaks out of your blood into the tissues. The lymph vessels collect this fluid (now called **lymph**) and return it to the blood.
+- 🛡️ **Filters out pathogens.** Along the lymph vessels are hundreds of small, bean-shaped **lymph nodes**. They act like checkpoints, packed with white blood cells that trap and destroy pathogens.
+
+*Think of it like this:* 🚧 The lymphatic system is like a city's **stormwater drains** with **security checkpoints** along the way. It drains away extra water, and the checkpoints (lymph nodes) catch any troublemakers before they get further.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Lymph is the same as blood.
+
+    **Actually:** Lymph is a **clear** fluid with no red blood cells. It's returned to the blood after being filtered.
+
+**Swollen glands**
+
+When you're sick, the lymph nodes in your neck, armpits or groin can become swollen and sore. People often call these "swollen glands". It's a sign that white blood cells are multiplying there to fight an infection.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Swollen glands are the infection itself.
+
+    **Actually:** Swollen lymph nodes are a sign your body is **fighting** an infection.
+
+**Other parts of the lymphatic system**
+
+- **Tonsils:** at the back of your throat; trap pathogens you breathe in or swallow.
+- **Spleen:** filters the blood, removes old red blood cells and stores white blood cells.
+- **Thymus:** in the chest; helps some white blood cells mature, especially in children.
+
+<!-- DIAGRAM TODO: a diagram of the lymphatic system on an outline of the human body, showing the lymph vessels, the main groups of lymph nodes (neck, armpits, groin), the tonsils, the spleen and the thymus. -->
+
+## Working together
+
+### A team effort
+
+No body system works alone. They're like players in a **sports team**. Each has a position, but they only win if they work together.
+
+**Example: running a race**
+
+| System | What it's doing |
+| --- | --- |
+| 🧠 **Nervous** | Hears the starting whistle and sends messages to your muscles to go! |
+| 💪 **Muscular** | Leg muscles contract to pull on your bones |
+| 🦴 **Skeletal** | Bones and joints move and support your body |
+| 🫁 **Respiratory** | You breathe faster to get more oxygen in and carbon dioxide out |
+| ❤️ **Circulatory** | Your heart beats faster to deliver oxygen and glucose to your muscles |
+| 🍽️ **Digestive** | Provided the glucose (from your breakfast!) that your muscles are using for energy |
+
+**Key partnerships**
+
+- **Respiratory + circulatory:** the lungs get oxygen into the blood; the heart pumps it to the cells.
+- **Digestive + circulatory:** the small intestine absorbs nutrients; the blood carries them to the cells.
+- **Skeletal + muscular:** muscles pull on bones to cause movement.
+- **Nervous + muscular:** nerves tell muscles when to contract.
+- **Immune + lymphatic + circulatory:** white blood cells travel in the blood and lymph to fight infection.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Each system works on its own.
+
+    **Actually:** Every system depends on others. If one fails, the others are affected too.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Each organ belongs to only one system.
+
+    **Actually:** Some organs help more than one system. The pancreas helps digestion and also controls blood sugar.
+
+### Other body systems
+
+There are a few more body systems you may hear about:
+
+| System | Main organs | Job |
+| --- | --- | --- |
+| **Excretory (urinary)** | Kidneys, bladder | The kidneys filter waste out of the blood, making urine. |
+| **Integumentary** | Skin, hair, nails | Protects the body, helps control temperature (sweating), and senses touch. Skin is your body's biggest organ! |
+| **Endocrine** | Glands (for example the pancreas and thyroid) | Makes **hormones**: chemical messengers carried in the blood that control things like growth and blood sugar. |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The biggest organ is the liver (or the lungs).
+
+    **Actually:** It's your **skin**! (The liver is the biggest organ *inside* the body.)
+
+### Quick summary of all the systems
+
+| System | In one sentence |
+| --- | --- |
+| Circulatory | Pumps blood around the body to deliver oxygen and food and remove waste. |
+| Respiratory | Gets oxygen into the blood and carbon dioxide out. |
+| Digestive | Breaks food down and absorbs nutrients into the blood. |
+| Skeletal | Supports, protects and helps move the body. |
+| Muscular | Contracts to move bones, pump blood and push food along. |
+| Nervous | Detects changes and sends messages to control the body. |
+| Immune | Defends the body against pathogens. |
+| Lymphatic | Drains fluid back to the blood and filters out pathogens. |
+| Excretory | Filters waste from the blood and removes it as urine. |
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Cell | The smallest unit of life. |
+| Tissue | A group of similar cells working together. |
+| Organ | A group of different tissues working together to do a job. |
+| Organ system | A group of organs working together. |
+| Organism | A whole living thing. |
+| Specialised | Having a special shape or features to do a particular job. |
+| Circulatory system | The heart, blood vessels and blood. |
+| Artery | A blood vessel carrying blood away from the heart. |
+| Vein | A blood vessel carrying blood back to the heart. |
+| Capillary | A tiny blood vessel where substances are swapped with cells. |
+| Valve | A flap that stops blood flowing backwards. |
+| Plasma | The liquid part of blood. |
+| Platelets | Tiny cell pieces that help blood clot. |
+| Pulse | The beat you feel in an artery each time the heart pumps. |
+| Respiratory (pulmonary) system | The organs that bring oxygen in and take carbon dioxide out. |
+| Trachea | The windpipe. |
+| Bronchi | The two tubes leading into the lungs. |
+| Bronchioles | Small branching tubes in the lungs. |
+| Alveoli | Tiny air sacs where gas exchange happens. |
+| Gas exchange | Oxygen moving into the blood and carbon dioxide moving out. |
+| Diaphragm | A sheet of muscle under the lungs that helps you breathe. |
+| Digestion | Breaking food down into small pieces the body can absorb. |
+| Mechanical digestion | Physically breaking food up (chewing, churning). |
+| Chemical digestion | Using enzymes and acid to break food down. |
+| Enzyme | A chemical made by the body that speeds up the breakdown of food. |
+| Saliva | The liquid in your mouth that starts digestion. |
+| Peristalsis | Waves of muscle squeezing that push food along. |
+| Absorption | Nutrients passing from the intestine into the blood. |
+| Villi | Tiny finger-like bumps lining the small intestine. |
+| Bile | A liquid made by the liver that helps break down fats. |
+| Skeleton | The framework of bones in the body. |
+| Bone marrow | Soft tissue inside bones that makes blood cells. |
+| Joint | Where two bones meet. |
+| Cartilage | Smooth, rubbery tissue that cushions joints. |
+| Ligament | A strap that connects bone to bone. |
+| Tendon | A tough cord that connects muscle to bone. |
+| Contract | When a muscle shortens to pull. |
+| Voluntary | Controlled by choice. |
+| Involuntary | Works automatically, without you thinking about it. |
+| Central nervous system (CNS) | The brain and spinal cord. |
+| Nerve | A bundle of neurons that carries messages. |
+| Neuron | A nerve cell. |
+| Stimulus | A change that the body detects. |
+| Receptor | A cell or organ that detects a stimulus (for example the eyes or skin). |
+| Response | How the body reacts to a stimulus. |
+| Reflex | A fast, automatic response that doesn't involve thinking. |
+| Cerebrum | The big thinking part of the brain. |
+| Cerebellum | The part of the brain at the back that controls balance and coordination. |
+| Brain stem | The part of the brain that controls automatic jobs like heartbeat and breathing. |
+| Immune system | The body system that defends against pathogens. |
+| Antibody | A protein that locks onto a specific pathogen. |
+| Memory cells | White blood cells that remember pathogens. |
+| Immunity | Being protected from a disease. |
+| Inflammation | Redness, heat and swelling where the body is fighting infection. |
+| Lymphatic system | Vessels and nodes that drain fluid and filter pathogens. |
+| Lymph | The clear fluid carried in lymph vessels. |
+| Lymph node | A small "checkpoint" full of white blood cells. |
+| Spleen | An organ that filters the blood. |
+| Excretory system | The system that removes waste from the blood (kidneys, bladder). |
+| Integumentary system | Skin, hair and nails. |
+| Endocrine system | Glands that make hormones. |
+| Hormone | A chemical messenger carried in the blood. |
