@@ -206,6 +206,21 @@ def test_mixup_quotes_are_only_stripped_when_they_wrap_the_whole_idea():
     assert "**Wrong idea:** ‘Single’ quotes" in md
 
 
+def test_mixup_paragraph_with_two_pairs_is_split():
+    body = group(
+        "Common Mix-ups",
+        '<p><strong>❌ "A is B."</strong><br>✅ a<br><strong>❌ "C is D."</strong><br>✅ b</p>',
+    )
+    r = page(panels(group("Tab", body)))
+    md = r.markdown
+    assert md.count('!!! misconception "Common mix-up"') == 2
+    assert '    **Wrong idea:** A is B.\n\n    **Actually:** a\n' in md
+    assert "    **Wrong idea:** C is D.\n\n    **Actually:** b\n" in md
+    assert "**Actually:** a  " not in md and "\n    ** " not in md
+    assert "❌" not in md and "✅" not in md
+    assert r.warnings == []
+
+
 def test_mixup_with_wrong_idea_only_warns():
     r = page(panels(group("Tab", group("Common Mix-ups", "<p>\u274c Only the wrong half.</p>"))))
     assert "Only the wrong half." in r.markdown
@@ -229,6 +244,21 @@ def test_key_words_term_with_an_aside_before_the_dash():
     r = page(panels(group("Tab", group("Key Words", items))))
     assert "| Bacteria (one is a **bacterium**) | tiny cells. |" in r.markdown
     assert "| Adaptation (in climate science) | coping with change. |" in r.markdown
+    assert r.warnings == []
+
+
+def test_key_words_panel_keeps_content_around_the_list():
+    content = "<p>Intro para</p><ul><li><strong>Mass</strong> - stuff</li></ul><p>Trailing para</p>"
+    r = page(panels(group("Tab", group("Key Words", content))))
+    md = r.markdown
+    order = ["### Key words", "Intro para", "| Mass | stuff |", "Trailing para"]
+    assert [md.index(s) for s in order] == sorted(md.index(s) for s in order)
+    assert len(r.warnings) == 1
+    assert "Key words" in r.warnings[0] and "outside" in r.warnings[0]
+
+
+def test_key_words_panel_with_only_a_list_has_no_warning():
+    r = page(panels(group("Tab", group("Key Words", "<ul><li><strong>A</strong> - b</li></ul>"))))
     assert r.warnings == []
 
 

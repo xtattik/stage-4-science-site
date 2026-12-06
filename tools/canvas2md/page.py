@@ -239,7 +239,7 @@ class _Page:
         if re.fullmatch(r"prior (learning|knowledge)", key):
             self.prior_learning(body)
         elif re.fullmatch(r"key ?(words?|terms?)", key) and body.find("li"):
-            self.key_words(body, hashes)
+            self.key_words(body, hashes, depth)
         elif re.fullmatch(r"common (mix ?ups?|misconceptions?)", key):
             self.mixups(body, hashes)
         else:
@@ -256,16 +256,29 @@ class _Page:
         if md:
             self.parts.append('!!! info "Before you start"\n' + _indent(md))
 
-    def key_words(self, body: Tag, hashes: str) -> None:
+    def key_words(self, body: Tag, hashes: str, depth: int) -> None:
         self.ctx.heading = "Key words"
         rows = []
-        for li in body.find_all("li"):
-            if li.find_parent("li") is not None:
-                continue  # a sub-item belongs to its parent's meaning
-            rows.append(self.key_word_row(li))
-        table = ["| Term | Meaning |", "| --- | --- |", *(f"| {t} | {m} |" for t, m in rows)]
+        before: list = []  # content ahead of the first list: kept above the table
+        after: list = []  # anything after it: kept below the table
+        for child in body.children:
+            if isinstance(child, Tag) and (child.name == "li" or child.find("li")):
+                for li in [child] if child.name == "li" else child.find_all("li"):
+                    if li.find_parent("li") is None or li is child:
+                        rows.append(self.key_word_row(li))  # a sub-item belongs to its parent's meaning
+            elif not (isinstance(child, NavigableString) and not child.strip()):
+                (after if rows else before).append(child)
+        if before or after:
+            stray = _snippet(" ".join(_text(n) if isinstance(n, Tag) else str(n) for n in [*before, *after]))
+            self.ctx.warnings.append(
+                f"{self.ctx.page}: Key words panel has content outside its list, kept around the table: {stray}"
+            )
         self.parts.append(f"{hashes} Key words")
-        self.parts.append("\n".join(table))
+        self.content(before, depth + 1)
+        self.ctx.heading = "Key words"
+        self.parts.append("\n".join(["| Term | Meaning |", "| --- | --- |", *(f"| {t} | {m} |" for t, m in rows)]))
+        self.content(after, depth + 1)
+        self.ctx.heading = "Key words"
 
     def key_word_row(self, li: Tag) -> tuple[str, str]:
         """(term, meaning) for ``<strong>Term</strong> - meaning``; otherwise ("", the whole item)."""
@@ -302,7 +315,8 @@ class _Page:
         for child in body.children:
             if isinstance(child, Tag) or (isinstance(child, NavigableString) and child.strip()):
                 md = html_to_md(_html(child), hooks=self.hooks)
-                blocks.extend(b for b in md.split("\n\n") if b.strip())
+                for block in md.split("\n\n"):
+                    blocks.extend(_split_pairs(block))
         if not blocks:
             return
         out: list[str] = []
@@ -349,6 +363,20 @@ class _Page:
             plain(pending)
         self.parts.append(f"{hashes} Common mix-ups")
         self.parts.extend(out)
+
+
+def _split_pairs(md: str) -> list[str]:
+    """Split a block holding several wrong/right pairs, each starting at its own cross mark."""
+    starts = [i for i, ch in enumerate(md) if ch in _WRONG]
+    if len(starts) < 2:
+        return [md] if md.strip() else []
+    cuts = [0]
+    for i in starts[1:]:
+        while i > 0 and md[i - 1] in "* ":  # the bold marker that opens the next wrong idea
+            i -= 1
+        cuts.append(i)
+    parts = (md[a:b].strip() for a, b in zip(cuts, [*cuts[1:], len(md)]))
+    return [part for part in parts if part]
 
 
 def _clean_idea(md: str, quotes: bool = True) -> str:
