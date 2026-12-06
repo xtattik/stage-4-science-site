@@ -39,7 +39,7 @@ Think of the **aim** as your mission statement. Briefly describe what you're try
 
 ### 2. Hypothesis: take a guess!
 
-Here's where you predict what you think will happen. Your **hypothesis** is an educated guess based on your prior knowledge and understanding. Use an "if... then..." format. For example, "If plants receive more sunlight, then they will grow taller."
+Here's where you state your **hypothesis**: an educated guess, based on your prior knowledge and understanding, about what you think will happen. Use an "if... then..." format. For example, "If plants receive more sunlight, then they will grow taller."
 
 ### 3. Equipment: what's in your toolkit?
 

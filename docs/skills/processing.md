@@ -70,9 +70,7 @@ Or you can type `=AVERAGE(cell range)` into the blank cell, where the cell range
 
 If you look at the menu below the ∑, you will see you can also easily do a count, find the maximum and minimum and more.
 
-You can also use formulas in Excel to find standard deviation, confidence intervals and a bunch of other, far more in-depth statistical analysis. We won't need these much in Stage 4 and 5 (Years 7-10), but they can be useful for bigger projects, especially some of your potential depth studies.
-
-See [Simple statistics](#simple-statistics) below for some other ideas for calculations.
+See [Simple statistics](#simple-statistics) below for some other ideas for calculations, including some optional extras.
 
 ## Simple statistics
 
@@ -88,10 +86,15 @@ Some things to think about working out for your data:
 - **Median:** the result that is right in the middle of your data by **count** (the same number of results above and below). It is very useful to compare to the average, because it helps you see whether your data is likely to have outliers or extremes.
 - **Mode:** the most common result, the value that is repeated the most often.
 - **Range:** the size of the gap between your maximum and minimum values.
+
+### Stretch: standard deviation, error and more
+
+*This part is optional. It goes beyond what you need in Year 7 or 8, but it is here if you want a challenge or you are planning a bigger project, such as one of your depth studies.*
+
+You can use formulas in Excel to find the **standard deviation**, confidence intervals and a bunch of other, far more in-depth statistical analysis. We won't need these much in Stage 4 and 5 (Years 7-10).
+
 - **Standard deviation:** a slightly more advanced statistic that tells you how big the spread of your data is from the average value. Excel can calculate this for you without all the complicated maths.
 - **Error:** this is the **uncertainty** in your results.
-
-### Error
 
 Every measuring device has a limit to how precise or accurate it is (see [Can we trust our results?](#can-we-trust-our-results) below). For example, imagine using a ruler that only has cm markings, not mm markings. It is hard to measure 6.5 cm on that ruler. Some people might guess 6 cm and some might guess 7 cm. They are close, but not truly accurate.
 
@@ -294,8 +297,8 @@ Using our tomato plant and fertiliser example, an appropriate conclusion could r
 | Median | The middle result when the data is put in order. |
 | Mode | The result that appears the most often. |
 | Range | The gap between the maximum and the minimum. |
-| Standard deviation | A statistic that shows how spread out your data is from the average. |
-| Error (uncertainty) | How far off a measurement might be, often written with a ± sign. |
+| Standard deviation | (Stretch) A statistic that shows how spread out your data is from the average. |
+| Error (uncertainty) | (Stretch) How far off a measurement might be, often written with a ± sign. |
 | Line of best fit | A smooth line that follows the general trend of the points on a graph. |
 | Discussion | The part of a report where you explain your results and whether you can trust them. |
 | Accuracy | How close a measurement is to the true value. |

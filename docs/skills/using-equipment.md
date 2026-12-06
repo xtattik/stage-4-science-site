@@ -1,4 +1,4 @@
-# Using lab equipment
+# Using equipment
 
 **Every piece of lab equipment has a right way to be used. Using it properly gives you more accurate readings and keeps you safe.**
 
@@ -233,7 +233,7 @@ While you are using the Bunsen, if you need to move it, grab the **base**, becau
 1. Make sure the cord is well away from the hot plate surface before you turn it on.
 2. Make sure the faceplate is visible, so you can see the "heating" light.
 3. Turn the plate on and use it as needed.
-4. When you finish, leave the hot plate with the cord spread out on the desk or hanging from the shelf, away from the body of the plate. **Do not** wrap the cord around the hot plate, even if it was only used recently. The cord will melt.
+4. When you finish, leave the hot plate with the cord spread out on the desk or hanging from the shelf, away from the body of the plate. **Do not** wrap the cord around the hot plate, especially straight after use, because the plate is still hot and the cord will melt.
 
 Remember: hot plates are slower to change temperature than Bunsen burners. They take time to heat up, and they also take time to cool.
 
