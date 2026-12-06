@@ -132,3 +132,49 @@ def test_entity_lookalike_ampersand_is_escaped_but_bare_ampersand_is_not():
         "&amp;copy; &amp;#169; &amp;#xA9; Q&A AT&amp;T; x & y"
     )
     assert html_to_md("<p>&lt;b&gt;</p>") == "&lt;b>"
+
+
+def test_double_br_is_a_paragraph_break():
+    assert html_to_md("<p>one.<br /><br />two.<br> <br>three</p>") == "one.\n\ntwo.\n\nthree"
+    assert html_to_md("<p>one<br>two</p>") == "one  \ntwo"  # a single <br> is still a line break
+
+
+def test_double_br_in_cell_stays_in_the_row():
+    html = "<table><tr><th>H</th></tr><tr><td>a<br><br>b</td></tr></table>"
+    assert html_to_md(html) == "| H |\n| --- |\n| a<br>b |"
+
+
+def test_video_embed_gets_its_own_block():
+    video = '<div class="video"><iframe src="https://www.youtube.com/embed/x"></iframe></div>'
+    hooks = Hooks(iframe=lambda tag, render: video)
+    assert html_to_md("<p>Watch: <iframe></iframe></p>", hooks=hooks) == f"Watch:\n\n{video}"
+    assert html_to_md("<p>a <iframe></iframe> b</p>", hooks=hooks) == f"a\n\n{video}\n\nb"
+    assert html_to_md("<p><iframe></iframe></p>", hooks=hooks) == video
+    assert html_to_md("<ul><li>Item <iframe></iframe></li></ul>", hooks=hooks) == (
+        f"- Item\n\n    {video}"
+    )
+
+
+def test_video_embed_inside_heading_or_emphasis_leaves_no_debris():
+    video = '<div class="video"><iframe src="https://www.youtube.com/embed/x"></iframe></div>'
+    hooks = Hooks(iframe=lambda tag, render: video)
+    out = html_to_md("<h4>Title <iframe></iframe></h4><p><strong><iframe></iframe></strong></p>", hooks=hooks)
+    assert out == f"#### Title\n\n{video}\n\n{video}"
+    assert "\ue000" not in out and "\ue001" not in out
+
+
+def test_non_block_iframe_output_stays_inline():
+    hooks = Hooks(iframe=lambda tag, render: "[Embedded content](https://x.example/)")
+    assert html_to_md("<p>See <iframe></iframe></p>", hooks=hooks) == "See [Embedded content](https://x.example/)"
+
+
+def test_list_item_that_only_wraps_a_list_is_flattened():
+    html = '<ol><li style="list-style-type: none;"><ol><li>a</li><li>b</li></ol></li></ol>'
+    assert html_to_md(html) == "1. a\n2. b"
+
+
+def test_list_wrapper_item_after_an_item_nests_under_it():
+    html = '<ul><li>one</li><li style="list-style-type: none"><ul><li>sub</li></ul></li><li>two</li></ul>'
+    assert html_to_md(html) == "- one\n    - sub\n- two"
+    ordered = "<ol><li>a</li><li><ul><li>x</li></ul></li><li>b</li></ol>"
+    assert html_to_md(ordered) == "1. a\n    - x\n2. b"

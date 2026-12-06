@@ -30,6 +30,40 @@ _VIDEO_HOSTS = {
     "www.youtube.com", "youtube.com", "www.youtube-nocookie.com", "player.vimeo.com",
 }
 _FILE_ID = re.compile(r"/files/(\d+)(?=/|$)")
+# an alt that is just a file name ("image.png", "Screenshot 2024-03-08 120601.png")
+_FILENAME_ALT = re.compile(r"[^\s/\\][^/\\]*\.(?:png|jpe?g|gif|webp|svg)", re.I)
+_SVG_NS = "http://www.w3.org/2000/svg"
+# html.parser lower-cases these; a standalone .svg is XML, where case matters
+_SVG_CAMEL = {
+    name.lower(): name
+    for name in (
+        "viewBox", "preserveAspectRatio", "gradientUnits", "gradientTransform", "patternUnits",
+        "patternContentUnits", "patternTransform", "clipPathUnits", "maskUnits", "maskContentUnits",
+        "markerWidth", "markerHeight", "markerUnits", "refX", "refY", "stdDeviation", "textLength",
+        "lengthAdjust", "pathLength", "startOffset", "baseFrequency", "numOctaves", "tableValues",
+        "spreadMethod", "filterUnits", "primitiveUnits", "baseProfile", "repeatCount",
+        "attributeName", "calcMode", "keyTimes", "keySplines",
+    )
+}
+_SVG_TAGS = {
+    name.lower(): name
+    for name in (
+        "linearGradient", "radialGradient", "clipPath", "textPath", "foreignObject",
+        "feGaussianBlur", "feOffset", "feBlend", "feColorMatrix", "feComposite", "feFlood",
+        "feMerge", "feMergeNode", "feMorphology", "feTurbulence", "animateTransform", "animateMotion",
+    )
+}
+_SVG_ATTR_RE = re.compile(r"(?<=\s)(" + "|".join(_SVG_CAMEL) + r")(?==)")
+_SVG_TAG_RE = re.compile(r"(</?)(" + "|".join(_SVG_TAGS) + r")(?=[\s/>])")
+
+
+def _standalone_svg(markup: str) -> str:
+    """Undo html.parser's lower-casing and make sure the SVG declares its namespace."""
+    markup = _SVG_ATTR_RE.sub(lambda m: _SVG_CAMEL[m.group(1)], markup)
+    markup = _SVG_TAG_RE.sub(lambda m: m.group(1) + _SVG_TAGS[m.group(2)], markup)
+    if not re.match(r"<svg\b[^>]*\sxmlns\s*=", markup):
+        markup = markup.replace("<svg", f'<svg xmlns="{_SVG_NS}"', 1)
+    return markup
 
 LinkKind = Literal["canvas-page", "canvas-file", "external"]
 
@@ -161,6 +195,8 @@ def _find_staged(ctx: PageContext, fid: str) -> Optional[str]:
 
 def render_image(src: str, alt: str, ctx: PageContext) -> str:
     alt = _clean(alt)
+    if _FILENAME_ALT.fullmatch(alt):  # Canvas fills alt with the file name ("image.png"): not alt text
+        alt = ""
     if not _is_canvas(src):
         if src.strip().lower().startswith("data:"):
             ctx.warnings.append(f"{ctx.page}: embedded data-URI image dropped (alt: {alt!r})")
@@ -251,7 +287,7 @@ def make_hooks(ctx: PageContext) -> Hooks:
         return render_image((tag.get("src") or "").strip(), tag.get("alt") or "", ctx)
 
     def svg(tag: Tag, render) -> str:
-        return render_svg(str(tag), ctx)
+        return render_svg(_standalone_svg(str(tag)), ctx)
 
     def iframe(tag: Tag, render) -> str:
         src = (tag.get("src") or "").strip()

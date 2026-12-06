@@ -227,3 +227,50 @@ def test_make_hooks_end_to_end(tmp_path):
 def test_convert_result_holds_parts():
     r = ConvertResult(markdown="m", assets=[], svgs={}, warnings=[])
     assert r.markdown == "m"
+
+
+def test_filename_alt_text_is_emptied():
+    for alt in ("image.png", "Wardrobe.png", "Brand_volumetric_flask_100ml.jpg", "x.JPEG",
+                "Screenshot 2024-03-08 120601.png", "pic.svg", "a.webp", "b.gif"):
+        c = ctx()
+        out = render_image(f"{CANVAS}/files/1/preview", alt, c)
+        assert todo_payload(out, "IMAGE")["alt"] == "", alt
+        assert c.assets[0].alt == "", alt
+
+
+def test_real_alt_text_is_kept():
+    for alt in ("A digital balance", "Cell diagram (see image.png)", "The .png format", "Table data"):
+        c = ctx()
+        out = render_image(f"{CANVAS}/files/1/preview", alt, c)
+        assert todo_payload(out, "IMAGE")["alt"] == alt
+
+
+def test_filename_alt_emptied_for_staged_image_too(tmp_path):
+    folder = tmp_path / "images" / "biology" / "cells"
+    folder.mkdir(parents=True)
+    (folder / "5.png").write_bytes(b"x")
+    out = render_image(f"{CANVAS}/files/5/preview", "image.png", ctx(tmp_path))
+    assert out == "![](../images/biology/cells/5.png)"
+
+
+def test_inline_svg_keeps_camel_case_names_through_the_hook():
+    c = PageContext(branch="physics", slug="circuits")
+    html = (
+        '<p><svg viewBox="0 0 10 10" aria-label="Lamp" preserveAspectRatio="xMidYMid">'
+        '<defs><linearGradient id="g" gradientUnits="userSpaceOnUse"><stop offset="0"/></linearGradient></defs>'
+        '<circle r="1"/></svg></p>'
+    )
+    html_to_md(html, hooks=make_hooks(c))
+    (svg,) = c.svgs.values()
+    for name in ("viewBox=", "preserveAspectRatio=", "<linearGradient ", "</linearGradient>", "gradientUnits="):
+        assert name in svg, name
+    assert "viewbox" not in svg
+    assert 'xmlns="http://www.w3.org/2000/svg"' in svg
+
+
+def test_inline_svg_keeps_existing_xmlns():
+    c = PageContext(branch="physics", slug="circuits")
+    html = '<p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1" aria-label="L"><g/></svg></p>'
+    html_to_md(html, hooks=make_hooks(c))
+    (svg,) = c.svgs.values()
+    assert svg.count("xmlns=") == 1

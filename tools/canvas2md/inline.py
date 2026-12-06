@@ -34,6 +34,11 @@ class Hooks:
 
 
 _HOOKED = ("a", "img", "svg", "iframe")
+# Block-level HTML from the iframe hook (a video embed) is fenced in private-use marks while
+# the paragraph is assembled, then lifted out into a block of its own.
+_OPEN, _CLOSE = chr(0xE000), chr(0xE001)
+_BLOCK_MARK = re.compile(_OPEN + "(.*?)" + _CLOSE, re.S)
+_PARA_BREAK = re.compile(r"\n(?: *\n)+ *")  # two or more <br> in a row
 _SKIPPED = {"script", "style", "head", "title", "template", "noscript"}
 _HEADINGS = {f"h{n}" for n in range(1, 7)}
 _BLOCK_TAGS = _HEADINGS | {
@@ -144,9 +149,7 @@ class _Converter:
 
         def flush() -> None:
             if run:
-                text = self._inline_text("".join(self._inline(n) for n in run))
-                if text:
-                    out.append(("p", _escape_block_start(text)))
+                out.extend(self._paragraphs("".join(self._inline(n) for n in run)))
                 run.clear()
 
         for child in node.children:
@@ -165,13 +168,15 @@ class _Converter:
     def _block(self, tag: Tag) -> list[Block]:
         name = tag.name
         if name in _HEADINGS:
-            text = " ".join(self._inline_lines(tag))
+            parts = _BLOCK_MARK.split(self._children(tag))  # text, block, text, ...
+            text = " ".join(self._lines(" ".join(parts[0::2])))
+            blocks: list[Block] = [("p", b) for b in parts[1::2]]  # embeds are hoisted after it
             if not text:
-                return []
+                return blocks
             if self.in_cell:
-                return [("p", f"**{text}**")]
+                return [("p", f"**{text}**"), *blocks]
             level = max(3, min(6, int(name[1]) + self.heading_offset))
-            return [("p", "#" * level + " " + text)]
+            return [("p", "#" * level + " " + text), *blocks]
         if name in ("ul", "ol"):
             text = self._list(tag)
             return [("list", text)] if text else []
@@ -226,8 +231,17 @@ class _Converter:
             number = 1
         items = []
         for li in tag.find_all("li", recursive=False):
-            text = self._join(self._blocks(li), tight=True)
+            blocks = self._blocks(li)
+            text = self._join(blocks, tight=True)
             if not text:
+                continue
+            if [kind for kind, _ in blocks] == ["list"]:
+                # an editor's indent: an item holding nothing but a list. It belongs to the
+                # item before it, or is just the list when it comes first.
+                if items:
+                    items[-1] += "\n" + "\n".join(("    " + r) if r else r for r in text.split("\n"))
+                else:
+                    items.append(text)
                 continue
             marker = f"{number}. " if ordered else "- "
             number += 1
@@ -272,8 +286,18 @@ class _Converter:
         """Tidy one paragraph of inline output; ``\\n`` marks a <br>."""
         return "  \n".join(self._lines(text))
 
-    def _inline_lines(self, tag: Tag) -> list[str]:
-        return self._lines("".join(self._inline(c) for c in tag.children))
+    def _paragraphs(self, raw: str) -> list[Block]:
+        """Split one run of inline output into paragraphs and hoisted block embeds."""
+        out: list[Block] = []
+        for i, piece in enumerate(_BLOCK_MARK.split(raw)):
+            if i % 2:
+                out.append(("p", piece))
+                continue
+            for para in _PARA_BREAK.split(piece):
+                text = self._inline_text(para)
+                if text.strip("* "):  # nothing, or emphasis markers left empty by a hoisted embed
+                    out.append(("p", _escape_block_start(text)))
+        return out
 
     @staticmethod
     def _lines(text: str) -> list[str]:
@@ -287,7 +311,7 @@ class _Converter:
         if isinstance(node, PreformattedString):  # comments, CDATA, doctype
             return ""
         if isinstance(node, NavigableString):
-            return _escape_text(_WS.sub(" ", node))
+            return _escape_text(_WS.sub(" ", node.replace(_OPEN, "").replace(_CLOSE, "")))
         if not isinstance(node, Tag) or node.name in _SKIPPED:
             return ""
         name = node.name
@@ -305,9 +329,12 @@ class _Converter:
             return _code_span(text) if text else ""
         if name in _HOOKED:
             hook = getattr(self.hooks, name)
-            if hook is not None:
-                return hook(node, self._children)
-            return self._children(node) if name == "a" else ""
+            if hook is None:
+                return self._children(node) if name == "a" else ""
+            out = hook(node, self._children)
+            if name == "iframe" and out.startswith("<div"):
+                return _OPEN + out + _CLOSE
+            return out
         inner = self._children(node)
         # a block tag met inside inline content: keep its words apart from its neighbours
         return f" {inner} " if name in _BLOCK_TAGS else inner
