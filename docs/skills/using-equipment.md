@@ -1,0 +1,257 @@
+# Using lab equipment
+
+**Every piece of lab equipment has a right way to be used. Using it properly gives you more accurate readings and keeps you safe.**
+
+!!! info "Before you start"
+    - You know the basic safety rules in [Lab safety](lab-safety.md), including when to wear PPE.
+    - For power packs and meters, you have met circuits, and you know what **series** and **parallel** mean (see [Electrical circuits](../physics/electrical-circuits.md)).
+
+## Measuring liquid volume
+
+Accurately measuring liquids in science often relies on reading the **meniscus**, the curved surface a liquid makes against the container wall. Lining up your reading with the bottom of this curve is the key to precise results.
+
+<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864461", "alt": "Reading the meniscus at eye level: read the bottom of the curve", "heading": "Measuring Liquid Volume"} -->
+<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864462", "alt": "Concave meniscus read at the bottom; convex meniscus read at the top", "heading": "Measuring Liquid Volume"} -->
+
+Almost every liquid you'll use at school (like water) curves **down** in the middle, so you read the **bottom** of the curve. A few liquids, like mercury, curve the other way and are read at the top. But you're very unlikely to use those.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Read the top of the liquid, or read it from whatever angle is comfortable.
+
+    **Actually:** Get your eye level with the liquid and read the **bottom** of the curve (for water).
+
+Here are step-by-step guides for different measuring tools.
+
+### 1. Measuring cylinder (graduated cylinder)
+
+<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864466", "alt": "A 100 mL measuring cylinder with liquid at 60 mL", "heading": "Measuring Liquid Volume"} -->
+
+- **Stand the cylinder on the bench.** Place it on a flat, level bench so it is perfectly upright. Holding it in your hand tends to tilt it, which gives a wrong reading. Use a clean, dry cylinder for each measurement.
+- **Eye level is key.** Bend down so your eye is level with the surface of the liquid. This lets you read the meniscus from the correct angle.
+- **Focus on the bottom.** Line your gaze up with the **bottom** of the meniscus curve, not the highest point. Imagine a straight line from your eye to the meniscus. It should touch the bottom of the curve.
+- **Read the markings.** Find the etched markings on the side of the cylinder. Choose the line closest to the bottom of the meniscus, and ignore any droplets clinging to the wall.
+- **Record the volume.** Note the value for the line you chose. Watch the units (for example millilitres or litres).
+
+### 2. Beaker
+
+<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864465", "alt": "A 250 mL beaker; its markings are only approximate", "heading": "Measuring Liquid Volume"} -->
+
+- **Similar steps.** Most steps are like using a measuring cylinder. Stand the beaker on a flat bench, bend down to eye level, look at the bottom of the meniscus and read the volume at the matching line.
+- **Less precise.** Beakers are mainly for holding and mixing liquids, not for very accurate measuring. If an accurate volume matters, use a measuring cylinder instead.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The markings on a beaker give an accurate volume.
+
+    **Actually:** The markings on a beaker are only approximate. Use a measuring cylinder when you need an accurate volume.
+
+### 3. Volumetric flask
+
+<!-- IMAGE TODO {"stem": "images/skills/science-skills/8256481", "alt": "", "heading": "Measuring Liquid Volume"} -->
+
+- **A set volume.** These flasks are made to hold one specific volume (for example 100 mL). They have a single etched line that shows the fill point.
+- **Fill to the line.** Carefully add liquid until the bottom of the meniscus meets the etched line exactly. Don't go over or under the line.
+- **Not for dispensing.** Unlike a measuring cylinder, a volumetric flask is not meant for transferring liquids precisely.
+
+### 4. Pipette
+
+<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864470", "alt": "A volumetric pipette with the meniscus on the calibration mark", "heading": "Measuring Liquid Volume"} -->
+
+- **Specific volumes.** A pipette can deliver a fixed volume of liquid (for example 5 mL). These have a single **calibration mark**. Some have several marked volumes, depending on what the pipette is for.
+- **Draw up the liquid.** Use the right technique (plunger or bulb squeeze) to draw the liquid up to just above the calibration mark. Always use a pipette filler, **never your mouth**.
+- **Read the meniscus.** Hold the pipette upright with the mark at eye level. Slowly let liquid out until the bottom of the meniscus sits exactly on the calibration mark.
+- **Dispense.** Move the pipette over the container you are filling and let the liquid run out.
+- **Touch the tip.** Gently touch the tip against the container wall to release any hanging droplets. (Don't blow out the small amount left in the tip. Most pipettes are designed to leave it there.)
+
+### Extra tips for measuring liquids
+
+- **Cleanliness matters.** Use clean, dry measuring tools each time. Rinse and dry them well after use.
+- **Avoid parallax error.** Keep your eye directly in line with the meniscus and the markings, so your viewing angle doesn't change the reading. (**Parallax error** is a wrong reading caused by looking from an angle.)
+- **Estimate between lines.** If the meniscus falls between two markings, estimate the fraction of the distance and add it to the lower value.
+- **Practice makes perfect.** The more you practise reading the meniscus, the more accurate your measurements will become.
+
+## Measuring mass
+
+1. Press the power button on the scale.
+2. Once it has turned on, press the **Tare** or **Zero** button. (The name changes depending on the brand of scale you have picked up.)
+3. If you need to put a container on the scale to hold a powder or liquid, do so, then press the Tare or Zero button again.
+4. Once the display reads 0.0, gently place the object you need the mass of on the scale.
+5. Wait until the number stops changing, then record the reading with its unit (g).
+6. The scales can only cope with a maximum of 400 g. **Do not** use them to measure heavier objects, or yourself. You will damage them.
+
+## Measuring length
+
+### Choose the right tool
+
+| Tool | Best for | Usually reads to the nearest... |
+| --- | --- | --- |
+| **Ruler** (30 cm or 1 m) | Most small objects on the bench | 1 mm |
+| **Tape measure** | Longer lengths, curved objects, heights of plants or people | 1 mm or 1 cm |
+| **Trundle wheel** | Long distances outside (for example across the oval) | 1 m (it clicks every metre) |
+| **Digital or vernier callipers** | Very small objects or thicknesses (for example the width of a wire or a seed) | 0.1 mm or better |
+
+### Using a ruler properly
+
+1. Place the ruler **flat** against the object, along the length you want to measure.
+2. Line the end of the object up with the **zero (0) line**, *not* the very end of the ruler. Many rulers have a small gap before the zero, and old rulers often have worn ends.
+3. Look **straight down** at the other end of the object, with your eye directly above the mark. Looking from an angle gives a wrong reading. This is called **parallax error**, the same as with the meniscus.
+4. Read to the **nearest millimetre**. If it falls between two marks, you can estimate to half a millimetre.
+5. Record the measurement with its **unit** (for example 12.4 cm or 124 mm, not just "12.4").
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Line the object up with the very end of the ruler.
+
+    **Actually:** Line it up with the **zero line**. Many rulers have a gap before the zero, and old rulers have worn ends.
+
+<!-- DIAGRAM TODO: correct ruler placement, with the end of the object lined up at the zero line, and parallax error, showing the reading changing when the eye looks from the side instead of straight down. -->
+
+### Measuring curved lines
+
+Lay a piece of string along the curve and mark where it ends. Then straighten the string out and measure it with a ruler. (A tape measure also works well for curves, like the distance around a tomato!)
+
+### Converting units
+
+- \(10\ \text{mm} = 1\ \text{cm}\)
+- \(100\ \text{cm} = 1\ \text{m}\)
+- \(1000\ \text{mm} = 1\ \text{m}\)
+- \(1000\ \text{m} = 1\ \text{km}\)
+
+Always use the **same unit** for all the measurements in one experiment. Don't mix cm and mm in the same column!
+
+## Using power packs and accessories
+
+A **power pack** plugs into the wall and turns the dangerous 230 V mains electricity into a **low, safe voltage** (usually 2-12 V) for experiments. Most can supply both **DC** (one direction, like a battery) and **AC** (switching back and forth). Unless your method says otherwise, use **DC**.
+
+### Common accessories
+
+- **Leads:** wires with plugs (banana plugs) on the ends. **Red** is used for the positive (+) side and **black** for the negative (−) side.
+- **Alligator (crocodile) clips:** spring clips for attaching leads to components.
+- **Components:** globes in holders, resistors, switches, motors and buzzers.
+- **Meters:** ammeters, voltmeters or multimeters (see [Reading meters](#reading-meters) below).
+
+### Setting up and using a power pack
+
+1. Check the power pack is **switched off** and the voltage dial is turned to the **lowest** setting.
+2. Check all leads and components for damage (cracked plugs, bare wire, broken globes). Don't use anything damaged.
+3. **Build your whole circuit first**, with the power pack still off.
+4. Connect your circuit to the **DC** terminals: red lead to the red (+) terminal and black lead to the black (−) terminal.
+5. Check your circuit against your diagram, or ask your teacher to check it.
+6. Plug the power pack into the wall and turn it on at the wall, then switch on the power pack.
+7. Turn the voltage up **slowly** to the value in your method. **Never** go above the voltage your components are rated for (for example, a 6 V globe will blow at 12 V).
+8. **Switch the power pack off** before you change anything in your circuit.
+
+### If the power pack cuts out
+
+Most power packs have an **overload cut-out** that switches off if too much current flows. This is usually because of a **short circuit** (a path with almost no resistance, which lets too much current flow). If it cuts out (a click, a light comes on, or everything stops):
+
+1. Turn it off.
+2. Find and fix the problem in your circuit.
+3. Press the **reset** button.
+
+### Packing up a power pack
+
+1. Turn the voltage dial to the lowest setting and switch off the power pack.
+2. Turn off at the wall and unplug by pulling the **plug**, not the cord.
+3. Disconnect the leads by pulling the plugs, not the wires.
+4. Let globes and resistors cool before touching them. They can get hot!
+5. Coil the leads loosely (don't wrap them tightly around anything) and return everything to its tray.
+
+**Safety:** keep water and wet hands away from the power pack and plugs. The low voltage in your circuit is very unlikely to shock you, but components can get **hot**, and short circuits can melt wires.
+
+See the [Electrical circuits](../physics/electrical-circuits.md) page for circuit symbols and how circuits work.
+
+## Reading meters
+
+Meters measure electrical quantities in a circuit:
+
+- **Ammeter:** measures **current** in amps (A). Connect it **in series** (in line with the other components, so the current flows through it).
+- **Voltmeter:** measures **voltage** in volts (V). Connect it **in parallel** (across the component you're measuring, on its own side loop).
+- **Multimeter:** can measure current, voltage and resistance, depending on where you turn the dial.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** An ammeter can be connected anywhere, like a voltmeter.
+
+    **Actually:** **Never** connect an ammeter in parallel, or straight across a battery or power pack. It will act like a short circuit and can blow the meter's fuse.
+
+### Getting started
+
+1. Match the colours. Connect the meter's **red** (+) terminal towards the positive side of the power supply, and the **black** (− or COM) terminal towards the negative side.
+2. If the meter has more than one **range** (for example 0-1 A and 0-10 A), start on the **highest** range. If the reading is very small, switch down to a lower range for a more precise reading.
+3. Turn the power on and take your reading.
+
+### Analogue meters (with a needle)
+
+- Make sure the needle points to **zero** before you start. If not, there is usually a small adjustment screw.
+- Check which **scale** on the dial matches the range you're using. Many meters have two or three sets of numbers.
+- Look at the needle **straight on**, not from the side (parallax error again!). Some meters have a mirror strip behind the needle. Line the needle up with its reflection so you see only one needle.
+- If the needle moves **backwards** (below zero), the leads are the wrong way around. Turn off and swap them.
+- If the needle slams to the end of the scale, turn off straight away and use a higher range.
+
+### Digital meters and multimeters
+
+- Turn the dial to the correct setting: **V** with a straight line (⎓) for DC voltage, **V~** for AC voltage, **A** for current and **Ω** for resistance.
+- Check the **units** on the display carefully. **mA** (milliamps) and **mV** (millivolts) are thousandths. \(250\ \text{mA} = 0.25\ \text{A}\).
+- A **minus sign** in front of the number means the leads are the wrong way around. The size of the reading is still correct.
+- If the display shows **"OL"** or just a **"1"** on the left, the value is too big for the range. Switch to a higher range.
+- If the last digit keeps flickering, record the value it shows most often.
+- Turn the multimeter **off** when you've finished, because it runs on a battery.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A negative reading, or a needle moving backwards, means the meter is broken.
+
+    **Actually:** It means the leads are the wrong way around. Turn the power off and swap them.
+
+Always record the reading with its unit, and the range you used.
+
+<!-- DIAGRAM TODO: photos or diagrams of an analogue ammeter scale and a digital multimeter dial, with the scales, range and settings labelled. -->
+
+## Using heating equipment
+
+Read [Lab safety](lab-safety.md) before you heat anything.
+
+### Bunsen burners
+
+**Lighting a Bunsen burner safely**
+
+1. Check the main gas supply to the lab has been turned on (your teacher will do this), and that the gas tap on your bench is **off**.
+2. Connect the Bunsen burner to the gas tap. Keep the burner clear of equipment at this point.
+3. Close the holes on the Bunsen burner collar (the sleeve).
+4. Light the match.
+5. Hold the lit match over the Bunsen, low and close to the opening. (LPG doesn't rise the same way natural gas does.)
+6. Turn the gas on.
+7. Once the burner is lit, blow the match out and put the dead match on the heating mat.
+8. Once the flame is stable, open the holes to get the blue flame.
+9. Move the Bunsen burner under the heating apparatus.
+
+If the Bunsen fails to light, or you accidentally blow it out when you blow out your match, turn the gas off, wait ten seconds for the gas to clear, then repeat steps 3-7.
+
+**Safety flame:** whenever you're not actually heating something, close the air holes to change the flame back to **yellow**. The blue flame is very hard to see, so a yellow flame lets everyone know the Bunsen is still lit.
+
+While you are using the Bunsen, if you need to move it, grab the **base**, because the top will be hot. After use, leave the Bunsen for a few minutes to cool before you put it back in the cupboard. For packing up in a hurry, see [Putting away a Bunsen burner](lab-safety.md#putting-away-a-bunsen-burner).
+
+### Hot plates
+
+1. Make sure the cord is well away from the hot plate surface before you turn it on.
+2. Make sure the faceplate is visible, so you can see the "heating" light.
+3. Turn the plate on and use it as needed.
+4. When you finish, leave the hot plate with the cord spread out on the desk or hanging from the shelf, away from the body of the plate. **Do not** wrap the cord around the hot plate, even if it was only used recently. The cord will melt.
+
+Remember: hot plates are slower to change temperature than Bunsen burners. They take time to heat up, and they also take time to cool.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Meniscus | The curved surface of a liquid where it meets the container wall. |
+| Calibration mark | A line on a pipette or flask that shows exactly where to stop filling. |
+| Parallax error | A wrong reading caused by looking at a scale from an angle. |
+| Tare (zero) | Setting a scale to 0.0 so that the container's mass is not counted. |
+| Power pack | A device that turns mains electricity into a low, safe voltage for experiments. |
+| DC | Direct current, which flows in one direction, like from a battery. |
+| AC | Alternating current, which switches direction back and forth. |
+| Overload cut-out | A switch inside a power pack that turns it off if too much current flows. |
+| Short circuit | A path with very little resistance, which lets too much current flow. |
+| Ammeter | A meter that measures current, connected in series. |
+| Voltmeter | A meter that measures voltage, connected in parallel. |
+| Multimeter | A meter that can measure current, voltage and resistance. |
+| Range | The span of values a meter can show on one setting. |
+| Safety flame | The yellow Bunsen flame, which is easy to see when you aren't heating anything. |

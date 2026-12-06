@@ -59,7 +59,19 @@ exclude_docs: |
 
 nav:
   - Home: index.md
-  - Skills: skills/index.md
+  - Skills:
+      - skills/index.md
+      - Scientific process:
+          - Perceiving: skills/perceiving.md
+          - Proposing: skills/proposing.md
+          - Planning: skills/planning.md
+          - Performing: skills/performing.md
+          - Processing: skills/processing.md
+          - Problem solving: skills/problem-solving.md
+          - Presenting: skills/presenting.md
+      - Good lab practices:
+          - Lab safety: skills/lab-safety.md
+          - Using equipment: skills/using-equipment.md
   - Biology:
       - biology/index.md
       - Living things: biology/living-things.md
