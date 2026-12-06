@@ -73,9 +73,30 @@ def _download_name(staged: Path, fid: str, text: str) -> str:
     return name + staged.suffix.lower()
 
 
+def _download_target(folder: Path, staged: Path, fid: str, text: str) -> Optional[Path]:
+    """Where a staged download goes in ``folder``, or None if every candidate name is taken.
+
+    The plain name is used when free or when it already holds the same bytes (a re-run).
+    If it holds a different file (two downloads that differ only by Canvas ID), the ID is
+    kept in the name instead: ``101-worksheet.pdf``.
+    """
+    plain = _download_name(staged, fid, text)
+    for name in (plain, f"{fid}-{plain}"):
+        target = folder / name
+        if not target.exists() or _same_bytes(target, staged):
+            return target
+    return None
+
+
+def _same_bytes(a: Path, b: Path) -> bool:
+    return a.stat().st_size == b.stat().st_size and a.read_bytes() == b.read_bytes()
+
+
 def _resolve_image(payload: dict, docs_dir: Path, staging: Optional[Path]) -> Optional[str]:
     stem = payload["stem"]
     folder = docs_dir / Path(stem).parent
+    if not folder.resolve().is_relative_to(docs_dir.resolve()):  # "..", or an absolute path
+        return None
     fid = Path(stem).name
     existing = find_image(folder, fid)
     if existing is None:
@@ -97,7 +118,9 @@ def _resolve_file(payload: dict, docs_dir: Path, staging: Optional[Path]) -> Opt
         staged = find_file(staging, fid, text)
         if staged is None:
             return None
-        existing = folder / _download_name(staged, fid, text)
+        existing = _download_target(folder, staged, fid, text)
+        if existing is None:
+            return None
         _copy(staged, existing)
     label = text.strip() or existing.stem
     return f"[{label}](../files/{quote(existing.name)})"

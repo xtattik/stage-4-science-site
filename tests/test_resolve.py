@@ -223,3 +223,84 @@ def test_strict_exit_code_1_when_remaining(dirs, tmp_path):
     assert resolve_cli(tmp_path, "--strict") == 1
     (tmp_path / "staging-images" / "1.png").write_bytes(b"x")
     assert resolve_cli(tmp_path, "--strict") == 0
+
+
+# -- review fixes: stems stay inside docs/, downloads never collide ---------
+
+
+def image_todo(stem):
+    return '<!-- IMAGE TODO {"stem": %s, "alt": "x", "heading": ""} -->' % json.dumps(stem)
+
+
+def test_dotdot_stem_is_unresolved_and_writes_nothing_outside_docs(tmp_path):
+    docs = tmp_path / "site" / "docs"
+    docs.mkdir(parents=True)
+    imgs = tmp_path / "imgs"
+    imgs.mkdir()
+    (imgs / "1.png").write_bytes(b"x")
+    outside = tmp_path / "outside"
+    outside.mkdir()
+    (outside / "1.png").write_bytes(b"already there")
+    todo = image_todo("images/../../../outside/1")
+    md, left = resolve_assets(todo, docs, staging_images=imgs)
+    assert md == todo
+    assert left == ["images/../../../outside/1"]
+    assert sorted(p.name for p in outside.iterdir()) == ["1.png"]
+    assert (outside / "1.png").read_bytes() == b"already there"
+    assert sorted(p.relative_to(tmp_path).as_posix() for p in tmp_path.rglob("*") if p.is_file()) == [
+        "imgs/1.png", "outside/1.png",
+    ]
+
+
+def test_absolute_stem_is_unresolved_and_writes_nothing(tmp_path):
+    docs = tmp_path / "docs"
+    docs.mkdir()
+    imgs = tmp_path / "imgs"
+    imgs.mkdir()
+    (imgs / "1.png").write_bytes(b"x")
+    stem = (tmp_path / "abs" / "1").as_posix()
+    todo = image_todo(stem)
+    md, left = resolve_assets(todo, docs, staging_images=imgs)
+    assert md == todo and left == [stem]
+    assert not (tmp_path / "abs").exists()
+
+
+def test_same_name_downloads_keep_their_ids(dirs):
+    docs, _, res = dirs
+    (res / "100 Worksheet.pdf").write_bytes(b"A")
+    (res / "101 Worksheet.pdf").write_bytes(b"B")
+    one = 'WS1<!-- FILE TODO {"stem": "files/100", "text": "WS1", "source": "u"} -->'
+    two = 'WS2<!-- FILE TODO {"stem": "files/101", "text": "WS2", "source": "u"} -->'
+    md, left = resolve_assets(f"{one}\n{two}\n", docs, staging_resources=res)
+    assert left == []
+    assert md == "[WS1](../files/worksheet.pdf)\n[WS2](../files/101-worksheet.pdf)\n"
+    assert (docs / "files" / "worksheet.pdf").read_bytes() == b"A"
+    assert (docs / "files" / "101-worksheet.pdf").read_bytes() == b"B"
+    # a second run (same staging, the TODOs already gone) changes nothing
+    again, _ = resolve_assets(md, docs, staging_resources=res)
+    assert again == md
+    assert sorted(p.name for p in (docs / "files").iterdir()) == ["101-worksheet.pdf", "worksheet.pdf"]
+
+
+def test_same_name_download_with_identical_bytes_is_reused(dirs):
+    docs, _, res = dirs
+    (res / "100 Worksheet.pdf").write_bytes(b"A")
+    (res / "101 Worksheet.pdf").write_bytes(b"A")
+    one = 'WS1<!-- FILE TODO {"stem": "files/100", "text": "WS1", "source": "u"} -->'
+    two = 'WS2<!-- FILE TODO {"stem": "files/101", "text": "WS2", "source": "u"} -->'
+    md, _ = resolve_assets(f"{one}\n{two}", docs, staging_resources=res)
+    assert md == "[WS1](../files/worksheet.pdf)\n[WS2](../files/worksheet.pdf)"
+    assert [p.name for p in (docs / "files").iterdir()] == ["worksheet.pdf"]
+
+
+def test_existing_id_named_download_is_reused_not_overwritten(dirs):
+    docs, _, res = dirs
+    (docs / "files").mkdir()
+    (docs / "files" / "worksheet.pdf").write_bytes(b"mine")
+    (docs / "files" / "102-worksheet.pdf").write_bytes(b"mine too")
+    (res / "102 Worksheet.pdf").write_bytes(b"C")
+    todo = 'WS2<!-- FILE TODO {"stem": "files/102", "text": "WS2", "source": "u"} -->'
+    md, left = resolve_assets(todo, docs, staging_resources=res)
+    assert md == "[WS2](../files/102-worksheet.pdf)" and left == []
+    assert (docs / "files" / "102-worksheet.pdf").read_bytes() == b"mine too"
+    assert (docs / "files" / "worksheet.pdf").read_bytes() == b"mine"
