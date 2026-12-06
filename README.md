@@ -53,3 +53,15 @@ venv\Scripts\python.exe -m tools.canvas2md resolve --strict   # also exit 1 if a
 ```
 
 The resolver copies each file to `docs/images/<branch>/<page>/<Canvas ID>.<ext>`, keeps the placeholder's alt text (edit it in the page afterwards if it is empty or poor), never overwrites a file already in `docs/`, and can be re-run safely. A map entry whose file is missing, or a map file that is not valid JSON, is reported as a problem (exit 1 or 2); two placeholders mapped to one file only warns. `docs/` never refers back to `Canvas Imports/`.
+
+## Keeping images a sensible size
+
+Wide pictures slow pages down, so PNG and JPEG files are kept to 1000 px wide at most. After adding images, run:
+
+```powershell
+venv\Scripts\python.exe -m tools.optimise_images --dry-run   # report only, writes nothing
+venv\Scripts\python.exe -m tools.optimise_images             # optimise everything under docs/images
+venv\Scripts\python.exe -m tools.optimise_images docs/images/biology/body-systems --max-width 800
+```
+
+It shrinks anything wider than `--max-width` (default 1000) keeping the shape, never enlarges, keeps transparency, skips SVGs and animated images, and only replaces a file if the result is smaller. File names and formats stay the same. It needs Pillow, which is in `requirements-dev.txt` only (the site build does not use it).
