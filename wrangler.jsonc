@@ -1,7 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "stage-4-science-site",
+  "name": "stage-4-science-help",
   "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "preview_urls": false,
   "assets": {
     "directory": "./site"
   }
