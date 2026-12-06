@@ -49,6 +49,7 @@ markdown_extensions:
 extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/prompt-builder.js
 
 plugins:
   - search
@@ -100,4 +101,6 @@ nav:
       - Water cycle: earth-and-space/water-cycle.md
       - Climate: earth-and-space/climate.md
       - Biomes: earth-and-space/biomes.md
-  - Resources: resources/index.md
+  - Resources:
+      - resources/index.md
+      - AI study prompt builder: resources/ai-study-prompt-builder/index.md
