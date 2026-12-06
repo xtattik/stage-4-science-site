@@ -31,3 +31,25 @@ venv\Scripts\python.exe -m mkdocs build --strict # must exit 0 with no warnings
 | `tools/`, `tests/` | Canvas-to-Markdown converter and its tests (added later) |
 | `audit/`, `drafts/` | Image manifest and converter drafts (not published) |
 | `mkdocs.yml` | Site configuration and nav |
+
+## Adding images and downloads
+
+Canvas pictures are login-gated, so each one is a placeholder comment (`<!-- IMAGE TODO ... -->`) in its page until a copy is supplied. Put the files in `Canvas Imports/images/` (downloads in `Canvas Imports/resources/`). They can sit in any subfolder (`bio/cells/`, `Skills/`, ...). Match a file to its placeholder in either way:
+
+- start the file name with the Canvas file ID listed in `audit/image-manifest.md` (`8256453.png`, `8256453 animal cell.png`), or
+- add an entry to `Canvas Imports/images/image-map.json`, which maps the placeholder stem to the file's path inside `Canvas Imports/images/`, using forward slashes:
+
+```json
+{
+  "images/biology/cells/8256453": "bio/cells/animal-cell-example-1.png"
+}
+```
+
+A map entry wins over an ID match. Then run:
+
+```powershell
+venv\Scripts\python.exe -m tools.canvas2md resolve            # copy files into docs/ and rewrite the placeholders
+venv\Scripts\python.exe -m tools.canvas2md resolve --strict   # also exit 1 if any placeholder is left
+```
+
+The resolver copies each file to `docs/images/<branch>/<page>/<Canvas ID>.<ext>`, keeps the placeholder's alt text (edit it in the page afterwards if it is empty or poor), never overwrites a file already in `docs/`, and can be re-run safely. A map entry whose file is missing, or a map file that is not valid JSON, is reported as a problem (exit 1 or 2); two placeholders mapped to one file only warns. `docs/` never refers back to `Canvas Imports/`.

@@ -4,7 +4,7 @@ import pytest
 
 from tools.canvas2md.cli import main
 from tools.canvas2md.page import convert_page
-from tools.canvas2md.resolve import resolve_assets
+from tools.canvas2md.resolve import check_image_map, load_image_map, resolve_assets
 
 CANVAS = "https://learn.sasc.nsw.edu.au/courses/55418"
 STEM = "images/b/p/1"
@@ -304,3 +304,244 @@ def test_existing_id_named_download_is_reused_not_overwritten(dirs):
     assert md == "[WS2](../files/102-worksheet.pdf)" and left == []
     assert (docs / "files" / "102-worksheet.pdf").read_bytes() == b"mine too"
     assert (docs / "files" / "worksheet.pdf").read_bytes() == b"mine"
+
+
+# -- staging subfolders and the explicit image map ----------------------------
+
+
+def test_nested_staging_folders_are_scanned_by_id_prefix(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "bio" / "cells").mkdir(parents=True)
+    (imgs / "bio" / "cells" / "1 animal cell.png").write_bytes(b"deep")
+    md, left = resolve_assets(IMAGE_TODO, docs, staging_images=imgs)
+    assert md == "![A cell](../images/b/p/1.png)" and left == []
+    assert (docs / "images" / "b" / "p" / "1.png").read_bytes() == b"deep"
+
+
+def test_top_level_id_prefix_file_still_wins_over_nested_one(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "sub").mkdir()
+    (imgs / "sub" / "1.png").write_bytes(b"nested")
+    (imgs / "1.png").write_bytes(b"top")
+    resolve_assets(IMAGE_TODO, docs, staging_images=imgs)
+    assert (docs / "images" / "b" / "p" / "1.png").read_bytes() == b"top"
+
+
+def test_nested_staging_resources_are_scanned(dirs):
+    docs, _, res = dirs
+    (res / "bio").mkdir()
+    (res / "bio" / "8256504 Mr Men.xlsx").write_bytes(b"sheet")
+    md, left = resolve_assets(FILE_TODO, docs, staging_resources=res)
+    assert md == "[Interactive Mr Men Key](../files/mr-men.xlsx)" and left == []
+
+
+def test_dotfiles_and_dot_folders_in_staging_are_ignored(dirs):
+    docs, imgs, _ = dirs
+    (imgs / ".gitkeep").write_bytes(b"")
+    (imgs / ".1.png").write_bytes(b"x")
+    (imgs / ".hidden").mkdir()
+    (imgs / ".hidden" / "1.png").write_bytes(b"x")
+    md, left = resolve_assets(IMAGE_TODO, docs, staging_images=imgs)
+    assert md == IMAGE_TODO and left == [STEM]
+
+
+def test_map_entry_resolves_a_descriptively_named_file(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "bio" / "cells").mkdir(parents=True)
+    (imgs / "bio" / "cells" / "animal-cell-example-1.png").write_bytes(b"cell")
+    md, left = resolve_assets(IMAGE_TODO, docs, staging_images=imgs,
+                              image_map={STEM: "bio/cells/animal-cell-example-1.png"})
+    assert md == "![A cell](../images/b/p/1.png)" and left == []
+    assert (docs / "images" / "b" / "p" / "1.png").read_bytes() == b"cell"
+
+
+def test_map_entry_keeps_the_extension_of_the_staged_file(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "Pic.SVG").write_bytes(b"<svg/>")
+    md, _ = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map={STEM: "Pic.SVG"})
+    assert md == "![A cell](../images/b/p/1.svg)"
+
+
+def test_map_entry_beats_id_prefix_match(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "1 by id.png").write_bytes(b"by id")
+    (imgs / "sub").mkdir()
+    (imgs / "sub" / "chosen.png").write_bytes(b"chosen")
+    resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map={STEM: "sub/chosen.png"})
+    assert (docs / "images" / "b" / "p" / "1.png").read_bytes() == b"chosen"
+
+
+def test_unmapped_stems_still_use_id_prefix_when_a_map_is_given(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "1.png").write_bytes(b"by id")
+    md, left = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map={"images/b/p/other": "x.png"})
+    assert md == "![A cell](../images/b/p/1.png)" and left == []
+
+
+def test_map_entry_with_missing_target_leaves_todo_and_does_not_fall_back(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "1.png").write_bytes(b"by id")  # would match by prefix, but the explicit entry rules
+    md, left = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map={STEM: "gone/pic.png"})
+    assert md == IMAGE_TODO and left == [STEM]
+    assert not (docs / "images").exists()
+    problems, warnings = check_image_map({STEM: "gone/pic.png"}, imgs)
+    assert len(problems) == 1 and STEM in problems[0] and "gone/pic.png" in problems[0] and warnings == []
+
+
+@pytest.mark.parametrize("target", ["../outside.png", "/abs/outside.png", "C:/abs/outside.png", "notes.txt", ""])
+def test_map_entry_must_be_an_image_inside_the_staging_folder(dirs, tmp_path, target):
+    docs, imgs, _ = dirs
+    (tmp_path / "outside.png").write_bytes(b"x")
+    (imgs / "notes.txt").write_bytes(b"x")
+    problems, _ = check_image_map({STEM: target}, imgs)
+    assert len(problems) == 1
+    md, left = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map={STEM: target})
+    assert md == IMAGE_TODO and left == [STEM]
+    assert not (docs / "images").exists()
+
+
+def test_map_accepts_backslash_separators(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "bio").mkdir()
+    (imgs / "bio" / "a.png").write_bytes(b"x")
+    assert check_image_map({STEM: "bio\\a.png"}, imgs) == ([], [])
+    md, _ = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map={STEM: "bio\\a.png"})
+    assert md == "![A cell](../images/b/p/1.png)"
+
+
+def test_two_stems_mapped_to_one_file_is_a_warning_not_a_problem(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "a.png").write_bytes(b"x")
+    problems, warnings = check_image_map({"images/b/p/1": "a.png", "images/b/p/2": "a.png"}, imgs)
+    assert problems == []
+    assert len(warnings) == 1 and "a.png" in warnings[0] and "images/b/p/1" in warnings[0] and "images/b/p/2" in warnings[0]
+    two = IMAGE_TODO.replace("p/1", "p/2")
+    md, left = resolve_assets(f"{IMAGE_TODO}\n{two}", docs, staging_images=imgs,
+                              image_map={"images/b/p/1": "a.png", "images/b/p/2": "a.png"})
+    assert md == "![A cell](../images/b/p/1.png)\n![A cell](../images/b/p/2.png)" and left == []
+
+
+def test_map_alt_text_comes_from_the_todo_and_empty_alt_stays_empty(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "pic.png").write_bytes(b"x")
+    todo = '<!-- IMAGE TODO {"stem": "images/b/p/1", "alt": "a [b] c", "heading": "H"} -->'
+    mapping = {STEM: "pic.png"}
+    md, _ = resolve_assets(todo, docs, staging_images=imgs, image_map=mapping)
+    assert md == r"![a \[b\] c](../images/b/p/1.png)"
+    md, _ = resolve_assets(todo.replace("a [b] c", ""), docs, staging_images=imgs, image_map=mapping)
+    assert md == "![](../images/b/p/1.png)"
+
+
+def test_map_resolve_is_idempotent_and_never_overwrites(dirs):
+    docs, imgs, _ = dirs
+    (imgs / "pic.png").write_bytes(b"first")
+    mapping = {STEM: "pic.png"}
+    first, _ = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map=mapping)
+    (imgs / "pic.png").write_bytes(b"changed in staging")
+    second, left = resolve_assets(first, docs, staging_images=imgs, image_map=mapping)
+    assert second == first and left == []
+    # even a page that still carries the TODO reuses the copy already in docs/
+    again, _ = resolve_assets(IMAGE_TODO, docs, staging_images=imgs, image_map=mapping)
+    assert again == first
+    assert (docs / "images" / "b" / "p" / "1.png").read_bytes() == b"first"
+
+
+def test_load_image_map_absent_file_is_fine(tmp_path):
+    assert load_image_map(tmp_path / "image-map.json") == ({}, [])
+    assert load_image_map(None) == ({}, [])
+
+
+def test_load_image_map_reads_entries(tmp_path):
+    path = tmp_path / "image-map.json"
+    path.write_text(json.dumps({STEM: "a/b.png"}), encoding="utf-8")
+    assert load_image_map(path) == ({STEM: "a/b.png"}, [])
+    path.write_bytes(b"\xef\xbb\xbf" + json.dumps({STEM: "a/b.png"}).encode())  # Notepad's BOM
+    assert load_image_map(path) == ({STEM: "a/b.png"}, [])
+
+
+@pytest.mark.parametrize("content", [
+    "{not json", "", '["a", "b"]', '"just a string"', '{"images/b/p/1": 5}', '{"images/b/p/1": null}',
+])
+def test_load_image_map_reports_unreadable_or_invalid_content(tmp_path, content):
+    path = tmp_path / "image-map.json"
+    path.write_text(content, encoding="utf-8")
+    entries, problems = load_image_map(path)
+    assert entries == {} and len(problems) >= 1
+    assert "image-map.json" in problems[0]
+
+
+def test_load_image_map_reports_non_utf8_bytes(tmp_path):
+    path = tmp_path / "image-map.json"
+    path.write_bytes(b"\xff\xfe\x00{")
+    entries, problems = load_image_map(path)
+    assert entries == {} and problems
+
+
+def map_cli(tmp_path, *extra):
+    return resolve_cli(tmp_path, *extra)
+
+
+def test_cli_uses_image_map_next_to_the_staging_folder_by_default(dirs, tmp_path):
+    docs, imgs, _ = dirs
+    (imgs / "bio").mkdir()
+    (imgs / "bio" / "cell.png").write_bytes(b"x")
+    (imgs / "image-map.json").write_text(json.dumps({STEM: "bio/cell.png"}), encoding="utf-8")
+    page = write_page(docs, "b/p.md", f"{IMAGE_TODO}\n")
+    assert map_cli(tmp_path) == 0
+    assert page.read_text(encoding="utf-8") == "![A cell](../images/b/p/1.png)\n"
+    again = page.read_bytes()
+    assert map_cli(tmp_path) == 0
+    assert page.read_bytes() == again
+
+
+def test_cli_image_map_option_names_another_file(dirs, tmp_path):
+    docs, imgs, _ = dirs
+    (imgs / "cell.png").write_bytes(b"x")
+    other = tmp_path / "elsewhere.json"
+    other.write_text(json.dumps({STEM: "cell.png"}), encoding="utf-8")
+    page = write_page(docs, "b/p.md", f"{IMAGE_TODO}\n")
+    assert map_cli(tmp_path, "--image-map", str(other)) == 0
+    assert page.read_text(encoding="utf-8") == "![A cell](../images/b/p/1.png)\n"
+
+
+def test_cli_reports_missing_map_target_loudly_and_exits_1(dirs, tmp_path, capsys):
+    docs, imgs, _ = dirs
+    (imgs / "image-map.json").write_text(json.dumps({STEM: "nope/missing.png"}), encoding="utf-8")
+    page = write_page(docs, "b/p.md", f"{IMAGE_TODO}\n")
+    assert map_cli(tmp_path) == 1
+    captured = capsys.readouterr()
+    text = captured.out + captured.err
+    assert "problem" in text.lower() and "nope/missing.png" in text and STEM in text
+    assert page.read_text(encoding="utf-8") == f"{IMAGE_TODO}\n"
+
+
+def test_cli_invalid_map_stops_before_changing_anything(dirs, tmp_path, capsys):
+    docs, imgs, _ = dirs
+    (imgs / "1.png").write_bytes(b"x")
+    (imgs / "image-map.json").write_text("{oops", encoding="utf-8")
+    page = write_page(docs, "b/p.md", f"{IMAGE_TODO}\n")
+    assert map_cli(tmp_path) == 2
+    captured = capsys.readouterr()
+    assert "image-map.json" in captured.err
+    assert page.read_text(encoding="utf-8") == f"{IMAGE_TODO}\n"
+    assert not (docs / "images").exists()
+
+
+def test_cli_prints_duplicate_target_warning_but_exits_0(dirs, tmp_path, capsys):
+    docs, imgs, _ = dirs
+    (imgs / "a.png").write_bytes(b"x")
+    (imgs / "image-map.json").write_text(
+        json.dumps({"images/b/p/1": "a.png", "images/b/p/2": "a.png"}), encoding="utf-8")
+    write_page(docs, "b/p.md", f"{IMAGE_TODO}\n")
+    assert map_cli(tmp_path) == 0
+    captured = capsys.readouterr()
+    assert "warning" in (captured.out + captured.err).lower()
+
+
+def test_cli_without_a_map_file_behaves_as_before(dirs, tmp_path):
+    docs, imgs, _ = dirs
+    (imgs / "sub").mkdir()
+    (imgs / "sub" / "1 cell.png").write_bytes(b"x")
+    page = write_page(docs, "b/p.md", f"{IMAGE_TODO}\n")
+    assert map_cli(tmp_path) == 0
+    assert page.read_text(encoding="utf-8") == "![A cell](../images/b/p/1.png)\n"
