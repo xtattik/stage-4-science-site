@@ -7,5 +7,3 @@ Welcome to the Stage 4 Science textbook site. Here you will find clear, readable
 - [Chemistry](chemistry/index.md)
 - [Physics](physics/index.md)
 - [Earth and Space](earth-and-space/index.md)
-
-Test equation (removed once the pilot page proves MathJax): \(\rho = \dfrac{m}{V}\)

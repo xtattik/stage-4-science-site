@@ -61,7 +61,9 @@ nav:
   - Home: index.md
   - Skills: skills/index.md
   - Biology: biology/index.md
-  - Chemistry: chemistry/index.md
+  - Chemistry:
+      - chemistry/index.md
+      - Density: chemistry/density.md
   - Physics: physics/index.md
   - Earth and Space: earth-and-space/index.md
   - Resources: resources/index.md

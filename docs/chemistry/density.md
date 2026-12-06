@@ -1,0 +1,396 @@
+# Density
+
+**Density** tells you **how much mass is packed into a certain amount of space**: how heavy something is for its size. Things that are more dense than water sink, and things that are less dense than water float.
+
+!!! info "Before you start"
+    - **Matter** is anything that has mass and takes up space.
+    - **Mass** is how much matter (stuff) is in an object. We measure it in **grams (g)** or **kilograms (kg)**.
+    - **Volume** is how much space an object takes up. We measure it in **millilitres (mL)**, **litres (L)** or **cubic centimetres (\(\text{cm}^3\))**.
+    - All matter is made of tiny **particles**.
+    - You can divide one number by another (for example, \(60 \div 20 = 3\)). A calculator is fine!
+    - You can read a ruler in centimetres.
+
+## What is density?
+
+**Density** is how much **mass** is packed into a certain **volume**. In other words, it is **how heavy something is for its size**.
+
+**Think of it like this...**
+
+- 📦 **Two shoeboxes.** Fill one shoebox with **feathers** and an identical shoebox with **rocks**. They take up the same space (the same volume), but the box of rocks is much heavier (it has more mass). The rocks are more **dense**.
+- 🛗 **A crowded lift.** A lift with 2 people in it isn't very crowded. The same lift with 12 people squashed in is very crowded. Same space, but much more packed in. A dense object is like the crowded lift: lots of mass squeezed into the space.
+- 🧳 **Packing a suitcase.** A suitcase full of pillows is easy to lift. The same suitcase full of books is really heavy. Same size, different density.
+
+### What does it look like with particles?
+
+| High density | Low density |
+| --- | --- |
+| ●●●●●<br>●●●●●<br>●●●●● | ●&emsp;&emsp;●<br>&ensp;&emsp;●<br>●&emsp;&emsp;● |
+| Lots of particles (or heavy particles) packed tightly into the space. | Fewer (or lighter) particles, with more space between them. |
+
+### Density and states of matter
+
+Remember the particle model? For most substances:
+
+- **Solids** are the most dense (the particles are packed tightly).
+- **Liquids** are a little less dense (the particles are close but jumbled).
+- **Gases** are much less dense (the particles are very far apart). That's why air feels like nothing!
+
+### Every substance has its own density
+
+Density is a **physical property**. Each pure substance has its own density, so density can help us **identify** what something is made of. A piece of pure gold always has the same density, whether it is a tiny ring or a huge bar.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Dense just means heavy.
+
+    **Actually:** Density is about how heavy something is **for its size**. A huge log is very heavy but not very dense. A small marble is light but quite dense.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Bigger things are more dense.
+
+    **Actually:** Size doesn't decide density. A beach ball is bigger than a golf ball, but it is much less dense.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** If you cut something in half, its density halves.
+
+    **Actually:** Cutting it in half halves the **mass** and the **volume**, so the density stays **exactly the same**. Half a gold bar is still gold!
+
+## Calculating density
+
+### The density formula
+
+To work out density, **divide the mass by the volume**:
+
+\[ \rho = \dfrac{m}{V} \]
+
+Here \(\rho\) (the Greek letter "rho", said "row") is the density, \(m\) is the mass and \(V\) is the volume. You will often see the same rule written with capital letters as \(D = M \div V\). The letters are different but the rule is exactly the same. In the working below we use \(D\), \(M\) and \(V\).
+
+**Memory tricks:**
+
+- 🎵 **"D-M-V"**: think **"Don't Mess (with) Volume"**. Density = Mass over Volume.
+- 👑 **"Mass is the boss."** Mass always goes on the top, and you divide it by the volume.
+
+**Steps for any density question**
+
+1. **Write down** what you know (mass and volume, with units).
+2. **Write the formula:** \(D = M \div V\)
+3. **Put the numbers in** and work it out.
+4. **Add the units** to your answer (for example, \(\text{g/cm}^3\)).
+
+**Worked example 1**
+
+A block has a mass of **60 g** and a volume of **20 \(\text{cm}^3\)**. What is its density?
+
+- \(M = 60\ \text{g}\) and \(V = 20\ \text{cm}^3\)
+- \(D = M \div V\)
+- \(D = 60 \div 20 = 3\)
+- Density = **\(3\ \text{g/cm}^3\)**
+
+This means every \(1\ \text{cm}^3\) of the block has a mass of \(3\ \text{g}\).
+
+**Worked example 2**
+
+A bottle holds **500 mL** of cooking oil with a mass of **460 g**. What is the density of the oil?
+
+- \(M = 460\ \text{g}\) and \(V = 500\ \text{mL}\)
+- \(D = 460 \div 500 = 0.92\)
+- Density = **\(0.92\ \text{g/mL}\)**
+
+That's less than water (\(1\ \text{g/mL}\)), which is why oil floats on water!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Dividing the wrong way round: "Density = Volume ÷ Mass."
+
+    **Actually:** It's **Mass ÷ Volume**. Remember "Mass is the boss", or "D-M-V". Mass goes on the top.
+
+### Units of density
+
+Density units are always a **mass unit "per" a volume unit**. The slash ( / ) means "per" or "for every".
+
+| Unit | Say it as... | Usually used for |
+| --- | --- | --- |
+| \(\text{g/cm}^3\) | grams per cubic centimetre | Solids |
+| \(\text{g/mL}\) | grams per millilitre | Liquids |
+| \(\text{kg/m}^3\) | kilograms per cubic metre | Big things, and in scientific tables |
+
+**Handy facts**
+
+- \(1\ \text{mL} = 1\ \text{cm}^3\). They are exactly the same amount of space! So **\(\text{g/mL}\) and \(\text{g/cm}^3\) are the same unit** for density.
+- To change \(\text{g/cm}^3\) into \(\text{kg/m}^3\), multiply by 1000. For water, \(1\ \text{g/cm}^3 = 1000\ \text{kg/m}^3\).
+- The density of **water is \(1\ \text{g/cm}^3\)**. This is a really useful number to remember. You will see why in [Floating and sinking](#floating-and-sinking).
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Leaving off the units, or writing just "g".
+
+    **Actually:** Density always needs a mass unit **per** a volume unit, like \(\text{g/cm}^3\) or \(\text{g/mL}\). "3 g" is a mass, not a density!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** mL and \(\text{cm}^3\) are different, so I need to convert.
+
+    **Actually:** \(1\ \text{mL} = 1\ \text{cm}^3\). You can swap them freely.
+
+### Densities of some common substances
+
+| Substance | Density (\(\text{g/cm}^3\)) |
+| --- | --- |
+| Air | 0.0012 |
+| Cork | about 0.24 |
+| Pine wood | about 0.5 |
+| Ice | 0.92 |
+| Cooking oil | about 0.92 |
+| **Water** | **1.00** |
+| Sea water | about 1.03 |
+| Aluminium | 2.7 |
+| Iron | 7.9 |
+| Copper | 9.0 |
+| Lead | 11.3 |
+| Mercury (a liquid metal) | 13.6 |
+| Gold | 19.3 |
+
+*Wood densities change depending on the type of tree, so these are "about" values.*
+
+### Stretch: finding mass or volume
+
+Sometimes you know the density and need to find the **mass** or the **volume**. You can rearrange the formula to do this. The **density triangle** is a handy way to remember how.
+
+Picture a triangle with **M** at the top, and **D** and **V** side by side along the bottom.
+
+<!-- DIAGRAM TODO: the density triangle. A triangle split into two parts, with M in the top part and D and V side by side in the bottom part. Replaces the Canvas table version. -->
+
+**How to use it:** cover up the letter you want to find with your finger. What's left tells you what to do.
+
+- Cover **D**: you see M over V, so \(D = M \div V\)
+- Cover **M**: you see D next to V, so \(M = D \times V\)
+- Cover **V**: you see M over D, so \(V = M \div D\)
+
+**Worked example 3: finding mass**
+
+Aluminium has a density of **\(2.7\ \text{g/cm}^3\)**. What is the mass of a **\(10\ \text{cm}^3\)** piece?
+
+- \(M = D \times V = 2.7 \times 10 = 27\)
+- Mass = **\(27\ \text{g}\)**
+
+**Worked example 4: finding volume**
+
+Gold has a density of **\(19.3\ \text{g/cm}^3\)**. What is the volume of a **193 g** gold nugget?
+
+- \(V = M \div D = 193 \div 19.3 = 10\)
+- Volume = **\(10\ \text{cm}^3\)**
+
+## Measuring density
+
+To find the density of anything, you need two measurements: its **mass** and its **volume**. Then use \(D = M \div V\). Mass is easy, because you just use scales. Volume depends on what kind of object you have:
+
+| What are you measuring? | How to find the volume |
+| --- | --- |
+| A **regular** solid (a box shape, like a brick or a dice) | Measure it with a ruler and calculate \(\text{length} \times \text{width} \times \text{height}\) |
+| An **irregular** solid (an odd shape, like a rock or a key) | **Water displacement**, using a measuring cylinder or a displacement (Eureka) can |
+| A **liquid** | Pour it into a **measuring cylinder** and read the volume |
+
+### Measuring mass
+
+We measure mass with an **electronic balance** (digital scales).
+
+1. Make sure the balance is on a flat, steady surface.
+2. Press **"tare"** (or "zero") so it reads 0.00 g.
+3. Gently place the object in the middle of the pan.
+4. Wait for the number to stop changing, then record it with the unit (g).
+
+**Measuring the mass of a liquid**
+
+You can't put a liquid straight onto the scales! Instead:
+
+1. Put an empty container (like a beaker) on the balance and press **tare**. The balance now ignores the container.
+2. Pour in the liquid. The reading is the mass of **just the liquid**.
+
+*Think of it like this:* 🧳 Taring is like putting an empty suitcase on the scales and pressing zero. When you pack your things in, the scales show only the mass of your things, not the suitcase.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Forgetting to tare the balance.
+
+    **Actually:** If you don't tare, you will be adding the mass of the beaker to the mass of your liquid.
+
+### Volume of regular solids
+
+A **regular** solid has straight sides and right angles, like a cube or a rectangular box (a prism). Multiply its three measurements together:
+
+\[ V = \text{length} \times \text{width} \times \text{height} \]
+
+If you measure in **cm**, the volume will be in \(\text{cm}^3\).
+
+**Worked example**
+
+A metal block is **5 cm** long, **3 cm** wide and **2 cm** high. Its mass is **240 g**.
+
+- \(V = 5 \times 3 \times 2 = 30\ \text{cm}^3\)
+- \(D = M \div V = 240 \div 30 = 8\)
+- Density = **\(8\ \text{g/cm}^3\)**
+
+That's close to iron (\(7.9\ \text{g/cm}^3\)), so it's probably a steel block!
+
+*Think of it like this:* 🧊 Imagine filling the box with 1 cm sugar cubes. Length × width tells you how many cubes fit in the bottom layer. Multiplying by the height tells you how many layers there are.
+
+### Volume of liquids
+
+Use a **measuring cylinder**. It is more accurate than a beaker.
+
+**Reading the meniscus**
+
+Water curves up at the edges of the cylinder, making a dip in the middle. This curve is called the **meniscus**.
+
+- Put the cylinder on a flat bench.
+- Get down so your **eye is level** with the top of the water.
+- Read the scale at the **bottom of the curve**.
+
+<!-- DIAGRAM TODO: how to read a meniscus. A measuring cylinder seen from the side with the water surface curved down in the middle, an eye at the same level as the bottom of the curve, and an arrow showing where to read the scale. Could also show wrong readings from above and below. -->
+
+*Think of it like this:* 😄 The meniscus looks like a smile. Always read from the bottom of the smile!
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Reading the top of the meniscus, or reading from above.
+
+    **Actually:** Get your **eye level** with the water and read the **bottom of the curve**.
+
+### Volume of irregular solids: water displacement
+
+You can't use a ruler to measure a rock or a key, because they're too lumpy! Instead we use **water displacement**.
+
+**The big idea**
+
+When you put an object in water, it **pushes water out of the way**. We say it *displaces* the water. The amount of water pushed aside is **exactly the same as the volume of the object**.
+
+*Think of it like this:* 🛁 When you get into a full bath, the water rises (or spills over the edge). The bigger you are, the more the water rises. The water had to move to make room for *you*!
+
+**Method 1: Measuring cylinder**
+
+1. Half-fill a measuring cylinder with water. Read the volume. *(For example, 50 mL.)*
+2. Tie the object to a string and **gently** lower it in until it is completely underwater. (Don't drop it. It could crack the glass or splash water out.)
+3. Read the new volume. *(For example, 65 mL.)*
+4. **Subtract:** new volume − starting volume = volume of the object. *(\(65 - 50 = 15\ \text{mL} = 15\ \text{cm}^3\).)*
+
+**Best for:** small objects that fit inside the cylinder.
+
+**Method 2: Displacement can (Eureka can or overflow can)**
+
+A displacement can is a can with a spout sticking out of the side.
+
+1. Fill the can with water **up to the spout** and let the extra drain away until it stops dripping.
+2. Put an empty measuring cylinder under the spout.
+3. Gently lower the object into the can. Water will overflow out of the spout into the cylinder.
+4. When it stops dripping, read the volume in the cylinder. **That's the volume of the object!**
+
+**Best for:** objects too big to fit in a measuring cylinder.
+
+<!-- DIAGRAM TODO: the two displacement methods side by side. Method 1: a measuring cylinder before and after an object on a string is lowered in, with the two water levels labelled. Method 2: a displacement (Eureka) can with a side spout, the object being lowered in, and a measuring cylinder under the spout catching the overflow. -->
+
+**Worked example**
+
+A rock has a mass of **45 g**. When it is placed in a measuring cylinder, the water rises from **50 mL** to **65 mL**.
+
+- \(V = 65 - 50 = 15\ \text{cm}^3\)
+- \(D = 45 \div 15 = 3\)
+- Density = **\(3\ \text{g/cm}^3\)**
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The final water level is the volume of the rock.
+
+    **Actually:** That reading includes the water that was already there. You need to **subtract the starting volume**.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** It doesn't matter if the Eureka can isn't filled up to the spout first.
+
+    **Actually:** If the water isn't already at the spout, the first bit of displaced water just fills the can up instead of overflowing. You would measure too little.
+
+**What about things that float?**
+
+If an object floats (like a cork), it won't go fully underwater by itself. You can gently push it under with a thin pin or wire so that all of it is submerged, then read the volume.
+
+**The Archimedes story**
+
+Legend says that over 2000 years ago, a king asked the Greek scientist **Archimedes** to check whether his new crown was pure gold, or whether the goldsmith had cheated by mixing in cheaper silver. Archimedes couldn't melt the crown down to measure it. Then, as he got into his bath, he noticed the water rise, and he realised he could measure the crown's volume by displacement! He was supposedly so excited that he ran down the street shouting **"Eureka!"** ("I've found it!"). That's where the Eureka can gets its name.
+
+## Floating and sinking
+
+### Float or sink?
+
+The golden rule is to compare the object's density with the density of the liquid it is in.
+
+| If the object's density is... | It will... | Example |
+| --- | --- | --- |
+| **Less than** the liquid's | **Float** ⬆️ | Cork (\(0.24\ \text{g/cm}^3\)) floats on water (\(1.00\ \text{g/cm}^3\)) |
+| **More than** the liquid's | **Sink** ⬇️ | Iron (\(7.9\ \text{g/cm}^3\)) sinks in water (\(1.00\ \text{g/cm}^3\)) |
+
+So for water: **less than \(1\ \text{g/cm}^3\) floats, and more than \(1\ \text{g/cm}^3\) sinks**.
+
+### Liquids can float on liquids too
+
+If you carefully pour liquids that don't mix into a tall glass, they stack up in layers, with the **most dense at the bottom** and the **least dense at the top**. This is called a **density column** (or density tower). Honey sinks to the bottom, then water, then oil floats on top.
+
+<!-- DIAGRAM TODO: a photo (or drawing) of a density column in a tall clear glass, with layers such as honey at the bottom, then water, then oil on top, each layer labelled. -->
+
+### Gases float too!
+
+A **helium balloon** floats up because helium is less dense than air. A **hot air balloon** rises because hot air is less dense than the cold air around it (the particles spread out when they are heated).
+
+### How do steel ships float?
+
+Steel is about **8 times denser** than water. A steel nail sinks straight away. So how can a giant steel ship float?
+
+The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When you work out the density of the whole ship (the steel plus all the air inside), its **average density is less than water**. So it floats!
+
+*Think of it like this:* 🧽 Scrunch a sheet of aluminium foil into a tight ball and it sinks. Fold the same foil into a little boat shape and it floats. It is the same foil with the same mass, but the boat takes up much more space (it holds air), so its overall density is lower.
+
+**What happens if a ship springs a leak?** Water fills up the spaces where the air used to be. The ship's average density goes up, and once it is more than the water's, the ship sinks.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Heavy things sink and light things float.
+
+    **Actually:** It's about **density**, not weight. A huge log is heavy but floats. A tiny nail is light but sinks.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Steel ships float because steel floats.
+
+    **Actually:** Solid steel sinks. Ships float because they're hollow and full of air, so their **average density** is less than water.
+
+## Density in real life
+
+- 🧊 **Ice floats:** water is unusual, because it gets *less* dense when it freezes (\(0.92\ \text{g/cm}^3\)). That's why ice cubes float in your drink, and why lakes freeze from the top down, letting fish survive underneath.
+- 🌊 **Easier to float in the ocean:** sea water has salt dissolved in it, which makes it more dense than fresh water. That's why you float more easily at the beach than in a pool. The Dead Sea is so salty you can lie on top of it and read a book!
+- 🦺 **Life jackets:** they are filled with foam that's full of air, which lowers your overall density so you float.
+- 🛢️ **Oil spills:** oil is less dense than sea water, so it floats on top in a layer. This helps clean-up crews skim it off the surface.
+- 🤿 **Scuba divers** wear weight belts (lead is very dense) to help them sink, and use an inflatable vest to adjust their density so they can float at any depth.
+- 💰 **Spotting fakes:** gold is very dense (\(19.3\ \text{g/cm}^3\)). A fake "gold" bar made of a cheaper metal painted gold would have a lower density, just like in the Archimedes story.
+- 🥚 **Is your egg fresh?** Put an egg in a glass of water. A fresh egg sinks. An old egg floats, because air builds up inside it over time, lowering its density.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Ice is a solid, so it should be denser than water and sink.
+
+    **Actually:** For most substances that's true, but water is a special case. Ice is **less dense** than liquid water, so it floats.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Mass | How much matter is in an object (measured in grams or kilograms). |
+| Volume | How much space an object takes up (measured in mL, L or \(\text{cm}^3\)). |
+| Density | How much mass is packed into a certain volume. How heavy something is for its size. |
+| Dense | Having lots of mass packed into a small space. |
+| Physical property | Something you can observe or measure without changing the substance. |
+| Formula | A rule written with letters or words that shows how to calculate something. |
+| Per ( / ) | "For every". |
+| \(\text{g/cm}^3\) | Grams per cubic centimetre (a unit of density). |
+| \(\text{g/mL}\) | Grams per millilitre (the same as \(\text{g/cm}^3\)). |
+| \(\text{kg/m}^3\) | Kilograms per cubic metre (\(1\ \text{g/cm}^3 = 1000\ \text{kg/m}^3\)). |
+| Electronic balance | Digital scales for measuring mass. |
+| Tare | To reset the scales to zero, so you don't include the container's mass. |
+| Regular solid | An object with straight sides and right angles (a cube or box). |
+| Irregular solid | An odd-shaped object you can't measure with a ruler. |
+| Measuring cylinder | A tall, narrow container with a scale, for measuring the volume of a liquid. |
+| Meniscus | The curved surface of a liquid in a measuring cylinder. |
+| Displacement | Pushing water out of the way. The water moved is equal to the object's volume. |
+| Displacement can (Eureka can) | A can with a side spout that lets displaced water overflow into a cylinder. |
+| Submerged | Completely underwater. |
+| Float | To stay at the top of a liquid or gas (because the object is less dense than it). |
+| Sink | To fall to the bottom of a liquid or gas (because the object is more dense than it). |
+| Density column | Layers of liquids stacked in order of density. |
+| Average density | The density of a whole object, including any air or empty space inside it. |
+| Hollow | Having empty space (often air) inside. |
