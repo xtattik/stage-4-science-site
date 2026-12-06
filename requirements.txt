@@ -1,0 +1,4 @@
+# Stage 4 Science - build/preview dependencies (Cloudflare installs this file only;
+# converter/test tooling lives in requirements-dev.txt)
+mkdocs-material>=9.7,<10
+pymdown-extensions>=11,<12

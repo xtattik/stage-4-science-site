@@ -1,0 +1,136 @@
+:root {
+  --md-admonition-icon--misconception: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 18h2v-2h-2zm1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8s8 3.59 8 8s-3.59 8-8 8m0-14a4 4 0 0 0-4 4h2a2 2 0 0 1 2-2a2 2 0 0 1 2 2c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5a4 4 0 0 0-4-4"/></svg>');
+}
+
+/* Misconception callout — `!!! misconception "Common misconception"`, used inline on
+   topic pages to name a common wrong idea and correct it ("Wrong idea: … Actually: …").
+   Pink-red so it reads differently from the orange `warning` boxes. */
+.md-typeset .admonition.misconception,
+.md-typeset details.misconception {
+  border-color: #d81b60;
+}
+.md-typeset .misconception > .admonition-title,
+.md-typeset .misconception > summary {
+  background-color: rgba(216, 27, 96, 0.1);
+  border-color: #d81b60;
+}
+.md-typeset .misconception > .admonition-title::before,
+.md-typeset .misconception > summary::before {
+  background-color: #d81b60;
+  -webkit-mask-image: var(--md-admonition-icon--misconception);
+  mask-image: var(--md-admonition-icon--misconception);
+}
+
+/* Circuit symbol table icons — fixed height so every symbol reads at a
+   consistent size in the legend table regardless of its native aspect
+   ratio (a diode is wide and short, a junction is tall and narrow —
+   width is left to scale automatically so nothing gets stretched) */
+.md-typeset table img.circuit-symbol {
+  height: 44px;
+  width: auto;
+  vertical-align: middle;
+}
+
+/* AI Study Prompt Builder island (docs/javascripts/prompt-builder.js) —
+   uses Material's own CSS variables so light/slate dark mode both work
+   with no extra rules. */
+.psb-field {
+  margin: 1.4em 0;
+}
+.psb-field > h3 {
+  margin-bottom: 0.5em;
+}
+.psb-hint,
+.psb-status {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  margin: 0.2em 0 0.6em;
+}
+.psb-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+.psb-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6em;
+  padding: 0.55em 0.75em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  cursor: pointer;
+  line-height: 1.4;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.psb-option:hover {
+  border-color: var(--md-primary-fg-color);
+  background-color: var(--md-code-bg-color);
+}
+.psb-option > input {
+  margin-top: 0.2em;
+  flex-shrink: 0;
+}
+.psb-option > input:disabled ~ span {
+  opacity: 0.45;
+}
+.psb-notes,
+.psb-output {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.8rem;
+  padding: 0.7em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background-color: var(--md-code-bg-color);
+  color: var(--md-default-fg-color);
+  resize: vertical;
+}
+.psb-output {
+  white-space: pre;
+  overflow-wrap: normal;
+  overflow-x: auto;
+}
+.psb-btn {
+  margin-top: 0.7em;
+  padding: 0.5em 1.2em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--md-primary-bg-color);
+  background-color: var(--md-primary-fg-color);
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+.psb-btn:hover {
+  background-color: var(--md-primary-fg-color--dark);
+}
+.psb-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Prompt builder: subject headings between groups of course options */
+.psb-options > .psb-subject {
+  margin: 0.6em 0 0;
+  font-weight: 700;
+  opacity: 1;
+}
+.psb-options > .psb-subject:first-child {
+  margin-top: 0;
+}
+
+/* Responsive 16:9 video embed: <div class="video"><iframe ...></iframe></div> */
+.md-typeset .video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  margin: 1em 0;
+}
+.md-typeset .video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
