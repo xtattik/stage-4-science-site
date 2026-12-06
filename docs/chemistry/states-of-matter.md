@@ -189,7 +189,7 @@ When particles spread out from where there are lots of them to where there are f
 | **Freezing** | Liquid → Solid | Cooling ❄️ | Making ice cubes in the freezer |
 | **Evaporation / Boiling** | Liquid → Gas | Heating 🔥 | Puddles drying up; water boiling in a kettle |
 | **Condensation** | Gas → Liquid | Cooling ❄️ | Water drops on a cold can; a foggy bathroom mirror |
-| **Sublimation** | Solid → Gas (skips liquid!) | Heating 🔥 | Dry ice making "smoke" |
+| **Sublimation** | Solid → Gas (skips liquid!) | Heating 🔥 | Dry ice making "smoke" (the fog is tiny water droplets condensing from the air; the dry ice itself becomes invisible carbon dioxide gas) |
 | **Deposition** | Gas → Solid (skips liquid!) | Cooling ❄️ | Frost forming on grass on a cold morning |
 
 !!! misconception "Common mix-up"

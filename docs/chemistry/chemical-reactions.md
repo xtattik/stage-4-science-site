@@ -219,7 +219,7 @@ A candle does **both**! The wax near the flame **melts** (a physical change: it'
 
 **Tricky one: dry ice "smoke"**
 
-Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice is just frozen carbon dioxide turning straight into a gas (sublimation). It's still carbon dioxide, so it's a **physical** change.
+Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice is just frozen carbon dioxide turning straight into a gas (sublimation). It's still carbon dioxide, so it's a **physical** change. The fog you can see is tiny water droplets condensing from the air around the cold dry ice. The dry ice itself becomes invisible carbon dioxide gas.
 
 ## Key words
 

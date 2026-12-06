@@ -56,7 +56,7 @@ We usually draw atoms like this (this is called the **Bohr model**):
 
 *Think of it like this:*
 
-- 🏟️ **A footy stadium.** If an atom was blown up to the size of a huge stadium, the nucleus would be about the size of a **marble** sitting on the centre of the field. The electrons would be like tiny specks of dust flying around the very top row of seats. Everything in between is **empty space**! So atoms are mostly empty space.
+- 🏟️ **A footy stadium.** If an atom was blown up to the size of a huge stadium, the nucleus would be about the size of a **grain of sand** sitting on the centre of the field. The electrons would be like tiny specks of dust flying around the very top row of seats. Everything in between is **empty space**! So atoms are mostly empty space.
 - ☀️ **A mini solar system.** The nucleus is like the Sun in the middle, and the electrons zoom around it a bit like planets.
 
 !!! misconception "Common mix-up"
@@ -91,7 +91,7 @@ The number of protons is called the **atomic number**. If you change the number 
 | --- | --- |
 | **Protons** | = the **atomic number** |
 | **Electrons** | = the same as the protons (so the + and − charges balance out) |
-| **Neutrons** | = **mass number** − atomic number |
+| **Neutrons** | \(\text{neutrons} = \text{mass number} - \text{atomic number}\) |
 
 The **mass number** is the number of protons + neutrons added together (the heavy stuff in the nucleus). On most periodic tables it's the bigger number, and it often has decimals. Just **round it** to the nearest whole number.
 
@@ -99,12 +99,12 @@ The **mass number** is the number of protons + neutrons added together (the heav
 
 - Atomic number = **6**, so carbon has **6 protons**.
 - Protons = electrons, so carbon has **6 electrons**.
-- Mass number = **12** (12.01 rounded). Neutrons = 12 − 6 = **6 neutrons**.
+- Mass number = **12** (12.01 rounded). Neutrons: \(12 - 6 = 6\), so carbon has **6 neutrons**.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Neutrons = atomic number.
 
-    **Actually:** Protons and electrons match the atomic number. To find neutrons, you need to do **mass number − atomic number**.
+    **Actually:** Protons and electrons match the atomic number. To find neutrons, you need to do \(\text{mass number} - \text{atomic number}\).
 
 ### Stretch: filling the shells
 
@@ -201,9 +201,9 @@ Most symbols make sense: **H** = hydrogen, **O** = oxygen, **C** = carbon, **Ca*
 | Lead | **Pb** | Plumbum (that's where "plumber" comes from: old pipes were made of lead!) |
 
 !!! misconception "Common mix-up"
-    **Wrong idea:** Co and CO are the same thing.
+    **Wrong idea:** Co and \(\ce{CO}\) are the same thing.
 
-    **Actually:** Capitals matter! **Co** is cobalt (one element). **CO** is carbon monoxide (carbon + oxygen joined together).
+    **Actually:** Capitals matter! **Co** is cobalt (one element). \(\ce{CO}\) is carbon monoxide (carbon + oxygen joined together).
 
 !!! misconception "Common mix-up"
     **Wrong idea:** "N is sodium" or "K is krypton."

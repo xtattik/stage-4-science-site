@@ -56,6 +56,7 @@ section just before Key words.) -->
   - Units are LaTeX too, with a thin gap after the number: \(3\ \text{g/cm}^3\),
     \(1\ \text{mL} = 1\ \text{cm}^3\). Plain-text units with no powers (g, mL, cm) are fine in prose.
   - Chemical formulas and equations use mhchem: \(\ce{H2O}\), \(\ce{2H2 + O2 -> 2H2O}\).
+  - Temperatures use plain-text degrees Celsius, for example 100°C (not LaTeX).
   - Do not write equations as plain text such as "D = M ÷ V". -->
 
 **Worked example 1**
@@ -91,10 +92,11 @@ words appear on the page. Start each meaning with a capital letter and end with 
 
 <!-- 5. EXPLORE MORE: include this section ONLY if the page has external links (copy every
 external link from the draft). Tag each link by source with one of these labels:
-  🎥 YouTube    🖥️ PhET    🎮 Game    🔓 Escape room
+  🎥 YouTube    🖥️ PhET    🎮 Game    🔓 Escape room    🖥️ Interactive (other online interactives, such as a periodic table)
 Delete the whole section if there are no links. Never link to learn.sasc.nsw.edu.au. -->
 
 - 🎥 YouTube: [Video title](https://www.youtube.com/watch?v=EXAMPLE)
 - 🖥️ PhET: [Simulation title](https://phet.colorado.edu/)
 - 🎮 Game: [Game title](https://example.com/)
 - 🔓 Escape room: [Escape room title](https://example.com/)
+- 🖥️ Interactive: [Interactive title](https://example.com/)
