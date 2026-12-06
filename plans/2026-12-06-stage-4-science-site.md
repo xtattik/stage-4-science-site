@@ -495,7 +495,7 @@ git commit -m "Images and hosted files"
 
 - [ ] **Step 2: Confirm and fetch the syllabus**
 
-Find the current NESA Stage 4 Science syllabus on `curriculum.nsw.edu.au` and tell Nathan which document and version you will use before going further (he may supply a PDF instead). Record its content points in `audit/syllabus-content.md` as code plus a short paraphrase, never verbatim passages.
+DECIDED (Nathan, 2026-12-06): audit against the **NESA Science 7-10 (2023) syllabus** (Stage 4 content), at https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content . Cover everything inside it; covering beyond it is fine. Record its Stage 4 content points in `audit/syllabus-content.md` as code plus a short paraphrase, never verbatim passages. Note the site's pages were written against older Canvas pages (possibly the 2018 syllabus), so expect re-ordering gaps as well as missing points. Extension-level additions go in collapsible `??? extension` boxes (see Task 16).
 
 - [ ] **Step 3: Map every point**
 
@@ -536,9 +536,9 @@ Run: `venv\Scripts\python.exe -m pytest tests -v`, `node --test tests/prompt-bui
 
 Confirm first that `docs/images/` and `docs/files/` hold every file the pages use (strict build plus `resolve --strict` already prove this). Then `git rm -r "Canvas Imports"` and commit. Rerun pytest: the Canvas-reading tests must skip, not fail. Note in the README that the original Canvas exports were removed (still in git history).
 
-- [ ] **Step 2: Ask Nathan for the Cloudflare project name; set `site_url`**
+- [ ] **Step 2: Set `site_url`**
 
-`site_url: https://<name>.pages.dev/`. Add a README Deployment section with the values below.
+CHANGED: the Cloudflare project already exists as a Workers project, `stage-4-science-help`. Set `site_url: https://stage-4-science-help.xtattik.workers.dev/` (or the custom domain if Nathan adds one). Add a README Deployment section: build command `pip install -r requirements.txt && mkdocs build`; deploy command `npx wrangler deploy`; `PYTHON_VERSION` = `3.13`; `wrangler.jsonc` in the repo root names the Worker and serves `./site`.
 
 - [ ] **Step 3: Ask Nathan before pushing**
 
@@ -560,3 +560,28 @@ git commit -m "Set site_url and document deployment"
 ```
 
 Update the `project-stage4-science-site` memory with the live URL and status.
+
+---
+
+## Status and revised remaining work (end of session 1, 2026-12-06)
+
+**Done and reviewed (Tasks 1-12):** scaffold; converter and resolver; all pages restructured (Chemistry 5, Biology 6, Physics 2, Earth and Space 7 because Space was split in three, Skills home + 7 process pages + lab safety + using equipment); AI study prompt builder (29 focus areas). Plus, from Task 13: resolver scans staging subfolders and reads `Canvas Imports/images/image-map.json`; `tools/optimise_images.py` (Pillow, dev-only); 22 staged images resolved and 14 Obsidian body-systems diagrams inserted; original mitosis SVG drawn for the site. Live at https://stage-4-science-help.xtattik.workers.dev (Cloudflare Workers build, redeploys on push to `main`).
+
+**What is pushed:** `main` up to the prompt builder, the resolver/optimiser tools and this plan. **NOT pushed, held on branch `images-pending`:** the two image commits (resolved staged images, optimised images, Obsidian diagrams). Reason: Nathan wants every image whose provenance is not obviously clear held back until he has reviewed it. Pushed pages still contain hidden `IMAGE TODO` comments where images belong, so nothing breaks.
+
+**Provenance flags awaiting Nathan (see `audit/image-mapping.md` and the Task 13 report):**
+- Cells: `plant-cell-1` (Britannica copyright line), `bacteria-1/2`, `plant-cell-2`, `animal-cell-example-1` (label typos "Smoot", "Flber") and `-3` (faint watermark), mitosis photos (a Flemming plate scan), red blood cell image `8256451` (repeating stock watermark).
+- Skills: volumetric flask photo (BRAND/BLAUBRAND logos). Classification photos probably stock (supermarket shows price tags and packaging).
+- Body systems: `circulatory-system-labelled` ("sciencenotes.org" watermark), `lymphatic-system` (MedicalNewsToday logo), `neuron` (textbook look); `types-of-muscle`, `peripheral-nervous-system`, `central-nervous-system`, `peristalsis`, `villi-small-intestine` are stock/textbook-style with no visible mark. Circulatory Blank not used (copyright line).
+- Open question: `pipette.svg` says "e.g. 25 mL" but the page text says 5 mL.
+
+**Revised plan from here:**
+1. **Image review (Nathan).** Clear, replace (redraw as SVG or free stock) or drop each flagged image. Then merge `images-pending` after removing the dropped ones. Because the held commits are not yet pushed, flagged images can be removed from history before publishing (rebase or rebuild the branch) so they never reach GitHub.
+2. **Convert diagrams to SVG** where practical (Nathan's request): redraw simple ones by hand-authored SVG (as done for mitosis), or run a tracing tool for line art; keep raster only for photos. `Digestive Flow Chart` needs "Physcially" and "Esophagus" fixed in its `.drawio` and re-export (page spelling is "Oesophagus").
+3. **Remaining image placeholders:** cells 2, classification 24 plus the Mr Men file (FILE TODO), living-things 1, forces 25, body-systems DIAGRAM TODOs (skeleton overview, levels of organisation, digestive organs), and the other DIAGRAM TODOs across branches. Nathan supplies, skips or asks for SVG redraws in batches, using the staging flow (`Canvas Imports/images/<subfolder>/...` plus `image-map.json`).
+4. **Task 16 (new): extension collapsibles.** Add an `extension` admonition style to `docs/stylesheets/extra.css` (copy the idea from the senior site, `C:\Code Projects\Senior_Science_Site`, where `??? extension "Extension"` is used), convert the existing `### Stretch: ...` sub-sections to `??? extension "..."` boxes, update `docs/_template/page-template.md` and the prompt-builder text if it mentions stretch. Nathan decides what else becomes extension content (for example the circuits extras, Ohm's law, the Processing statistics extras).
+5. **Task 14: syllabus gap audit against Science 7-10 (2023).** Gaps get filled; extension-level material goes in collapsible boxes.
+6. **Task 15: go live finish.** `site_url`, README Deployment section, final checks; retire `Canvas Imports/` only when Nathan says.
+7. **Final whole-branch review** with the deferred minors list in the git-ignored ledger `.superpowers/sdd/2026-12-06-stage-4-science-site/progress.md` (all Minor findings from Tasks 1-13 are recorded there). Highlights: the Cells ciliated-cell "intestines" error (airways), Skills "Stage 4 and 5 (Years 7-10)" wording, Ohm's law core-or-extension call, the accuracy/reliability/validity six-column table (trim), the prompt-builder footer line inside pasted text, and optimiser JPEG idempotence.
+
+**Small fixes queued (not yet done):** `check_image_map` should not fail on a missing staged file once its placeholder is already resolved (matters once `Canvas Imports/` is cleaned up); warn on dead map keys; README should say to `pip install -r requirements-dev.txt`.

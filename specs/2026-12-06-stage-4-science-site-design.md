@@ -123,6 +123,13 @@ Done after the pages are cleaned, so it maps against final content.
 - **MathJax is kept**, with `mhchem`, for the few equations (density, etc.). Canvas could not present these cleanly (e.g. the Greek letter rho). Equations are plain text in the Canvas exports, so they are rewritten as LaTeX during restructuring.
 - **Staging folders:** Nathan adds `Canvas Imports/images/` and `Canvas Imports/resources/` and drops extracted, converted or redrawn files there. The resolver copies them into `docs/images/` and `docs/files/`, so the site never depends on `Canvas Imports/`. Nathan will delete `Canvas Imports/` at the end; tools and tests that read it skip cleanly when it is absent.
 
+- **Syllabus to audit against (decided by Nathan, 2026-12-06):** the NESA Science 7-10 (2023) syllabus, the one the school is teaching and mapping to in Canvas. Cover everything inside it. Covering beyond the syllabus is fine.
+- **Extension material is allowed after all.** Pages gain collapsible extension sections, as on the senior (HSC) site: `??? extension "Extension"` (pymdownx.details; the `extension` admonition type needs CSS in `docs/stylesheets/extra.css`). This replaces the `### Stretch: ...` sub-section convention; convert existing Stretch sections when this is built. Non-goal "Core/Advanced/Extension tiers" now means: no separate tier pages and no password gating, collapsible extension boxes only.
+- **Image provenance rule (Nathan, 2026-12-06):** hold back any image that is not obviously clear to publish. Nathan's own images from old PowerPoints may have been lifted from sources without a licence check. He will review them. Flagged images stay out of anything pushed until he clears them.
+- **Vector preference:** Nathan wants diagrams converted to SVG where practical (scales better on phones). Raster images stay PNG/JPG until converted or redrawn; the optimiser (`tools/optimise_images.py`) caps raster width at 1000 px meanwhile.
+- **Hosting:** Nathan chose a Cloudflare Workers (static assets) project, not Pages. Live at https://stage-4-science-help.xtattik.workers.dev (Worker name `stage-4-science-help`, `wrangler.jsonc` in the repo root, deploy command `npx wrangler deploy`).
+- **Skills are split by the "P's"** (Perceiving, Proposing, Planning, Performing, Processing, Problem solving, Presenting, plus Precautions), one page each, and a separate "Good lab practices" group (lab safety, using equipment).
+
 ## Phases
 
 1. **Scaffold.** mkdocs config, theme, CSS, empty branch nav, prompt builder port, README. Local `mkdocs build --strict` passes. First local commit.
