@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 335" width="900" height="335" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Isotopes of carbon</title>
+  <desc id="d">Three carbon nuclei. Carbon-12 has 6 protons and 6 neutrons, carbon-13 has 6 protons and 7 neutrons, and carbon-14 has 6 protons and 8 neutrons. All three are carbon because they all have 6 protons.</desc>
+  
+  <rect width="900" height="335" rx="16" fill="#fafafa"/>
+<text x="450" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Isotopes of carbon: same protons, different neutrons</text>
+  <circle cx="150.0" cy="150.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="144.1" cy="155.4" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="151.0" cy="138.7" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="158.4" cy="161.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="134.2" cy="147.2" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="165.1" cy="140.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="144.9" cy="168.9" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="140.2" cy="131.2" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="171.3" cy="157.8" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="127.8" cy="159.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="160.7" cy="127.1" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="157.9" cy="175.3" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <text x="150" y="250" font-size="19" font-weight="800" fill="#263238" text-anchor="middle">Carbon-12</text>
+  <text x="150" y="274" font-size="15" font-weight="400" fill="#455a64" text-anchor="middle">6 protons + 6 neutrons</text>
+  <circle cx="450.0" cy="150.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="444.1" cy="155.4" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="451.0" cy="138.7" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="458.4" cy="161.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="434.2" cy="147.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="465.1" cy="140.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="444.9" cy="168.9" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="440.2" cy="131.2" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="471.3" cy="157.8" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="427.8" cy="159.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="460.7" cy="127.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="457.9" cy="175.3" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="426.0" cy="136.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="450" y="250" font-size="19" font-weight="800" fill="#263238" text-anchor="middle">Carbon-13</text>
+  <text x="450" y="274" font-size="15" font-weight="400" fill="#455a64" text-anchor="middle">6 protons + 7 neutrons</text>
+  <circle cx="750.0" cy="150.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="744.1" cy="155.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="751.0" cy="138.7" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="758.4" cy="161.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="734.2" cy="147.2" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="765.1" cy="140.4" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="744.9" cy="168.9" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="740.2" cy="131.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="771.3" cy="157.8" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="727.8" cy="159.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="760.7" cy="127.1" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="757.9" cy="175.3" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="726.0" cy="136.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="778.2" cy="143.8" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <text x="750" y="250" font-size="19" font-weight="800" fill="#263238" text-anchor="middle">Carbon-14</text>
+  <text x="750" y="274" font-size="15" font-weight="400" fill="#455a64" text-anchor="middle">6 protons + 8 neutrons</text>
+  <circle cx="300.0" cy="310.0" r="9" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="316" y="315" font-size="14" font-weight="400" fill="#263238" text-anchor="start">proton</text>
+  <circle cx="420.0" cy="310.0" r="9" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <text x="436" y="315" font-size="14" font-weight="400" fill="#263238" text-anchor="start">neutron</text>
+  <text x="540" y="315" font-size="13" font-weight="400" fill="#78909c" text-anchor="start">(only the nucleus is shown)</text>
+</svg>

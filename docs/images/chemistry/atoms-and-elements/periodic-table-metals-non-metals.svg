@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 590" width="950" height="590" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A simple periodic table showing metals, non-metals and metalloids</title>
+  <desc id="d">The periodic table with 18 groups (columns) and 7 periods (rows). Metals are coloured blue and fill most of the table on the left. Non-metals are green, on the right, plus hydrogen. Metalloids (boron, silicon, germanium, arsenic, antimony, tellurium) are yellow, along a red staircase line between metals and non-metals. Group 1 (alkali metals), group 17 (halogens) and group 18 (noble gases) are outlined.</desc>
+  
+  <rect width="950" height="590" rx="16" fill="#fafafa"/>
+<text x="450" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The periodic table: metals, non-metals and metalloids</text>
+  <text x="62.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">1</text>
+  <text x="106.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">2</text>
+  <text x="150.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">3</text>
+  <text x="194.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">4</text>
+  <text x="238.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">5</text>
+  <text x="282.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">6</text>
+  <text x="326.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">7</text>
+  <text x="370.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">8</text>
+  <text x="414.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">9</text>
+  <text x="458.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">10</text>
+  <text x="502.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">11</text>
+  <text x="546.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">12</text>
+  <text x="590.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">13</text>
+  <text x="634.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">14</text>
+  <text x="678.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">15</text>
+  <text x="722.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">16</text>
+  <text x="766.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">17</text>
+  <text x="810.0" y="102" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">18</text>
+  <text x="28" y="137" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">1</text>
+  <rect x="41" y="111" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="62.0" y="138" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">H</text>
+  <rect x="789" y="111" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="810.0" y="138" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">He</text>
+  <text x="28" y="181" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">2</text>
+  <rect x="41" y="155" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="62.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Li</text>
+  <rect x="85" y="155" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="106.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Be</text>
+  <rect x="569" y="155" width="42" height="42" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="590.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">B</text>
+  <rect x="613" y="155" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="634.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">C</text>
+  <rect x="657" y="155" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="678.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">N</text>
+  <rect x="701" y="155" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="722.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">O</text>
+  <rect x="745" y="155" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="766.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">F</text>
+  <rect x="789" y="155" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="810.0" y="182" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ne</text>
+  <text x="28" y="225" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">3</text>
+  <rect x="41" y="199" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="62.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Na</text>
+  <rect x="85" y="199" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="106.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Mg</text>
+  <rect x="569" y="199" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Al</text>
+  <rect x="613" y="199" width="42" height="42" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="634.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Si</text>
+  <rect x="657" y="199" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="678.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">P</text>
+  <rect x="701" y="199" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="722.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">S</text>
+  <rect x="745" y="199" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="766.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cl</text>
+  <rect x="789" y="199" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="810.0" y="226" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ar</text>
+  <text x="28" y="269" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">4</text>
+  <rect x="41" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="62.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">K</text>
+  <rect x="85" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="106.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ca</text>
+  <rect x="129" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="150.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Sc</text>
+  <rect x="173" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="194.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ti</text>
+  <rect x="217" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="238.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">V</text>
+  <rect x="261" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="282.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cr</text>
+  <rect x="305" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="326.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Mn</text>
+  <rect x="349" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="370.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Fe</text>
+  <rect x="393" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="414.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Co</text>
+  <rect x="437" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="458.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ni</text>
+  <rect x="481" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="502.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cu</text>
+  <rect x="525" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="546.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Zn</text>
+  <rect x="569" y="243" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ga</text>
+  <rect x="613" y="243" width="42" height="42" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="634.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ge</text>
+  <rect x="657" y="243" width="42" height="42" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="678.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">As</text>
+  <rect x="701" y="243" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="722.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Se</text>
+  <rect x="745" y="243" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="766.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Br</text>
+  <rect x="789" y="243" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="810.0" y="270" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Kr</text>
+  <text x="28" y="313" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">5</text>
+  <rect x="41" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="62.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Rb</text>
+  <rect x="85" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="106.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Sr</text>
+  <rect x="129" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="150.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Y</text>
+  <rect x="173" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="194.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Zr</text>
+  <rect x="217" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="238.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Nb</text>
+  <rect x="261" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="282.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Mo</text>
+  <rect x="305" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="326.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Tc</text>
+  <rect x="349" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="370.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ru</text>
+  <rect x="393" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="414.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Rh</text>
+  <rect x="437" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="458.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pd</text>
+  <rect x="481" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="502.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ag</text>
+  <rect x="525" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="546.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cd</text>
+  <rect x="569" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">In</text>
+  <rect x="613" y="287" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="634.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Sn</text>
+  <rect x="657" y="287" width="42" height="42" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="678.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Sb</text>
+  <rect x="701" y="287" width="42" height="42" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="722.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Te</text>
+  <rect x="745" y="287" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="766.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">I</text>
+  <rect x="789" y="287" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="810.0" y="314" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Xe</text>
+  <text x="28" y="357" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">6</text>
+  <rect x="41" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="62.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cs</text>
+  <rect x="85" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="106.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ba</text>
+  <rect x="129" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="150.0" y="357" font-size="10" font-weight="600" fill="#1565c0" text-anchor="middle">57–71</text>
+  <rect x="173" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="194.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Hf</text>
+  <rect x="217" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="238.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ta</text>
+  <rect x="261" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="282.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">W</text>
+  <rect x="305" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="326.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Re</text>
+  <rect x="349" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="370.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Os</text>
+  <rect x="393" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="414.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ir</text>
+  <rect x="437" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="458.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pt</text>
+  <rect x="481" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="502.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Au</text>
+  <rect x="525" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="546.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Hg</text>
+  <rect x="569" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Tl</text>
+  <rect x="613" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="634.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pb</text>
+  <rect x="657" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="678.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Bi</text>
+  <rect x="701" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="722.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Po</text>
+  <rect x="745" y="331" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="766.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">At</text>
+  <rect x="789" y="331" width="42" height="42" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="810.0" y="358" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Rn</text>
+  <text x="28" y="401" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle">7</text>
+  <rect x="41" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="62.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Fr</text>
+  <rect x="85" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="106.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ra</text>
+  <rect x="129" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="150.0" y="401" font-size="10" font-weight="600" fill="#1565c0" text-anchor="middle">89–103</text>
+  <rect x="173" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="194.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Rf</text>
+  <rect x="217" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="238.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Db</text>
+  <rect x="261" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="282.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Sg</text>
+  <rect x="305" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="326.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Bh</text>
+  <rect x="349" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="370.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Hs</text>
+  <rect x="393" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="414.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Mt</text>
+  <rect x="437" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="458.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ds</text>
+  <rect x="481" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="502.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Rg</text>
+  <rect x="525" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="546.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cn</text>
+  <rect x="569" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Nh</text>
+  <rect x="613" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="634.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Fl</text>
+  <rect x="657" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="678.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Mc</text>
+  <rect x="701" y="375" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="722.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Lv</text>
+  <rect x="745" y="375" width="42" height="42" rx="4" fill="#eceff1" stroke="#90a4ae" stroke-width="1"/>
+  <text x="766.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ts</text>
+  <rect x="789" y="375" width="42" height="42" rx="4" fill="#eceff1" stroke="#90a4ae" stroke-width="1"/>
+  <text x="810.0" y="402" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Og</text>
+  <rect x="129" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="150.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">La</text>
+  <rect x="173" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="194.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ce</text>
+  <rect x="217" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="238.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pr</text>
+  <rect x="261" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="282.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Nd</text>
+  <rect x="305" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="326.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pm</text>
+  <rect x="349" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="370.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Sm</text>
+  <rect x="393" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="414.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Eu</text>
+  <rect x="437" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="458.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Gd</text>
+  <rect x="481" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="502.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Tb</text>
+  <rect x="525" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="546.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Dy</text>
+  <rect x="569" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ho</text>
+  <rect x="613" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="634.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Er</text>
+  <rect x="657" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="678.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Tm</text>
+  <rect x="701" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="722.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Yb</text>
+  <rect x="745" y="436.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="766.0" y="463.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Lu</text>
+  <rect x="129" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="150.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ac</text>
+  <rect x="173" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="194.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Th</text>
+  <rect x="217" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="238.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pa</text>
+  <rect x="261" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="282.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">U</text>
+  <rect x="305" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="326.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Np</text>
+  <rect x="349" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="370.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Pu</text>
+  <rect x="393" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="414.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Am</text>
+  <rect x="437" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="458.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cm</text>
+  <rect x="481" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="502.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Bk</text>
+  <rect x="525" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="546.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cf</text>
+  <rect x="569" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="590.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Es</text>
+  <rect x="613" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="634.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Fm</text>
+  <rect x="657" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="678.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Md</text>
+  <rect x="701" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="722.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">No</text>
+  <rect x="745" y="480.6" width="42" height="42" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="766.0" y="507.6" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Lr</text>
+  <path d="M568 154V198H612V242H656V286H700V330H744V374" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="39" y="153" width="46" height="266" fill="none" stroke="#6a1b9a" stroke-width="3" rx="5" stroke-dasharray="7 4"/>
+  <rect x="743" y="153" width="46" height="266" fill="none" stroke="#6a1b9a" stroke-width="3" rx="5" stroke-dasharray="7 4"/>
+  <rect x="787" y="109" width="46" height="310" fill="none" stroke="#6a1b9a" stroke-width="3" rx="5" stroke-dasharray="7 4"/>
+  <text x="44" y="440" font-size="13" font-weight="700" fill="#6a1b9a" text-anchor="start">↑ Group 1: alkali metals</text>
+  <text x="766.0" y="136" font-size="13" font-weight="700" fill="#6a1b9a" text-anchor="end">Group 17: halogens ↓</text>
+  <text x="840" y="174" font-size="13" font-weight="700" fill="#6a1b9a" text-anchor="start">← Group 18:</text>
+  <text x="840" y="190" font-size="13" font-weight="700" fill="#6a1b9a" text-anchor="start">noble gases</text>
+  <rect x="138" y="114" width="380" height="80" rx="10" fill="#fff" stroke="#cfd8dc" stroke-width="2"/>
+  <rect x="150" y="126" width="22" height="22" rx="4" fill="#bbdefb" stroke="#1565c0" stroke-width="1"/>
+  <text x="180" y="143" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Metals</text>
+  <rect x="150" y="160" width="22" height="22" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1"/>
+  <text x="180" y="177" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Non-metals</text>
+  <rect x="288" y="126" width="22" height="22" rx="4" fill="#ffe082" stroke="#f57f17" stroke-width="1"/>
+  <text x="318" y="143" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Metalloids</text>
+  <path d="M290 171h22" stroke="#d32f2f" stroke-width="5"/>
+  <text x="318" y="177" font-size="14" font-weight="400" fill="#263238" text-anchor="start">the staircase line</text>
+  <rect x="438" y="126" width="22" height="22" rx="4" fill="#eceff1" stroke="#90a4ae" stroke-width="1"/>
+  <text x="438" y="170" font-size="12" font-weight="400" fill="#546e7a" text-anchor="start">not yet</text>
+  <text x="438" y="184" font-size="12" font-weight="400" fill="#546e7a" text-anchor="start">known</text>
+  <text x="14" y="282" font-size="12" font-weight="700" fill="#78909c" text-anchor="middle" transform="rotate(-90 14 282)">Periods (rows) →</text>
+</svg>

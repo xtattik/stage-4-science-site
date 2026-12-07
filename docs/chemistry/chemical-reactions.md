@@ -76,6 +76,11 @@ We can write this as: **reactants → products**. The arrow means **"turns into"
 
 For example: *wood + oxygen → ash + smoke + carbon dioxide + water vapour*
 
+<figure markdown="span">
+  ![Animated: two hydrogen molecules and one oxygen molecule break apart and their atoms rejoin as two water molecules](../images/chemistry/chemical-reactions/atoms-rearranging-animated.svg)
+  <figcaption>Inside a reaction (animated): the atoms break apart and rejoin in new ways. None are made or lost.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** In a reaction, the stuff just disappears.
 
@@ -125,7 +130,39 @@ We can't see particles, so we can't actually *watch* new substances forming. So 
 | ☁️ **A solid forms** | Two liquids are mixed and a cloudy solid appears (called a **precipitate**) | Milk curdling when lemon juice is added; soap scum in hard water |
 | ↩️ **Hard to reverse** | You can't get the starting substances back | A cooked egg can't go back to runny |
 
-<!-- DIAGRAM TODO: a set of photos, one for each sign of a reaction: colour change (for example a rusty nail), gas bubbles (bicarb soda and vinegar), heat (a campfire), light (a glow stick), sound (fireworks), a new smell (burnt toast), and a solid forming (milk curdling), each with a short label. -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A badly rusted iron nail](../images/chemistry/chemical-reactions/rusty-nail.jpg){ .contain }
+  <figcaption>Colour change: a rusty nail<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Corrosion_atmosph%C3%A9rique_d%27un_clou_-_Atmospheric_corrosion_of_a_nail.jpg">Thomas.maeder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A beaker of bicarb soda and vinegar fizzing with white foam](../images/chemistry/chemical-reactions/bicarb-and-vinegar.jpg)
+  <figcaption>Gas: bicarb soda and vinegar fizzing<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Baking_soda_and_vinegar.jpg">katerha</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Flames and glowing sparks flying up from a campfire at night](../images/chemistry/chemical-reactions/campfire.jpg)
+  <figcaption>Heat and light: a campfire<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Campfire_and_sparks_in_Anttoora_4.jpg">kallerna</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Fireworks bursting over the Sydney Opera House at night](../images/chemistry/chemical-reactions/fireworks-sydney.jpg)
+  <figcaption>Light and sound: fireworks over Sydney Harbour<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:New_Year%E2%80%99s_fireworks_at_the_Sydney_Opera_House.jpg">Greenpark79</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Two slices of blackened toast on a plate](../images/chemistry/chemical-reactions/burnt-toast.jpg)
+  <figcaption>Colour change and a new smell: burnt toast<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Two_pieces_of_burnt_toast.jpg">Sheep purple</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![White lumpy curds of milk protein collected in a cloth in a strainer](../images/chemistry/chemical-reactions/curdled-milk.jpg)
+  <figcaption>A solid forms: milk curdled with an acid<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Casein_%28_Milk_Protein%29_Precipitation.jpg">David S. Soriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Memory helper**
 
@@ -175,6 +212,11 @@ Some **physical** changes show these signs too! A good detective doesn't jump to
 | **Easy to reverse?** | Usually yes | Usually no |
 | **Signs** | Usually none (or only one, like bubbles when boiling) | Often several: colour, gas, heat, light, sound, smell, solid |
 | **Examples** | Melting ice, cutting paper, dissolving sugar | Burning wood, cooking an egg, rusting |
+
+<figure markdown="span">
+  ![Left: ice melting, where the same water molecules just rearrange. Right: hydrogen burning, where atoms swap partners to make new water molecules](../images/chemistry/chemical-reactions/physical-vs-chemical-particles.svg)
+  <figcaption>The difference at the particle level: same molecules (physical) or new molecules (chemical).</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Melting is a chemical change because the solid turns into something different.

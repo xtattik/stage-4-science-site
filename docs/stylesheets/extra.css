@@ -172,6 +172,11 @@
   width: 100%;
 }
 
+.md-typeset .figure-row img.contain {
+  object-fit: contain;
+  background-color: #fff;
+}
+
 /* Biology diagrams (SVG, PNG, GIF) often have transparent backgrounds and dark labels: give them a
    white card in dark mode so they stay readable. */
 [data-md-color-scheme="slate"] .md-typeset img[src*="images/biology/"]:is([src$=".svg"], [src$=".png"], [src$=".gif"]) {

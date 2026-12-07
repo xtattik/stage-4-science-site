@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Paper chromatography before and after</title>
+  <desc id="d">Left: a strip of paper standing in water, with a pencil line and a dot of black ink just above the water. Right: after 20 minutes the water has soaked up the paper, and the black ink has separated into yellow, red, purple and blue spots that travelled different distances.</desc>
+  
+  <rect width="800" height="440" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Paper chromatography</text>
+  <path d="M80 120V380q0 10 10 10h120q10 0 10-10V120" fill="none" stroke="#78909c" stroke-width="3"/>
+  <rect x="82" y="330" width="136" height="58" fill="#bbdefb"/>
+  <rect x="120" y="80" width="60" height="280" fill="#fff" stroke="#b0bec5" stroke-width="2"/>
+  <path d="M120 315H180" stroke="#757575" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="150" cy="315" r="7" fill="#263238"/>
+  <text x="150" y="418" font-size="18" font-weight="800" fill="#00695c" text-anchor="middle">Start</text>
+  <path d="M410 120V380q0 10 10 10h120q10 0 10-10V120" fill="none" stroke="#78909c" stroke-width="3"/>
+  <rect x="412" y="330" width="136" height="58" fill="#bbdefb"/>
+  <rect x="450" y="80" width="60" height="280" fill="#fff" stroke="#b0bec5" stroke-width="2"/>
+  <path d="M450 315H510" stroke="#757575" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="450" y="120" width="60" height="240" fill="#e3f2fd" opacity=".6"/>
+  <ellipse cx="480" cy="300" rx="14" ry="9" fill="#fdd835" opacity=".85"/>
+  <ellipse cx="480" cy="250" rx="14" ry="9" fill="#e53935" opacity=".85"/>
+  <ellipse cx="480" cy="205" rx="14" ry="9" fill="#8e24aa" opacity=".85"/>
+  <ellipse cx="480" cy="160" rx="14" ry="9" fill="#1e88e5" opacity=".85"/>
+  <path d="M450 120H510" stroke="#1e88e5" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="480" y="418" font-size="18" font-weight="800" fill="#00695c" text-anchor="middle">After 20 minutes</text>
+  <path d="M180 315L260 300" stroke="#546e7a" stroke-width="1.4"/><text x="268" y="305" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Pencil line</text><text x="268" y="324" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">with a dot of black ink</text>
+  <path d="M180 360L260 360" stroke="#546e7a" stroke-width="1.4"/><text x="268" y="365" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Water</text><text x="268" y="384" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">below the line</text>
+  <path d="M510 120L560 100" stroke="#546e7a" stroke-width="1.4"/><text x="568" y="105" font-size="16" font-weight="700" fill="#263238" text-anchor="start">How far the</text><text x="568" y="124" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">water travelled</text>
+  <path d="M512 205L560 176" stroke="#546e7a" stroke-width="1.4"/><text x="568" y="181" font-size="16" font-weight="700" fill="#263238" text-anchor="start">The ink splits into</text><text x="568" y="200" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">different colours</text>
+</svg>

@@ -52,7 +52,10 @@ We usually draw atoms like this (this is called the **Bohr model**):
 - Circles around the nucleus called **shells** (or energy levels).
 - The electrons sit on the shells and zoom around the nucleus.
 
-<!-- DIAGRAM TODO: a labelled diagram of a helium or carbon atom in the Bohr model: the nucleus in the middle with protons and neutrons labelled, shells drawn as circles around it, and electrons on the shells. -->
+<figure markdown="span">
+  ![A carbon atom: a nucleus of 6 protons and 6 neutrons, with 2 electrons on the inner shell and 4 on the outer shell circling around](../images/chemistry/atoms-and-elements/carbon-atom-bohr-animated.svg)
+  <figcaption>A carbon atom in the Bohr model (animated). The electrons zoom around the nucleus on their shells.</figcaption>
+</figure>
 
 *Think of it like this:*
 
@@ -126,11 +129,36 @@ An **element** is a pure substance made of **only one type of atom**. Every atom
 - The oxygen we breathe is made only of oxygen atoms.
 - Pencil "lead" (graphite) is made only of carbon atoms.
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A large shiny gold nugget](../images/chemistry/atoms-and-elements/gold-nugget.jpg)
+  <figcaption>Gold: an Australian gold nugget<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gold_nugget_%28Australia%29_4_%2816848647509%29.jpg">James St. John</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A lump of native copper, reddish-orange metal](../images/chemistry/atoms-and-elements/copper.jpg)
+  <figcaption>Copper<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Native_Copper_Macro_Digon3.jpg">Jonathan Zander (Digon3)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A bright yellow sulfur crystal](../images/chemistry/atoms-and-elements/sulfur.jpg){ .contain }
+  <figcaption>Sulfur<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sulfur-nex50a.jpg">Robert M. Lavinsky</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A dark grey lump of graphite](../images/chemistry/atoms-and-elements/graphite.jpg){ .contain }
+  <figcaption>Graphite (carbon)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Graphite-233436.jpg">Robert M. Lavinsky</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 Elements **can't be broken down** into simpler substances by normal chemical reactions. They are the simplest kinds of matter.
 
-| An element: every atom is the same kind. |
-| --- |
-| ●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;● |
+<figure markdown="span">
+  ![A box of identical grey atoms, all the same kind](../images/chemistry/atoms-and-elements/element-particles.svg){ width="260" }
+  <figcaption>An element: every atom is the same kind.</figcaption>
+</figure>
 
 *Think of it like this:* 🧱 If atoms are Lego bricks, an **element** is a big tub of bricks that are **all the same colour and shape**. All red 2×4 bricks = one element. All blue 2×2 bricks = a different element.
 
@@ -168,6 +196,11 @@ Some famous groups:
 - **Group 17, the halogens:** very reactive non-metals (chlorine, fluorine).
 - **Group 18, the noble gases:** gases that hardly react with anything (helium, neon, argon). They're the "too cool to join in" group!
 
+<figure markdown="span">
+  ![A periodic table coloured to show metals (blue, most of the table), non-metals (green, top right plus hydrogen) and metalloids (yellow) along a red staircase line, with groups 1, 17 and 18 outlined](../images/chemistry/atoms-and-elements/periodic-table-metals-non-metals.svg)
+  <figcaption>Metals, non-metals and metalloids, with the staircase line in red and three famous groups outlined.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Groups go across and periods go down.
 
@@ -182,7 +215,10 @@ Each box on the periodic table usually shows:
 - the **name**
 - the **atomic mass**: the bigger number, often with decimals
 
-<!-- DIAGRAM TODO: one element box from the periodic table, for example carbon, with each part labelled: atomic number (6), symbol (C), name (carbon) and atomic mass (12.01). -->
+<figure markdown="span">
+  ![Carbon's periodic table box: atomic number 6, symbol C, name carbon, atomic mass 12.01, each labelled](../images/chemistry/atoms-and-elements/element-box-carbon.svg)
+  <figcaption>Carbon's box, with each part labelled.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The atomic number is the big number.
@@ -244,6 +280,11 @@ We know the number of **protons** decides which element an atom is. But the numb
 
 They are **all carbon** (6 protons), just with different weights. The number after the name is the **mass number** (protons + neutrons).
 
+<figure markdown="span">
+  ![Three carbon nuclei: carbon-12 with 6 protons and 6 neutrons, carbon-13 with 7 neutrons, carbon-14 with 8 neutrons](../images/chemistry/atoms-and-elements/isotopes-carbon.svg)
+  <figcaption>Three isotopes of carbon. All have 6 protons; only the number of neutrons changes.</figcaption>
+</figure>
+
 *Think of it like this:* 🎒 **Same student, different backpack.** You are still *you* whether your backpack is empty or full of textbooks. You just weigh more with the full one. Isotopes are the same atom carrying a few extra neutrons.
 
 **Why does the periodic table have decimals?**
@@ -264,9 +305,10 @@ Australia makes medical isotopes at the **OPAL reactor** at Lucas Heights, in Sy
 
 A **compound** is a pure substance made when **two or more different elements** are **chemically joined** (bonded) together.
 
-| A compound: different atoms locked together in the same pattern every time. |
-| --- |
-| ●○&emsp;●○&emsp;●○<br>●○&emsp;●○&emsp;●○ |
+<figure markdown="span">
+  ![A box of particles, each one a black atom joined to a white atom](../images/chemistry/atoms-and-elements/compound-particles.svg){ width="260" }
+  <figcaption>A compound: different atoms locked together in the same pattern every time.</figcaption>
+</figure>
 
 When elements join to make a compound, the compound is **completely different** from the elements it was made from:
 
@@ -284,6 +326,11 @@ When elements join to make a compound, the compound is **completely different** 
 | **Can the amounts change?** | Yes, any amount | No, always the same recipe |
 | **How do you separate it?** | Physical methods (filtering, evaporating...) | Only with a chemical reaction |
 | **Example** | Salt water | Water (\(\ce{H2O}\)) |
+
+<figure markdown="span">
+  ![Four particle boxes: an element of identical atoms, an element made of identical molecules, a compound of joined different atoms, and a mixture of unjoined different particles](../images/chemistry/atoms-and-elements/elements-compounds-mixtures.svg)
+  <figcaption>Elements, compounds and mixtures as particles.</figcaption>
+</figure>
 
 *Think of it like this:*
 
@@ -329,7 +376,10 @@ A **chemical formula** tells you which atoms are in a molecule and how many of e
 | **\(\ce{NH3}\)** | Ammonia | 1 nitrogen + 3 hydrogen | 4 |
 | **\(\ce{C6H12O6}\)** | Glucose (sugar) | 6 carbon + 12 hydrogen + 6 oxygen | 24 |
 
-<!-- DIAGRAM TODO: ball-and-stick pictures of a water molecule (H2O: one oxygen ball joined to two hydrogen balls) and a carbon dioxide molecule (CO2: one carbon ball joined to two oxygen balls), with the atoms labelled. -->
+<figure markdown="span">
+  ![Ball-and-stick models of oxygen gas O2, water H2O, carbon dioxide CO2 and methane CH4](../images/chemistry/atoms-and-elements/molecules-ball-and-stick.svg)
+  <figcaption>Four molecules from the table. Count the balls to check each formula!</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** In \(\ce{H2O}\), the 2 belongs to the oxygen.

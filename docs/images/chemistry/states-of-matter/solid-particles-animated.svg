@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Particles in a solid (animated)</title>
+  <desc id="d">Animated. Particles packed tightly in neat rows, each vibrating on the spot.</desc>
+  <defs><style>@keyframes sj{0%,100%{transform:translate(0,0)}25%{transform:translate(1.6px,-1.2px)}50%{transform:translate(-1.4px,1.5px)}75%{transform:translate(1.2px,1.3px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="360" height="270" rx="16" fill="#fafafa"/>
+<text x="180" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Particles in a solid</text>
+  <path d="M40 46V216H320V46" fill="#f5fbff" stroke="#78909c" stroke-width="3"/>
+  <circle cx="103.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.23s linear -0.05s infinite"/>
+  <circle cx="129.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.27s linear -0.02s infinite"/>
+  <circle cx="155.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.26s linear -0.11s infinite"/>
+  <circle cx="181.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.19s linear -0.15s infinite"/>
+  <circle cx="207.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.19s linear -0.13s infinite"/>
+  <circle cx="233.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.19s linear -0.03s infinite"/>
+  <circle cx="259.0" cy="187.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.24s linear -0.25s infinite"/>
+  <circle cx="103.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.20s linear -0.07s infinite"/>
+  <circle cx="129.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.27s linear -0.28s infinite"/>
+  <circle cx="155.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.26s linear -0.12s infinite"/>
+  <circle cx="181.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.32s linear -0.01s infinite"/>
+  <circle cx="207.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.30s linear -0.09s infinite"/>
+  <circle cx="233.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.20s linear -0.04s infinite"/>
+  <circle cx="259.0" cy="161.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.22s linear -0.24s infinite"/>
+  <circle cx="103.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.21s linear -0.17s infinite"/>
+  <circle cx="129.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.27s linear -0.11s infinite"/>
+  <circle cx="155.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.26s linear -0.02s infinite"/>
+  <circle cx="181.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.19s linear -0.06s infinite"/>
+  <circle cx="207.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.28s linear -0.13s infinite"/>
+  <circle cx="233.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.22s linear -0.18s infinite"/>
+  <circle cx="259.0" cy="135.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.24s linear -0.09s infinite"/>
+  <circle cx="103.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.29s linear -0.21s infinite"/>
+  <circle cx="129.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.21s linear -0.17s infinite"/>
+  <circle cx="155.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.25s linear -0.26s infinite"/>
+  <circle cx="181.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.28s linear -0.09s infinite"/>
+  <circle cx="207.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.32s linear -0.04s infinite"/>
+  <circle cx="233.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.24s linear -0.23s infinite"/>
+  <circle cx="259.0" cy="109.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.20s linear -0.15s infinite"/>
+  <circle cx="103.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.19s linear -0.20s infinite"/>
+  <circle cx="129.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.29s linear -0.17s infinite"/>
+  <circle cx="155.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.30s linear -0.09s infinite"/>
+  <circle cx="181.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.28s linear -0.18s infinite"/>
+  <circle cx="207.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.26s linear -0.14s infinite"/>
+  <circle cx="233.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.30s linear -0.28s infinite"/>
+  <circle cx="259.0" cy="83.0" r="12" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:sj 0.25s linear -0.20s infinite"/>
+  <text x="180" y="240" font-size="15" font-weight="700" fill="#263238" text-anchor="middle">packed tightly in rows</text>
+  <text x="180" y="260" font-size="13" font-weight="400" fill="#546e7a" text-anchor="middle">they only vibrate on the spot</text>
+</svg>

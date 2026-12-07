@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Carbon's box on the periodic table</title>
+  <desc id="d">A periodic table box for carbon: atomic number 6 at the top (the number of protons), the symbol C in the middle, the name carbon, and the atomic mass 12.01 at the bottom.</desc>
+  
+  <rect width="760" height="340" rx="16" fill="#fafafa"/>
+<text x="380" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Reading an element's box</text>
+  <rect x="270" y="70" width="220" height="240" rx="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="4"/>
+  <text x="300" y="112" font-size="30" font-weight="700" fill="#263238" text-anchor="start">6</text>
+  <text x="380" y="210" font-size="96" font-weight="800" fill="#1b5e20" text-anchor="middle">C</text>
+  <text x="380" y="250" font-size="24" font-weight="600" fill="#263238" text-anchor="middle">Carbon</text>
+  <text x="380" y="290" font-size="26" font-weight="600" fill="#263238" text-anchor="middle">12.01</text>
+  <path d="M296 104L230 104" stroke="#546e7a" stroke-width="1.5"/><text x="222" y="100" font-size="17" font-weight="700" fill="#263238" text-anchor="end">Atomic number</text><text x="222" y="120" font-size="14" font-weight="400" fill="#546e7a" text-anchor="end">number of protons</text>
+  <path d="M420 180L530 140" stroke="#546e7a" stroke-width="1.5"/><text x="538" y="136" font-size="17" font-weight="700" fill="#263238" text-anchor="start">Symbol</text><text x="538" y="156" font-size="14" font-weight="400" fill="#546e7a" text-anchor="start">capital, then lower case</text>
+  <path d="M330 246L230 246" stroke="#546e7a" stroke-width="1.5"/><text x="222" y="242" font-size="17" font-weight="700" fill="#263238" text-anchor="end">Name</text><text x="222" y="262" font-size="14" font-weight="400" fill="#546e7a" text-anchor="end"></text>
+  <path d="M420 284L530 290" stroke="#546e7a" stroke-width="1.5"/><text x="538" y="286" font-size="17" font-weight="700" fill="#263238" text-anchor="start">Atomic mass</text><text x="538" y="306" font-size="14" font-weight="400" fill="#546e7a" text-anchor="start">round it: 12 (protons + neutrons)</text>
+</svg>

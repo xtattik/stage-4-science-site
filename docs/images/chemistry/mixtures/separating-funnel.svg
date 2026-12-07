@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 570" width="800" height="570" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A separating funnel</title>
+  <desc id="d">A pear-shaped separating funnel with a tap at the bottom holds oil floating on top of water. Opening the tap lets the bottom layer (water, the denser liquid) drain into a beaker; you close the tap before the oil comes out.</desc>
+  
+  <rect width="800" height="570" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Separating funnel</text>
+  <path d="M300 70Q300 60 310 60H330Q340 60 340 70V90Q420 140 420 230Q420 300 340 330V360H300V330Q220 300 220 230Q220 140 300 90z" fill="#fff" stroke="#546e7a" stroke-width="3"/>
+  <path d="M228 200H412Q420 215 420 230Q420 300 340 330H300Q220 300 220 230Q220 215 228 200z" fill="#64b5f6" fill-opacity=".8"/>
+  <path d="M247 155H393Q408 175 412 200H228Q232 175 247 155z" fill="#ffd54f" fill-opacity=".9"/>
+  <rect x="290" y="360" width="60" height="16" rx="4" fill="#ef5350"/><path d="M310 376V420" stroke="#546e7a" stroke-width="8"/>
+  <path d="M320 376V420" stroke="#546e7a" stroke-width="0"/>
+  <g fill="#64b5f6"><ellipse cx="314" cy="436" rx="3" ry="5"/><ellipse cx="314" cy="456" rx="3" ry="5"/></g>
+  <path d="M250 470V540q0 8 8 8h112q8 0 8-8V470" fill="none" stroke="#546e7a" stroke-width="3"/><path d="M252 505H376V540q0 6-6 6H258q-6 0-6-6z" fill="#64b5f6" fill-opacity=".8"/>
+  <path d="M400 175L470 160" stroke="#546e7a" stroke-width="1.4"/><text x="478" y="165" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Oil</text><text x="478" y="184" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">less dense: floats on top</text>
+  <path d="M400 250L470 250" stroke="#546e7a" stroke-width="1.4"/><text x="478" y="255" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Water</text><text x="478" y="274" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">more dense: sinks to the bottom</text>
+  <path d="M352 368L470 368" stroke="#546e7a" stroke-width="1.4"/><text x="478" y="373" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Tap</text><text x="478" y="392" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">open it to drain the bottom layer</text>
+  <path d="M372 520L470 520" stroke="#546e7a" stroke-width="1.4"/><text x="478" y="525" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Collect the water,</text><text x="478" y="544" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">then close the tap before the oil</text>
+</svg>

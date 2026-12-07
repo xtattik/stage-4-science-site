@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 425" width="760" height="425" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The density triangle</title>
+  <desc id="d">A triangle split with a horizontal line. M (mass) is in the top part. D (density) and V (volume) sit side by side in the bottom part. Cover the letter you want: D equals M divided by V, M equals D times V, V equals M divided by D.</desc>
+  
+  <rect width="760" height="425" rx="16" fill="#fafafa"/>
+<text x="380" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The density triangle</text>
+  <path d="M380 70L590 380H170z" fill="#e0f2f1" stroke="#00695c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M262 240H498M380 240V380" stroke="#00695c" stroke-width="4"/>
+  <text x="380" y="195" font-size="64" font-weight="800" fill="#c62828" text-anchor="middle">M</text>
+  <text x="300" y="340" font-size="64" font-weight="800" fill="#1565c0" text-anchor="middle">D</text>
+  <text x="460" y="340" font-size="64" font-weight="800" fill="#2e7d32" text-anchor="middle">V</text>
+  <text x="380" y="218" font-size="14" font-weight="600" fill="#c62828" text-anchor="middle">mass</text>
+  <text x="300" y="364" font-size="14" font-weight="600" fill="#1565c0" text-anchor="middle">density</text>
+  <text x="460" y="364" font-size="14" font-weight="600" fill="#2e7d32" text-anchor="middle">volume</text>
+  <text x="60" y="130" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Cover the one you want:</text>
+  <text x="60" y="160" font-size="18" font-weight="700" fill="#1565c0" text-anchor="start">D = M ÷ V</text>
+  <text x="60" y="190" font-size="18" font-weight="700" fill="#c62828" text-anchor="start">M = D × V</text>
+  <text x="60" y="220" font-size="18" font-weight="700" fill="#2e7d32" text-anchor="start">V = M ÷ D</text>
+  <text x="380" y="410" font-size="14" font-weight="400" fill="#546e7a" text-anchor="middle">Mass is the boss: M always sits on top.</text>
+</svg>

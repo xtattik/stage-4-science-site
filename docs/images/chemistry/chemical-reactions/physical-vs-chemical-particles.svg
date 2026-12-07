@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Physical and chemical changes at the particle level</title>
+  <desc id="d">Left, a physical change: ice melting. The same water molecules go from neat rows to jumbled, but each molecule is unchanged. Right, a chemical change: hydrogen molecules and an oxygen molecule react, and their atoms rejoin to make brand new water molecules.</desc>
+  
+  <rect width="900" height="310" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Physical change or chemical change?</text>
+  <text x="225" y="70" font-size="18" font-weight="800" fill="#1565c0" text-anchor="middle">Physical: ice melting</text>
+  <rect x="40" y="90" width="150" height="150" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <rect x="260" y="90" width="150" height="150" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="72.0" cy="122.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="57.0" cy="134.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="87.0" cy="134.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="116.0" cy="122.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="101.0" cy="134.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="131.0" cy="134.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="160.0" cy="122.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="145.0" cy="134.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="175.0" cy="134.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="72.0" cy="166.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="57.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="87.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="116.0" cy="166.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="101.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="131.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="160.0" cy="166.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="145.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="175.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="72.0" cy="210.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="57.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="87.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="116.0" cy="210.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="101.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="131.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="160.0" cy="210.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="145.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="175.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="290.0" cy="120.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="275.0" cy="132.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="305.0" cy="132.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="340.0" cy="112.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="325.0" cy="124.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="355.0" cy="124.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="385.0" cy="126.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="370.0" cy="138.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="400.0" cy="138.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="300.0" cy="166.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="285.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="315.0" cy="178.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="352.0" cy="160.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="337.0" cy="172.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="367.0" cy="172.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="392.0" cy="176.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="377.0" cy="188.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="407.0" cy="188.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="288.0" cy="210.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="273.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="303.0" cy="222.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="336.0" cy="206.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="321.0" cy="218.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="351.0" cy="218.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="382.0" cy="218.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="367.0" cy="230.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="397.0" cy="230.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <path d="M196.0 165.0L245.0 165.0" stroke="#90a4ae" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M254.0 165.0L245.0 159.6L245.0 170.4z" fill="#90a4ae"/>
+  <text x="225" y="270" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Still the SAME water molecules,</text>
+  <text x="225" y="290" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">just moving and arranged differently</text>
+  <text x="675" y="70" font-size="18" font-weight="800" fill="#c62828" text-anchor="middle">Chemical: hydrogen burning</text>
+  <rect x="490" y="90" width="150" height="150" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <rect x="710" y="90" width="150" height="150" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="520.0" cy="125.0" r="10" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="540.0" cy="125.0" r="10" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="590.0" cy="205.0" r="10" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="610.0" cy="205.0" r="10" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="552.0" cy="165.0" r="13" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="578.0" cy="165.0" r="13" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="755.0" cy="140.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="740.0" cy="152.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="770.0" cy="152.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="815.0" cy="190.0" r="14" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/><circle cx="800.0" cy="202.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/><circle cx="830.0" cy="202.0" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <path d="M646.0 165.0L695.0 165.0" stroke="#90a4ae" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M704.0 165.0L695.0 159.6L695.0 170.4z" fill="#90a4ae"/>
+  <text x="675" y="270" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">NEW molecules are made:</text>
+  <text x="675" y="290" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">the atoms have swapped partners</text>
+</svg>

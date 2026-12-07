@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 425" width="800" height="425" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Evaporation compared with boiling (animated)</title>
+  <desc id="d">Left: evaporation, where a few particles slowly escape from the surface of the liquid at any temperature. Right: boiling, where bubbles of gas form all through the liquid at the boiling point, heated by a flame.</desc>
+  <defs><style>@keyframes esc{0%{transform:translate(0,0);opacity:1}100%{transform:translate(18px,-90px);opacity:0}}@keyframes bub{0%{transform:translate(0,0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translate(0,-120px);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="800" height="425" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Evaporation or boiling?</text>
+  <path d="M60 90V280H340V90" fill="none" stroke="#78909c" stroke-width="3"/>
+  <rect x="62" y="150" width="276" height="128" fill="#bbdefb"/>
+  <text x="200" y="360" font-size="19" font-weight="800" fill="#1565c0" text-anchor="middle">Evaporation</text>
+  <path d="M460 90V280H740V90" fill="none" stroke="#78909c" stroke-width="3"/>
+  <rect x="462" y="150" width="276" height="128" fill="#bbdefb"/>
+  <text x="600" y="360" font-size="19" font-weight="800" fill="#1565c0" text-anchor="middle">Boiling</text>
+  <circle cx="100.0" cy="150.0" r="7" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:esc 3s ease-out 0.00s infinite"/>
+  <circle cx="160.0" cy="150.0" r="7" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:esc 3s ease-out -0.75s infinite"/>
+  <circle cx="230.0" cy="150.0" r="7" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:esc 3s ease-out -1.50s infinite"/>
+  <circle cx="290.0" cy="150.0" r="7" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6" style="animation:esc 3s ease-out -2.25s infinite"/>
+  <text x="200" y="384" font-size="15" font-weight="400" fill="#37474f" text-anchor="middle">slow, only at the SURFACE</text>
+  <text x="200" y="404" font-size="15" font-weight="400" fill="#37474f" text-anchor="middle">happens at any temperature</text>
+  <circle cx="500" cy="268" r="6" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 1.6s ease-in 0.0s infinite"/>
+  <circle cx="545" cy="268" r="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 1.9s ease-in -0.3s infinite"/>
+  <circle cx="590" cy="268" r="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 2.2s ease-in -0.6s infinite"/>
+  <circle cx="640" cy="268" r="6" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 1.6s ease-in -0.9s infinite"/>
+  <circle cx="690" cy="268" r="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 1.9s ease-in -1.2s infinite"/>
+  <circle cx="730" cy="268" r="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 2.2s ease-in -1.5s infinite"/>
+  <circle cx="520" cy="268" r="6" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 1.6s ease-in -1.8s infinite"/>
+  <circle cx="615" cy="268" r="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 1.9s ease-in -2.1s infinite"/>
+  <circle cx="705" cy="268" r="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5" style="animation:bub 2.2s ease-in -2.4s infinite"/>
+  <path transform="translate(0,26)" d="M600 300c-14-10-10-22 0-30c-2 10 6 12 8 6c2-8-2-12 4-20c6 12 14 20 6 34c-4 8-12 12-18 10z" fill="#ff7043" stroke="#e64a19" stroke-width="1.5"/>
+  <text x="600" y="384" font-size="15" font-weight="400" fill="#37474f" text-anchor="middle">fast, bubbles ALL THROUGH the liquid</text>
+  <text x="600" y="404" font-size="15" font-weight="400" fill="#37474f" text-anchor="middle">only at the boiling point (100°C for water)</text>
+</svg>

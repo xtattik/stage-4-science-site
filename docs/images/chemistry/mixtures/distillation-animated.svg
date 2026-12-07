@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A distillation set-up (animated)</title>
+  <desc id="d">A flask of salt water is heated over a flame. Steam rises out of the flask, leaving the salt behind, and travels into a sloping condenser tube surrounded by a jacket of cold flowing water. The steam cools, condenses back into liquid water, and drips into a beaker as pure water (the distillate).</desc>
+  <defs><style>@keyframes rise{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(0,-60px);opacity:0}}@keyframes drip{0%{transform:translate(0,0);opacity:1}100%{transform:translate(0,40px);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="900" height="470" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Distillation: getting pure water from salt water</text>
+  <circle cx="180" cy="300" r="70" fill="#fff" stroke="#546e7a" stroke-width="3"/>
+  <path d="M120 330A70 70 0 0 0 240 330z" fill="#bbdefb"/><path d="M113 318H247" stroke="#90caf9" stroke-width="0"/>
+  <path d="M120 331Q180 324 240 331" stroke="#1e88e5" stroke-width="2" fill="none"/>
+  <rect x="165" y="170" width="30" height="64" fill="#fff" stroke="#546e7a" stroke-width="3"/>
+  <rect x="160" y="160" width="40" height="16" rx="3" fill="#8d6e63"/>
+  <rect x="176" y="110" width="8" height="70" rx="4" fill="#fff" stroke="#546e7a" stroke-width="2"/><circle cx="180" cy="186" r="6" fill="#e53935"/>
+  <path d="M180 420c-20-10-16-32 0-46c-2 14 8 18 10 10c2-12-2-18 6-28c10 16 20 30 10 50c-6 12-16 16-26 14z" fill="#ff7043" stroke="#e64a19" stroke-width="2"/>
+  <rect x="110" y="380" width="140" height="8" fill="#90a4ae"/>
+  <path d="M200 196L330 220" stroke="#546e7a" stroke-width="14" stroke-linecap="round"/><path d="M200 196L330 220" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <g transform="rotate(14 330 220)"><rect x="320" y="198" width="320" height="44" rx="20" fill="#e1f5fe" stroke="#546e7a" stroke-width="3"/>
+  <rect x="300" y="213" width="360" height="14" rx="7" fill="#fff" stroke="#546e7a" stroke-width="2"/>
+  <rect x="360" y="180" width="14" height="20" fill="#e1f5fe" stroke="#546e7a" stroke-width="2"/><rect x="590" y="240" width="14" height="22" fill="#e1f5fe" stroke="#546e7a" stroke-width="2"/></g>
+  <path d="M620 340V430q0 8 8 8h100q8 0 8-8V340" fill="none" stroke="#546e7a" stroke-width="3"/><path d="M622 395H734V430q0 6-6 6H628q-6 0-6-6z" fill="#bbdefb"/>
+  <circle cx="170" cy="250" r="5" fill="#cfd8dc" style="animation:rise 2s linear 0.0s infinite"/>
+  <circle cx="182" cy="250" r="5" fill="#cfd8dc" style="animation:rise 2s linear -0.6s infinite"/>
+  <circle cx="194" cy="250" r="5" fill="#cfd8dc" style="animation:rise 2s linear -1.2s infinite"/>
+  <ellipse cx="664" cy="330" rx="3" ry="5" fill="#64b5f6" style="animation:drip 1.4s linear 0.0s infinite"/>
+  <ellipse cx="664" cy="330" rx="3" ry="5" fill="#64b5f6" style="animation:drip 1.4s linear -0.7s infinite"/>
+  <path d="M250 300L290 380" stroke="#546e7a" stroke-width="1.4"/><text x="298" y="385" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Salt water</text><text x="298" y="404" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">heated until the water boils</text>
+  <path d="M230 230L250 120" stroke="#546e7a" stroke-width="1.4"/><text x="258" y="125" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Steam rises</text><text x="258" y="144" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">the salt stays behind</text>
+  <path d="M500 230L520 140" stroke="#546e7a" stroke-width="1.4"/><text x="528" y="145" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Condenser</text><text x="528" y="164" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">cold water flows around the tube,</text>
+  <text x="528" y="183" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">so the steam cools and condenses</text>
+  <path d="M736 410L760 410" stroke="#546e7a" stroke-width="1.4"/><text x="768" y="415" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Distillate</text><text x="768" y="434" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">pure water</text>
+  <text x="388" y="196" font-size="12" font-weight="700" fill="#0277bd" text-anchor="start">cold water out</text>
+  <text x="612" y="322" font-size="12" font-weight="700" fill="#0277bd" text-anchor="start">cold water in</text>
+</svg>

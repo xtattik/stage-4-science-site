@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 375" width="800" height="375" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Pure substance compared with a mixture</title>
+  <desc id="d">Left: a pure substance, where every particle is the same (all blue). Right: a mixture, where two kinds of particles (blue and orange) are jumbled together but not joined.</desc>
+  
+  <rect width="800" height="375" rx="16" fill="#fafafa"/>
+<text x="400" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Pure substance or mixture?</text>
+  <rect x="60" y="60" width="300" height="240" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="99.5" cy="98.6" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="159.2" cy="97.7" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="210.1" cy="98.9" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="261.8" cy="98.1" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="321.3" cy="100.9" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="95.9" cy="151.0" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="150.9" cy="156.1" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="211.9" cy="148.4" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="269.8" cy="157.6" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="321.5" cy="154.2" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="96.6" cy="203.2" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="155.3" cy="203.6" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="206.9" cy="205.4" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="260.3" cy="207.6" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="319.4" cy="211.4" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="100.2" cy="264.4" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="155.0" cy="264.6" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="209.6" cy="260.8" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="270.0" cy="268.0" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="323.4" cy="265.1" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <text x="210" y="332" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Pure substance</text>
+  <text x="210" y="354" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">every particle is the same</text>
+  <rect x="440" y="60" width="300" height="240" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="478.2" cy="95.3" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="532.9" cy="93.7" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="592.7" cy="97.0" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="648.5" cy="96.9" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="704.6" cy="101.5" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="475.0" cy="150.1" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="539.1" cy="152.7" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="594.8" cy="152.0" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="640.7" cy="154.3" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="702.8" cy="150.7" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="475.9" cy="206.3" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="539.6" cy="210.6" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="586.2" cy="205.5" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="641.0" cy="203.6" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="703.0" cy="204.8" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="480.6" cy="262.5" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="531.9" cy="265.3" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="586.3" cy="264.4" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <circle cx="641.2" cy="262.2" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="1.6"/>
+  <circle cx="697.1" cy="260.7" r="16" fill="#64b5f6" stroke="#1565c0" stroke-width="1.6"/>
+  <text x="590" y="332" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Mixture</text>
+  <text x="590" y="354" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">different particles, jumbled, not joined</text>
+</svg>

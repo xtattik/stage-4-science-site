@@ -22,10 +22,10 @@
 
 ### What does it look like with particles?
 
-| High density | Low density |
-| --- | --- |
-| ●●●●●<br>●●●●●<br>●●●●● | ●&emsp;&emsp;●<br>&ensp;&emsp;●<br>●&emsp;&emsp;● |
-| Lots of particles (or heavy particles) packed tightly into the space. | Fewer (or lighter) particles, with more space between them. |
+<figure markdown="span">
+  ![Two boxes the same size: one tightly packed with particles (high density), one with only a few particles spread out (low density)](../images/chemistry/density/density-particles.svg)
+  <figcaption>High density (left): lots packed into the space. Low density (right): fewer particles, more space.</figcaption>
+</figure>
 
 ### Density and states of matter
 
@@ -154,7 +154,10 @@ Sometimes you know the density and need to find the **mass** or the **volume**. 
 
 Picture a triangle with **M** at the top, and **D** and **V** side by side along the bottom.
 
-<!-- DIAGRAM TODO: the density triangle. A triangle split into two parts, with M in the top part and D and V side by side in the bottom part. Replaces the Canvas table version. -->
+<figure markdown="span">
+  ![The density triangle: M on top, D and V side by side underneath, with the three rearranged formulas](../images/chemistry/density/density-triangle.svg){ width="520" }
+  <figcaption>Cover the letter you want to find.</figcaption>
+</figure>
 
 **How to use it:** cover up the letter you want to find with your finger. What's left tells you what to do.
 
@@ -229,6 +232,11 @@ That's close to iron (\(7.9\ \text{g/cm}^3\)), so it's probably a steel block!
 
 *Think of it like this:* 🧊 Imagine filling the box with 1 cm sugar cubes. Length × width tells you how many cubes fit in the bottom layer. Multiplying by the height tells you how many layers there are.
 
+<figure markdown="span">
+  ![A block made of 1 cm cubes, 5 long, 3 wide and 2 high: 30 cubes, so 30 cubic centimetres](../images/chemistry/density/volume-of-a-block.svg)
+  <figcaption>5 × 3 × 2 = 30 cubes, so the volume is 30 cm³.</figcaption>
+</figure>
+
 ### Volume of liquids
 
 Use a **measuring cylinder**. It is more accurate than a beaker.
@@ -241,7 +249,10 @@ Water curves up at the edges of the cylinder, making a dip in the middle. This c
 - Get down so your **eye is level** with the top of the water.
 - Read the scale at the **bottom of the curve**.
 
-<!-- DIAGRAM TODO: how to read a meniscus. A measuring cylinder seen from the side with the water surface curved down in the middle, an eye at the same level as the bottom of the curve, and an arrow showing where to read the scale. Could also show wrong readings from above and below. -->
+<figure markdown="span">
+  ![A measuring cylinder with a curved water surface; an eye level with the bottom of the curve reads 50 mL, while readings from too high or too low are wrong](../images/chemistry/density/meniscus-reading.svg){ width="360" }
+  <figcaption>Read the bottom of the curve, with your eye level with it.</figcaption>
+</figure>
 
 *Think of it like this:* 😄 The meniscus looks like a smile. Always read from the bottom of the smile!
 
@@ -280,7 +291,10 @@ A displacement can is a can with a spout sticking out of the side.
 
 **Best for:** objects too big to fit in a measuring cylinder.
 
-<!-- DIAGRAM TODO: the two displacement methods side by side. Method 1: a measuring cylinder before and after an object on a string is lowered in, with the two water levels labelled. Method 2: a displacement (Eureka) can with a side spout, the object being lowered in, and a measuring cylinder under the spout catching the overflow. -->
+<figure markdown="span">
+  ![Method 1: a measuring cylinder rises from 50 mL to 65 mL when a rock is lowered in. Method 2: a Eureka can overflows into a measuring cylinder](../images/chemistry/density/displacement-methods.svg)
+  <figcaption>The two displacement methods.</figcaption>
+</figure>
 
 **Worked example**
 
@@ -321,15 +335,28 @@ The golden rule is to compare the object's density with the density of the liqui
 
 So for water: **less than \(1\ \text{g/cm}^3\) floats, and more than \(1\ \text{g/cm}^3\) sinks**.
 
+<figure markdown="span">
+  ![A tank of water: cork floats high, ice floats mostly underwater, a water-filled ball hovers, and iron sinks](../images/chemistry/density/float-or-sink.svg)
+  <figcaption>Compare each object's density with water's.</figcaption>
+</figure>
+
 ### Liquids can float on liquids too
 
 If you carefully pour liquids that don't mix into a tall glass, they stack up in layers, with the **most dense at the bottom** and the **least dense at the top**. This is called a **density column** (or density tower). Honey sinks to the bottom, then water, then oil floats on top.
 
-<!-- DIAGRAM TODO: a photo (or drawing) of a density column in a tall clear glass, with layers such as honey at the bottom, then water, then oil on top, each layer labelled. -->
+<figure markdown="span">
+  ![A tall measuring cylinder with coloured liquid layers stacked from densest at the bottom to least dense at the top](../images/chemistry/density/density-column.jpg){ width="160" }
+  <figcaption>A density column: the densest liquid sinks to the bottom and the least dense floats on top.<br><span class="credit">Illustration: <a href="https://commons.wikimedia.org/wiki/File:Artsy_density_column.png">Kelvinsong</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Gases float too!
 
 A **helium balloon** floats up because helium is less dense than air. A **hot air balloon** rises because hot air is less dense than the cold air around it (the particles spread out when they are heated).
+
+<figure markdown="span">
+  ![A colourful hot air balloon floating in a blue sky with the Moon behind](../images/chemistry/density/hot-air-balloon.jpg){ width="420" }
+  <figcaption>Hot air is less dense than cold air, so the balloon rises.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Hot_air_balloon_and_moon.jpg">Tomascastelazo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### How do steel ships float?
 
@@ -338,6 +365,11 @@ Steel is about **8 times denser** than water. A steel nail sinks straight away. 
 The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When you work out the density of the whole ship (the steel plus all the air inside), its **average density is less than water**. So it floats!
 
 *Think of it like this:* 🧽 Scrunch a sheet of aluminium foil into a tight ball and it sinks. Fold the same foil into a little boat shape and it floats. It is the same foil with the same mass, but the boat takes up much more space (it holds air), so its overall density is lower.
+
+<figure markdown="span">
+  ![A ball of scrunched foil sitting on the bottom of the water, and the same foil folded into a boat floating on top](../images/chemistry/density/foil-ball-vs-boat.svg)
+  <figcaption>Same foil, same mass, different shape.</figcaption>
+</figure>
 
 **What happens if a ship springs a leak?** Water fills up the spaces where the air used to be. The ship's average density goes up, and once it is more than the water's, the ship sinks.
 
@@ -354,6 +386,11 @@ The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When
 ## Density in real life
 
 - 🧊 **Ice floats:** water is unusual, because it gets *less* dense when it freezes (\(0.92\ \text{g/cm}^3\)). That's why ice cubes float in your drink, and why lakes freeze from the top down, letting fish survive underneath.
+
+<figure markdown="span">
+  ![An iceberg in calm clear water, with a small part above the surface and a much bigger part visible below](../images/chemistry/density/iceberg.jpg){ width="520" }
+  <figcaption>Ice floats, but only just: about 90% of an iceberg is underwater.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg">AWeith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 - 🌊 **Easier to float in the ocean:** sea water has salt dissolved in it, which makes it more dense than fresh water. That's why you float more easily at the beach than in a pool. The Dead Sea is so salty you can lie on top of it and read a book!
 - 🦺 **Life jackets:** they are filled with foam that's full of air, which lowers your overall density so you float.
 - 🛢️ **Oil spills:** oil is less dense than sea water, so it floats on top in a layer. This helps clean-up crews skim it off the surface.

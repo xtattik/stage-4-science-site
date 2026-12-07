@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Objects floating and sinking in water</title>
+  <desc id="d">A tank of water. Cork (0.24 g/cm3) floats high on the surface. Ice (0.92 g/cm3) floats with most of it underwater. A water-filled ball (about 1 g/cm3) hovers in the middle. Iron (7.9 g/cm3) sinks to the bottom.</desc>
+  
+  <rect width="800" height="430" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Float or sink? Compare with water (1 g/cm³)</text>
+  <path d="M80 90V380H720V90" fill="none" stroke="#546e7a" stroke-width="3"/>
+  <rect x="82" y="150" width="636" height="228" fill="#bbdefb"/>
+  <path d="M82 150H718" stroke="#1e88e5" stroke-width="2"/>
+  <rect x="130" y="128" width="70" height="34" rx="8" fill="#d7a86e" stroke="#8d6e63" stroke-width="2"/>
+  <text x="165" y="112" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Cork</text>
+  <text x="165" y="200" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">0.24 g/cm³</text>
+  <text x="165" y="218" font-size="13" font-weight="700" fill="#2e7d32" text-anchor="middle">floats high</text>
+  <rect x="290" y="143" width="80" height="60" rx="6" fill="#e1f5fe" stroke="#81d4fa" stroke-width="2"/>
+  <text x="330" y="118" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Ice</text>
+  <text x="330" y="222" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">0.92 g/cm³</text>
+  <text x="330" y="240" font-size="13" font-weight="700" fill="#2e7d32" text-anchor="middle">floats, mostly underwater</text>
+  <rect x="440" y="168" width="60" height="40" rx="6" fill="#ffe0b2" stroke="#ef6c00" stroke-width="2"/>
+  <text x="470" y="230" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Water-filled ball</text>
+  <text x="470" y="248" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">about 1 g/cm³</text>
+  <text x="470" y="266" font-size="13" font-weight="700" fill="#f57f17" text-anchor="middle">hovers</text>
+  <rect x="590" y="340" width="70" height="36" rx="4" fill="#78909c" stroke="#37474f" stroke-width="2"/>
+  <text x="625" y="300" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Iron</text>
+  <text x="625" y="318" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">7.9 g/cm³ sinks</text>
+  <text x="400" y="410" font-size="16" font-weight="700" fill="#1b5e20" text-anchor="middle">Less than 1 g/cm³ floats. More than 1 g/cm³ sinks.</text>
+</svg>

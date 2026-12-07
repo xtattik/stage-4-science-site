@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A carbon atom in the Bohr model (animated)</title>
+  <desc id="d">A nucleus in the middle made of 6 protons (positive) and 6 neutrons (no charge). Around it are two shells: the inner shell has 2 electrons and the outer shell has 4 electrons (negative), which circle around the nucleus.</desc>
+  <defs><style>.s1{transform-origin:300px 250px;animation:spin 6s linear infinite}.s2{transform-origin:300px 250px;animation:spin 11s linear infinite reverse}@keyframes spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="800" height="480" rx="16" fill="#fafafa"/>
+<text x="400" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">A carbon atom (Bohr model)</text>
+  <circle cx="300" cy="250" r="95" fill="none" stroke="#90a4ae" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="300" cy="250" r="175" fill="none" stroke="#90a4ae" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="288.0" cy="240.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="288" y="245" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <circle cx="310.0" cy="238.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="284.0" cy="260.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="284" y="265" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <circle cx="304.0" cy="252.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="316.0" cy="262.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="316" y="267" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <circle cx="296.0" cy="270.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="298.0" cy="228.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="298" y="233" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <circle cx="320.0" cy="246.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="278.0" cy="246.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="278" y="251" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <circle cx="308.0" cy="272.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <circle cx="288.0" cy="248.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="288" y="253" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <circle cx="312.0" cy="226.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <g class="s1"><circle cx="395.0" cy="250.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/><text x="395.0" y="255.0" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text><circle cx="205.0" cy="250.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/><text x="205.0" y="255.0" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text></g>
+  <g class="s2"><circle cx="475.0" cy="250.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/><text x="475.0" y="255.0" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text><circle cx="300.0" cy="425.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/><text x="300.0" y="430.0" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text><circle cx="125.0" cy="250.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/><text x="125.0" y="255.00000000000003" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text><circle cx="300.0" cy="75.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/><text x="299.99999999999994" y="80.0" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text></g>
+  <rect x="520" y="70" width="270" height="330" rx="10" fill="#fff" stroke="#cfd8dc" stroke-width="2"/>
+  <circle cx="548.0" cy="105.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="548" y="110" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <text x="570" y="103" font-size="17" font-weight="700" fill="#b71c1c" text-anchor="start">Proton</text>
+  <text x="570" y="122" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">positive, in the nucleus</text>
+  <circle cx="548.0" cy="160.0" r="11" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.6"/>
+  <text x="570" y="158" font-size="17" font-weight="700" fill="#455a64" text-anchor="start">Neutron</text>
+  <text x="570" y="177" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">no charge, in the nucleus</text>
+  <circle cx="548.0" cy="215.0" r="9" fill="#42a5f5" stroke="#0d47a1" stroke-width="1.6"/>
+  <text x="548" y="220" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">−</text>
+  <text x="570" y="213" font-size="17" font-weight="700" fill="#0d47a1" text-anchor="start">Electron</text>
+  <text x="570" y="232" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">negative, zooms around</text>
+  <text x="570" y="248" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">on the shells</text>
+  <line x1="530" y1="272" x2="780" y2="272" stroke="#eceff1" stroke-width="2"/>
+  <text x="534" y="298" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Carbon has:</text>
+  <text x="534" y="322" font-size="14" font-weight="400" fill="#263238" text-anchor="start">6 protons (atomic number 6)</text>
+  <text x="534" y="344" font-size="14" font-weight="400" fill="#263238" text-anchor="start">6 neutrons</text>
+  <text x="534" y="366" font-size="14" font-weight="400" fill="#263238" text-anchor="start">6 electrons: 2 on the 1st shell,</text>
+  <text x="534" y="386" font-size="14" font-weight="400" fill="#263238" text-anchor="start">4 on the 2nd shell</text>
+  <text x="300" y="455" font-size="14" font-weight="400" fill="#546e7a" text-anchor="middle">nucleus in the middle, shells around it</text>
+  <path d="M330 220L410 100" stroke="#546e7a" stroke-width="1.3"/>
+  <text x="412" y="94" font-size="14" font-weight="700" fill="#263238" text-anchor="start">nucleus</text>
+  <path d="M460 320L500 370" stroke="#546e7a" stroke-width="1.3"/>
+  <text x="460" y="388" font-size="14" font-weight="700" fill="#263238" text-anchor="start">electron shell</text>
+</svg>

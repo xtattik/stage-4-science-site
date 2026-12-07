@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A foil ball sinks but a foil boat floats</title>
+  <desc id="d">The same piece of aluminium foil. Scrunched into a tight ball, it sinks to the bottom of the water. Folded into a boat shape, it floats, because it holds air and its average density is less than water.</desc>
+  
+  <rect width="800" height="390" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Same foil, different shape</text>
+  <rect x="60" y="170" width="300" height="150" fill="#bbdefb"/><rect x="440" y="170" width="300" height="150" fill="#bbdefb"/>
+  <path d="M60 170H360M440 170H740" stroke="#1e88e5" stroke-width="2"/>
+  <path d="M190 300l14-10 18 4 8 14-10 10-20 0-12-8z" fill="#cfd8dc" stroke="#607d8b" stroke-width="2"/>
+  <path d="M520 150H660L640 190H540z" fill="#cfd8dc" stroke="#607d8b" stroke-width="2.5"/>
+  <path d="M528 160H652" stroke="#fff" stroke-width="1"/>
+  <text x="210" y="350" font-size="16" font-weight="700" fill="#c62828" text-anchor="middle">Scrunched into a ball: SINKS</text>
+  <text x="210" y="370" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">small volume, so high density</text>
+  <text x="590" y="350" font-size="16" font-weight="700" fill="#2e7d32" text-anchor="middle">Folded into a boat: FLOATS</text>
+  <text x="590" y="370" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">holds air, so its average density is low</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Elements, compounds and mixtures as particles</title>
+  <desc id="d">Four boxes of particles. Element: all the same grey atoms. Element made of molecules: pairs of identical red atoms. Compound: every particle is a black atom joined to a white atom, the same way every time. Mixture: a jumble of different particles that are not joined to each other.</desc>
+  
+  <rect width="1000" height="320" rx="16" fill="#fafafa"/>
+<text x="500" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Elements, compounds and mixtures</text>
+  <rect x="30" y="60" width="220" height="170" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="59.1" cy="94.8" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="116.1" cy="90.0" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="166.0" cy="91.6" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="219.2" cy="94.3" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="58.8" cy="140.2" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="116.7" cy="143.5" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="168.1" cy="140.0" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="217.6" cy="145.8" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="59.8" cy="199.6" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="117.2" cy="192.2" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="162.2" cy="196.3" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="221.5" cy="195.0" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <text x="140" y="262" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Element</text>
+  <text x="140" y="284" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">one kind of atom</text>
+  <text x="140" y="302" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">(e.g. iron)</text>
+  <rect x="270" y="60" width="220" height="170" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="296.6" cy="95.6" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="314.6" cy="95.6" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="341.5" cy="88.7" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="359.5" cy="88.7" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="399.7" cy="93.9" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="417.7" cy="93.9" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="450.4" cy="90.5" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="468.4" cy="90.5" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="293.8" cy="144.9" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="311.8" cy="144.9" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="345.6" cy="141.3" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="363.6" cy="141.3" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="396.4" cy="143.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="414.4" cy="143.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="450.8" cy="148.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="468.8" cy="148.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="296.6" cy="196.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="314.6" cy="196.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="344.6" cy="194.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="362.6" cy="194.1" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="393.3" cy="192.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="411.3" cy="192.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="448.7" cy="194.5" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="466.7" cy="194.5" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <text x="380" y="262" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Element</text>
+  <text x="380" y="284" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">molecules of one kind</text>
+  <text x="380" y="302" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">of atom (e.g. O₂)</text>
+  <rect x="510" y="60" width="220" height="170" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="530.9" cy="92.4" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="549.9" cy="92.4" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="584.0" cy="92.8" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="603.0" cy="92.8" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="638.0" cy="88.5" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="657.0" cy="88.5" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="685.1" cy="94.7" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="704.1" cy="94.7" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="531.1" cy="141.9" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="550.1" cy="141.9" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="589.0" cy="143.8" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="608.0" cy="143.8" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="639.7" cy="143.8" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="658.7" cy="143.8" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="690.1" cy="141.2" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="709.1" cy="141.2" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="534.1" cy="198.9" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="553.1" cy="198.9" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="585.2" cy="197.9" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="604.2" cy="197.9" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="638.4" cy="192.5" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="657.4" cy="192.5" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="691.1" cy="196.7" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="710.1" cy="196.7" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <text x="620" y="262" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Compound</text>
+  <text x="620" y="284" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">different atoms</text>
+  <text x="620" y="302" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">joined the same way</text>
+  <rect x="750" y="60" width="220" height="170" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="779.9" cy="88.8" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="824.2" cy="89.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="842.2" cy="89.2" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="873.5" cy="91.2" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="892.5" cy="91.2" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="941.3" cy="94.4" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="775.1" cy="141.8" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="793.1" cy="141.8" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="825.3" cy="142.2" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="844.3" cy="142.2" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="883.4" cy="140.8" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="926.7" cy="147.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="944.7" cy="147.4" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="775.6" cy="198.5" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="794.6" cy="198.5" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <circle cx="836.4" cy="193.5" r="13" fill="#b0bec5" stroke="#455a64" stroke-width="1.6"/>
+  <circle cx="875.5" cy="197.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="893.5" cy="197.0" r="11" fill="#ef5350" stroke="#b71c1c" stroke-width="1.6"/>
+  <circle cx="930.9" cy="198.8" r="12" fill="#616161" stroke="#212121" stroke-width="1.6"/>
+  <circle cx="949.9" cy="198.8" r="9" fill="#ffffff" stroke="#78909c" stroke-width="1.6"/>
+  <text x="860" y="262" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Mixture</text>
+  <text x="860" y="284" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">different substances</text>
+  <text x="860" y="302" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">mixed, NOT joined</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Two ways to measure volume by water displacement</title>
+  <desc id="d">Method 1: a measuring cylinder reads 50 mL before and 65 mL after a rock on a string is lowered in, so the rock's volume is 15 cubic centimetres. Method 2: a Eureka can is filled to its side spout, the object is lowered in, and the water that overflows from the spout is caught in a measuring cylinder; that volume equals the object's volume.</desc>
+  
+  <rect width="900" height="470" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Measuring volume by water displacement</text>
+  <text x="230" y="66" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">Method 1: measuring cylinder</text>
+  <text x="680" y="66" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">Method 2: displacement (Eureka) can</text>
+  <path d="M110 90V390H180V90" fill="none" stroke="#546e7a" stroke-width="3"/>
+  <rect x="112" y="260" width="66" height="130" fill="#bbdefb"/>
+  <path d="M110 370h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 348h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 326h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 304h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 282h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 260h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 238h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 216h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 194h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 172h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 150h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 128h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M110 106h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 90V390H340V90" fill="none" stroke="#546e7a" stroke-width="3"/>
+  <rect x="272" y="210" width="66" height="180" fill="#bbdefb"/>
+  <path d="M270 370h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 348h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 326h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 304h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 282h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 260h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 238h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 216h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 194h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 172h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 150h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 128h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M270 106h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M305.0 80V320" stroke="#795548" stroke-width="1.5"/>
+  <path d="M288 320l12-10h16l8 14-6 16h-20l-12-8z" fill="#8d6e63" stroke="#4e342e" stroke-width="2"/>
+  <path d="M180 260H220" stroke="#1565c0" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="196" y="254" font-size="14" font-weight="700" fill="#1565c0" text-anchor="start">50 mL</text>
+  <path d="M340 210H380" stroke="#1565c0" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="356" y="204" font-size="14" font-weight="700" fill="#1565c0" text-anchor="start">65 mL</text>
+  <text x="145" y="420" font-size="15" font-weight="700" fill="#263238" text-anchor="middle">Before</text>
+  <text x="305" y="420" font-size="15" font-weight="700" fill="#263238" text-anchor="middle">After</text>
+  <text x="230" y="450" font-size="14" font-weight="700" fill="#1b5e20" text-anchor="middle">65 − 50 = 15 mL, so the rock's volume is 15 cm³</text>
+  <path d="M240 300h20" stroke="#78909c" stroke-width="3"/><path d="M262 294l10 6-10 6z" fill="#78909c"/>
+  <path d="M560 160V390H700V160" fill="none" stroke="#546e7a" stroke-width="3"/>
+  <rect x="562" y="180" width="136" height="208" fill="#bbdefb"/>
+  <path d="M700 184L756 214" stroke="#546e7a" stroke-width="10" stroke-linecap="round"/><path d="M700 184L756 214" stroke="#e3f2fd" stroke-width="5" stroke-linecap="round"/>
+  <path d="M630 80V300" stroke="#795548" stroke-width="1.5"/>
+  <path d="M610 300l14-12h20l10 16-8 20h-26l-14-10z" fill="#8d6e63" stroke="#4e342e" stroke-width="2"/>
+  <g fill="#64b5f6"><ellipse cx="760" cy="234" rx="3" ry="5"/><ellipse cx="760" cy="256" rx="3" ry="5"/></g>
+  <path d="M730 270V390H790V270" fill="none" stroke="#546e7a" stroke-width="3"/>
+  <rect x="732" y="330" width="56" height="60" fill="#bbdefb"/>
+  <path d="M730 370h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 348h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 326h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 304h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 282h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 260h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 238h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 216h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 194h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 172h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 150h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 128h8" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M730 106h14" stroke="#546e7a" stroke-width="1.5"/>
+  <path d="M700 176L790 140" stroke="#546e7a" stroke-width="1.4"/><text x="798" y="145" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Spout</text><text x="798" y="164" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">fill to here first</text>
+  <text x="630" y="420" font-size="15" font-weight="700" fill="#263238" text-anchor="middle">Eureka can</text>
+  <text x="760" y="420" font-size="15" font-weight="700" fill="#263238" text-anchor="middle">cylinder</text>
+  <text x="695" y="450" font-size="14" font-weight="700" fill="#1b5e20" text-anchor="middle">the overflow = the object's volume</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">High and low density at the particle level</title>
+  <desc id="d">Two boxes the same size. High density: 30 particles packed tightly. Low density: only 8 particles with lots of space between them.</desc>
+  
+  <rect width="800" height="350" rx="16" fill="#fafafa"/>
+<text x="400" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Same space, different amounts packed in</text>
+  <rect x="60" y="60" width="300" height="220" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="92.0" cy="90.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="139.0" cy="90.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="186.0" cy="90.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="233.0" cy="90.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="280.0" cy="90.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="327.0" cy="90.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="92.0" cy="132.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="139.0" cy="132.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="186.0" cy="132.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="233.0" cy="132.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="280.0" cy="132.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="327.0" cy="132.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="92.0" cy="174.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="139.0" cy="174.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="186.0" cy="174.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="233.0" cy="174.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="280.0" cy="174.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="327.0" cy="174.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="92.0" cy="216.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="139.0" cy="216.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="186.0" cy="216.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="233.0" cy="216.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="280.0" cy="216.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="327.0" cy="216.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="92.0" cy="258.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="139.0" cy="258.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="186.0" cy="258.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="233.0" cy="258.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="280.0" cy="258.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="327.0" cy="258.0" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <text x="210" y="310" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">High density</text>
+  <text x="210" y="332" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">lots of particles packed in</text>
+  <rect x="440" y="60" width="300" height="220" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="617.0" cy="208.7" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="654.9" cy="240.8" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="642.8" cy="237.6" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="486.4" cy="164.5" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="687.5" cy="193.8" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="678.2" cy="108.1" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="583.2" cy="129.5" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <circle cx="599.6" cy="181.8" r="17" fill="#ba68c8" stroke="#6a1b9a" stroke-width="1.6"/>
+  <text x="590" y="310" font-size="19" font-weight="800" fill="#00695c" text-anchor="middle">Low density</text>
+  <text x="590" y="332" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">fewer particles, more space</text>
+</svg>

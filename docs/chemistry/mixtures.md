@@ -18,10 +18,10 @@ A **pure substance** is made of only **one kind** of particle. Examples: pure wa
 
 A **mixture** is **two or more substances mixed together**, but **not joined** to each other. Examples: salt water, air, soil, fruit salad, milk.
 
-| Pure substance | Mixture |
-| --- | --- |
-| ●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;● | ●&ensp;○&ensp;●&ensp;○<br>○&ensp;●&ensp;●&ensp;○<br>●&ensp;○&ensp;○&ensp;● |
-| Every particle is the same. | Two (or more) different kinds of particles, just jumbled in together. |
+<figure markdown="span">
+  ![Left: a box of identical blue particles (a pure substance). Right: blue and orange particles jumbled together (a mixture)](../images/chemistry/mixtures/pure-substance-vs-mixture.svg)
+  <figcaption>A pure substance (left) has only one kind of particle. A mixture (right) has two or more kinds, jumbled but not joined.</figcaption>
+</figure>
 
 *Think of it like this:*
 
@@ -68,6 +68,11 @@ Mixtures can be sorted into groups depending on **how big the bits are** that ar
 | **Can a filter paper catch the bits?** | No | No | Yes |
 | **Example** | Salt water | Milk | Muddy water |
 
+<figure markdown="span">
+  ![Three glasses with a torch shining through: a clear solution, a cloudy colloid where the beam glows, and a murky suspension with bits settling](../images/chemistry/mixtures/solution-colloid-suspension.svg)
+  <figcaption>Solution, colloid and suspension, with the torch test.</figcaption>
+</figure>
+
 ### Solutions
 
 A **solution** forms when one substance **dissolves** in another. It looks the same all the way through (homogeneous) and you can see through it.
@@ -81,6 +86,11 @@ A **solution** forms when one substance **dissolves** in another. It looks the s
 *Memory trick:* the solu**T**e is the **T**iny amount you add; the solu**V**ent is the **V**ast amount it goes into.
 
 *Think of it like this:* 🏃 **Kids running onto the oval at lunch.** When a small group of Year 7s runs out into a huge crowd, they spread out and get lost between everyone else. You can't pick them out any more, but they're still there! That's what sugar particles do when they spread out between water particles.
+
+<figure markdown="span">
+  ![Animated: a clump of orange sugar particles spreads out evenly between blue water particles](../images/chemistry/mixtures/dissolving-animated.svg)
+  <figcaption>Dissolving (animated). The solute spreads out between the solvent particles.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The sugar melted in my tea.
@@ -97,6 +107,11 @@ A **solution** forms when one substance **dissolves** in another. It looks the s
 - **Dilute:** only a little solute (weak cordial).
 - **Concentrated:** lots of solute (strong cordial).
 - **Saturated:** so much solute that no more can dissolve. Extra just sits on the bottom.
+
+<figure markdown="span">
+  ![Three beakers: dilute with a few solute particles, concentrated with many, saturated with extra solid on the bottom](../images/chemistry/mixtures/dilute-concentrated-saturated.svg)
+  <figcaption>Dilute, concentrated and saturated.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** If it's coloured, it can't be a solution.
@@ -182,6 +197,11 @@ Mixing metals can make them **stronger**, **harder** or **less likely to rust**.
 
 *Think of it like this:* 🧱 A wall made of all the same bricks can slide apart in layers. Throw in a few different-sized bricks and the layers can't slide as easily, so the wall is stronger. That's what the extra atoms do inside an alloy.
 
+<figure markdown="span">
+  ![Left: a pure metal with neat layers of identical atoms that can slide. Right: an alloy with some larger atoms that stop the layers sliding](../images/chemistry/mixtures/alloy-particles.svg)
+  <figcaption>Why alloys are stronger: different-sized atoms stop the layers sliding.</figcaption>
+</figure>
+
 ## Physical properties
 
 ### What is a physical property?
@@ -257,6 +277,11 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 
 **In real life:** sifting flour for baking, gardeners sieving soil to remove stones, miners sorting gravel.
 
+<figure markdown="span">
+  ![A chef shaking flour through a fine metal sieve onto a bench](../images/chemistry/mixtures/sifting-flour.jpg){ width="480" }
+  <figcaption>Sifting flour: the fine flour falls through; lumps stay in the sieve.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Chef_sifting_flour.jpg">Landon Heredia, U.S. Marine Corps</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Filtration
 
 **Property used:** Particle size (and solubility)
@@ -268,7 +293,10 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 - The solid left on the filter paper is called the **residue**.
 - The liquid that drips through is called the **filtrate**.
 
-<!-- DIAGRAM TODO: a labelled diagram of a filtration set-up: a funnel lined with folded filter paper held in a stand, sitting over a beaker; the residue labelled on the filter paper and the filtrate labelled in the beaker. -->
+<figure markdown="span">
+  ![A funnel lined with filter paper in a stand over a beaker; sand (residue) is caught on the paper and water (filtrate) drips into the beaker](../images/chemistry/mixtures/filtration.svg)
+  <figcaption>Filtration: the residue stays on the filter paper and the filtrate drips through.</figcaption>
+</figure>
 
 *Think of it like this:* ☕ A coffee filter or tea bag. The drink comes through, the coffee grounds or tea leaves stay behind. Draining pasta in a colander works the same way (just with bigger holes!).
 
@@ -299,6 +327,11 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 
 *Think of it like this:* Like letting the water out of a bathtub. The bottom drains first.
 
+<figure markdown="span">
+  ![A separating funnel with oil floating on water; the tap at the bottom drains the water into a beaker](../images/chemistry/mixtures/separating-funnel.svg)
+  <figcaption>A separating funnel. Drain the bottom layer, then close the tap.</figcaption>
+</figure>
+
 **In real life:** cleaning up oil spills, removing fat from gravy (a "fat separator" jug), separating cream from milk.
 
 ### Centrifuging
@@ -312,6 +345,11 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 *Think of it like this:* 🎡 A salad spinner, or the spin cycle on a washing machine. Spinning flings the water out of the lettuce or clothes. Or think of the "Gravitron" ride at the Show that pins you against the wall!
 
 **In real life:** hospitals spin blood to separate the red blood cells from the liquid part (plasma); dairies separate cream from milk.
+
+<figure markdown="span">
+  ![A laboratory centrifuge with its lid open, showing slots for test tubes](../images/chemistry/mixtures/centrifuge.jpg){ width="360" }
+  <figcaption>A lab centrifuge. The tubes go in the slots and spin very fast.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Centrifuge_in_Laboratory_1.jpg">Ivangiesen</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Magnetic separation
 
@@ -345,6 +383,11 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 
 **In real life:** salt farms (big shallow ponds of sea water dried by the sun), making sugar from sugar cane juice.
 
+<figure markdown="span">
+  ![Shallow salt ponds with white salt crust, and a worker raking salt](../images/chemistry/mixtures/salt-pans.jpg){ width="520" }
+  <figcaption>Salt pans: the sun evaporates sea water, leaving the salt behind.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Marakkanam_Salt_Pans.JPG">Dey.sandip</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Distillation
 
 **Property used:** Boiling point
@@ -360,7 +403,10 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 
 The pure liquid you collect is called the **distillate**.
 
-<!-- DIAGRAM TODO: a labelled diagram of a distillation set-up: a flask of salt water being heated, a condenser tube with cold water running through its outer jacket, and a beaker collecting the distillate; arrows showing steam rising and liquid dripping. -->
+<figure markdown="span">
+  ![Salt water heated in a flask; steam rises into a sloping condenser cooled by cold water, condenses, and drips into a beaker as pure water](../images/chemistry/mixtures/distillation-animated.svg)
+  <figcaption>Distillation (animated). Steam leaves the salt behind, then condenses back into pure water.</figcaption>
+</figure>
 
 *Think of it like this:* 🚿 After a hot shower, the bathroom mirror gets covered in water drops. The steam hit the cold mirror and turned back into water. If you collected those drops, you'd have distilled water!
 
@@ -383,6 +429,16 @@ The pure liquid you collect is called the **distillate**.
 2. Stand the paper in a little water, with the dot **above** the water line.
 3. The water soaks up the paper and carries the dyes with it.
 4. Each dye travels a **different distance**, so the colours spread out into bands.
+
+<figure markdown="span">
+  ![Paper chromatography: a dot of black ink above the water at the start; after 20 minutes it has separated into yellow, red, purple and blue spots](../images/chemistry/mixtures/chromatography.svg)
+  <figcaption>Black ink separating into its colours.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A real paper chromatogram: black ink has spread up wet paper into green and red bands](../images/chemistry/mixtures/ink-chromatography.jpg){ width="400" }
+  <figcaption>A real result: this "black" ink has red and green dyes hiding in it.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:BlackInkChromatography.jpg">Oscar</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 *Think of it like this:* 🏃 **A running race.** All the dyes start on the same line. Some dyes "love" the water and run fast and far up the paper. Others "love" the paper, so they keep stopping and only travel a short way. At the end, everyone is spread out along the track.
 

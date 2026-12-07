@@ -33,9 +33,10 @@
 
 ### What are the particles doing?
 
-| Particles in a solid |
-| --- |
-| ●&ensp;●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;●&ensp;●<br>●&ensp;●&ensp;●&ensp;●&ensp;● |
+<figure markdown="span">
+  ![Animated particles packed tightly in neat rows, each vibrating on the spot](../images/chemistry/states-of-matter/solid-particles-animated.svg){ width="360" }
+  <figcaption>Particles in a solid (animated): packed tightly in rows, vibrating on the spot.</figcaption>
+</figure>
 
 - The particles are **packed tightly together**.
 - They are lined up in a **neat pattern** (in rows).
@@ -72,9 +73,10 @@ Liquids are things we can pour, like water, milk and juice.
 
 ### What are the particles doing?
 
-| Particles in a liquid |
-| --- |
-| ●●&ensp;●&ensp;●●&ensp;●<br>●&ensp;●●●&ensp;●&ensp;●<br>●●&ensp;●&ensp;●●●<br>●&ensp;●●&ensp;●●&ensp;● |
+<figure markdown="span">
+  ![Animated particles close together but jumbled, sliding past each other](../images/chemistry/states-of-matter/liquid-particles-animated.svg){ width="360" }
+  <figcaption>Particles in a liquid (animated): close together but jumbled, sliding past each other.</figcaption>
+</figure>
 
 - The particles are still **close together** (touching).
 - They are **jumbled up**, with no neat rows.
@@ -125,9 +127,10 @@ When particles spread out from where there are lots of them to where there are f
 
 ### What are the particles doing?
 
-| Particles in a gas |
-| --- |
-| ●&emsp;&emsp;&emsp;&emsp;&emsp;●<br>&emsp;&emsp;&emsp;●<br>&emsp;●&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;●<br>&emsp;&emsp;&emsp;&emsp;&emsp;●<br>●&emsp;&emsp;&emsp;&emsp;●&emsp;&emsp;&emsp;&ensp; |
+<figure markdown="span">
+  ![Animated particles far apart, moving fast in all directions and bouncing off the walls](../images/chemistry/states-of-matter/gas-particles-animated.svg){ width="360" }
+  <figcaption>Particles in a gas (animated): far apart and zooming around in all directions.</figcaption>
+</figure>
 
 - The particles are **very far apart**. There is lots of empty space between them.
 - There are **almost no forces** holding them together.
@@ -155,6 +158,11 @@ When particles spread out from where there are lots of them to where there are f
 | **Can be squashed?** | No | Hardly | Yes |
 | **Particles** | Tightly packed in rows | Close together, jumbled | Far apart |
 | **Movement** | Vibrate on the spot | Slide past each other | Move fast in all directions |
+
+<figure markdown="span">
+  ![Three animated containers: solid particles vibrating in rows, liquid particles sliding past each other, gas particles zooming far apart](../images/chemistry/states-of-matter/three-states-particles-animated.svg)
+  <figcaption>The same particles in all three states (animated). Only their spacing and movement change.</figcaption>
+</figure>
 
 ## Changing state
 
@@ -192,6 +200,11 @@ When particles spread out from where there are lots of them to where there are f
 | **Sublimation** | Solid → Gas (skips liquid!) | Heating 🔥 | Dry ice making "smoke" (the fog is tiny water droplets condensing from the air; the dry ice itself becomes invisible carbon dioxide gas) |
 | **Deposition** | Gas → Solid (skips liquid!) | Cooling ❄️ | Frost forming on grass on a cold morning |
 
+<figure markdown="span">
+  ![A triangle linking solid, liquid and gas. Heating arrows: melting, evaporating or boiling, sublimation. Cooling arrows: freezing, condensing, deposition](../images/chemistry/states-of-matter/changes-of-state.svg)
+  <figcaption>All six changes of state. Red arrows need heating; blue arrows need cooling.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** The white cloud coming out of the kettle is steam.
 
@@ -202,10 +215,20 @@ When particles spread out from where there are lots of them to where there are f
 
     **Actually:** It came from the **air**. Water vapour in the air touched the cold can, cooled down and condensed into drops.
 
+<figure markdown="span">
+  ![Close-up of many tiny water droplets covering a cold glass surface](../images/chemistry/states-of-matter/condensation-on-glass.jpg){ width="360" }
+  <figcaption>Condensation: water vapour from the air turns back into liquid drops on a cold surface.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Condensation_droplets_on_glass_surface.jpg">Dreamora96x</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Evaporation or boiling?
 
 - **Evaporation** happens slowly, only at the **surface** of a liquid, at any temperature (like washing drying on the line).
 - **Boiling** happens quickly, **all through** the liquid, at a set temperature. You see big bubbles of gas forming inside the liquid.
+
+<figure markdown="span">
+  ![Animated: in evaporation a few particles escape slowly from the surface; in boiling, bubbles of gas form all through the heated liquid](../images/chemistry/states-of-matter/evaporation-vs-boiling-animated.svg)
+  <figcaption>Evaporation (left) and boiling (right), animated.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The bubbles in boiling water are air.
@@ -222,6 +245,20 @@ If you heat a gas to **extremely** high temperatures (or zap it with lots of ele
 
 - **Where can you find it?** Lightning, the Sun and other stars, neon signs, and the auroras (Southern Lights).
 - **Fun fact:** Plasma is actually the **most common** state of matter in the universe, because stars are made of it!
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Several bright lightning bolts against a dark night sky](../images/chemistry/states-of-matter/lightning.jpg)
+  <figcaption>Lightning is plasma<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg">C. Clark, NOAA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A person silhouetted against a green and purple aurora glowing above the horizon in Tasmania](../images/chemistry/states-of-matter/aurora-australis-tasmania.jpg)
+  <figcaption>The aurora australis (Southern Lights) in Tasmania<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aurora_Australis_Over_the_Tasman_Sea_from_SouthWest_National_Park.jpg">Jamen Percy</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 *Think of it like this:* If a gas is students running around the oval, plasma is like the students running so wildly that their backpacks fly off!
 
