@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Classifying clothes with yes-or-no questions</title>
+  <desc id="d">A flowchart. Do you wear it? No: deal with it later. Yes: is it worn on your upper body? No: keep asking questions (socks, shorts, pants). Yes: does it have buttons? Yes: shirt, hang it up. No: is it thick material? Yes: jumper or jacket, hang it up. No: T-shirt, fold it into the third drawer.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#546e7a"/></marker>
+    <style>
+      .q{fill:#e0f2f1;stroke:#00897b;stroke-width:2}
+      .r{fill:#fff3e0;stroke:#fb8c00;stroke-width:2}
+      .x{fill:#eceff1;stroke:#90a4ae;stroke-width:2}
+      .l{stroke:#546e7a;stroke-width:2;fill:none;marker-end:url(#a)}
+      .yes{fill:#2e7d32;font-weight:700;font-size:14px}
+      .no{fill:#c62828;font-weight:700;font-size:14px}
+      .t{font-size:16px;fill:#263238;text-anchor:middle}
+      .b{font-weight:700}
+    </style>
+  </defs>
+  <rect width="800" height="520" rx="16" fill="#fafafa"/>
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#00695c">Sorting your clothes is classifying!</text>
+
+  <!-- Q1 -->
+  <rect class="q" x="300" y="60" width="200" height="50" rx="25"/>
+  <text class="t" x="400" y="91">Do you wear it?</text>
+  <path class="l" d="M300 85H150V128"/><text class="no" x="210" y="78">No</text>
+  <rect class="x" x="55" y="130" width="190" height="50" rx="10"/>
+  <text class="t" x="150" y="161">Deal with it later</text>
+  <path class="l" d="M400 110V140"/><text class="yes" x="410" y="130">Yes</text>
+
+  <!-- Q2 -->
+  <rect class="q" x="290" y="142" width="220" height="50" rx="25"/>
+  <text class="t" x="400" y="173">Worn on your upper body?</text>
+  <path class="l" d="M510 167H650V210"/><text class="no" x="565" y="160">No</text>
+  <rect class="x" x="550" y="212" width="200" height="66" rx="10"/>
+  <text class="t" x="650" y="240">Ask more questions</text>
+  <text class="t" x="650" y="262" font-size="14">(socks, shorts, pants...)</text>
+  <path class="l" d="M400 192V230"/><text class="yes" x="410" y="216">Yes</text>
+
+  <!-- Q3 -->
+  <rect class="q" x="300" y="232" width="200" height="50" rx="25"/>
+  <text class="t" x="400" y="263">Does it have buttons?</text>
+  <path class="l" d="M300 257H150V320"/><text class="yes" x="205" y="250">Yes</text>
+  <rect class="r" x="45" y="322" width="210" height="66" rx="10"/>
+  <text class="t b" x="150" y="350">Shirt</text>
+  <text class="t" x="150" y="372" font-size="14">hang it in the cupboard</text>
+  <path class="l" d="M400 282V320"/><text class="no" x="410" y="306">No</text>
+
+  <!-- Q4 -->
+  <rect class="q" x="300" y="322" width="200" height="50" rx="25"/>
+  <text class="t" x="400" y="353">Is it thick material?</text>
+  <path class="l" d="M500 347H650V420"/><text class="yes" x="555" y="340">Yes</text>
+  <rect class="r" x="545" y="422" width="210" height="66" rx="10"/>
+  <text class="t b" x="650" y="450">Jumper or jacket</text>
+  <text class="t" x="650" y="472" font-size="14">hang it in the cupboard</text>
+  <path class="l" d="M400 372V420"/><text class="no" x="410" y="400">No</text>
+  <rect class="r" x="295" y="422" width="210" height="66" rx="10"/>
+  <text class="t b" x="400" y="450">T-shirt</text>
+  <text class="t" x="400" y="472" font-size="14">fold it into the 3rd drawer</text>
+</svg>

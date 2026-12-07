@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Good and poor first questions for a dichotomous key</title>
+  <desc id="d">Eight animals: kangaroo, koala, platypus, wombat, kookaburra, emu, blue-tongue lizard, green tree frog. A poor first question, "Is it a kangaroo?", splits them into 1 and 7, so you still have 7 left most of the time. A good first question, "Does it have fur?", splits them 4 and 4, halving the choices every time.</desc>
+  <defs><style>
+    .c{fill:#fff;stroke:#b0bec5;stroke-width:1.5}
+    .ct{font-size:14px;fill:#263238;text-anchor:middle}
+    .q{font-size:18px;font-weight:700;text-anchor:middle}
+    .s{font-size:15px;text-anchor:middle;fill:#37474f}
+    .ln{stroke:#90a4ae;stroke-width:2;fill:none}
+  </style></defs>
+  <rect width="860" height="400" rx="16" fill="#fafafa"/>
+
+  <!-- poor -->
+  <g transform="translate(20,20)">
+    <rect width="400" height="360" rx="14" fill="#ffebee" stroke="#e57373" stroke-width="2"/>
+    <text x="200" y="36" class="q" fill="#c62828">✗ Poor question</text>
+    <rect x="80" y="52" width="240" height="38" rx="19" fill="#fff" stroke="#e57373" stroke-width="2"/>
+    <text x="200" y="77" class="s" font-weight="700">"Is it a kangaroo?"</text>
+    <path class="ln" d="M140 90V120M276 90V120"/>
+    <text x="140" y="140" class="s" font-weight="700">Yes (1)</text>
+    <text x="275" y="140" class="s" font-weight="700">No (7)</text>
+    <g transform="translate(90,152)"><rect class="c" width="100" height="30" rx="15"/><text class="ct" x="50" y="20">kangaroo</text></g>
+    <g transform="translate(212,152)">
+      <rect class="c" width="128" height="26" rx="13"/><text class="ct" x="64" y="18">koala</text>
+      <rect class="c" y="30" width="128" height="26" rx="13"/><text class="ct" x="64" y="48">platypus</text>
+      <rect class="c" y="60" width="128" height="26" rx="13"/><text class="ct" x="64" y="78">wombat</text>
+      <rect class="c" y="90" width="128" height="26" rx="13"/><text class="ct" x="64" y="108">kookaburra</text>
+      <rect class="c" y="120" width="128" height="26" rx="13"/><text class="ct" x="64" y="138">emu</text>
+      <rect class="c" y="150" width="128" height="26" rx="13"/><text class="ct" x="64" y="168">lizard</text>
+      <rect class="c" y="180" width="128" height="26" rx="13"/><text class="ct" x="64" y="198">frog</text>
+    </g>
+    <text x="108" y="240" class="s">Lucky if it is</text><text x="108" y="260" class="s">a kangaroo...</text>
+    <text x="108" y="290" class="s">but usually</text><text x="108" y="310" class="s">7 are still left!</text>
+  </g>
+
+  <!-- good -->
+  <g transform="translate(440,20)">
+    <rect width="400" height="360" rx="14" fill="#e8f5e9" stroke="#66bb6a" stroke-width="2"/>
+    <text x="200" y="36" class="q" fill="#2e7d32">✓ Good question</text>
+    <rect x="80" y="52" width="240" height="38" rx="19" fill="#fff" stroke="#66bb6a" stroke-width="2"/>
+    <text x="200" y="77" class="s" font-weight="700">"Does it have fur?"</text>
+    <path class="ln" d="M120 90V120M280 90V120"/>
+    <text x="120" y="140" class="s" font-weight="700">Yes (4)</text>
+    <text x="280" y="140" class="s" font-weight="700">No (4)</text>
+    <g transform="translate(56,152)">
+      <rect class="c" width="128" height="26" rx="13"/><text class="ct" x="64" y="18">kangaroo</text>
+      <rect class="c" y="30" width="128" height="26" rx="13"/><text class="ct" x="64" y="48">koala</text>
+      <rect class="c" y="60" width="128" height="26" rx="13"/><text class="ct" x="64" y="78">platypus</text>
+      <rect class="c" y="90" width="128" height="26" rx="13"/><text class="ct" x="64" y="108">wombat</text>
+    </g>
+    <g transform="translate(216,152)">
+      <rect class="c" width="128" height="26" rx="13"/><text class="ct" x="64" y="18">kookaburra</text>
+      <rect class="c" y="30" width="128" height="26" rx="13"/><text class="ct" x="64" y="48">emu</text>
+      <rect class="c" y="60" width="128" height="26" rx="13"/><text class="ct" x="64" y="78">lizard</text>
+      <rect class="c" y="90" width="128" height="26" rx="13"/><text class="ct" x="64" y="108">frog</text>
+    </g>
+    <text x="200" y="306" class="s">Halves the choices every time.</text>
+    <text x="200" y="328" class="s">Only 3 questions to find any of the 8!</text>
+  </g>
+</svg>

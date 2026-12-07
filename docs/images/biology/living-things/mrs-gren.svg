@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">MRS GREN: the seven characteristics of living things</title>
+  <desc id="d">Seven tiles, one per letter: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition, each with a short example.</desc>
+  <rect width="800" height="430" rx="16" fill="#f7fbfa"/>
+  <text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#00695c">MRS GREN: is it alive?</text>
+  <text x="400" y="70" text-anchor="middle" font-size="15" fill="#455a64">Living things show all seven of these characteristics</text>
+  <g font-size="14" text-anchor="middle">
+    <!-- row 1 -->
+    <g transform="translate(30,92)">
+      <rect width="170" height="150" rx="12" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#1565c0">M</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#0d47a1">Movement</text>
+      <text x="85" y="112" fill="#37474f">a plant turns</text>
+      <text x="85" y="130" fill="#37474f">towards the light</text>
+    </g>
+    <g transform="translate(220,92)">
+      <rect width="170" height="150" rx="12" fill="#fff3e0" stroke="#fb8c00" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#e65100">R</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#bf360c">Respiration</text>
+      <text x="85" y="112" fill="#37474f">cells release energy</text>
+      <text x="85" y="130" fill="#37474f">from food</text>
+    </g>
+    <g transform="translate(410,92)">
+      <rect width="170" height="150" rx="12" fill="#f3e5f5" stroke="#8e24aa" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#6a1b9a">S</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#4a148c">Sensitivity</text>
+      <text x="85" y="112" fill="#37474f">your eyes blink</text>
+      <text x="85" y="130" fill="#37474f">in bright light</text>
+    </g>
+    <g transform="translate(600,92)">
+      <rect width="170" height="150" rx="12" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#2e7d32">G</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#1b5e20">Growth</text>
+      <text x="85" y="112" fill="#37474f">a seed grows</text>
+      <text x="85" y="130" fill="#37474f">into a tree</text>
+    </g>
+    <!-- row 2 -->
+    <g transform="translate(125,260)">
+      <rect width="170" height="150" rx="12" fill="#fce4ec" stroke="#d81b60" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#ad1457">R</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#880e4f">Reproduction</text>
+      <text x="85" y="112" fill="#37474f">a cat has kittens</text>
+      <text x="85" y="130" fill="#37474f">a plant makes seeds</text>
+    </g>
+    <g transform="translate(315,260)">
+      <rect width="170" height="150" rx="12" fill="#fffde7" stroke="#f9a825" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#f57f17">E</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#e65100">Excretion</text>
+      <text x="85" y="112" fill="#37474f">getting rid of waste,</text>
+      <text x="85" y="130" fill="#37474f">like breathing out CO₂</text>
+    </g>
+    <g transform="translate(505,260)">
+      <rect width="170" height="150" rx="12" fill="#e0f2f1" stroke="#00897b" stroke-width="2"/>
+      <text x="85" y="56" font-size="46" font-weight="800" fill="#00695c">N</text>
+      <text x="85" y="86" font-size="18" font-weight="700" fill="#004d40">Nutrition</text>
+      <text x="85" y="112" fill="#37474f">animals eat food,</text>
+      <text x="85" y="130" fill="#37474f">plants make their own</text>
+    </g>
+  </g>
+</svg>

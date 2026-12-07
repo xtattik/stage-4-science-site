@@ -152,6 +152,11 @@ Today the elements are lined up in order of their **atomic number** (number of p
 
 *Think of it like this:* 🛒 The periodic table is like a **supermarket**. Things that are alike are kept in the same aisle (all the cereals together, all the drinks together). In the periodic table, elements that behave alike are kept in the same column.
 
+!!! tip "Download: the NESA periodic table"
+    📄 [NESA periodic table (PDF)](../files/nesa-periodic-table.pdf){ download }: the same periodic table you'll be given in senior Chemistry exams. Print it out and keep it handy while you work through this page.
+
+    Source: NSW Education Standards Authority (NESA), HSC Chemistry data sheet.
+
 ### Rows and columns
 
 - **Periods** are the **rows** (going across →).
@@ -407,3 +412,4 @@ The arrow means **"makes"** or **"turns into"**.
 
 - 🖥️ PhET: [Build an Atom](https://phet.colorado.edu/en/simulations/build-an-atom). Drag protons, neutrons and electrons in to build your own atoms. Watch the name of the element change every time you add a proton!
 - 🖥️ Interactive: [Interactive periodic table (ptable.com)](https://ptable.com). Explore every element.
+- 📄 Printable: [NESA periodic table (PDF)](../files/nesa-periodic-table.pdf). The one used in NSW senior Chemistry exams.

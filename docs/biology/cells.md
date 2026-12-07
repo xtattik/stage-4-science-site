@@ -27,7 +27,10 @@ Cells are like tiny, busy **factories**. But unlike factories that might seem ch
 - **Lysosomes: the cleaning crew.** Lysosomes are like the factory's recycling centre. They contain digestive enzymes that break down old or damaged cell parts, unwanted materials, and even bacteria that might have snuck in.
 - **Cell membrane: the security gatekeeper.** The cell membrane is a thin barrier around the cell. It controls what enters and leaves, letting essential nutrients in and waste products out while keeping harmful substances out. Imagine it as a selective barrier, letting only authorised personnel (molecules) through.
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256450", "alt": "", "heading": "The Busy Beehive Inside Your Cells: A Breakdown of the Major Parts"} -->
+<figure markdown="span">
+  ![Labelled diagram of an animal cell showing the nucleus, mitochondria, ribosomes, endoplasmic reticulum, Golgi apparatus, lysosomes and cell membrane](../images/biology/cells/animal-cell-structure.svg)
+  <figcaption>Inside an animal cell. Can you find each organelle from the list above?<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg">LadyofHats (Mariana Ruiz)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Animal cells
 
@@ -39,17 +42,26 @@ Some examples of specialised animal cells are below.
 
 Muscle cells are packed with mitochondria to supply the energy needed for movement.
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256453", "alt": "", "heading": "Animal Cells"} -->
+<figure markdown="span">
+  ![Long, striped skeletal muscle fibres seen through a light microscope](../images/biology/cells/skeletal-muscle-cells.jpg){ width="360" }
+  <figcaption>Skeletal muscle fibres seen through a light microscope (400×). Muscle cells are long and thin so they can contract (shorten).<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Skeletal_muscle_400x.jpg">Alexander G. Cheroske</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Cilia cell** (found in the trachea, intestines and so on)
 
 Cilia are tiny hair-like structures on the surface of the cell.
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256452", "alt": "", "heading": "Animal Cells"} -->
+<figure markdown="span">
+  ![Scanning electron microscope image of airway lining cells covered in hair-like cilia](../images/biology/cells/ciliated-cells-airway.jpg){ width="420" }
+  <figcaption>Cells lining an airway, seen with a scanning electron microscope. The hair-like cilia beat to sweep mucus and dust up and out of your lungs.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bronchiolar_epithelium_3_-_SEM.jpg">Charles Daghlian</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Red blood cell**
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256451", "alt": "", "heading": "Animal Cells"} -->
+<figure markdown="span">
+  ![Coloured electron microscope image of a red blood cell, a platelet and a white blood cell](../images/biology/cells/red-white-blood-cells.jpg)
+  <figcaption>From left: a red blood cell, a platelet and a white blood cell. Red blood cells are dimpled discs with no nucleus, leaving more room to carry oxygen.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg">National Cancer Institute Electron Microscopy Facility</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Plant cells
 
@@ -60,9 +72,15 @@ Plant cells share many of the same features as animal cells, but they have a few
 - **Vacuole.** Plant cells typically have one large vacuole, whereas animal cells may have many smaller ones. The large vacuole stores water, nutrients and waste products, and helps the cell keep its shape.
 - **Shape.** Because of the cell wall, plant cells tend to have a more rectangular, boxy shape than the irregular shapes of animal cells.
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256454", "alt": "", "heading": "Plant Cells"} -->
+<figure markdown="span">
+  ![Labelled diagram of a plant cell showing the cell wall, cell membrane, chloroplasts, large central vacuole, nucleus and other organelles](../images/biology/cells/plant-cell-structure.svg)
+  <figcaption>Inside a plant cell. Look for the cell wall, the chloroplasts and the large central vacuole.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg">LadyofHats (Mariana Ruiz)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256455", "alt": "", "heading": "Plant Cells"} -->
+<figure markdown="span">
+  ![Onion skin cells under a light microscope, showing rows of boxy cells with clear cell walls](../images/biology/cells/onion-skin-cells.jpg){ width="520" }
+  <figcaption>Real plant cells: onion skin under a light microscope. Notice the boxy shapes made by the cell walls.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_132.jpg">loganrickert</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 The cell wall and chloroplasts are the main features that set plant cells apart from animal cells. They let plants capture energy from sunlight and make their own food, which is a fundamental difference from how animals get their nutrients.
 
@@ -81,13 +99,19 @@ Chloroplasts belong to a group of organelles called **plastids**. Plant cells al
 | Vacuole | Many small ones, or none | One large one |
 | Shape | Irregular | Rectangular or boxy |
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256456", "alt": "", "heading": "Plant Vs Animal Summary"} -->
+<figure markdown="span">
+  ![Animal cell and plant cell side by side. Both have a membrane, cytoplasm, nucleus and mitochondria; only the plant cell has a cell wall, chloroplasts and a large vacuole](../images/biology/cells/plant-vs-animal-cell.svg)
+  <figcaption>Animal and plant cells side by side. Green labels show the parts that only plant cells have.</figcaption>
+</figure>
 
 ## Bacterial cells
 
 Imagine a tiny living thing, so small you can't see it without a super strong microscope. That's a **bacterium**! These single-celled organisms are everywhere, from your yoghurt to the deepest ocean trenches. But how can such a simple structure be a living organism? Let's look at the secret world of a bacterial cell.
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256445", "alt": "", "heading": "The Amazing Single-Celled Bacteria!"} -->
+<figure markdown="span">
+  ![Labelled diagram of a bacterial cell showing the cell wall, cell membrane, cytoplasm, ribosomes, nucleoid (DNA), pili and flagellum](../images/biology/cells/prokaryote-cell.svg)
+  <figcaption>A typical bacterial cell. There is no nucleus: the DNA (the nucleoid) floats in the cytoplasm.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Average_prokaryote_cell-_en.svg">Mariana Ruiz Villarreal (LadyofHats)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 Unlike our own bodies, where different cells do different jobs, like separate rooms in a fancy house, bacteria are more like tiny studio apartments: everything is in a single space. They don't have a nucleus, which is the control centre in our cells. Instead, their genetic instructions, like a recipe book, are stored in a single loop of DNA floating freely inside the cell. This DNA loop tells the bacterium how to make everything it needs to work.
 
@@ -103,7 +127,10 @@ Although bacteria are single-celled, they're not loners! They can communicate wi
 
 So, next time you hear about bacteria, remember they're more than just simple blobs. These tiny, single-celled organisms are cleverly packed with everything they need to thrive, which makes them some of the most successful living things on Earth!
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256414", "alt": "", "heading": "The Amazing Single-Celled Bacteria!"} -->
+<figure markdown="span">
+  ![The three main bacteria shapes: round cocci, rod-shaped bacilli and spiral spirilla](../images/biology/cells/bacteria-shapes.svg)
+  <figcaption>Bacteria come in three main shapes. Scientists use shape as one clue to identify them.</figcaption>
+</figure>
 
 ## How cells reproduce: mitosis
 
@@ -119,9 +146,15 @@ Mitosis is a fancy way of saying a cell is copying itself to make two brand new 
 
 Mitosis is super important because it allows our bodies to grow from a tiny one-celled **zygote** (a fertilised egg) into a complex body with trillions of cells. It also helps replace old or damaged cells with fresh, healthy ones. So next time you get a scrape that heals, or grow a new inch taller, remember mitosis, the amazing cell-copying process!
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256473", "alt": "", "heading": "Reproduction"} -->
+<figure markdown="span">
+  ![The stages of mitosis in order: interphase, prophase, metaphase, anaphase, telophase, then two identical daughter cells](../images/biology/cells/mitosis-stages.svg)
+  <figcaption>The stages of mitosis. The numbers match the steps above.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/biology/cells/8256415", "alt": "", "heading": "Reproduction"} -->
+<figure markdown="span">
+  ![Stained onion root tip cells under a microscope, with several cells at different stages of mitosis](../images/biology/cells/onion-root-tip-mitosis.jpg){ width="480" }
+  <figcaption>Real cells dividing: onion root tip cells, stained so the chromosomes show up dark. Can you spot cells at different stages?<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Onion_root_mitosis.jpg">staticd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Stretch: more stages of mitosis
 

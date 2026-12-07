@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The seven levels of classification and a mnemonic</title>
+  <desc id="d">The levels narrow from largest to smallest: Kingdom, Phylum, Class, Order, Family, Genus, Species. Mnemonic: King Philip Came Over For Good Soup. Humans as an example: Animalia, Chordata, Mammalia, Primates, Hominidae, Homo, sapiens.</desc>
+  <defs><style>
+    .lv{font-size:19px;font-weight:700;fill:#fff;text-anchor:middle}
+    .m{font-size:17px;fill:#263238}
+    .m tspan{font-weight:800;fill:#00796b}
+    .ex{font-size:16px;fill:#37474f;font-style:italic}
+    .hd{font-size:13px;font-weight:700;fill:#607d8b;letter-spacing:.08em}
+  </style></defs>
+  <rect width="800" height="470" rx="16" fill="#fafafa"/>
+  <text x="400" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#00695c">From biggest group to smallest</text>
+  <text x="40" y="70" class="hd">LEVEL</text>
+  <text x="450" y="70" class="hd">MEMORY TRICK</text>
+  <text x="640" y="70" class="hd">HUMANS</text>
+
+  <g>
+    <polygon points="40,80 420,80 405,126 55,126" fill="#004d40"/><text class="lv" x="230" y="110">Kingdom</text>
+    <polygon points="57,132 403,132 388,178 72,178" fill="#00695c"/><text class="lv" x="230" y="162">Phylum</text>
+    <polygon points="74,184 386,184 371,230 89,230" fill="#00796b"/><text class="lv" x="230" y="214">Class</text>
+    <polygon points="91,236 369,236 354,282 106,282" fill="#00897b"/><text class="lv" x="230" y="266">Order</text>
+    <polygon points="108,288 352,288 337,334 123,334" fill="#26a69a"/><text class="lv" x="230" y="318">Family</text>
+    <polygon points="125,340 335,340 320,386 140,386" fill="#4db6ac"/><text class="lv" x="230" y="370">Genus</text>
+    <polygon points="142,392 318,392 303,438 157,438" fill="#80cbc4"/><text class="lv" x="230" y="422" fill="#004d40">Species</text>
+  </g>
+  <g>
+    <text class="m" x="450" y="110"><tspan>K</tspan>ing</text>
+    <text class="m" x="450" y="162"><tspan>P</tspan>hilip</text>
+    <text class="m" x="450" y="214"><tspan>C</tspan>ame</text>
+    <text class="m" x="450" y="266"><tspan>O</tspan>ver</text>
+    <text class="m" x="450" y="318"><tspan>F</tspan>or</text>
+    <text class="m" x="450" y="370"><tspan>G</tspan>ood</text>
+    <text class="m" x="450" y="422"><tspan>S</tspan>oup</text>
+  </g>
+  <g class="ex">
+    <text class="ex" x="640" y="110">Animalia</text>
+    <text class="ex" x="640" y="162">Chordata</text>
+    <text class="ex" x="640" y="214">Mammalia</text>
+    <text class="ex" x="640" y="266">Primates</text>
+    <text class="ex" x="640" y="318">Hominidae</text>
+    <text class="ex" x="640" y="370">Homo</text>
+    <text class="ex" x="640" y="422">sapiens</text>
+  </g>
+</svg>

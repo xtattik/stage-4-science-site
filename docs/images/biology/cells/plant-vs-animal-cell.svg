@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Animal cell and plant cell compared</title>
+  <desc id="d">Side-by-side labelled diagrams. Both cells have a cell membrane, cytoplasm, nucleus and mitochondria. Only the plant cell has a cell wall, chloroplasts and one large vacuole, and it has a boxy shape. The animal cell has an irregular shape and may have small vacuoles.</desc>
+  <defs><style>
+    .lb{font-size:15px;fill:#263238}
+    .only{font-weight:700;fill:#2e7d32}
+    .ld{stroke:#546e7a;stroke-width:1.5}
+    .hd{font-size:22px;font-weight:700;text-anchor:middle}
+  </style></defs>
+  <rect width="860" height="470" rx="16" fill="#fafafa"/>
+  <text x="215" y="40" class="hd" fill="#ad1457">Animal cell</text>
+  <text x="645" y="40" class="hd" fill="#2e7d32">Plant cell</text>
+
+  <!-- animal cell -->
+  <path d="M120 150C150 80 280 70 330 130C380 190 370 300 300 340C230 380 120 360 90 290C70 240 95 200 120 150Z" fill="#fce4ec" stroke="#d81b60" stroke-width="4"/>
+  <circle cx="215" cy="225" r="44" fill="#f8bbd0" stroke="#880e4f" stroke-width="3"/>
+  <circle cx="225" cy="215" r="14" fill="#880e4f"/>
+  <g fill="#ffcc80" stroke="#e65100" stroke-width="2">
+    <ellipse cx="145" cy="260" rx="22" ry="10" transform="rotate(-25 145 260)"/>
+    <ellipse cx="300" cy="200" rx="22" ry="10" transform="rotate(40 300 200)"/>
+    <ellipse cx="255" cy="320" rx="22" ry="10" transform="rotate(10 255 320)"/>
+  </g>
+  <g fill="#bbdefb" stroke="#1565c0" stroke-width="1.5">
+    <circle cx="165" cy="140" r="11"/><circle cx="300" cy="275" r="9"/>
+  </g>
+  <!-- animal labels -->
+  <g class="lb">
+    <line class="ld" x1="257" y1="200" x2="350" y2="76"/><text x="300" y="70">Nucleus</text>
+    <line class="ld" x1="250" y1="328" x2="205" y2="400"/><text x="150" y="418">Mitochondrion</text>
+    <line class="ld" x1="333" y1="150" x2="372" y2="122"/><text x="340" y="112">Cell membrane</text>
+    <line class="ld" x1="130" y1="320" x2="80" y2="400"/><text x="30" y="418">Cytoplasm</text>
+    <line class="ld" x1="300" y1="284" x2="330" y2="400"/><text x="268" y="418">Small vacuole</text>
+    <text x="30" y="446" font-size="14" fill="#607d8b">Irregular, flexible shape</text>
+  </g>
+
+  <!-- plant cell -->
+  <rect x="510" y="85" width="270" height="290" rx="8" fill="#c5e1a5" stroke="#33691e" stroke-width="10"/>
+  <rect x="518" y="93" width="254" height="274" rx="4" fill="#f1f8e9" stroke="#7cb342" stroke-width="3"/>
+  <rect x="560" y="140" width="160" height="170" rx="40" fill="#b3e5fc" stroke="#0277bd" stroke-width="2.5"/>
+  <circle cx="740" cy="140" r="26" fill="#f8bbd0" stroke="#880e4f" stroke-width="3"/>
+  <circle cx="745" cy="135" r="9" fill="#880e4f"/>
+  <g fill="#66bb6a" stroke="#1b5e20" stroke-width="2">
+    <ellipse cx="540" cy="130" rx="14" ry="8"/><ellipse cx="540" cy="250" rx="14" ry="8" transform="rotate(80 540 250)"/>
+    <ellipse cx="750" cy="260" rx="14" ry="8" transform="rotate(70 750 260)"/><ellipse cx="620" cy="340" rx="14" ry="8"/>
+    <ellipse cx="700" cy="342" rx="14" ry="8" transform="rotate(15 700 342)"/><ellipse cx="600" cy="115" rx="14" ry="8"/>
+  </g>
+  <ellipse cx="545" cy="330" rx="14" ry="7" fill="#ffcc80" stroke="#e65100" stroke-width="2" transform="rotate(-30 545 330)"/>
+  <!-- plant labels -->
+  <g class="lb">
+    <line class="ld" x1="640" y1="225" x2="640" y2="225"/><text x="640" y="230" text-anchor="middle" class="only">Large vacuole</text>
+    <line class="ld" x1="765" y1="135" x2="800" y2="100"/><text x="770" y="70">Nucleus</text>
+    <line class="ld" x1="775" y1="300" x2="812" y2="300"/><text x="790" y="292" class="only">Cell</text><text x="790" y="324" class="only">wall</text>
+    <line class="ld" x1="600" y1="115" x2="560" y2="66"/><text x="480" y="62" class="only">Chloroplast</text>
+    <line class="ld" x1="519" y1="193" x2="492" y2="193"/><text x="424" y="182">Cell</text><text x="424" y="198">membrane</text>
+    <line class="ld" x1="545" y1="330" x2="500" y2="400"/><text x="440" y="418">Mitochondrion</text>
+    <line class="ld" x1="660" y1="325" x2="660" y2="400"/><text x="615" y="418">Cytoplasm</text>
+    <text x="490" y="446" font-size="14" fill="#607d8b"><tspan class="only">Green labels</tspan> = plant cells only · boxy shape</text>
+  </g>
+</svg>

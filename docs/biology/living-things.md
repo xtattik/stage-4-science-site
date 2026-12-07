@@ -22,7 +22,10 @@ Trees are living things but rocks are not. What about a piece of bark that has f
 - **Excretion:** The process of removing waste products from the body.
 - **Nutrition:** Living things take in and use food for energy and growth.
 
-<!-- IMAGE TODO {"stem": "images/biology/living-things/8256509", "alt": "", "heading": "Alive or not alive?"} -->
+<figure markdown="span">
+  ![MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition, each with an example](../images/biology/living-things/mrs-gren.svg)
+  <figcaption>MRS GREN: the seven characteristics of living things.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Respiration means breathing.

@@ -25,6 +25,13 @@ Depending on what your teacher has set, you may not need **all** of those sectio
 
     **Actually:** Read the task instructions first. Your teacher may ask for only some of the sections.
 
+!!! tip "Downloads: practical report support"
+    Word documents to help you plan, write and check a practical report.
+
+    - 📄 [Report scaffold (blank)](../files/science-practical-report-scaffold-blank.docx){ download }: a blank layout with every report heading and space to write.
+    - 📝 [Report scaffold with checklist](../files/science-practical-report-scaffold-with-checklist.docx){ download }: the same layout, with tick-box points and suggestions under each heading.
+    - ✅ [Report checklist](../files/science-practical-report-checklist.docx){ download }: just the tick-box checklist, for checking a report you have already written.
+
 ## Written reports
 
 A written report is usually a Word document. Start with a title, then the sections below will likely need to appear somewhere.

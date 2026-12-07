@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A nested (indented) dichotomous key for six Australian animals</title>
+  <desc id="d">1a Has fur: 2a lays eggs, platypus; 2b does not lay eggs, kangaroo. 1b Does not have fur: 3a has feathers: 4a can fly, kookaburra; 4b cannot fly, emu. 3b no feathers: 5a dry, scaly skin, blue-tongue lizard; 5b moist, smooth skin, green tree frog.</desc>
+  <defs><style>
+    .t{font-size:17px;fill:#263238}
+    .num{font-weight:800;fill:#00796b}
+    .ans{font-size:17px;font-weight:700;fill:#bf360c;text-anchor:end}
+    .dot{stroke:#b0bec5;stroke-width:2;stroke-dasharray:2 6;stroke-linecap:round}
+    .g{stroke:#80cbc4;stroke-width:3}
+  </style></defs>
+  <rect width="760" height="480" rx="16" fill="#fafafa"/>
+  <text x="380" y="38" text-anchor="middle" font-size="21" font-weight="700" fill="#00695c">Nested key: each step is indented under the one before</text>
+
+  <path class="g" d="M62 92V168M62 236V384M102 274V346M102 386V456"/>
+
+  <text class="t" x="36" y="84"><tspan class="num">1a</tspan>  Has fur</text>
+  <text class="t" x="76" y="124"><tspan class="num">2a</tspan>  Lays eggs</text>
+  <line class="dot" x1="210" y1="119" x2="600" y2="119"/><text class="ans" x="724" y="124">Platypus</text>
+  <text class="t" x="76" y="162"><tspan class="num">2b</tspan>  Does not lay eggs</text>
+  <line class="dot" x1="270" y1="157" x2="600" y2="157"/><text class="ans" x="724" y="162">Kangaroo</text>
+
+  <text class="t" x="36" y="228"><tspan class="num">1b</tspan>  Does not have fur</text>
+  <text class="t" x="76" y="266"><tspan class="num">3a</tspan>  Has feathers</text>
+  <text class="t" x="116" y="304"><tspan class="num">4a</tspan>  Can fly</text>
+  <line class="dot" x1="230" y1="299" x2="600" y2="299"/><text class="ans" x="724" y="304">Kookaburra</text>
+  <text class="t" x="116" y="340"><tspan class="num">4b</tspan>  Cannot fly</text>
+  <line class="dot" x1="250" y1="335" x2="640" y2="335"/><text class="ans" x="724" y="340">Emu</text>
+  <text class="t" x="76" y="378"><tspan class="num">3b</tspan>  Does not have feathers</text>
+  <text class="t" x="116" y="414"><tspan class="num">5a</tspan>  Dry, scaly skin</text>
+  <line class="dot" x1="290" y1="409" x2="540" y2="409"/><text class="ans" x="724" y="414">Blue-tongue lizard</text>
+  <text class="t" x="116" y="450"><tspan class="num">5b</tspan>  Moist, smooth skin</text>
+  <line class="dot" x1="316" y1="445" x2="560" y2="445"/><text class="ans" x="724" y="450">Green tree frog</text>
+</svg>

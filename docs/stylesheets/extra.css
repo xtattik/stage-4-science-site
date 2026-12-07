@@ -135,6 +135,50 @@
   border: 0;
 }
 
+/* Figures: caption plus a small image credit line (photos from Wikimedia Commons). */
+.md-typeset figure img {
+  border-radius: 0.4rem;
+}
+.md-typeset figcaption {
+  max-width: 40rem;
+  font-size: 0.75rem;
+}
+.md-typeset figcaption .credit {
+  font-size: 0.65rem;
+  opacity: 0.7;
+}
+.md-typeset figcaption .credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Two photos side by side (stacked on narrow screens):
+   <div class="figure-row" markdown> <figure>...</figure> <figure>...</figure> </div> */
+.md-typeset .figure-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.md-typeset .figure-row figure {
+  margin: 0.5em 0;
+}
+.md-typeset .figure-row figcaption {
+  margin-top: 0.4em;
+}
+.md-typeset .figure-row img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Downloaded biology diagrams have transparent backgrounds and dark labels: give them a
+   white card in dark mode so they stay readable. */
+[data-md-color-scheme="slate"] .md-typeset img[src*="images/biology/"][src$=".svg"] {
+  background-color: #fff;
+  padding: 0.4rem;
+}
+
 /* Circuit diagrams and symbols are black line art on a transparent background, so in dark
    mode they would vanish. Invert them to light lines (<img> SVGs can't be styled directly). */
 [data-md-color-scheme="slate"] .md-typeset img[src*="images/physics/electrical-circuits/"] {

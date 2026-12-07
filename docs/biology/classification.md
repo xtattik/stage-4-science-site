@@ -15,15 +15,19 @@ Scientists need to be able to carry out many different tasks. One of the most im
 
 You are probably familiar with classifying things already. We classify movies and TV shows by genre (action, comedy, romance and so on) and sometimes by rating (G, M, R and so on). Shops do the same. Coles and Woolworths have their products classified into groups, such as the fruit and veggies section, the deli and the pasta aisle. If you go into the dairy section, it is classified into smaller groups within that section: all the milks are together, all the cheeses together, and so on.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256447", "alt": "", "heading": "What is Classification?"} -->
+<figure markdown="span">
+  ![A supermarket aisle with products grouped on shelves](../images/biology/classification/supermarket-aisle.jpg)
+  <figcaption>Supermarkets classify their products into aisles and sections so you can find things quickly.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg">Wilfredo Rodríguez</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 Other shops do something similar. Bunnings, pet stores, IKEA and Rebel all group everything into helpful sections.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256446", "alt": "", "heading": "What is Classification?"} -->
+<figure markdown="span">
+  ![Hardware store shelves with screws and bolts sorted into boxes by type and size](../images/biology/classification/hardware-store-screws.jpg)
+  <figcaption>Hardware stores sort screws and bolts by type, then by size.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:011_Screws_and_bolts_in_OBI_hardware_store_home_improvement_retail_store_in_Poland.jpg">Marek Ślusarczyk (Tupungato)</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 You probably do it yourself too. How do you store your clothes (assuming you don't use the time-honoured method of the floordrobe)? You probably have a drawer for socks, another for underwear, a space for shirts, shorts and so on. You already classify without realising that is what you are doing. What else might you classify?
-
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256342", "alt": "", "heading": "What is Classification?"} -->
 
 ### What are the benefits of classifying things?
 
@@ -47,6 +51,11 @@ We might notice a similar physical feature on things and start grouping them bas
 - No? It's a T-shirt, so fold it and put it in the third drawer.
 - Keep going until all the clothes are sorted, or **classified**.
 
+<figure markdown="span">
+  ![Flowchart: Do you wear it? No: deal with it later. Yes: worn on your upper body? No: ask more questions. Yes: has buttons? Yes: shirt. No: thick material? Yes: jumper or jacket. No: T-shirt](../images/biology/classification/sorting-clothes-flowchart.svg)
+  <figcaption>The same clothes questions, drawn as a flowchart.</figcaption>
+</figure>
+
 Most of the time we do it without thinking, but this is what our minds are doing.
 
 When we classify complex groups we can use **keys** to speed things up. See the section on dichotomous keys below for more details.
@@ -59,9 +68,10 @@ The five kingdoms is a common way to separate all living things into similar gro
 
 The five groups are **Animals**, **Plants**, **Fungi**, **Protists** and **Monera**. More details on each of them are below.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256343", "alt": "", "heading": "What are the 5 Kingdoms?"} -->
-
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256448", "alt": "", "heading": "What are the 5 Kingdoms?"} -->
+<figure markdown="span">
+  ![The five kingdoms: Animals, Plants, Fungi, Protists and Monera, with their number of cells, how they get food, and examples](../images/biology/classification/five-kingdoms.svg)
+  <figcaption>The five kingdoms at a glance.</figcaption>
+</figure>
 
 ### Stretch: domains
 
@@ -75,7 +85,10 @@ Each kingdom is split into smaller groups called **phyla** (one of them is a **p
 
 One way to remember this is with a **mnemonic** (a memory trick), like the one shown here. You could also make up a better one of your own!
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256449", "alt": "", "heading": "What are the 5 Kingdoms?"} -->
+<figure markdown="span">
+  ![The seven levels of classification from Kingdom to Species, the mnemonic King Philip Came Over For Good Soup, and the levels for humans](../images/biology/classification/levels-of-classification.svg)
+  <figcaption>The seven levels, a mnemonic to remember them, and where humans fit.</figcaption>
+</figure>
 
 Each layer of classification is more specific about the features and contains fewer kinds of organisms. Some layers are so large or complex that they have extra layers between them. These are often called sub-layers, such as subfamily and subspecies. Not every classification path has sub-layers though.
 
@@ -85,31 +98,91 @@ Each layer of classification is more specific about the features and contains fe
 
 Imagine a giant movie with all sorts of creatures, from cuddly cats to buzzing bees. That's Animalia! Animals are multicellular (made up of many cells) and most can move around. They come in all shapes and sizes, but generally eat other organisms for energy. Examples: zebra and hummingbird.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256405", "alt": "", "heading": "Animals"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256464", "alt": "", "heading": "Animals"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256465", "alt": "", "heading": "Animals"} -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Three plains zebras standing in grass](../images/biology/classification/zebras.jpg)
+  <figcaption>Plains zebras<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Plains_zebras_%28Equus_quagga%29_Maputo.jpg">Charles J. Sharp</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A hummingbird hovering in flight](../images/biology/classification/hummingbird.jpg)
+  <figcaption>A volcano hummingbird<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Volcano_hummingbird_%28Selasphorus_flammula%29_female_in_flight_3.jpg">Charles J. Sharp</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Plants**
 
 Think of a giant, colourful garden. Plantae are multicellular organisms that can make their own food using sunlight, through a process called photosynthesis. They have cell walls for support and come in all sorts of shapes and sizes, from towering trees to tiny mosses. Examples: oak tree and fern.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256406", "alt": "", "heading": "Plants"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256410", "alt": "", "heading": "Plants"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256466", "alt": "", "heading": "Plants"} -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A large oak tree in a field](../images/biology/classification/oak-tree.jpg)
+  <figcaption>An English oak tree<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Quercus_robur_RF.jpg">Robert Flogaus-Faust</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Green fern fronds](../images/biology/classification/fern.jpg)
+  <figcaption>Fern fronds<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Fern_fronds_%2825974023984%29.jpg">USFWS/Southeast</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Fungi**
 
 Fungi are like the decomposers (the recyclers) of the biological world. Most are multicellular (though some, like yeast, are single cells), and they are different from plants and animals. They absorb nutrients from dead organisms, or by living in a partnership with plants (like mycorrhizae on tree roots!). Examples: mushrooms and mould.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256411", "alt": "", "heading": "Fungi"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256467", "alt": "", "heading": "Fungi"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256468", "alt": "", "heading": "Fungi"} -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A red and white spotted fly agaric mushroom](../images/biology/classification/fly-agaric-mushroom.jpg)
+  <figcaption>A fly agaric mushroom (poisonous!)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Amanita_muscaria_tyndrum.jpg">Tim Bekaert</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A slice of bread covered in patches of mould](../images/biology/classification/mouldy-bread.jpg)
+  <figcaption>Mould growing on bread<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mouldy_bread.jpg">Matt Wharton</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Protists**
 
 Protista are a grab bag of mostly single-celled organisms, like a one-person party! Some are like animals (zoa) and move around, while others are like plants (phyto) and contain chlorophyll for photosynthesis. Some, like amoeba, can even change their shape! Examples: amoeba and algae.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256412", "alt": "", "heading": "Protists"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256407", "alt": "", "heading": "Protists"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256469", "alt": "", "heading": "Protists"} -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![An amoeba under a microscope with finger-like extensions](../images/biology/classification/amoeba.jpg)
+  <figcaption>An amoeba changes shape to move and feed<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Amoeba_proteus_locomotive_form.jpg">SmallRex</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Green spherical Volvox algae under a microscope](../images/biology/classification/volvox-algae.jpg)
+  <figcaption><em>Volvox</em>, a green alga that forms hollow balls of cells<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mikrofoto.de-volvox-4.jpg">Frank Fox</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 DE</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Monera**
 
 Monera might seem simple, but these single-celled wonders are everywhere! This kingdom is further divided into Bacteria and Archaea. Bacteria can be found almost anywhere, while Archaea often live in extreme environments like hot springs. They are both vital for life on Earth. Examples: *Escherichia coli* (*E. coli*) bacteria and thermophiles (heat-loving archaea).
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256470", "alt": "", "heading": "Monera"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256471", "alt": "", "heading": "Monera"} --> <!-- IMAGE TODO {"stem": "images/biology/classification/8256472", "alt": "", "heading": "Monera"} -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Coloured electron microscope image of rod-shaped E. coli bacteria](../images/biology/classification/e-coli.jpg)
+  <figcaption><em>E. coli</em> bacteria, magnified thousands of times<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_%287316101966%29.jpg">NIAID</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Aerial view of a hot spring ringed with bright orange and yellow](../images/biology/classification/grand-prismatic-spring.jpg)
+  <figcaption>Grand Prismatic Spring, USA. The orange rings are heat-loving microbes (thermophiles)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg">Jim Peaco, National Park Service</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 ## Dichotomous keys
 
@@ -131,23 +204,42 @@ They can be used for things outside of science too, but they are a primary tool 
 
 ### Types of keys
 
+All three examples below identify the same six Australian animals, so you can compare how each type is set out.
+
 **Branched keys**
 
 A branched key is drawn like a tree, with each question splitting into two branches.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256458", "alt": "", "heading": "Types of Keys"} --><!-- IMAGE TODO {"stem": "images/biology/classification/8256463", "alt": "", "heading": "Types of Keys"} -->
+<figure markdown="span">
+  ![Branched key: Has fur? Yes: Lays eggs? platypus or kangaroo. No: Has feathers? Yes: Can it fly? kookaburra or emu. No: Dry, scaly skin? blue-tongue lizard or green tree frog](../images/biology/classification/branched-key-australian-animals.svg)
+  <figcaption>A branched key. Start at the top and follow the branches.</figcaption>
+</figure>
 
 **Nested keys**
 
 Nested keys are similar to branching keys, but a little more regimented in format. Branching can end up a little chaotic when a key is large.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256462", "alt": "", "heading": "Types of Keys"} -->
+<figure markdown="span">
+  ![Nested key with indented paired statements leading to platypus, kangaroo, kookaburra, emu, blue-tongue lizard and green tree frog](../images/biology/classification/nested-key-australian-animals.svg)
+  <figcaption>The same key, nested. Each pair of choices is indented under the one before.</figcaption>
+</figure>
 
 **Tabular or linked keys**
 
 These keys are written as a numbered table or list of paired statements. Your answer sends you to another number, or tells you what the organism is.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256459", "alt": "", "heading": "Types of Keys"} --><!-- IMAGE TODO {"stem": "images/biology/classification/8256461", "alt": "", "heading": "Types of Keys"} -->
+| Step | Statement | Go to |
+| --- | --- | --- |
+| 1a | Has fur | 2 |
+| 1b | Does not have fur | 3 |
+| 2a | Lays eggs | **Platypus** |
+| 2b | Does not lay eggs | **Kangaroo** |
+| 3a | Has feathers | 4 |
+| 3b | Does not have feathers | 5 |
+| 4a | Can fly | **Kookaburra** |
+| 4b | Cannot fly | **Emu** |
+| 5a | Dry, scaly skin | **Blue-tongue lizard** |
+| 5b | Moist, smooth skin | **Green tree frog** |
 
 There are a few other types, but these are the most common.
 
@@ -159,7 +251,10 @@ How you set out your key depends on the type of key you are creating, but they n
 
 *Think of it like this:* 🕵️ Think about playing "Guess Who". If you just go through the names ("Is it Clyde?", "Is it Bonnie?" and so on), you will get there eventually. You might get lucky on your first guess, but it's not likely. If you start with "Are they female?" and "Are they wearing a hat?" you will narrow down your choices much faster and have a better chance of winning.
 
-<!-- IMAGE TODO {"stem": "images/biology/classification/8256460", "alt": "", "heading": "How to build a dichotomous keys"} -->
+<figure markdown="span">
+  ![A poor question, Is it a kangaroo?, splits eight animals 1 and 7. A good question, Does it have fur?, splits them 4 and 4](../images/biology/classification/good-vs-poor-key-questions.svg)
+  <figcaption>Good questions split the group roughly in half.</figcaption>
+</figure>
 
 ### Stretch: make a digital key
 
@@ -167,7 +262,7 @@ For an added challenge you could create a digital, interactive key. Check out th
 
 <div class="video"><iframe src="https://www.youtube.com/embed/T91MS_2fhQ8?si=xcbsConjULv2u9aT" title="Interactive Dichotomy Keys: how to make an interactive key in PowerPoint or Slides" loading="lazy" allowfullscreen></iframe></div>
 
-You can play with the finished product here: Interactive Mr Men Key<!-- FILE TODO {"stem": "files/8256504", "text": "Interactive Mr Men Key", "source": "https://learn.sasc.nsw.edu.au/courses/55418/files/8256504?wrap=1"} -->
+You can play with the finished product here: [Interactive Mr Men Key](../files/interactive-key-mr-men.ppsx){ download } (a PowerPoint show: open it and click your way through the key).
 
 ## Key words
 

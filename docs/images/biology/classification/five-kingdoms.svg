@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The five kingdoms of living things</title>
+  <desc id="d">All living things branch into five kingdoms. Animals: many cells, eat other organisms, most can move, e.g. zebra. Plants: many cells, make their own food by photosynthesis, cell walls, e.g. fern. Fungi: mostly many cells, absorb food from dead or living things, e.g. mushroom. Protists: mostly one cell, with a nucleus, some animal-like and some plant-like, e.g. amoeba. Monera: one cell, no nucleus, e.g. bacteria.</desc>
+  <defs><style>
+    .h{font-size:19px;font-weight:800;fill:#fff;text-anchor:middle}
+    .t{font-size:14px;fill:#263238;text-anchor:middle}
+    .k{font-size:12px;font-weight:700;fill:#607d8b;text-anchor:middle;letter-spacing:.06em}
+    .e{font-size:14px;font-style:italic;fill:#37474f;text-anchor:middle}
+    .ln{stroke:#90a4ae;stroke-width:2.5;fill:none}
+  </style></defs>
+  <rect width="860" height="440" rx="16" fill="#fafafa"/>
+  <rect x="300" y="18" width="260" height="46" rx="23" fill="#00695c"/>
+  <text x="430" y="48" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">All living things</text>
+  <path class="ln" d="M430 64V88M93 88H767M93 88V104M261 88V104M430 88V104M599 88V104M767 88V104"/>
+
+  <g transform="translate(18,104)">
+    <rect width="150" height="316" rx="12" fill="#fff" stroke="#e53935" stroke-width="2"/>
+    <path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v32H0z" fill="#e53935"/>
+    <text class="h" x="75" y="29">Animals</text>
+    <text class="k" x="75" y="72">CELLS</text><text class="t" x="75" y="92">many</text>
+    <text class="k" x="75" y="124">FOOD</text><text class="t" x="75" y="144">eat other</text><text class="t" x="75" y="162">organisms</text>
+    <text class="k" x="75" y="194">ALSO</text><text class="t" x="75" y="214">most can move</text><text class="t" x="75" y="232">no cell walls</text>
+    <text class="k" x="75" y="270">EXAMPLES</text><text class="e" x="75" y="290">zebra, hummingbird</text>
+  </g>
+  <g transform="translate(186,104)">
+    <rect width="150" height="316" rx="12" fill="#fff" stroke="#43a047" stroke-width="2"/>
+    <path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v32H0z" fill="#43a047"/>
+    <text class="h" x="75" y="29">Plants</text>
+    <text class="k" x="75" y="72">CELLS</text><text class="t" x="75" y="92">many</text>
+    <text class="k" x="75" y="124">FOOD</text><text class="t" x="75" y="144">make their own</text><text class="t" x="75" y="162">(photosynthesis)</text>
+    <text class="k" x="75" y="194">ALSO</text><text class="t" x="75" y="214">cell walls</text><text class="t" x="75" y="232">chloroplasts</text>
+    <text class="k" x="75" y="270">EXAMPLES</text><text class="e" x="75" y="290">oak tree, fern</text>
+  </g>
+  <g transform="translate(355,104)">
+    <rect width="150" height="316" rx="12" fill="#fff" stroke="#8d6e63" stroke-width="2"/>
+    <path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v32H0z" fill="#8d6e63"/>
+    <text class="h" x="75" y="29">Fungi</text>
+    <text class="k" x="75" y="72">CELLS</text><text class="t" x="75" y="92">mostly many</text><text class="t" x="75" y="110">(yeast has one)</text>
+    <text class="k" x="75" y="138">FOOD</text><text class="t" x="75" y="158">absorb it from</text><text class="t" x="75" y="176">dead things</text>
+    <text class="k" x="75" y="206">ALSO</text><text class="t" x="75" y="226">decomposers</text><text class="t" x="75" y="244">(recyclers)</text>
+    <text class="k" x="75" y="270">EXAMPLES</text><text class="e" x="75" y="290">mushroom, mould</text>
+  </g>
+  <g transform="translate(524,104)">
+    <rect width="150" height="316" rx="12" fill="#fff" stroke="#8e24aa" stroke-width="2"/>
+    <path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v32H0z" fill="#8e24aa"/>
+    <text class="h" x="75" y="29">Protists</text>
+    <text class="k" x="75" y="72">CELLS</text><text class="t" x="75" y="92">mostly one</text><text class="t" x="75" y="110">(with a nucleus)</text>
+    <text class="k" x="75" y="138">FOOD</text><text class="t" x="75" y="158">some eat food,</text><text class="t" x="75" y="176">some make it</text>
+    <text class="k" x="75" y="206">ALSO</text><text class="t" x="75" y="226">a "grab bag"</text><text class="t" x="75" y="244">kingdom</text>
+    <text class="k" x="75" y="270">EXAMPLES</text><text class="e" x="75" y="290">amoeba, algae</text>
+  </g>
+  <g transform="translate(692,104)">
+    <rect width="150" height="316" rx="12" fill="#fff" stroke="#1e88e5" stroke-width="2"/>
+    <path d="M0 12a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v32H0z" fill="#1e88e5"/>
+    <text class="h" x="75" y="29">Monera</text>
+    <text class="k" x="75" y="72">CELLS</text><text class="t" x="75" y="92">one</text><text class="t" x="75" y="110">(no nucleus)</text>
+    <text class="k" x="75" y="138">FOOD</text><text class="t" x="75" y="158">many different</text><text class="t" x="75" y="176">ways</text>
+    <text class="k" x="75" y="206">ALSO</text><text class="t" x="75" y="226">found almost</text><text class="t" x="75" y="244">everywhere</text>
+    <text class="k" x="75" y="270">EXAMPLES</text><text class="e" x="75" y="290">bacteria, archaea</text>
+  </g>
+</svg>

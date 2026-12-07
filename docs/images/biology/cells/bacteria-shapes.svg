@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The three main shapes of bacteria</title>
+  <desc id="d">Cocci are round (sphere-shaped) and can form chains or clusters, for example Streptococcus. Bacilli are rod-shaped, for example E. coli. Spirilla are spiral-shaped, for example Spirillum.</desc>
+  <defs><style>
+    .n{font-size:20px;font-weight:700;text-anchor:middle;fill:#263238}
+    .s{font-size:15px;text-anchor:middle;fill:#455a64}
+    .e{font-size:14px;text-anchor:middle;fill:#607d8b;font-style:italic}
+    .b{fill:#b2dfdb;stroke:#00695c;stroke-width:2.5}
+  </style></defs>
+  <rect width="800" height="300" rx="16" fill="#fafafa"/>
+
+  <g transform="translate(20,20)">
+    <rect width="240" height="260" rx="14" fill="#fff" stroke="#cfd8dc"/>
+    <g class="b">
+      <circle cx="60" cy="70" r="16"/><circle cx="92" cy="70" r="16"/><circle cx="124" cy="70" r="16"/><circle cx="156" cy="70" r="16"/><circle cx="188" cy="70" r="16"/>
+      <circle cx="90" cy="130" r="16"/><circle cx="122" cy="130" r="16"/><circle cx="154" cy="130" r="16"/>
+      <circle cx="106" cy="102" r="16"/><circle cx="138" cy="102" r="16"/><circle cx="106" cy="158" r="16"/><circle cx="138" cy="158" r="16"/>
+    </g>
+    <text class="n" x="120" y="208">Cocci</text>
+    <text class="s" x="120" y="230">round · chains or clusters</text>
+    <text class="e" x="120" y="250">e.g. Streptococcus</text>
+  </g>
+
+  <g transform="translate(280,20)">
+    <rect width="240" height="260" rx="14" fill="#fff" stroke="#cfd8dc"/>
+    <g class="b">
+      <rect x="40" y="50" width="80" height="30" rx="15" transform="rotate(-15 80 65)"/>
+      <rect x="130" y="70" width="80" height="30" rx="15" transform="rotate(20 170 85)"/>
+      <rect x="60" y="120" width="80" height="30" rx="15" transform="rotate(8 100 135)"/>
+      <rect x="140" y="140" width="70" height="28" rx="14" transform="rotate(-30 175 154)"/>
+    </g>
+    <path d="M40 65c-14 4-18 14-30 10M210 100c14 10 6 22 20 30" stroke="#00695c" stroke-width="2" fill="none"/>
+    <text class="n" x="120" y="208">Bacilli</text>
+    <text class="s" x="120" y="230">rod-shaped</text>
+    <text class="e" x="120" y="250">e.g. E. coli</text>
+  </g>
+
+  <g transform="translate(540,20)">
+    <rect width="240" height="260" rx="14" fill="#fff" stroke="#cfd8dc"/>
+    <g fill="none" stroke="#00695c" stroke-width="12" stroke-linecap="round">
+      <path d="M40 70q15-25 30 0t30 0t30 0t30 0t30 0"/>
+      <path d="M50 140q15-25 30 0t30 0t30 0t30 0"/>
+    </g>
+    <g fill="none" stroke="#b2dfdb" stroke-width="7" stroke-linecap="round">
+      <path d="M40 70q15-25 30 0t30 0t30 0t30 0t30 0"/>
+      <path d="M50 140q15-25 30 0t30 0t30 0t30 0"/>
+    </g>
+    <text class="n" x="120" y="208">Spirilla</text>
+    <text class="s" x="120" y="230">spiral-shaped</text>
+    <text class="e" x="120" y="250">e.g. Spirillum</text>
+  </g>
+</svg>
