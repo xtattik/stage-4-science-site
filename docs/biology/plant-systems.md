@@ -22,7 +22,10 @@ Just like your body, a plant has **organs** that each do a special job. A flower
 | 🍃 **Leaves** | Make food by **photosynthesis**; swap gases with the air |
 | 🌺 **Flowers** | Make seeds so the plant can reproduce |
 
-<!-- DIAGRAM TODO: a labelled diagram of a flowering plant showing the roots, stem, leaves and flower, with the root system (below ground) and the shoot system (above ground) marked. -->
+<figure markdown="span">
+  ![A labelled flowering plant: flower, leaves and stem above the ground form the shoot system; the roots below the ground form the root system](../images/biology/plant-systems/plant-parts.svg){ width="520" }
+  <figcaption>The four main organs of a flowering plant, and its two systems.</figcaption>
+</figure>
 
 **Two systems**
 
@@ -75,7 +78,10 @@ Near the tips of roots are thousands of tiny **root hairs**. Each one is a long,
 
 *Think of it like this:* 🧻 A fluffy bath towel soaks up water much better than a smooth plastic sheet. The towel is covered in tiny loops, giving it a huge surface area. Root hairs do the same thing for roots!
 
-<!-- DIAGRAM TODO: a diagram or photo of root hairs near the tip of a root, showing many thin hair-like cells sticking out into the soil, with a label for a root hair. -->
+<figure markdown="span">
+  ![A root tip covered in fine root hairs, with a close-up showing that one root hair is a long thin part of a single root cell reaching between soil particles](../images/biology/plant-systems/root-hairs.svg)
+  <figcaption>Root hairs grow just behind the root tip. Each one is part of a single cell, reaching between the soil particles to soak up water.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Root hairs are just like the hair on your head.
@@ -89,6 +95,11 @@ Near the tips of roots are thousands of tiny **root hairs**. Each one is a long,
 | One thick main root growing straight down, with smaller roots coming off it | Lots of thin roots spreading out in all directions, all about the same size |
 | Good for reaching water deep underground | Good for soaking up rain near the surface and holding soil together |
 | Examples: carrot, dandelion, radish | Examples: grass, wheat, rice |
+
+<figure markdown="span">
+  ![Left: a carrot with one thick taproot. Right: grass with many thin fibrous roots spreading out](../images/biology/plant-systems/taproot-vs-fibrous.svg)
+  <figcaption>A taproot (left) and fibrous roots (right).</figcaption>
+</figure>
 
 ### Minerals
 
@@ -113,7 +124,10 @@ Inside the stem are bundles of tiny tubes called **vascular bundles**. Each bund
 
 *Think of it like this:* 🏠 A house has **water pipes** bringing water in, and you also need **food delivered** to every room. A plant's xylem is the water pipes; its phloem is the food delivery service.
 
-<!-- DIAGRAM TODO: a stem cross-section showing the vascular bundles arranged in a ring, with the xylem and phloem in each bundle labelled. -->
+<figure markdown="span">
+  ![A stem cut across showing a ring of vascular bundles, with a close-up of one bundle: phloem on the outside, xylem on the inside](../images/biology/plant-systems/stem-cross-section.svg)
+  <figcaption>Inside a stem. Each vascular bundle has phloem (food) on the outside and xylem (water) on the inside.</figcaption>
+</figure>
 
 ### Xylem and phloem
 
@@ -143,6 +157,11 @@ Inside the stem are bundles of tiny tubes called **vascular bundles**. Each bund
 
 If you stand a stick of **celery** (or a white flower) in water with food colouring for a day, the colour travels up the stem. Cut the celery across and you'll see coloured dots. Those are the **xylem** tubes that carried the coloured water up. A white flower will even change colour!
 
+<figure markdown="span">
+  ![A celery stalk standing in blue water with blue lines running up it, and the cut stalk showing a row of blue dots: the xylem tubes](../images/biology/plant-systems/celery-xylem.svg)
+  <figcaption>Try it yourself! Cut the celery across and the blue dots show you the xylem.</figcaption>
+</figure>
+
 **Why ring-barking kills a tree**
 
 If a full ring of bark is stripped from around a tree trunk, the **phloem** is cut. Food made in the leaves can no longer reach the roots. The roots slowly starve, and the whole tree dies, even though the xylem (and the water supply) is still fine.
@@ -160,6 +179,11 @@ This loss of water from the leaves is called **transpiration**, and the constant
 *Think of it like this:* 🥤 It's like **sucking on a drinking straw**. When you suck at the top, the drink is pulled up the whole straw. The leaves are doing the sucking (by losing water), and the xylem is the straw.
 
 A big tree can move **hundreds of litres** of water a day this way. Transpiration happens faster on **hot, dry, windy, sunny** days.
+
+<figure markdown="span">
+  ![Animated plant: blue water moves from the roots up the xylem to the leaves and evaporates out; orange food moves from the leaves through the phloem down to the roots and up to the flower](../images/biology/plant-systems/transport-in-plants-animated.svg)
+  <figcaption>Water and food on the move (animated). Water (blue) only goes up, in the xylem. Food (orange) goes wherever it's needed, in the phloem.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Plants have a heart that pumps water up.
@@ -190,7 +214,10 @@ Leaves are usually **thin and flat**, with a big surface to catch as much sunlig
 | **Spongy layer** | Loosely packed cells with air spaces, so gases can move around inside the leaf |
 | **Lower epidermis** | The bottom "skin", with lots of tiny holes called **stomata** |
 
-<!-- DIAGRAM TODO: a labelled leaf cross-section showing the waxy cuticle, upper epidermis, palisade layer, spongy layer, a vein (xylem and phloem), lower epidermis, and a stoma with its two guard cells. -->
+<figure markdown="span">
+  ![A 3D cut-away of a leaf showing the cuticle, upper epidermis, palisade layer, spongy layer, lower epidermis, and a stoma with its guard cells](../images/biology/plant-systems/leaf-cross-section.png){ width="600" }
+  <figcaption>Inside a leaf. Find each layer from the table above, then look for a stoma and its two guard cells at the bottom.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg">Zephyris</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 *Think of it like this:* 🥪 A leaf is like a **sandwich**. The epidermis layers are the bread, and the palisade and spongy layers are the filling, where all the action happens.
 
@@ -204,6 +231,11 @@ Leaves are usually **thin and flat**, with a big surface to catch as much sunlig
 - **Out:** oxygen (made by photosynthesis) and water vapour (transpiration)
 
 This swapping of gases is called **gas exchange**.
+
+<figure markdown="span">
+  ![Coloured electron microscope image of a single stoma on a tomato leaf: a small opening between two curved guard cells](../images/biology/plant-systems/stoma-sem.jpg){ width="400" }
+  <figcaption>A single stoma on a tomato leaf, magnified thousands of times. The two sausage-shaped guard cells open and close the hole in the middle.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomato_leaf_stomate_1-color.jpg">Photohound</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Why open and close?**
 
@@ -235,6 +267,20 @@ An **adaptation** is a feature that helps a living thing survive where it lives.
 - 🌲 **Pine needles:** thin and waxy, losing less water and shedding snow.
 - 🌴 **Rainforest plants:** often have huge leaves to catch the small amount of light that reaches the forest floor, and pointy "drip tips" to let heavy rain run off.
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Two long, narrow river red gum leaves side by side, one showing its top and one its underside; they look almost the same](../images/biology/plant-systems/gum-leaves.jpg)
+  <figcaption>Two river red gum leaves, top and underside. They look almost the same because they hang edge-on, so both sides get similar light<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_isobilateral_leaves_IMG_1997c.jpg">JonRichfield</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A cactus covered in sharp spines](../images/biology/plant-systems/cactus-spines.jpg)
+  <figcaption>Cactus leaves have become spines<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cactus_with_spines_%2810868904536%29.jpg">John Tann</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 ## Photosynthesis
 
 ### How plants make food
@@ -258,6 +304,11 @@ As a chemical equation, it looks like this:
 | **Light energy** (in) | From the Sun, trapped by **chlorophyll** |
 | **Glucose** (out) | A sugar, the plant's food. Carried around the plant in the phloem. |
 | **Oxygen** (out) | Released into the air through the stomata |
+
+<figure markdown="span">
+  ![Animated diagram of a leaf: light, carbon dioxide and water go in; oxygen and glucose come out](../images/biology/plant-systems/photosynthesis-animated.svg)
+  <figcaption>Photosynthesis in one picture (animated): what goes in, and what comes out.</figcaption>
+</figure>
 
 *Think of it like this:* 🎂 **Baking a cake.** Photosynthesis is like a recipe:
 

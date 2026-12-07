@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Arteries, veins and capillaries compared</title>
+  <desc id="d">Cross-sections of three blood vessels. An artery has a thick, muscular, stretchy wall and a narrow space inside, and carries blood away from the heart. A vein has a thin wall, a wide space and a valve, and carries blood back to the heart. A capillary has a wall only one cell thick, so narrow that red blood cells pass in single file, and swaps materials with cells.</desc>
+  <defs><style>
+    .n{font-size:20px;font-weight:700;text-anchor:middle}
+    .s{font-size:14px;text-anchor:middle;fill:#37474f}
+    .lb{font-size:13px;fill:#546e7a}
+    .ld{stroke:#78909c;stroke-width:1.2}
+  </style></defs>
+  <rect width="860" height="330" rx="16" fill="#fafafa"/>
+
+  <!-- artery -->
+  <g transform="translate(145,130)">
+    <circle r="82" fill="#ef9a9a" stroke="#b71c1c" stroke-width="3"/>
+    <circle r="64" fill="#e57373"/>
+    <circle r="56" fill="#ffcdd2" stroke="#b71c1c" stroke-width="1.5"/>
+    <circle r="28" fill="#c62828"/>
+    <line class="ld" x1="58" y1="-58" x2="95" y2="-95"/><text class="lb" x="40" y="-100">thick muscle wall</text>
+    <line class="ld" x1="0" y1="0" x2="-70" y2="-102"/><text class="lb" x="-125" y="-108">narrow space</text>
+  </g>
+  <text class="n" x="145" y="252" fill="#c62828">Artery</text>
+  <text class="s" x="145" y="274">carries blood AWAY from the heart</text>
+  <text class="s" x="145" y="294">high pressure: you feel your pulse here</text>
+
+  <!-- vein -->
+  <g transform="translate(430,130)">
+    <circle r="78" fill="#90caf9" stroke="#1565c0" stroke-width="3"/>
+    <circle r="68" fill="#bbdefb" stroke="#1565c0" stroke-width="1.5"/>
+    <circle r="62" fill="#7b1f2a"/>
+    <path d="M-62 -6Q-20 -2 0 30Q20 -2 62 -6" fill="none" stroke="#e3f2fd" stroke-width="6" stroke-linecap="round"/>
+    <line class="ld" x1="55" y1="-50" x2="90" y2="-92"/><text class="lb" x="60" y="-100">thin wall</text>
+    <line class="ld" x1="-30" y1="6" x2="-80" y2="-96"/><text class="lb" x="-130" y="-102">valve stops backflow</text>
+  </g>
+  <text class="n" x="430" y="252" fill="#1565c0">Vein</text>
+  <text class="s" x="430" y="274">carries blood BACK to the heart</text>
+  <text class="s" x="430" y="294">wide space, low pressure</text>
+
+  <!-- capillary -->
+  <g transform="translate(715,130)">
+    <rect x="-110" y="-26" width="220" height="52" rx="26" fill="#fce4ec" stroke="#ad1457" stroke-width="2"/>
+    <rect x="-104" y="-16" width="208" height="32" rx="16" fill="#fff8f8"/>
+    <g fill="#e53935" stroke="#b71c1c" stroke-width="1"><ellipse cx="-70" cy="0" rx="11" ry="13"/><ellipse cx="-30" cy="0" rx="11" ry="13"/><ellipse cx="10" cy="0" rx="11" ry="13"/><ellipse cx="50" cy="0" rx="11" ry="13"/></g>
+    <g stroke="#43a047" stroke-width="2.5" stroke-linecap="round" fill="#43a047">
+      <path d="M-50 32v26"/><path d="M-56 50l6 10 6-10z"/>
+      <path d="M30 58V34"/><path d="M24 40l6-10 6 10z" fill="#8d6e63"/>
+    </g>
+    <text class="lb" x="-85" y="82">O₂ and food out</text><text class="lb" x="20" y="82" fill="#6d4c41">waste in</text>
+    <line class="ld" x1="-100" y1="-24" x2="-112" y2="-60"/><text class="lb" x="-150" y="-66">wall one cell thick</text>
+    <line class="ld" x1="50" y1="-12" x2="70" y2="-60"/><text class="lb" x="40" y="-66">single file</text>
+  </g>
+  <text class="n" x="715" y="252" fill="#ad1457">Capillary</text>
+  <text class="s" x="715" y="274">swaps oxygen, food and waste</text>
+  <text class="s" x="715" y="294">with your cells</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How a virus makes copies of itself</title>
+  <desc id="d">Five pictures in order. 1 Attach: a virus sticks to the outside of a host cell. 2 Inject: its genetic material goes into the cell. 3 Take over: the cell is forced to make virus parts. 4 Assemble: the parts join into many new viruses. 5 Burst out: the cell breaks open and the new viruses escape to infect more cells.</desc>
+  <defs>
+    <style>
+      .cell{fill:#fff3e0;stroke:#ef6c00;stroke-width:3}
+      .n{font-size:16px;font-weight:700;text-anchor:middle;fill:#263238}
+      .s{font-size:13px;text-anchor:middle;fill:#546e7a}
+      .num{font-size:13px;font-weight:800;fill:#fff;text-anchor:middle}
+    </style>
+    <g id="v"><circle r="9" fill="#ef5350" stroke="#b71c1c" stroke-width="1.5"/><path d="M0 -9v-4M0 9v4M-9 0h-4M9 0h4M6 6l3 3M-6 -6l-3 -3M6 -6l3 -3M-6 6l-3 3" stroke="#b71c1c" stroke-width="1.5"/><path d="M-4 0c2-3 4 3 8 0" stroke="#4a148c" stroke-width="1.5" fill="none"/></g>
+    <g id="vs"><circle r="6" fill="#ef5350" stroke="#b71c1c" stroke-width="1.2"/><path d="M0 -6v-3M0 6v3M-6 0h-3M6 0h3" stroke="#b71c1c" stroke-width="1.2"/></g>
+  </defs>
+  <rect width="900" height="320" rx="16" fill="#fafafa"/>
+  <text x="450" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#00695c">A virus turns a cell into a virus factory</text>
+
+  <!-- 1 attach -->
+  <g transform="translate(95,150)">
+    <circle class="cell" r="62"/><circle r="18" fill="#ffcc80"/>
+    <use href="#v" x="0" y="-76"/>
+  </g>
+  <circle cx="45" cy="250" r="12" fill="#c62828"/><text class="num" x="45" y="255">1</text>
+  <text class="n" x="100" y="256">Attach</text><text class="s" x="95" y="278">sticks to a host cell</text>
+
+  <!-- 2 inject -->
+  <g transform="translate(270,150)">
+    <circle class="cell" r="62"/><circle r="18" fill="#ffcc80"/>
+    <circle cx="0" cy="-76" r="9" fill="none" stroke="#b71c1c" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <path d="M0 -66C-6 -50 6 -40 0 -26" stroke="#7b1fa2" stroke-width="3" fill="none"/>
+  </g>
+  <circle cx="220" cy="250" r="12" fill="#c62828"/><text class="num" x="220" y="255">2</text>
+  <text class="n" x="275" y="256">Inject</text><text class="s" x="270" y="278">genetic material goes in</text>
+
+  <!-- 3 take over -->
+  <g transform="translate(445,150)">
+    <circle class="cell" r="62"/><circle r="18" fill="#ffcc80"/>
+    <g stroke="#7b1fa2" stroke-width="2.5" fill="none"><path d="M-40 -20c4-6 8 6 12 0M20 -36c4-6 8 6 12 0M-30 30c4-6 8 6 12 0M28 26c4-6 8 6 12 0"/></g>
+    <g fill="none" stroke="#b71c1c" stroke-width="1.5"><circle cx="-36" cy="4" r="6"/><circle cx="34" cy="2" r="6"/><circle cx="0" cy="-40" r="6"/><circle cx="-6" cy="40" r="6"/></g>
+  </g>
+  <circle cx="395" cy="250" r="12" fill="#c62828"/><text class="num" x="395" y="255">3</text>
+  <text class="n" x="450" y="256">Take over</text><text class="s" x="445" y="278">cell makes virus parts</text>
+
+  <!-- 4 assemble -->
+  <g transform="translate(620,150)">
+    <circle class="cell" r="62"/>
+    <use href="#vs" x="-30" y="-30"/><use href="#vs" x="0" y="-38"/><use href="#vs" x="30" y="-28"/><use href="#vs" x="-40" y="0"/><use href="#vs" x="-12" y="-6"/><use href="#vs" x="16" y="0"/><use href="#vs" x="40" y="8"/><use href="#vs" x="-28" y="28"/><use href="#vs" x="2" y="26"/><use href="#vs" x="28" y="34"/>
+  </g>
+  <circle cx="570" cy="250" r="12" fill="#c62828"/><text class="num" x="570" y="255">4</text>
+  <text class="n" x="625" y="256">Assemble</text><text class="s" x="620" y="278">new viruses are built</text>
+
+  <!-- 5 burst -->
+  <g transform="translate(800,150)">
+    <path class="cell" d="M-40 -44C-20 -62 20 -62 40 -44L30 -30L52 -10C60 20 40 50 10 60L0 44L-14 60C-44 50 -62 20 -54 -10L-34 -24z"/>
+    <use href="#vs" x="-60" y="-56"/><use href="#vs" x="62" y="-60"/><use href="#vs" x="78" y="-20"/><use href="#vs" x="74" y="40"/><use href="#vs" x="-74" y="30"/><use href="#vs" x="-80" y="-10"/><use href="#vs" x="0" y="80"/><use href="#vs" x="40" y="74"/><use href="#vs" x="-10" y="-4"/><use href="#vs" x="16" y="20"/>
+  </g>
+  <circle cx="750" cy="250" r="12" fill="#c62828"/><text class="num" x="750" y="255">5</text>
+  <text class="n" x="805" y="256">Burst out</text><text class="s" x="800" y="278">off to infect more cells</text>
+</svg>

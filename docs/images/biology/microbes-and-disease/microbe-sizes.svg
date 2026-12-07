@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How small are microbes? A size comparison</title>
+  <desc id="d">Left, magnified about 4000 times: the width of a human hair is a wide band; one of your body cells is a circle much narrower than the hair; a bacterium is a tiny speck. Right, zoomed in 20 times more: the bacterium is now a large rod, and a virus is a small dot beside it, about 10 to 100 times smaller.</desc>
+  <defs><style>.lb{font-size:15px;fill:#263238}.s{font-size:13px;fill:#546e7a}.h{font-size:17px;font-weight:700;fill:#00695c}</style></defs>
+  <rect width="860" height="360" rx="16" fill="#fafafa"/>
+
+  <!-- left -->
+  <text class="h" x="30" y="34">Magnified about 4000×</text>
+  <rect x="40" y="60" width="280" height="250" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/>
+  <g stroke="#bcaaa4" stroke-width="2"><path d="M60 60L50 310M110 60L105 310M170 60L172 310M230 60L236 310M290 60L300 310"/></g>
+  <text class="lb" x="180" y="300" text-anchor="middle" font-weight="700" fill="#5d4037">width of one human hair</text>
+  <circle cx="130" cy="150" r="40" fill="#ffcdd2" stroke="#c62828" stroke-width="2.5"/><circle cx="125" cy="146" r="12" fill="#ad1457"/>
+  <text class="lb" x="130" y="215" text-anchor="middle" font-weight="700" fill="#c62828">a body cell</text>
+  <rect x="236" y="148" width="9" height="4" rx="2" fill="#00897b"/>
+  <rect x="222" y="134" width="36" height="32" fill="none" stroke="#00796b" stroke-width="2" stroke-dasharray="4 3"/>
+  <text class="lb" x="240" y="122" text-anchor="middle" fill="#00796b" font-weight="700">bacterium</text>
+  <text class="s" x="250" y="240" text-anchor="middle">(a virus is too</text><text class="s" x="250" y="255" text-anchor="middle">small to see here!)</text>
+  <path d="M258 134L440 70M258 166L440 320" stroke="#00796b" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- right -->
+  <text class="h" x="460" y="34">Zoomed in 20× more</text>
+  <rect x="440" y="60" width="400" height="260" rx="12" fill="#e0f2f1" stroke="#00796b" stroke-width="2"/>
+  <rect x="490" y="160" width="200" height="70" rx="35" fill="#80cbc4" stroke="#00695c" stroke-width="3"/>
+  <path d="M520 195c20-20 40 20 60 0s40 20 60 0" fill="none" stroke="#004d40" stroke-width="2.5"/>
+  <path d="M690 195c20 0 30-20 50-10s30 20 50 0" fill="none" stroke="#00695c" stroke-width="2"/>
+  <text class="lb" x="590" y="260" text-anchor="middle" font-weight="700" fill="#00695c">bacterium</text>
+  <g transform="translate(770 120)">
+    <circle r="7" fill="#ef5350" stroke="#b71c1c" stroke-width="1.5"/>
+    <g stroke="#b71c1c" stroke-width="1.5"><path d="M0 -7v-4M0 7v4M-7 0h-4M7 0h4M5 5l3 3M-5 -5l-3 -3M5 -5l3 -3M-5 5l-3 3"/></g>
+  </g>
+  <path d="M770 140V150" stroke="#546e7a"/><text class="lb" x="770" y="105" text-anchor="middle" font-weight="700" fill="#c62828">virus</text>
+  <text class="s" x="640" y="300" text-anchor="middle">A virus is often 10 to 100 times smaller than a bacterium.</text>
+  <text class="s" x="180" y="340" text-anchor="middle">About 50 bacteria side by side would just stretch across a hair.</text>
+</svg>

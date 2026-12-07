@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Muscles work in pairs: biceps and triceps</title>
+  <desc id="d">Two side views of an arm. Bending the arm: the biceps at the front contracts, becoming short and fat, and pulls the forearm up while the triceps at the back relaxes. Straightening the arm: the triceps contracts and pulls the forearm down while the biceps relaxes.</desc>
+  <defs><style>
+    .bone{stroke:#b0bec5;stroke-width:14;stroke-linecap:round;fill:none}
+    .bi{stroke:#e53935;stroke-linecap:round;fill:none}
+    .tri{stroke:#1e88e5;stroke-linecap:round;fill:none}
+    .lb{font-size:15px;fill:#263238}
+    .h{font-size:19px;font-weight:700;text-anchor:middle;fill:#00695c}
+    .s{font-size:14px;fill:#546e7a;text-anchor:middle}
+    .ld{stroke:#78909c;stroke-width:1.2}
+  </style></defs>
+  <rect width="760" height="380" rx="16" fill="#fafafa"/>
+
+  <!-- bending -->
+  <text class="h" x="190" y="36">Bending your arm</text>
+  <g transform="translate(110,0)">
+    <circle cx="60" cy="70" r="16" fill="#cfd8dc"/>
+    <path class="bone" d="M60 70V230"/>
+    <path class="bone" d="M60 230L190 140"/>
+    <circle cx="198" cy="134" r="14" fill="#ffccbc" stroke="#bf8a75" stroke-width="2"/>
+    <path class="tri" stroke-width="12" d="M50 86Q36 160 52 236"/>
+    <path class="bi" stroke-width="34" d="M74 92Q104 150 84 210"/>
+    <path d="M100 150c10 -6 18 -2 22 4" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <line class="ld" x1="214" y1="160" x2="236" y2="200"/><text class="lb" x="214" y="218" fill="#c62828" font-weight="700">Biceps contracts</text>
+  <text class="lb" x="214" y="236" font-size="13" fill="#546e7a">(shorter and fatter: pulls)</text>
+  <line class="ld" x1="148" y1="200" x2="60" y2="250"/><text class="lb" x="20" y="268" fill="#1565c0" font-weight="700">Triceps relaxes</text>
+  <text class="s" x="190" y="340">The biceps pulls the forearm UP</text>
+
+  <!-- straightening -->
+  <text class="h" x="570" y="36">Straightening your arm</text>
+  <g transform="translate(490,0)">
+    <circle cx="60" cy="70" r="16" fill="#cfd8dc"/>
+    <path class="bone" d="M60 70V230"/>
+    <path class="bone" d="M60 230L74 318"/>
+    <circle cx="76" cy="328" r="14" fill="#ffccbc" stroke="#bf8a75" stroke-width="2"/>
+    <path class="bi" stroke-width="12" d="M72 88Q84 170 70 252"/>
+    <path class="tri" stroke-width="32" d="M46 92Q20 150 48 222"/>
+  </g>
+  <line class="ld" x1="520" y1="200" x2="452" y2="262"/><text class="lb" x="392" y="280" fill="#1565c0" font-weight="700">Triceps contracts</text>
+  <text class="lb" x="392" y="298" font-size="13" fill="#546e7a">(pulls)</text>
+  <line class="ld" x1="568" y1="170" x2="640" y2="140"/><text class="lb" x="640" y="134" fill="#c62828" font-weight="700">Biceps</text><text class="lb" x="640" y="152" fill="#c62828" font-weight="700">relaxes</text>
+  <text class="s" x="570" y="368">The triceps pulls the forearm DOWN</text>
+  <line x1="380" y1="60" x2="380" y2="350" stroke="#cfd8dc" stroke-width="2"/>
+</svg>

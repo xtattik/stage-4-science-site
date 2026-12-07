@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Photosynthesis: what goes in and what comes out (animated)</title>
+  <desc id="d">A leaf in the middle. Going in: light energy from the Sun, carbon dioxide from the air through the stomata, and water from the roots through the xylem. Coming out: oxygen into the air through the stomata, and glucose (sugar) carried away in the phloem. Word equation: carbon dioxide plus water gives glucose plus oxygen, using light energy.</desc>
+  <defs><style>
+    .ar{fill:none;stroke-width:8;stroke-linecap:round}
+    .mv{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 14;animation:m 1.2s linear infinite}
+    @keyframes m{to{stroke-dashoffset:-16}}
+    @media (prefers-reduced-motion: reduce){.mv{animation:none}}
+    .h{font-size:18px;font-weight:800}
+    .s{font-size:14px;fill:#455a64}
+  </style></defs>
+  <rect width="800" height="420" rx="16" fill="#fafafa"/>
+  <text x="200" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#546e7a">IN</text>
+  <text x="620" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#546e7a">OUT</text>
+
+  <!-- leaf -->
+  <path d="M260 210C300 120 420 100 520 150C560 170 580 200 590 210C560 240 500 290 400 290C320 290 280 250 260 210z" fill="#7cb342" stroke="#33691e" stroke-width="3"/>
+  <path d="M262 210C360 200 470 196 590 210" stroke="#33691e" stroke-width="2.5" fill="none"/>
+  <g stroke="#33691e" stroke-width="1.5" fill="none"><path d="M330 207L380 150M400 204L450 140M470 202L510 158M340 208L390 270M420 204L460 274M490 204L520 256"/></g>
+  <text x="425" y="186" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">chloroplasts make glucose</text>
+
+  <!-- light -->
+  <circle cx="90" cy="80" r="34" fill="#ffeb3b" stroke="#fbc02d" stroke-width="3"/>
+  <path class="ar" stroke="#fbc02d" d="M130 100L300 160"/><path class="mv" d="M130 100L300 160"/>
+  <text class="h" x="120" y="150" fill="#f57f17">Light energy</text><text class="s" x="120" y="170">from the Sun</text>
+
+  <!-- CO2 -->
+  <path class="ar" stroke="#78909c" d="M60 230H255"/><path class="mv" d="M60 230H255"/>
+  <text class="h" x="40" y="215" fill="#455a64">Carbon dioxide</text><text class="s" x="40" y="258">from the air, in through the stomata</text>
+
+  <!-- water -->
+  <path class="ar" stroke="#1e88e5" d="M150 380C200 340 250 300 300 250"/><path class="mv" d="M150 380C200 340 250 300 300 250"/>
+  <text class="h" x="40" y="330" fill="#1565c0">Water</text><text class="s" x="40" y="350">from the roots,</text><text class="s" x="40" y="368">up the xylem</text>
+
+  <!-- oxygen -->
+  <path class="ar" stroke="#26a69a" d="M560 170L740 110"/><path class="mv" d="M560 170L740 110"/>
+  <text class="h" x="620" y="90" fill="#00796b">Oxygen</text><text class="s" x="620" y="160">out into the air</text>
+
+  <!-- glucose -->
+  <path class="ar" stroke="#fb8c00" d="M520 270C580 320 640 350 740 360"/><path class="mv" d="M520 270C580 320 640 350 740 360"/>
+  <text class="h" x="590" y="300" fill="#e65100">Glucose (sugar)</text><text class="s" x="590" y="392">carried away in the phloem</text>
+
+  <rect x="230" y="318" width="340" height="44" rx="22" fill="#e8f5e9" stroke="#66bb6a"/>
+  <text x="400" y="346" text-anchor="middle" font-size="16" fill="#1b5e20" font-weight="700">carbon dioxide + water → glucose + oxygen</text>
+</svg>

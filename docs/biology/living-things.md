@@ -122,7 +122,10 @@ Salt or sugar crystals can **grow** bigger in a solution, and a broken crystal c
 
 *Think of it like this:* 💾 A virus is like a **USB stick with a computer virus on it**. Sitting on your desk, it does absolutely nothing. But plug it into a computer and the computer starts following its instructions, making copies and spreading them. The USB stick can't do anything without the computer, just like a virus can't do anything without a living cell.
 
-<!-- DIAGRAM TODO: a labelled image of a virus (for example a bacteriophage or a coronavirus), showing the protein coat and the genetic material inside. -->
+<figure markdown="span">
+  ![A coronavirus cut open, labelling the spike proteins, the outer coat and the genetic material (RNA) inside](../images/biology/microbes-and-disease/virus-structure-3d.jpg)
+  <figcaption>Inside a virus: just a coat of proteins wrapped around some genetic material. No cytoplasm, no nucleus, no cell membrane.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:3D_medical_animation_coronavirus_structure.jpg">scientificanimations.com</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 So is a virus alive? It only does **R** (reproduction) from MRS GREN, and it can't even do that by itself. Most scientists say viruses are **not living**, but some disagree. It's one of the big debates in biology!
 

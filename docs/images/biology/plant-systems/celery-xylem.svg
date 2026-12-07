@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The celery experiment: seeing the xylem</title>
+  <desc id="d">Left: a celery stalk standing in a glass of blue-coloured water, with blue lines running up the stalk and into the leaves. Right: the stalk cut across, showing a row of blue dots, which are the xylem tubes that carried the coloured water up.</desc>
+  <defs><style>.lb{font-size:16px;fill:#263238}.s{font-size:14px;fill:#546e7a}</style></defs>
+  <rect width="720" height="340" rx="16" fill="#fafafa"/>
+
+  <!-- glass -->
+  <path d="M90 200h120l-10 120H100z" fill="#bbdefb" opacity=".5" stroke="#90a4ae" stroke-width="3"/>
+  <path d="M94 240h112l-6 80H100z" fill="#1e88e5" opacity=".75"/>
+  <!-- celery -->
+  <path d="M136 310C132 230 130 140 140 70h24C172 140 170 230 166 310z" fill="#c5e1a5" stroke="#7cb342" stroke-width="2.5"/>
+  <g stroke="#1e88e5" stroke-width="2.5" fill="none"><path d="M142 300C140 220 140 150 146 76M151 300C150 220 150 150 152 74M160 300C160 220 160 150 158 76"/></g>
+  <g fill="#8bc34a" stroke="#558b2f" stroke-width="2">
+    <path d="M146 72C120 50 100 50 90 30C115 34 136 44 146 72z"/><path d="M158 72C180 44 200 40 220 30C206 54 184 64 158 72z"/><path d="M152 70C150 44 152 26 158 12C166 32 162 52 152 70z"/>
+  </g>
+  <g stroke="#1e88e5" stroke-width="1.6" fill="none"><path d="M146 70C126 54 110 48 98 36M158 70C176 52 196 44 212 34M152 68C152 48 154 32 157 18"/></g>
+  <text class="lb" x="236" y="110">blue lines run up</text><text class="lb" x="236" y="130">the stalk into the leaves</text>
+  <text class="s" x="216" y="290">← coloured water</text>
+
+  <!-- arrow -->
+  <path d="M330 200h60" stroke="#90a4ae" stroke-width="4"/><path d="M392 190l16 10-16 10z" fill="#90a4ae"/>
+  <text class="s" x="320" y="230">cut across</text>
+
+  <!-- cross-section -->
+  <path d="M440 210C440 150 500 120 560 120C620 120 680 150 680 210C680 240 650 250 620 236C600 226 580 222 560 222C540 222 520 226 500 236C470 250 440 240 440 210z" fill="#dcedc8" stroke="#7cb342" stroke-width="3"/>
+  <g fill="#1e88e5"><circle cx="465" cy="200" r="7"/><circle cx="492" cy="168" r="7"/><circle cx="527" cy="148" r="7"/><circle cx="560" cy="142" r="7"/><circle cx="593" cy="148" r="7"/><circle cx="628" cy="168" r="7"/><circle cx="655" cy="200" r="7"/></g>
+  <path d="M560 142L560 80" stroke="#546e7a" stroke-width="1.4"/><text class="lb" x="500" y="72" font-weight="700" fill="#1565c0">Xylem tubes</text>
+  <text class="s" x="460" y="290">The blue dots show where the</text><text class="s" x="460" y="310">coloured water travelled up.</text>
+</svg>

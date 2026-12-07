@@ -33,6 +33,11 @@ The three main types we'll look at are:
 
 *Think of it like this:* ⚽ If a bacterium was the size of a **soccer ball**, a virus would be about the size of a **marble** (or smaller), and one of your body cells would be the size of a **small car**.
 
+<figure markdown="span">
+  ![Size comparison: a human hair is far wider than a body cell, which is far bigger than a bacterium; zoomed in further, a virus is a tiny dot next to a bacterium](../images/biology/microbes-and-disease/microbe-sizes.svg)
+  <figcaption>Just how small? Even magnified 4000 times, a bacterium is a speck, and you need to zoom in 20 times more to see a virus.</figcaption>
+</figure>
+
 ### Most microbes are our friends!
 
 People often call microbes "germs", but **only a small number cause disease**. Many are really useful:
@@ -73,7 +78,10 @@ A microbe that causes disease is called a **pathogen**. Pathogens can be bacteri
 - **DNA:** the instructions. In bacteria, the DNA floats loose in the cytoplasm. **Bacteria have no nucleus!**
 - **Flagellum** (some bacteria): a whip-like tail that spins to help it swim.
 
-<!-- DIAGRAM TODO: a labelled diagram of a bacterial cell showing the cell wall, cell membrane, cytoplasm, a loop of DNA floating loose (no nucleus) and a flagellum. -->
+<figure markdown="span">
+  ![Labelled diagram of a bacterial cell showing the cell wall, cell membrane, cytoplasm, ribosomes, loose loop of DNA (nucleoid), pili and flagellum](../images/biology/cells/prokaryote-cell.svg)
+  <figcaption>A bacterial cell. Notice there's no nucleus: the DNA floats loose in the cytoplasm.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Average_prokaryote_cell-_en.svg">Mariana Ruiz Villarreal (LadyofHats)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Bacteria have a nucleus like our cells.
@@ -83,6 +91,11 @@ A microbe that causes disease is called a **pathogen**. Pathogens can be bacteri
 ### Shapes
 
 Bacteria come in three main shapes: **round** (balls), **rod-shaped** (sausages) and **spiral** (corkscrews). Scientists use the shape to help identify them.
+
+<figure markdown="span">
+  ![The three main bacteria shapes: round cocci, rod-shaped bacilli and spiral spirilla](../images/biology/cells/bacteria-shapes.svg)
+  <figcaption>The three main shapes of bacteria.</figcaption>
+</figure>
 
 ### How bacteria reproduce
 
@@ -100,6 +113,11 @@ In perfect conditions (warm, moist, plenty of food), some bacteria can split eve
 | About 7 hours | Over **1 million!** |
 
 That's why leaving food out on a warm day is risky. A few bacteria can quickly become millions.
+
+<figure markdown="span">
+  ![One bacterium splits into two, then four, then eight, doubling every 20 minutes](../images/biology/microbes-and-disease/binary-fission.svg)
+  <figcaption>Binary fission: the number of bacteria doubles every 20 minutes.</figcaption>
+</figure>
 
 ### How bacteria make us sick
 
@@ -121,6 +139,11 @@ That's why leaving food out on a warm day is risky. A few bacteria can quickly b
 ### Treating bacterial disease: antibiotics
 
 **Antibiotics** are medicines that **kill bacteria** or stop them from multiplying. The first antibiotic, **penicillin**, was discovered by **Alexander Fleming** in 1928, when he noticed a mould killing bacteria in one of his dishes.
+
+<figure markdown="span">
+  ![A round glass disc containing a sample of penicillin mould, with a handwritten label](../images/biology/microbes-and-disease/fleming-penicillin-mould.jpg){ width="420" }
+  <figcaption>A sample of the penicillin mould, given away by Alexander Fleming himself in 1935.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sample_of_penicillin_mould_presented_by_Alexander_Fleming_to_Douglas_Macleod%2C_1935_%289672239344%29.jpg">Science Museum London / Science and Society Picture Library</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Antibiotics work on all germs.
@@ -149,7 +172,15 @@ A **virus** is a tiny package made of just two main parts:
 
 That's it! No cytoplasm, no nucleus, no cell membrane. On its own, a virus **can't do anything**. It can't move, eat, grow or reproduce.
 
-<!-- DIAGRAM TODO: a labelled diagram of a virus (for example a coronavirus or a bacteriophage) showing the protein coat and the genetic material inside. -->
+<figure markdown="span">
+  ![A coronavirus cut open, labelling the spike proteins, the outer coat and the genetic material (RNA) inside](../images/biology/microbes-and-disease/virus-structure-3d.jpg)
+  <figcaption>Inside a coronavirus: a coat of proteins around the genetic material (RNA)<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:3D_medical_animation_coronavirus_structure.jpg">scientificanimations.com</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Illustration of the outside of a coronavirus: a grey ball covered in red spikes](../images/biology/microbes-and-disease/sars-cov-2-cdc.jpg){ width="300" }
+  <figcaption>The outside of the virus that causes COVID-19<br><span class="credit">Illustration: <a href="https://commons.wikimedia.org/wiki/File:SARS-CoV-2_without_background.png">Alissa Eckert and Dan Higgins, CDC</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Viruses are tiny bacteria.
@@ -167,6 +198,11 @@ A **host** is the living thing a virus uses to make copies of itself.
 5. 💥 **Burst out:** the new viruses burst out of the cell (often destroying it) and go on to infect more cells.
 
 *Think of it like this:* 🏭 A virus is like someone sneaking into a **toy factory** and swapping the instructions on every machine. Now, instead of making toys, the whole factory makes copies of the intruder, until the factory is so full it bursts open, and hundreds of intruders head off to find new factories.
+
+<figure markdown="span">
+  ![Five steps: a virus attaches to a cell, injects its genetic material, takes over the cell to make virus parts, assembles new viruses, and they burst out](../images/biology/microbes-and-disease/virus-copying-steps.svg)
+  <figcaption>The five steps of a virus making copies of itself.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A virus can multiply on a door handle.
@@ -222,7 +258,15 @@ Fungi can't make their own food like plants do. Instead, they release **digestiv
 
 *Think of it like this:* 🧽 Imagine if you could pour a special liquid on your dinner that turned it into soup, and then just soak it up through your skin like a sponge. That's how fungi eat!
 
-<!-- DIAGRAM TODO: photos of mould growing on bread, and a labelled diagram of hyphae and spores showing the network of threads and the spores being released. -->
+<figure markdown="span">
+  ![A slice of bread covered in patches of mould](../images/biology/classification/mouldy-bread.jpg)
+  <figcaption>Mould on bread: the fuzzy patches are masses of hyphae<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mouldy_bread.jpg">Matt Wharton</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Bread cut open: hyphae threads spread through the bread well beyond the visible fuzzy patch, and spore cases on top release drifting spores](../images/biology/microbes-and-disease/mould-hyphae-spores-animated.svg)
+  <figcaption>What's going on inside (animated). The hyphae spread much further than the patch you can see.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** If I cut the mould off bread, the rest is fine.
@@ -316,6 +360,20 @@ Pathogens need a way to get from one person to the next. The main ways are:
 | 🍔 **Food and water** | Eating food or drinking water that has pathogens in it | Food poisoning, cholera |
 | 🦟 **Animal carriers (vectors)** | An animal such as a mosquito, tick or flea carries the pathogen and passes it on through a bite | Ross River virus and dengue fever (mosquitoes), malaria (mosquitoes), plague (fleas) |
 | 🩸 **Blood and body fluids** | Pathogens pass through blood, for example by sharing needles | Some types of hepatitis |
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Photo of a man sneezing, with a spray of tiny droplets lit up in front of his face](../images/biology/microbes-and-disease/sneeze.jpg)
+  <figcaption>A sneeze sprays out thousands of tiny droplets. That's why you sneeze into your elbow!<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sneeze.JPG">James Gathany, CDC</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Close-up of a black and white striped mosquito feeding on skin](../images/biology/microbes-and-disease/mosquito.jpg)
+  <figcaption>A mosquito: the world's most dangerous vector<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aedes_aegypti_CDC-Gathany.jpg">James Gathany, CDC</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Vectors: the disease carriers**
 

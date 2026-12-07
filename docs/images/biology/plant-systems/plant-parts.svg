@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Parts of a flowering plant</title>
+  <desc id="d">A labelled flowering plant. Above the ground is the shoot system: the flower, leaves and stem. Below the ground is the root system: the roots.</desc>
+  <defs><style>
+    .lb{font-size:17px;fill:#263238}
+    .ld{stroke:#78909c;stroke-width:1.4}
+    .br{fill:none;stroke:#00796b;stroke-width:3}
+    .sys{font-size:17px;font-weight:700;fill:#00695c}
+  </style></defs>
+  <rect width="640" height="560" rx="16" fill="#e3f2fd"/>
+  <path d="M0 330H640V544a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#a1887f"/>
+  <path d="M0 330H640" stroke="#6d4c41" stroke-width="3"/>
+  <text x="20" y="322" font-size="13" fill="#5d4037" font-weight="700">ground level</text>
+
+  <!-- roots -->
+  <g stroke="#f5deb3" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M300 330V470"/>
+    <path d="M300 360L240 410L205 450M240 410L250 470"/>
+    <path d="M300 370L365 420L395 470M365 420L350 480"/>
+    <path d="M300 420L260 470L245 510M300 430L340 490"/>
+    <path d="M300 470L290 520M300 470L320 515"/>
+  </g>
+  <!-- stem -->
+  <path d="M300 330C298 260 304 190 300 110" stroke="#558b2f" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- leaves -->
+  <g fill="#7cb342" stroke="#33691e" stroke-width="2">
+    <path d="M300 260C260 230 215 240 190 262C225 285 270 282 300 260z"/>
+    <path d="M300 205C340 170 390 175 412 198C380 225 330 228 300 205z"/>
+    <path d="M300 160C268 132 228 136 208 156C238 178 276 178 300 160z"/>
+  </g>
+  <g stroke="#33691e" stroke-width="1.5" fill="none"><path d="M300 260L200 262M300 205L405 198M300 160L215 156"/></g>
+  <!-- flower -->
+  <g fill="#f48fb1" stroke="#ad1457" stroke-width="2">
+    <ellipse cx="300" cy="62" rx="16" ry="26"/><ellipse cx="300" cy="118" rx="16" ry="26"/>
+    <ellipse cx="272" cy="90" rx="26" ry="16"/><ellipse cx="328" cy="90" rx="26" ry="16"/>
+    <ellipse cx="281" cy="70" rx="14" ry="22" transform="rotate(-45 281 70)"/><ellipse cx="319" cy="70" rx="14" ry="22" transform="rotate(45 319 70)"/>
+    <ellipse cx="281" cy="110" rx="14" ry="22" transform="rotate(45 281 110)"/><ellipse cx="319" cy="110" rx="14" ry="22" transform="rotate(-45 319 110)"/>
+  </g>
+  <circle cx="300" cy="90" r="14" fill="#fdd835" stroke="#f9a825" stroke-width="2"/>
+
+  <!-- labels -->
+  <line class="ld" x1="268" y1="76" x2="150" y2="60"/><text class="lb" x="60" y="60">Flower</text>
+  <line class="ld" x1="215" y1="255" x2="120" y2="230"/><text class="lb" x="60" y="230">Leaf</text>
+  <line class="ld" x1="300" y1="300" x2="150" y2="300"/><text class="lb" x="60" y="300">Stem</text>
+  <line class="ld" x1="230" y1="430" x2="130" y2="420"/><text class="lb" x="60" y="420">Roots</text>
+
+  <!-- system brackets -->
+  <path class="br" d="M470 40h14v282h-14"/>
+  <text class="sys" x="496" y="170">Shoot system</text><text x="496" y="192" font-size="14" fill="#455a64">above the ground</text>
+  <path class="br" d="M470 338h14v190h-14"/>
+  <text class="sys" x="496" y="430">Root system</text><text x="496" y="452" font-size="14" fill="#3e2723">below the ground</text>
+</svg>

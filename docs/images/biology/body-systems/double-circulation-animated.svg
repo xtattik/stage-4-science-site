@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How blood flows around the body (animated)</title>
+  <desc id="d">Animated loop. Oxygen-poor blood (blue) from the body enters the right atrium, passes to the right ventricle and is pumped to the lungs. It picks up oxygen, returns as oxygen-rich blood (red) to the left atrium, passes to the left ventricle and is pumped out to the body, where it drops off oxygen and returns to the heart.</desc>
+  <defs>
+    <style>
+      .v{fill:none;stroke-width:14;stroke-linejoin:round}
+      .red{stroke:#e53935}.blue{stroke:#1e88e5}
+      .flow{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-dasharray:4 22;animation:flow 1.4s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-26}}
+      @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+      .ch{font-size:13px;font-weight:700;fill:#fff;text-anchor:middle}
+      .lb{font-size:15px;fill:#263238;text-anchor:middle}
+      .sm{font-size:13px;fill:#546e7a;text-anchor:middle}
+    </style>
+    <marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e88e5"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e53935"/></marker>
+  </defs>
+  <rect width="800" height="540" rx="16" fill="#fafafa"/>
+  <text x="400" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#00695c">Blood makes two loops: heart → lungs → heart → body</text>
+
+  <!-- lungs -->
+  <rect x="300" y="50" width="200" height="70" rx="30" fill="#f8bbd0" stroke="#ad1457" stroke-width="2"/>
+  <text class="lb" x="400" y="80" font-weight="700">Lungs</text>
+  <text class="sm" x="400" y="100">blood picks up oxygen</text>
+
+  <!-- body -->
+  <rect x="300" y="440" width="200" height="70" rx="20" fill="#ffe0b2" stroke="#ef6c00" stroke-width="2"/>
+  <text class="lb" x="400" y="470" font-weight="700">Body cells</text>
+  <text class="sm" x="400" y="490">blood drops off oxygen</text>
+
+  <!-- vessels -->
+  <path class="v blue" d="M330 305H250V85H300" marker-end="url(#ab)"/>
+  <path class="flow" d="M330 305H250V85H292"/>
+  <path class="v red" d="M500 85H550V245H470" marker-end="url(#arr)"/>
+  <path class="flow" d="M500 85H550V245H478"/>
+  <path class="v red" d="M470 315H600V475H500" marker-end="url(#arr)"/>
+  <path class="flow" d="M470 315H600V475H508"/>
+  <path class="v blue" d="M300 475H200V245H330" marker-end="url(#ab)"/>
+  <path class="flow" d="M300 475H200V245H322"/>
+
+  <!-- heart chambers -->
+  <rect x="330" y="215" width="68" height="60" rx="10" fill="#1e88e5"/>
+  <rect x="330" y="280" width="68" height="70" rx="10" fill="#1565c0"/>
+  <rect x="402" y="215" width="68" height="60" rx="10" fill="#e53935"/>
+  <rect x="402" y="280" width="68" height="70" rx="10" fill="#c62828"/>
+  <text class="ch" x="364" y="242">Right</text><text class="ch" x="364" y="258">atrium</text>
+  <text class="ch" x="364" y="312">Right</text><text class="ch" x="364" y="328">ventricle</text>
+  <text class="ch" x="436" y="242">Left</text><text class="ch" x="436" y="258">atrium</text>
+  <text class="ch" x="436" y="312">Left</text><text class="ch" x="436" y="328">ventricle</text>
+  <text class="lb" x="400" y="372" font-weight="700">Heart</text>
+
+  <!-- vessel names -->
+  <text class="sm" x="250" y="72" fill="#1565c0">to the lungs</text>
+  <text class="sm" x="560" y="72" fill="#c62828">back from the lungs</text>
+  <text class="sm" x="660" y="400" fill="#c62828">out to the body</text>
+  <text class="sm" x="660" y="418" fill="#c62828">(aorta)</text>
+  <text class="sm" x="140" y="400" fill="#1565c0">back from the body</text>
+  <text class="sm" x="140" y="418" fill="#1565c0">(vena cava)</text>
+
+  <!-- key -->
+  <g transform="translate(610,120)">
+    <rect width="160" height="80" rx="10" fill="#fff" stroke="#cfd8dc"/>
+    <rect x="14" y="18" width="26" height="12" rx="4" fill="#e53935"/><text x="48" y="29" font-size="13" fill="#263238">oxygen-rich</text>
+    <rect x="14" y="48" width="26" height="12" rx="4" fill="#1e88e5"/><text x="48" y="59" font-size="13" fill="#263238">oxygen-poor</text>
+  </g>
+  <text x="400" y="532" text-anchor="middle" font-size="12" fill="#78909c">We are facing the person, so their right side is on our left. (Real blood is always red: blue is just a colour code.)</text>
+</svg>

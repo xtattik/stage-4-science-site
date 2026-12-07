@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Taproot and fibrous roots compared</title>
+  <desc id="d">Left: a carrot-like plant with one thick main root growing straight down and small roots coming off it. Right: a grass plant with many thin roots of similar size spreading out in all directions.</desc>
+  <defs><style>
+    .h{font-size:20px;font-weight:700;text-anchor:middle}
+    .s{font-size:14px;fill:#3e2723;text-anchor:middle}
+  </style></defs>
+  <rect width="760" height="360" rx="16" fill="#e3f2fd"/>
+  <path d="M0 110H760V344a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#bcaaa4"/>
+  <path d="M0 110H760" stroke="#6d4c41" stroke-width="3"/>
+  <line x1="380" y1="20" x2="380" y2="340" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- taproot -->
+  <g fill="#7cb342" stroke="#33691e" stroke-width="2">
+    <path d="M190 108C170 70 150 50 140 30C165 45 182 70 190 108z"/><path d="M190 108C192 70 196 45 200 20C208 50 204 80 190 108z"/><path d="M190 108C210 75 230 55 248 42C236 70 214 92 190 108z"/>
+  </g>
+  <path d="M170 112C170 190 182 250 190 290C198 250 210 190 210 112z" fill="#ff9800" stroke="#e65100" stroke-width="2.5"/>
+  <g stroke="#ffcc80" stroke-width="2" fill="none" stroke-linecap="round"><path d="M175 150l-30 12M205 170l30 10M180 210l-26 16M200 235l24 14M187 270l-18 18"/></g>
+  <text class="h" x="190" y="40" fill="#e65100" dx="-120">Taproot</text>
+  <text class="s" x="190" y="318">one thick main root going deep</text>
+  <text class="s" x="190" y="338">e.g. carrot, dandelion, radish</text>
+
+  <!-- fibrous -->
+  <g stroke="#689f38" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M570 108L540 30M570 108L560 22M570 108L580 26M570 108L600 34M570 108L618 50M570 108L522 50"/>
+  </g>
+  <g stroke="#f5deb3" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M570 112C540 150 500 180 470 200M570 112C550 160 530 210 520 250M570 112C565 170 560 230 556 270M570 112C580 170 590 220 600 262M570 112C600 160 630 200 660 220M570 112C610 140 650 160 690 170M570 112C530 130 490 150 450 160"/>
+    <path d="M520 165l-10 30M600 180l12 28M548 200l-14 20M640 170l16 16"/>
+  </g>
+  <text class="h" x="570" y="40" fill="#558b2f" dx="95">Fibrous roots</text>
+  <text class="s" x="570" y="318">many thin roots spreading out</text>
+  <text class="s" x="570" y="338">e.g. grass, wheat, rice</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Water and food moving through a plant (animated)</title>
+  <desc id="d">Animated diagram. Blue: water enters the roots, travels up the xylem in the stem to the leaves, and evaporates out of the stomata as water vapour (transpiration). Orange: food (sugar) made in the leaves travels through the phloem down to the roots and up to the flower.</desc>
+  <defs><style>
+    .w{fill:none;stroke:#1e88e5;stroke-width:5;stroke-linecap:round;stroke-dasharray:3 13;animation:up 1.2s linear infinite}
+    .f{fill:none;stroke:#fb8c00;stroke-width:5;stroke-linecap:round;stroke-dasharray:3 13;animation:up 1.6s linear infinite}
+    .vap{fill:none;stroke:#90caf9;stroke-width:3;stroke-linecap:round;animation:rise 2.4s ease-in infinite}
+    @keyframes up{to{stroke-dashoffset:-16}}
+    @keyframes rise{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-36px);opacity:0}}
+    @media (prefers-reduced-motion: reduce){.w,.f,.vap{animation:none}.vap{opacity:1}}
+    .lb{font-size:16px;fill:#263238}
+    .h{font-size:16px;font-weight:700}
+  </style></defs>
+  <rect width="760" height="560" rx="16" fill="#e3f2fd"/>
+  <path d="M0 380H760V544a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#bcaaa4"/>
+  <path d="M0 380H760" stroke="#6d4c41" stroke-width="3"/>
+  <circle cx="680" cy="70" r="34" fill="#ffeb3b" stroke="#fbc02d" stroke-width="3"/>
+
+  <!-- plant body -->
+  <path d="M290 380V120" stroke="#9ccc65" stroke-width="34" stroke-linecap="round"/>
+  <g fill="#9ccc65" stroke="#558b2f" stroke-width="2">
+    <path d="M300 230C350 180 430 180 470 210C430 250 350 260 300 230z"/>
+    <path d="M280 290C230 245 150 248 112 276C150 310 230 316 280 290z"/>
+  </g>
+  <g fill="#f48fb1" stroke="#ad1457" stroke-width="2"><circle cx="290" cy="80" r="22"/><circle cx="264" cy="96" r="18"/><circle cx="316" cy="96" r="18"/><circle cx="290" cy="112" r="16"/></g>
+  <circle cx="290" cy="92" r="10" fill="#fdd835"/>
+  <g stroke="#e0c9a6" stroke-width="10" stroke-linecap="round" fill="none"><path d="M290 380V500M290 410L220 470M290 420L360 480M290 450L250 520M290 455L335 525"/></g>
+
+  <!-- water: xylem (blue, up) -->
+  <path class="w" d="M220 470L284 414V250"/>
+  <path class="w" d="M360 480L284 424"/>
+  <path class="w" d="M284 250V240L440 212"/>
+  <path class="w" d="M284 300L130 278"/>
+  <!-- food: phloem (orange) -->
+  <path class="f" d="M440 222L298 244V420L250 520"/>
+  <path class="f" d="M298 244V120"/>
+
+  <!-- vapour -->
+  <g class="vap"><path d="M420 196c-6-8 6-14 0-22"/><path d="M445 200c-6-8 6-14 0-22"/></g>
+  <g class="vap" style="animation-delay:1.2s"><path d="M140 262c-6-8 6-14 0-22"/><path d="M168 258c-6-8 6-14 0-22"/></g>
+
+  <!-- labels -->
+  <text class="h" x="480" y="150" fill="#1565c0">3. Water evaporates out</text>
+  <text class="lb" x="480" y="170">of the stomata (transpiration)</text>
+  <text class="h" x="480" y="300" fill="#1565c0">2. Water is pulled up</text>
+  <text class="lb" x="480" y="320">the stem in the xylem</text>
+  <text class="h" x="420" y="450" fill="#1565c0">1. Roots take in water</text>
+  <text class="lb" x="420" y="470">from the soil</text>
+  <text class="h" x="30" y="150" fill="#e65100">Food (sugar) made in the</text>
+  <text class="lb" x="30" y="170">leaves travels in the phloem,</text>
+  <text class="lb" x="30" y="190">down to the roots and up</text>
+  <text class="lb" x="30" y="210">to the flower</text>
+
+  <!-- key -->
+  <g transform="translate(30,420)">
+    <rect width="180" height="70" rx="10" fill="#fff" opacity=".9"/>
+    <path d="M14 22h34" stroke="#1e88e5" stroke-width="5"/><text x="58" y="27" font-size="14">water (xylem)</text>
+    <path d="M14 50h34" stroke="#fb8c00" stroke-width="5"/><text x="58" y="55" font-size="14">food (phloem)</text>
+  </g>
+</svg>

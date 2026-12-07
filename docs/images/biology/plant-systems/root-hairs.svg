@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Root hairs near the tip of a root</title>
+  <desc id="d">Left: the tip of a root with many fine root hairs sticking out into the soil just behind the tip. Right: a close-up showing that each root hair is a long thin part of a single root cell, reaching between soil particles to soak up water.</desc>
+  <defs><style>
+    .lb{font-size:16px;fill:#263238}
+    .ld{stroke:#546e7a;stroke-width:1.4}
+    .h{stroke:#fff3e0;stroke-width:2;stroke-linecap:round}
+  </style></defs>
+  <rect width="800" height="360" rx="16" fill="#bcaaa4"/>
+  <g fill="#a1887f" opacity=".8"><circle cx="40" cy="60" r="14"/><circle cx="90" cy="300" r="18"/><circle cx="330" cy="70" r="12"/><circle cx="300" cy="320" r="16"/><circle cx="210" cy="40" r="10"/></g>
+
+  <!-- root -->
+  <path d="M30 180H300Q360 180 380 180Q360 160 300 160H30z" fill="#fff8e1" stroke="#bf9b6a" stroke-width="2"/>
+  <path d="M30 160H300Q352 162 380 180Q352 198 300 200H30z" fill="#fff8e1" stroke="#bf9b6a" stroke-width="2"/>
+  <g class="h">
+    <path d="M110 160l-8-40M125 160l3-48M140 160l-12-36M155 160l6-50M170 160l-6-44M185 160l10-40M200 160l-4-48M215 160l8-36M230 160l-6-30M245 160l4-24M260 160l2-14"/>
+    <path d="M110 200l-6 42M125 200l4 50M140 200l-10 38M155 200l8 46M170 200l-4 52M185 200l12 40M200 200l-6 46M215 200l6 36M230 200l-4 28M245 200l6 22M260 200l0 14"/>
+  </g>
+  <text class="lb" x="310" y="235">root tip</text>
+  <line class="ld" x1="150" y1="114" x2="120" y2="70"/><text class="lb" x="40" y="62" font-weight="700">Root hairs</text>
+  <text x="40" y="340" font-size="14" fill="#3e2723">Thousands of root hairs give a huge surface area for soaking up water.</text>
+
+  <!-- zoom -->
+  <path d="M160 108L460 40M160 252L460 320" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <rect x="460" y="40" width="320" height="280" rx="12" fill="#d7ccc8" stroke="#fff" stroke-width="3"/>
+  <g fill="#8d6e63"><circle cx="560" cy="100" r="26"/><circle cx="660" cy="80" r="22"/><circle cx="720" cy="140" r="24"/><circle cx="610" cy="160" r="18"/><circle cx="690" cy="210" r="16"/></g>
+  <g fill="#e3f2fd" opacity=".9"><circle cx="600" cy="120" r="8"/><circle cx="650" cy="130" r="9"/><circle cx="690" cy="170" r="7"/></g>
+  <rect x="470" y="250" width="300" height="60" fill="#fff8e1" stroke="#bf9b6a" stroke-width="2"/>
+  <path d="M520 250V310M600 250V310M680 250V310" stroke="#bf9b6a" stroke-width="2"/>
+  <path d="M600 250C600 220 620 180 650 150C670 130 690 120 705 115C690 125 676 140 662 158C640 186 626 216 626 250z" fill="#fff8e1" stroke="#bf9b6a" stroke-width="2"/>
+  <ellipse cx="640" cy="282" rx="12" ry="9" fill="#8d6e63"/>
+  <line class="ld" x1="672" y1="140" x2="740" y2="66"/><text class="lb" x="672" y="60" font-weight="700">Root hair</text>
+  <text class="lb" x="480" y="236" font-size="14">one root cell</text>
+  <text class="lb" x="560" y="200" font-size="13" fill="#0d47a1">water</text>
+</svg>

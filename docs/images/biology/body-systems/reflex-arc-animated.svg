@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A reflex arc: pulling your hand away from something hot (animated)</title>
+  <desc id="d">An animated signal travels from pain receptors in the hand along a sensory neuron to the spinal cord, across a relay neuron, and back out along a motor neuron to the arm muscle, which pulls the hand away. A fainter path shows a message also going up to the brain, which finds out afterwards.</desc>
+  <defs><style>
+    .nv{fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+    .pulse{fill:none;stroke:#ffd600;stroke-width:9;stroke-linecap:round;stroke-dasharray:26 1400;animation:go 3s linear infinite}
+    @keyframes go{from{stroke-dashoffset:26}to{stroke-dashoffset:-1180}}
+    @media (prefers-reduced-motion: reduce){.pulse{animation:none;stroke-dasharray:none;opacity:.35}}
+    .lb{font-size:15px;fill:#263238}
+    .num{font-size:13px;font-weight:800;fill:#fff;text-anchor:middle}
+  </style></defs>
+  <rect width="860" height="380" rx="16" fill="#fafafa"/>
+  <text x="430" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#00695c">A reflex: the message takes a shortcut through the spinal cord</text>
+
+  <!-- brain path (faint) -->
+  <path d="M150 140V62" stroke="#b0bec5" stroke-width="4" stroke-dasharray="6 8" fill="none"/>
+  <text class="lb" x="70" y="56" fill="#78909c">to the brain: finds out later</text>
+
+  <!-- spinal cord -->
+  <rect x="90" y="140" width="120" height="120" rx="50" fill="#eceff1" stroke="#607d8b" stroke-width="2.5"/>
+  <path d="M120 170c20 10 40 10 60 0v60c-20-10-40-10-60 0z" fill="#cfd8dc"/>
+  <text class="lb" x="96" y="290" font-weight="700">Spinal cord</text>
+
+  <!-- neurons -->
+  <path class="nv" stroke="#43a047" d="M700 270C560 300 330 300 185 215"/>
+  <path class="nv" stroke="#8e24aa" d="M185 215L140 200L185 180"/>
+  <path class="nv" stroke="#e53935" d="M185 180C330 110 460 100 540 112"/>
+
+  <!-- arm muscle -->
+  <ellipse cx="575" cy="112" rx="46" ry="22" fill="#ef9a9a" stroke="#c62828" stroke-width="2.5"/>
+  <text class="lb" x="540" y="78" font-weight="700" fill="#c62828">Arm muscle</text>
+  <text class="lb" x="640" y="118" font-size="13" fill="#546e7a">contracts: hand pulls away!</text>
+
+  <!-- hand and flame -->
+  <g transform="translate(700,250)">
+    <rect x="0" y="0" width="60" height="44" rx="14" fill="#ffccbc" stroke="#bf8a75" stroke-width="2"/>
+    <rect x="58" y="4" width="34" height="10" rx="5" fill="#ffccbc" stroke="#bf8a75" stroke-width="2"/>
+    <rect x="58" y="17" width="38" height="10" rx="5" fill="#ffccbc" stroke="#bf8a75" stroke-width="2"/>
+    <rect x="58" y="30" width="32" height="10" rx="5" fill="#ffccbc" stroke="#bf8a75" stroke-width="2"/>
+  </g>
+  <path d="M780 360c-26-8-30-34-12-58c2 14 10 18 14 10c2-12-4-20 6-34c4 18 22 30 16 58c-4 16-14 22-24 24z" fill="#ff7043" stroke="#e64a19" stroke-width="2"/>
+  <text class="lb" x="700" y="352" font-weight="700" fill="#e64a19">Hot!</text>
+
+  <!-- signal -->
+  <path class="pulse" d="M700 270C560 300 330 300 185 215L140 200L185 180C330 110 460 100 540 112"/>
+
+  <!-- step labels -->
+  <g>
+    <circle cx="282" cy="334" r="12" fill="#43a047"/><text class="num" x="282" y="339">1</text>
+    <text class="lb" x="300" y="340" fill="#2e7d32">Sensory neuron carries the "HOT!" message in</text>
+    <circle cx="232" cy="200" r="12" fill="#8e24aa"/><text class="num" x="232" y="205">2</text>
+    <text class="lb" x="250" y="214" fill="#6a1b9a">Relay neuron passes it straight across</text>
+    <circle cx="330" cy="118" r="12" fill="#e53935"/><text class="num" x="330" y="123">3</text>
+    <text class="lb" x="300" y="96" fill="#c62828">Motor neuron carries the order out</text>
+  </g>
+</svg>

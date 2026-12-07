@@ -24,7 +24,10 @@ Your body is organised in **levels**, from the smallest to the biggest:
 | **4. Organ system** | A group of **organs** working together | The circulatory system (heart, blood vessels, blood) |
 | **5. Organism** | A whole living thing, made of all its systems | You! |
 
-<!-- DIAGRAM TODO: the levels of organisation in the human body, shown as a sequence from left to right: a cell, a tissue, an organ (for example the heart), an organ system (for example the circulatory system) and the whole organism (a person), each labelled with an arrow to the next. -->
+<figure markdown="span">
+  ![Five pictures joined by arrows: a muscle cell, muscle tissue, the heart, the circulatory system and a whole person](../images/biology/body-systems/levels-of-organisation.svg)
+  <figcaption>The levels of organisation, from a single cell to a whole organism.</figcaption>
+</figure>
 
 *Think of it like this:*
 
@@ -68,6 +71,11 @@ It has three main parts: the **heart**, the **blood vessels** and the **blood**.
 
 *Think of it like this:* 🚚 The circulatory system is like a **delivery company**. The heart is the depot that sends trucks out, the blood vessels are the roads, and the blood is the trucks carrying the parcels (oxygen and food) to every house (cell), and picking up the rubbish on the way back.
 
+<figure markdown="span">
+  ![Animated loop: blood goes from the right side of the heart to the lungs, back to the left side of the heart, out to the body and back again](../images/biology/body-systems/double-circulation-animated.svg)
+  <figcaption>Blood makes two loops (animated). The right side of the heart sends blood to the lungs; the left side sends it to the rest of the body.</figcaption>
+</figure>
+
 ### The heart
 
 - A muscular **pump** about the size of your fist, in the middle of your chest.
@@ -75,7 +83,10 @@ It has three main parts: the **heart**, the **blood vessels** and the **blood**.
 - Each side has two chambers (four chambers in total), with **valves** that stop blood flowing backwards.
 - It beats about **100,000 times a day**, without ever taking a break!
 
-<!-- DIAGRAM TODO: a simple labelled diagram of the heart showing the four chambers (left and right atria and ventricles), the valves, and the main blood vessels going to and from the lungs and the body, with arrows for the direction of blood flow. -->
+<figure markdown="span">
+  ![Labelled diagram of the heart showing the right and left atria and ventricles, valves, the aorta, vena cava and pulmonary arteries and veins, with arrows for blood flow](../images/biology/body-systems/heart.svg){ width="520" }
+  <figcaption>Inside the heart. Blue shows blood coming back from the body; red shows oxygen-rich blood from the lungs. Arrows show which way it flows.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart_%28cropped%29.svg">Wapcaplet</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Your heart is on the left side of your chest.
@@ -91,6 +102,11 @@ It has three main parts: the **heart**, the **blood vessels** and the **blood**.
 | **Capillaries** | Swap oxygen, food and waste with the cells | Tiny, with walls only one cell thick, so things can pass through easily |
 
 Memory trick: **A**rteries carry blood **A**way from the heart.
+
+<figure markdown="span">
+  ![Cross-sections of an artery with a thick wall, a vein with a thin wall and a valve, and a capillary only one cell thick with red blood cells in single file](../images/biology/body-systems/blood-vessels.svg)
+  <figcaption>Arteries, veins and capillaries compared.</figcaption>
+</figure>
 
 If all your blood vessels were laid end to end, they'd stretch about **100,000 km**, which is more than twice around the Earth!
 
@@ -113,6 +129,11 @@ If all your blood vessels were laid end to end, they'd stretch about **100,000 k
 | 🩹 **Platelets** | Tiny cell pieces that help blood **clot** to stop bleeding and form scabs. |
 | 💧 **Plasma** | The yellowish **liquid** part of blood. Carries food, waste, and the blood cells. |
 
+<figure markdown="span">
+  ![Coloured electron microscope image of a red blood cell, a platelet and a white blood cell](../images/biology/cells/red-white-blood-cells.jpg)
+  <figcaption>From left: a red blood cell, a platelet and a white blood cell.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg">National Cancer Institute Electron Microscopy Facility</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 **Your pulse**
 
 Every time your heart beats, it pushes a surge of blood through your arteries. You can feel this as your **pulse** in your wrist or neck. A resting heart rate for most teenagers is around **60 to 100 beats per minute**. It goes up when you exercise, because your muscles need more oxygen.
@@ -131,7 +152,10 @@ The **respiratory system** (also called the **pulmonary** system, because *pulmo
 4. **Bronchioles.** The bronchi branch into smaller and smaller tubes.
 5. **Alveoli.** Tiny air sacs at the end of the bronchioles, where gases are swapped with the blood.
 
-<!-- DIAGRAM TODO: a labelled diagram of the respiratory system showing the nose and mouth, trachea, bronchi, bronchioles, lungs and diaphragm, with a close-up of a cluster of alveoli wrapped in capillaries. -->
+<figure markdown="span">
+  ![Labelled diagram of the respiratory system showing the nasal cavity, mouth, trachea, bronchi, bronchioles, lungs and diaphragm, with a close-up of alveoli](../images/biology/body-systems/respiratory-system.png){ width="560" }
+  <figcaption>The respiratory system. Follow the path air takes: nose and mouth, trachea, bronchi, bronchioles, then the alveoli (in the close-up).<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_en.svg">LadyofHats, Jmarchn</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 *Think of it like this:* 🌳 Your airways are like an **upside-down tree**. The trachea is the trunk, the bronchi are the big branches, the bronchioles are the twigs, and the alveoli are like bunches of tiny leaves (or grapes) at the ends.
 
@@ -141,6 +165,11 @@ The **alveoli** are where the magic happens. Each one is wrapped in a net of tin
 
 - **Oxygen** moves from the air in the alveoli **into the blood**.
 - **Carbon dioxide** moves from the blood **into the alveoli**, ready to be breathed out.
+
+<figure markdown="span">
+  ![Diagram of a cluster of alveoli at the end of a bronchiole, wrapped in a net of capillaries](../images/biology/body-systems/alveoli.svg){ width="520" }
+  <figcaption>A bunch of alveoli, wrapped in capillaries. This is where oxygen gets into your blood.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Alveolus_diagram.svg">LadyofHats</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 Alveoli are perfect for this because they are:
 
@@ -165,6 +194,11 @@ Your lungs have no muscles of their own. Breathing is done by the **diaphragm** 
 | Diaphragm **contracts** and moves **down** | Diaphragm **relaxes** and moves back **up** |
 | Ribs move **up and out** | Ribs move **down and in** |
 | Chest gets **bigger**, so air rushes **in** | Chest gets **smaller**, so air is pushed **out** |
+
+<figure markdown="span">
+  ![Animation of the lungs filling as the diaphragm moves down, and emptying as it moves back up](../images/biology/body-systems/breathing-diaphragm.gif){ width="440" }
+  <figcaption>Breathing in action (animated). Watch the diaphragm (green) move down as the lungs fill, then back up as they empty.<br><span class="credit">Animation: <a href="https://commons.wikimedia.org/wiki/File:Diaphragmatic_breathing.gif">John Pierce</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 *Think of it like this:* 💉 Pulling back the plunger of a **syringe** makes more space inside, so air rushes in. Pushing it in squeezes the air out. Your diaphragm works like the plunger.
 
@@ -206,7 +240,10 @@ The food you eat is made of big pieces (and big molecules) that are far too larg
 | 💧 **Large intestine** | **Water** is absorbed back into the body. Lots of helpful gut bacteria live here. What's left becomes solid waste (faeces). |
 | 🚽 **Rectum and anus** | Faeces are stored in the rectum and leave the body through the anus. |
 
-<!-- DIAGRAM TODO: a labelled diagram of the digestive system showing the mouth, oesophagus, stomach, small intestine, large intestine, rectum and anus, plus the liver, gall bladder and pancreas. -->
+<figure markdown="span">
+  ![Labelled diagram of the digestive system from mouth to anus, including the liver, gall bladder and pancreas](../images/biology/body-systems/digestive-system.png){ width="520" }
+  <figcaption>The digestive system. Find each organ from the table above, plus the helpers: the liver, gall bladder and pancreas.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg">Mariana Ruiz, Jmarchn</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Most digestion happens in the stomach.
@@ -217,6 +254,11 @@ The food you eat is made of big pieces (and big molecules) that are far too larg
     **Wrong idea:** The small intestine is small because it's short.
 
     **Actually:** It's actually longer than the large intestine! It's called "small" because it's **narrower**.
+
+<figure markdown="span">
+  ![Diagram of villi: finger-like folds on the inside wall of the small intestine, with a close-up of the cells covered in even tinier microvilli](../images/biology/body-systems/villi.png){ width="480" }
+  <figcaption>Villi line the small intestine. Each one is covered in even tinier bumps (microvilli), giving a huge surface area to absorb food.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Villi_%26_microvilli_of_small_intestine.svg">BallenaBlanca</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Food falls down to your stomach because of gravity.
@@ -251,7 +293,10 @@ An adult skeleton has **206 bones**. (Babies are born with around 300, but some 
 
 The **biggest** bone is the **femur** (thigh bone). The **smallest** is the **stapes**, a tiny bone in your ear about the size of a grain of rice.
 
-<!-- DIAGRAM TODO: a labelled diagram of the human skeleton showing the skull, ribs, backbone (vertebrae), pelvis, femur and the other main bones. -->
+<figure markdown="span">
+  ![Labelled diagram of the human skeleton from the front, including the skull, ribs, vertebrae, pelvis and femur](../images/biology/body-systems/skeleton.png){ width="380" }
+  <figcaption>The human skeleton. Can you find the skull, ribs, backbone (vertebrae), pelvis and femur?<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Human_skeleton_front_en.svg">LadyofHats (Mariana Ruiz Villarreal)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Bones are dead and dry.
@@ -269,6 +314,11 @@ A **joint** is where two bones meet. Different joints allow different movements:
 | **Pivot** | Turning or twisting | Neck (turning your head) |
 | **Fixed** | No movement | Skull |
 
+<figure markdown="span">
+  ![Diagram of the skeleton with close-ups of different joint types, including the hinge joint at the elbow, ball and socket at the hip and pivot joint in the neck](../images/biology/body-systems/synovial-joints.jpg){ width="480" }
+  <figcaption>Joints around the body. Look for the hinge (elbow), the ball and socket (hip) and the pivot (neck). It also shows a few extra types you don't need yet.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints.jpg">OpenStax College</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 - **Cartilage:** smooth, rubbery tissue on the ends of bones that stops them grinding together.
 - **Ligaments:** strong straps that hold **bone to bone** at a joint.
 
@@ -283,6 +333,11 @@ You have **over 600 muscles**. Muscles work by **contracting** (getting shorter 
 | **Skeletal muscle** | Attached to bones | **Voluntary**: you choose when to move them |
 | **Cardiac muscle** | Only in the heart | **Involuntary**: works on its own and never gets tired |
 | **Smooth muscle** | Walls of the stomach, intestines and blood vessels | **Involuntary**: works without you thinking about it |
+
+<figure markdown="span">
+  ![Three microscope images of muscle tissue: striped skeletal muscle, smooth muscle and branching cardiac muscle](../images/biology/body-systems/muscle-types.jpg){ width="320" }
+  <figcaption>The three muscle types under a microscope. From the top: skeletal (striped), smooth and cardiac.<br><span class="credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:414_Skeletal_Smooth_Cardiac.jpg">OpenStax College</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Tendons**
 
@@ -302,6 +357,11 @@ Muscles can only **pull**. They can never push. So they work in **pairs**: one m
 - To **bend** your arm, your **biceps** (front of upper arm) contracts and the triceps relaxes.
 - To **straighten** your arm, your **triceps** (back of upper arm) contracts and the biceps relaxes.
 
+<figure markdown="span">
+  ![Two arm diagrams: when bending, the biceps contracts and the triceps relaxes; when straightening, the triceps contracts and the biceps relaxes](../images/biology/body-systems/muscle-pair-biceps-triceps.svg)
+  <figcaption>The biceps and triceps take turns to pull.</figcaption>
+</figure>
+
 *Think of it like this:* 🪆 Muscles are like the **strings on a puppet**. You can pull a string to lift the puppet's arm, but you can't push with a string. You need a second string to pull it back down.
 
 !!! misconception "Common mix-up"
@@ -320,13 +380,21 @@ The **nervous system** is your body's **control and communication** system. It d
 - **Central nervous system (CNS):** the **brain** and **spinal cord**. This is where decisions are made.
 - **Peripheral nervous system:** all the **nerves** that branch out from the CNS to every part of your body.
 
+<figure markdown="span">
+  ![Diagram of the nervous system: the brain and spinal cord in yellow, and nerves in blue branching to every part of the body](../images/biology/body-systems/nervous-system.png){ width="420" }
+  <figcaption>The nervous system. The brain and spinal cord (yellow) are the CNS; the blue nerves branching everywhere make up the peripheral nervous system.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Nervous_system_diagram-en.svg">Medium69, Jmarchn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 *Think of it like this:* 📱 The brain is the **head office**, the spinal cord is the **main cable** running down from it, and the nerves are the **phone lines** connecting head office to every room in the building.
 
 **Neurons**
 
 Nerves are made of special cells called **neurons**. They are long and thin, like wires, and carry messages as tiny **electrical signals**. The fastest signals travel at over **400 km/h**, faster than a racing car!
 
-<!-- DIAGRAM TODO: a labelled diagram of a neuron showing the cell body with its nucleus, the dendrites, the long axon, and arrows showing the direction the electrical signal travels. -->
+<figure markdown="span">
+  ![A labelled neuron: dendrites, cell body with nucleus, axon with myelin sheath and axon endings, with a signal travelling from the dendrites to the endings](../images/biology/body-systems/neuron-animated.svg)
+  <figcaption>A neuron (animated). The yellow pulse shows the electrical signal travelling one way: in through the dendrites, along the axon, and out at the endings.</figcaption>
+</figure>
 
 **Stimulus and response**
 
@@ -346,6 +414,11 @@ Your brain weighs about **1.4 kg** and contains around **86 billion** neurons. I
 | **Cerebellum** (at the back, underneath) | Balance and coordination, keeping your movements smooth |
 | **Brain stem** (connects to the spinal cord) | Automatic jobs you don't think about: heartbeat, breathing, swallowing |
 
+<figure markdown="span">
+  ![Side view of the brain inside the head, labelling the cerebrum, cerebellum, brain stem and spinal cord](../images/biology/body-systems/brain-parts.jpg){ width="520" }
+  <figcaption>The main parts of the brain: the cerebrum, cerebellum and brain stem.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Major_parts_of_the_brain.jpg">Alan Hoofring, National Cancer Institute</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 The brain is protected by the **skull**, and the spinal cord by the bones of the **backbone** (vertebrae). Wearing a helmet for riding and sport helps protect your brain from injury.
 
 !!! misconception "Common mix-up"
@@ -363,6 +436,11 @@ The brain is protected by the **skull**, and the spinal cord by the bones of the
 A **reflex** is a super-fast, **automatic** response that happens **without thinking**. Examples: pulling your hand away from something hot, blinking when something flies at your eye, your knee kicking when a doctor taps it.
 
 Reflexes are fast because the message goes only as far as the **spinal cord** (or, for some reflexes like blinking, the brain stem) and straight back out to the muscles. It doesn't wait for the brain to decide. Your brain only finds out (and you feel the pain) a moment later.
+
+<figure markdown="span">
+  ![Animated reflex arc: a signal travels from the hand along a sensory neuron to the spinal cord, through a relay neuron, and back along a motor neuron to the arm muscle](../images/biology/body-systems/reflex-arc-animated.svg)
+  <figcaption>A reflex arc (animated). The message goes in to the spinal cord and straight back out to the muscle, without waiting for the brain.</figcaption>
+</figure>
 
 *Think of it like this:* 🚨 A reflex is like a **fire alarm** that automatically turns on the sprinklers. It doesn't wait for the boss to approve it. The boss just gets told afterwards.
 
@@ -427,7 +505,10 @@ When you're sick, the lymph nodes in your neck, armpits or groin can become swol
 - **Spleen:** filters the blood, removes old red blood cells and stores white blood cells.
 - **Thymus:** in the chest; helps some white blood cells mature, especially in children.
 
-<!-- DIAGRAM TODO: a diagram of the lymphatic system on an outline of the human body, showing the lymph vessels, the main groups of lymph nodes (neck, armpits, groin), the tonsils, the spleen and the thymus. -->
+<figure markdown="span">
+  ![The lymphatic system on an outline of the body, showing lymph vessels and groups of lymph nodes in the neck, armpits and groin, plus the thymus and spleen](../images/biology/body-systems/lymphatic-system.png){ width="500" }
+  <figcaption>The lymphatic system. The green vessels run all through the body; the lymph nodes cluster in the neck, armpits and groin.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Blausen_0623_LymphaticSystem_Female.png">Blausen Medical (BruceBlaus)</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Working together
 
