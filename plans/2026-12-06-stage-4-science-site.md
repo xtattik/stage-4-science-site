@@ -591,3 +591,14 @@ Update the `project-stage4-science-site` memory with the live URL and status.
 ## Status update (2026-12-08, session 2)
 
 Nathan filled every image/diagram placeholder himself (Wikimedia/CC/public-domain photos with credit lines, original SVGs and GIFs), added report downloads, the NESA periodic table and curated Biology and Chemistry videos. `images-pending` is obsolete and deleted. **Task 16 done** (commit d579d43): `extension` admonition style, 19 `### Stretch:` sections converted to `??? extension "Extension: ..."` boxes, template updated. **Next:** videos for Physics, Earth and Space and (maybe) Skills; Task 14 syllabus audit; Task 15 launch tidy-up; final review.
+
+## Status update (2026-12-08, end of session 2)
+
+**Videos done** for Physics, Earth and Space and Skills (picked by search, not watched; skim them). **Task 14 done: syllabus audit and gap-filling.** `audit/syllabus-gaps.md` now reads 149 covered / 2 thin / 5 missing / 21 practical (Canvas) against the 156 Stage 4 content points in Science 7-10 (2023). Pages added to close gaps: Physics Energy and Simple machines; Biology Ecosystems; Skills How science works and Data science and models (new "Thinking like a scientist" nav group). Many existing pages were extended (forces F = mg and electromagnets, classification, cells, body systems, rock cycle, solar system, states of matter, density, mixtures, atoms and elements, and four Skills pages). About 60 original SVGs were added; generator scripts live only in the session scratchpad. The prompt builder has an area per page (31 pages).
+
+**Still open:**
+1. **First Nations content points** (OTU-16/17/18, CC-07, SM-17, CH-15, FOR-17 thin): need Nathan or community sourcing. Do not invent content.
+2. **Task 15:** set `site_url: https://stage-4-science-help.xtattik.workers.dev/`, README Deployment section, final checks; retire `Canvas Imports/` only when Nathan says.
+3. **Final whole-branch review** (Opus only if Nathan asks; deferred minors are in the git-ignored ledger).
+4. Chemistry pracs and virtual labs are Senior-site topics, not part of this site.
+5. Unverified-from-memory facts to check: rabbit figures (600M to 100M after myxomatosis), bramble cay melomys, thylacine, koala listing.
