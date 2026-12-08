@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Freeze-thaw weathering</title>
+  <desc id="d">Three steps. Water fills a crack in a rock. The water freezes into ice, which expands and pushes the crack wider. After this happens again and again, the rock splits apart.</desc>
+  
+  <rect width="900" height="340" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Freeze-thaw weathering</text>
+  <path d="M60 260V120Q100 90 160 100Q220 90 260 120V260z" fill="#9e9e9e" stroke="#616161" stroke-width="2"/>
+  <path d="M150 98L160 200L170 98z" fill="#64b5f6" stroke="#1e88e5" stroke-width="2"/>
+  <text x="160" y="300" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">1. Water</text>
+  <text x="160" y="320" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">rain fills a crack</text>
+  <path d="M340 260V120Q380 90 440 100Q500 90 540 120V260z" fill="#9e9e9e" stroke="#616161" stroke-width="2"/>
+  <path d="M418 98L440 200L462 98z" fill="#e1f5fe" stroke="#81d4fa" stroke-width="2"/>
+  <path d="M432.0 140.0L410.0 140.0" stroke="#0277bd" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M402.0 140.0L410.0 144.8L410.0 135.2z" fill="#0277bd"/>
+  <path d="M448.0 140.0L470.0 140.0" stroke="#0277bd" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M478.0 140.0L470.0 135.2L470.0 144.8z" fill="#0277bd"/>
+  <text x="440" y="300" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">2. Freeze</text>
+  <text x="440" y="320" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">ice expands and pushes</text>
+  <path d="M610 260V120Q640 92 700 100L712 220L700 260z" fill="#9e9e9e" stroke="#616161" stroke-width="2"/>
+  <path d="M830 260V120Q800 92 740 100L728 220L740 260z" fill="#9e9e9e" stroke="#616161" stroke-width="2"/>
+  <text x="720" y="300" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">3. Repeat</text>
+  <text x="720" y="320" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">the rock splits apart</text>
+</svg>

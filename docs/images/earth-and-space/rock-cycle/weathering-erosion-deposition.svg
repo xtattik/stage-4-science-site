@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Weathering, erosion and deposition</title>
+  <desc id="d">Left: weathering, where a rocky hill cracks and breaks into pieces where it is. Middle: erosion, where a river carries the broken bits away. Right: deposition, where the water slows down and drops the sediment as a layer on the bottom.</desc>
+  
+  <rect width="900" height="370" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Break it, take it, drop it</text>
+  <path d="M20 300V140L160 110L240 200L330 300z" fill="#a1887f"/>
+  <path d="M90 160l20 30M120 150l-10 40M150 170l20 20" stroke="#4e342e" stroke-width="3"/>
+  <g fill="#8d6e63"><circle cx="230" cy="240" r="7"/><circle cx="260" cy="262" r="6"/><circle cx="285" cy="282" r="5"/></g>
+  <text x="140" y="330" font-size="16" font-weight="800" fill="#5d4037" text-anchor="middle">1. WEATHERING</text>
+  <text x="140" y="350" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">rock breaks down where it is</text>
+  <path d="M330 290Q450 260 560 290" stroke="#42a5f5" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <g fill="#6d4c41"><circle cx="380" cy="282" r="4"/><circle cx="420" cy="276" r="3.5"/><circle cx="470" cy="275" r="4"/><circle cx="510" cy="280" r="3"/></g>
+  <path d="M390.0 240.0L501.0 240.0" stroke="#1565c0" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M510.0 240.0L501.0 234.6L501.0 245.4z" fill="#1565c0"/>
+  <text x="450" y="330" font-size="16" font-weight="800" fill="#1565c0" text-anchor="middle">2. EROSION</text>
+  <text x="450" y="350" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">water carries the bits away</text>
+  <rect x="580" y="270" width="300" height="40" fill="#64b5f6"/>
+  <path d="M580 310H880V300Q760 280 600 296z" fill="#d7ccc8"/>
+  <g fill="#8d6e63"><circle cx="640" cy="300" r="3"/><circle cx="700" cy="302" r="3"/><circle cx="760" cy="300" r="3"/><circle cx="820" cy="303" r="3"/></g>
+  <text x="730" y="330" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">3. DEPOSITION</text>
+  <text x="730" y="350" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">the water slows and drops sediment</text>
+</svg>

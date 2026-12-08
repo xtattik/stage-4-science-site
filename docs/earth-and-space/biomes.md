@@ -51,7 +51,10 @@ Together these decide which **plants** can grow. And because animals depend on p
 | **Mild** | Temperate grassland | Temperate forest / woodland | Temperate rainforest |
 | **Cold** | Tundra | Taiga (coniferous forest) | – |
 
-<!-- DIAGRAM TODO: a world map of the main biomes (tropical rainforest, savanna, desert, temperate grassland, temperate forest, taiga and tundra) in different colours, with a key. -->
+<figure markdown="span">
+  ![World map coloured by biome: rainforest, savanna, desert, grassland, temperate forest, taiga and tundra, with a key](../images/earth-and-space/biomes/world-biomes-map.png)
+  <figcaption>The world's biomes.<br><span class="credit">Map: <a href="https://commons.wikimedia.org/wiki/File:Vegetation.png">Ville Koistinen</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Land biomes
 
@@ -65,6 +68,11 @@ Temperature and rainfall decide which biome a place is, and the plants decide wh
 - **Fun fact:** rainforests cover a small part of the land, but are home to more than half of all land species.
 - **In Australia:** the **Daintree** in far north Queensland is one of the oldest rainforests on Earth. It is home to cassowaries and tree kangaroos.
 
+<figure markdown="span">
+  ![Dense green rainforest with tall trees, palms and ferns in the Daintree](../images/earth-and-space/biomes/daintree-rainforest.jpg){ width="420" }
+  <figcaption>The Daintree Rainforest, Queensland.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Daintree_Rainforest_2.jpg">Killerscene</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Rainforests only grow in hot places.
 
@@ -76,6 +84,11 @@ Temperature and rainfall decide which biome a place is, and the plants decide wh
 - **Plants:** few and spread out, such as spinifex grass, saltbush, desert oaks, and wildflowers that bloom quickly after rain.
 - **Animals:** many are active at night and shelter in burrows by day, such as bilbies, thorny devils, hopping mice and dingoes.
 - **In Australia:** about one-fifth of Australia is desert, including the **Simpson**, **Great Victoria** and **Great Sandy** deserts. Australia is the driest inhabited continent.
+
+<figure markdown="span">
+  ![Satellite view of long parallel red sand dunes of the Simpson Desert](../images/earth-and-space/biomes/simpson-desert-from-space.jpg){ width="520" }
+  <figcaption>The Simpson Desert's long red dunes, seen from space.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Australia%27s_Simpson_Desert_%28MODIS%29.jpg">NASA (MODIS)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Did you know?** A desert is defined by being **dry**, not hot. Antarctica is the biggest desert in the world!
 
@@ -92,12 +105,22 @@ Temperature and rainfall decide which biome a place is, and the plants decide wh
 - **Savanna** (tropical grassland with scattered trees) has a hot **wet season** and a long **dry season**. Northern Australia's savanna woodlands (like parts of Kakadu and Cape York) have kangaroos, wallabies, emus, termite mounds and lots of birds. Africa's savanna has lions, zebras and giraffes.
 - **Temperate grasslands** have hot summers and cold winters. Much has been turned into farmland.
 
+<figure markdown="span">
+  ![Tall termite mounds standing among grass and scattered trees in the Northern Territory](../images/earth-and-space/biomes/termite-mounds-savanna.jpg){ width="480" }
+  <figcaption>Termite mounds in savanna woodland, Northern Territory.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Termite_mounds_NT.JPG">Kaptain Kobold</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Temperate forest
 
 - **Climate:** mild, with four seasons and moderate rainfall. (**Temperate** means mild, not extremely hot or cold.)
 - **Plants:** in many countries, trees lose their leaves in autumn. In Australia, most are **evergreen** (they keep their leaves all year) eucalypt (gum tree) forests.
 - **Animals:** koalas, possums, wombats, lyrebirds and kookaburras.
 - **In Australia:** the forests along the east coast and in Tasmania, including the **Blue Mountains**. The blue haze over the Blue Mountains comes from tiny droplets of oil given off by the eucalyptus trees!
+
+<figure markdown="span">
+  ![A wide valley of eucalypt forest with sandstone cliffs and a blue haze](../images/earth-and-space/biomes/blue-mountains-forest.jpg)
+  <figcaption>Eucalypt forest in the Jamison Valley, Blue Mountains.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_%28AU%29%2C_Jamison_Valley_--_2019_--_1874.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Tundra and taiga
 
@@ -115,6 +138,20 @@ Temperature and rainfall decide which biome a place is, and the plants decide wh
 - **Animals:** moose, bears, wolves and lynx.
 - The biggest land biome on Earth, stretching across Canada, Scandinavia and Russia. Australia has no taiga.
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Treeless mountain tundra with low plants, rocks and hikers](../images/earth-and-space/biomes/tundra.jpg)
+  <figcaption>Tundra: no trees<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Walking_in_the_mountain_tundra.jpg">Vsatinet</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Dense dark conifer forest in Siberia](../images/earth-and-space/biomes/taiga.jpg)
+  <figcaption>Taiga: conifer forest<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ergaki%2C_Taiga_in_Siberia%2C_Dark_coniferous_forest%2C_Sayan_Mountains%2C_Russia.jpg">Vyacheslav Argenberg</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 ## Water biomes
 
 ### Freshwater biomes
@@ -124,6 +161,11 @@ Freshwater biomes have very little salt. They include:
 - **Rivers and streams** have flowing water. Animals must cope with currents (for example the platypus and Murray cod).
 - **Lakes and ponds** have still water.
 - **Wetlands** (swamps, billabongs and marshes) are land that is soaked or flooded for part of the year. Wetlands filter water, prevent floods and are nurseries for fish and birds. **Kakadu**'s wetlands in the Northern Territory are home to huge flocks of magpie geese and saltwater crocodiles.
+
+<figure markdown="span">
+  ![Magpie geese gathered on a lily-covered wetland in Kakadu](../images/earth-and-space/biomes/kakadu-wetland.jpg){ width="520" }
+  <figcaption>Magpie geese at Mamukala Wetlands, Kakadu.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Magpie_Geese_at_Mamukala_Wetlands%2C_Kakadu_National_Park.jpg">PotMart186</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Marine biomes
 
@@ -136,6 +178,11 @@ Freshwater biomes have very little salt. They include:
 | **Estuaries** | Where a river meets the sea, mixing fresh and salt water. Very rich in nutrients, and nurseries for young fish and prawns. |
 | **Mangroves** | Salt-tolerant trees on muddy tropical and subtropical coasts. Their roots protect the coast from erosion and shelter young sea life. |
 | **Rocky shores** | Covered and uncovered by tides each day. Animals like crabs, periwinkles and sea stars must survive both in and out of water. |
+
+<figure markdown="span">
+  ![A colourful coral outcrop on the Great Barrier Reef with fish swimming around it](../images/earth-and-space/biomes/coral-reef.jpg){ width="520" }
+  <figcaption>A coral outcrop on Flynn Reef, part of the Great Barrier Reef.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg">Toby Hudson</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Coral is a plant (or a rock).
@@ -158,6 +205,20 @@ An **adaptation** is a feature that helps a living thing **survive and reproduce
 | **Structural** | A **body part** or shape | A **bilby**'s big ears give off heat; a **thorny devil**'s skin has tiny grooves that channel water to its mouth; a **kangaroo**'s strong legs and tail for efficient hopping |
 | **Behavioural** | Something an organism **does** | A kangaroo **licks its forearms** so evaporation cools its blood; desert animals stay in **burrows** during the day and come out at night (they are **nocturnal**, which means active at night) |
 | **Physiological** | How the body **works on the inside** | Hopping mice make very concentrated urine to save water; the **water-holding frog** stores water in its body and buries itself during drought |
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A spiky orange and brown thorny devil lizard on red sand](../images/earth-and-space/biomes/thorny-devil.jpg)
+  <figcaption>Thorny devil: grooved skin channels water<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Thorny_Devil%2C_Newhaven_Wildlife_Sanctuary.jpg">B 897</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A greater bilby with long ears and a pointed nose](../images/earth-and-space/biomes/bilby.jpg)
+  <figcaption>Bilby: big ears give off heat<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Greater_bilby_-_Macrotis_lagotis.jpg">Mertie</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 *Think of it like this:* 🏕️ Going camping in the desert: your **structural** adaptation is a wide-brimmed hat, your **behavioural** adaptation is resting in the shade at midday, and your **physiological** adaptation is sweating to cool down.
 
@@ -185,6 +246,11 @@ An **adaptation** is a feature that helps a living thing **survive and reproduce
 
 Many Australian plants are adapted to **bushfire**. Some banksias need the heat of a fire to open their seed pods, and many eucalypts sprout new shoots straight from their burnt trunks within weeks of a fire.
 
+<figure markdown="span">
+  ![Blackened eucalypt trunks covered in bright green new shoots after a bushfire](../images/earth-and-space/biomes/eucalypt-regrowth-after-fire.jpg){ width="400" }
+  <figcaption>Eucalypts resprouting from their trunks after a bushfire.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2977_Epicormic_Regeneration_on_Eucalypts_Blue_Mountains_NSW.jpg">CSIRO</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Food webs and human impact
 
 ### Food chains and webs
@@ -209,7 +275,10 @@ In real life, most animals eat (and are eaten by) more than one thing, so food c
 
 *Think of it like this:* 🕸️ A food web is like a **spider's web**. Tug on one thread and the whole web wobbles. Remove one species, and many others are affected.
 
-<!-- DIAGRAM TODO: an Australian food web diagram with grass, gum leaves, kangaroo, koala, caterpillar, kookaburra, small snake, dingo, wedge-tailed eagle and decomposers, with arrows pointing from the food to the eater and the producers, consumers and apex predators labelled. -->
+<figure markdown="span">
+  ![A food web: grass and gum leaves eaten by kangaroos, koalas and caterpillars; caterpillars by kookaburras; kangaroos by dingoes and eagles; koalas by eagles; kookaburras and snakes eat each other; snakes eaten by eagles; decomposers break down all dead things](../images/earth-and-space/biomes/australian-food-web.svg)
+  <figcaption>An Australian food web.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The arrows in a food chain point to what an animal eats.

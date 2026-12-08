@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The water cycle (animated)</title>
+  <desc id="d">Animated. The Sun heats the ocean and water evaporates as vapour, rising into the sky. Plants give off water vapour too (transpiration). The vapour cools and condenses into clouds. Rain falls from the clouds onto the mountains (precipitation). Water runs off down a river to the sea, some soaks into the ground as groundwater (infiltration), and it collects in the ocean and lakes, ready to start again.</desc>
+  <defs><style>@keyframes rain{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(-14px,120px);opacity:0}}.rd{animation:rain 1.4s linear infinite}@keyframes up{0%{transform:translate(0,0);opacity:0}20%{opacity:.9}100%{transform:translate(0,-110px);opacity:0}}.vp{animation:up 3s ease-in infinite}@keyframes flow{to{stroke-dashoffset:-24}}.fl{stroke-dasharray:3 21;animation:flow 1.2s linear infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="1000" height="600" rx="16" fill="#e3f2fd"/>
+<rect width="1000" height="600" rx="16" fill="#e3f2fd"/>
+  <text x="500" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The water cycle</text>
+  <circle cx="900" cy="90" r="46" fill="#ffd54f"/>
+  <path d="M0 440L200 200L300 300L420 180L560 440z" fill="#8d6e63"/><path d="M200 200L240 248L170 236zM420 180L466 234L380 228z" fill="#fff"/>
+  <path d="M0 440H1000V584a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#a1887f"/>
+  <path d="M560 440H1000V600H560z" fill="#1e88e5"/>
+  <path d="M560 440Q600 430 1000 440" stroke="#0d47a1" stroke-width="2" fill="none"/>
+  <path d="M330 330Q380 390 470 400Q520 410 570 444" stroke="#42a5f5" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path class="fl" d="M330 330Q380 390 470 400Q520 410 570 444" stroke="#e3f2fd" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="150" cy="450" rx="70" ry="12" fill="#42a5f5"/>
+  <path d="M80 470Q160 520 300 540Q500 560 640 520" stroke="#0277bd" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <g fill="#ffffff" stroke="#b0bec5" stroke-width="2"><ellipse cx="300" cy="110" rx="90" ry="40"/><ellipse cx="370" cy="100" rx="70" ry="44"/><ellipse cx="560" cy="120" rx="80" ry="36"/></g>
+  <g fill="#43a047"><path d="M470 440v-40M490 440v-50M510 440v-36" stroke="#5d4037" stroke-width="5"/><circle cx="470" cy="396" r="16"/><circle cx="490" cy="386" r="20"/><circle cx="510" cy="400" r="14"/></g>
+  <path class="rd" style="animation-delay:0.00s" d="M250 150l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:0.18s" d="M268 158l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:0.36s" d="M286 166l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:0.54s" d="M304 150l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:0.72s" d="M322 158l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:0.90s" d="M340 166l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:1.08s" d="M358 150l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="rd" style="animation-delay:1.26s" d="M376 158l-3 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  <path class="vp" style="animation-delay:0.0s" d="M700 420q-6-10 0-20t0-20" stroke="#90caf9" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:0.5s" d="M740 420q-6-10 0-20t0-20" stroke="#90caf9" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:1.0s" d="M780 420q-6-10 0-20t0-20" stroke="#90caf9" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:1.5s" d="M820 420q-6-10 0-20t0-20" stroke="#90caf9" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:2.0s" d="M860 420q-6-10 0-20t0-20" stroke="#90caf9" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:2.5s" d="M900 420q-6-10 0-20t0-20" stroke="#90caf9" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:0.3s" d="M486 370q-5-8 0-16t0-16" stroke="#a5d6a7" stroke-width="3" fill="none"/>
+  <path class="vp" style="animation-delay:1.5s" d="M502 370q-5-8 0-16t0-16" stroke="#a5d6a7" stroke-width="3" fill="none"/>
+  <path d="M760.0 330.0L625.9 176.8" stroke="#1565c0" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M620.0 170.0L621.9 180.3L630.0 173.2z" fill="#1565c0"/>
+  <text x="780" y="290" font-size="15" font-weight="800" fill="#1565c0" text-anchor="start">EVAPORATION</text>
+  <text x="780" y="308" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">the Sun heats water into vapour</text>
+  <text x="500" y="330" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="middle">TRANSPIRATION</text>
+  <text x="500" y="346" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">from leaves</text>
+  <text x="470" y="70" font-size="15" font-weight="800" fill="#455a64" text-anchor="middle">CONDENSATION</text>
+  <text x="470" y="88" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">vapour cools into cloud droplets</text>
+  <text x="160" y="176" font-size="15" font-weight="800" fill="#1565c0" text-anchor="end">PRECIPITATION</text>
+  <text x="160" y="194" font-size="12" font-weight="400" fill="#455a64" text-anchor="end">rain, hail, snow</text>
+  <text x="400" y="380" font-size="14" font-weight="800" fill="#0277bd" text-anchor="end">RUN-OFF</text>
+  <text x="260" y="512" font-size="13" font-weight="800" fill="#4e342e" text-anchor="middle">INFILTRATION into groundwater</text>
+  <text x="820" y="500" font-size="15" font-weight="800" fill="#e3f2fd" text-anchor="middle">COLLECTION</text>
+  <text x="820" y="518" font-size="12" font-weight="400" fill="#e3f2fd" text-anchor="middle">in the ocean</text>
+  <text x="150" y="432" font-size="12" font-weight="700" fill="#0d47a1" text-anchor="middle">lake</text>
+</svg>

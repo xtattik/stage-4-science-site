@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 335" width="900" height="335" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How a fossil forms</title>
+  <desc id="d">Four steps. An animal dies and is quickly buried by sediment. Its soft parts rot away, leaving bones. More layers pile up and minerals slowly replace the bone, turning it to stone. Millions of years later, uplift and erosion bring the fossil back to the surface.</desc>
+  
+  <rect width="900" height="335" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">How a fossil forms</text>
+  <rect x="30" y="70" width="190" height="200" fill="#bbdefb"/>
+  <rect x="30" y="244" width="190" height="26" fill="#d7ccc8"/>
+  <rect x="30" y="218" width="190" height="26" fill="#bcaaa4"/>
+  <rect x="30" y="192" width="190" height="26" fill="#ffe0b2"/>
+  <ellipse cx="125" cy="246" rx="44" ry="12" fill="#ffab91" stroke="#bf360c" stroke-width="2"/>
+  <path d="M85 250h80M100 250v-10M120 250v-10M140 250v-10M158 250v-8" stroke="#efebe9" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="78" cy="246" r="9" fill="#efebe9"/>
+  <text x="125" y="298" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">1. Dies</text>
+  <text x="125" y="318" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">buried quickly by sediment</text>
+  <rect x="245" y="70" width="190" height="200" fill="#bbdefb"/>
+  <rect x="245" y="244" width="190" height="26" fill="#d7ccc8"/>
+  <rect x="245" y="218" width="190" height="26" fill="#bcaaa4"/>
+  <rect x="245" y="192" width="190" height="26" fill="#ffe0b2"/>
+  <rect x="245" y="166" width="190" height="26" fill="#d7ccc8"/>
+  <path d="M300 250h80M315 250v-10M335 250v-10M355 250v-10M373 250v-8" stroke="#efebe9" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="293" cy="246" r="9" fill="#efebe9"/>
+  <text x="340" y="298" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">2. Soft parts rot</text>
+  <text x="340" y="318" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">bones and shell are left</text>
+  <rect x="460" y="70" width="190" height="200" fill="#bbdefb"/>
+  <rect x="460" y="244" width="190" height="26" fill="#d7ccc8"/>
+  <rect x="460" y="218" width="190" height="26" fill="#bcaaa4"/>
+  <rect x="460" y="192" width="190" height="26" fill="#ffe0b2"/>
+  <rect x="460" y="166" width="190" height="26" fill="#d7ccc8"/>
+  <rect x="460" y="140" width="190" height="26" fill="#a1887f"/>
+  <path d="M515 250h80M530 250v-10M550 250v-10M570 250v-10M588 250v-8" stroke="#78909c" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="508" cy="246" r="9" fill="#78909c"/>
+  <text x="555" y="298" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">3. Turns to stone</text>
+  <text x="555" y="318" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">minerals replace the bone</text>
+  <rect x="675" y="70" width="190" height="200" fill="#bbdefb"/>
+  <rect x="675" y="244" width="190" height="26" fill="#d7ccc8"/>
+  <rect x="675" y="218" width="190" height="26" fill="#bcaaa4"/>
+  <rect x="675" y="192" width="190" height="26" fill="#ffe0b2"/>
+  <rect x="675" y="166" width="190" height="26" fill="#d7ccc8"/>
+  <rect x="675" y="140" width="190" height="26" fill="#a1887f"/>
+  <rect x="675" y="114" width="190" height="26" fill="#bcaaa4"/>
+  <path d="M675 70H865V160Q785 120 675 150z" fill="#bbdefb"/>
+  <path d="M730 160h80M745 160v-10M765 160v-10M785 160v-10M803 160v-8" stroke="#78909c" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="723" cy="156" r="9" fill="#78909c"/>
+  <text x="770" y="298" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">4. Revealed</text>
+  <text x="770" y="318" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">uplift and erosion expose it</text>
+</svg>

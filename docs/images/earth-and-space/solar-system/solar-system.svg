@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The Solar System</title>
+  <desc id="d">The Sun on the left, then the eight planets in order: Mercury, Venus, Earth and Mars (the small rocky inner planets), the Asteroid Belt, then Jupiter, Saturn with its rings, Uranus and Neptune (the giant outer planets). The Kuiper Belt and Pluto lie beyond. Planet sizes are roughly to scale with each other, but distances are not.</desc>
+  
+  <rect width="1000" height="360" rx="16" fill="#0d1b2a"/>
+<rect width="1000" height="360" rx="16" fill="#0d1b2a"/>
+  <circle cx="227" cy="346" r="0.8" fill="#fff" opacity="0.50"/><circle cx="44" cy="49" r="1.5" fill="#fff" opacity="0.50"/><circle cx="642" cy="165" r="1.1" fill="#fff" opacity="0.60"/><circle cx="573" cy="323" r="1.1" fill="#fff" opacity="0.44"/><circle cx="234" cy="7" r="1.1" fill="#fff" opacity="0.66"/><circle cx="474" cy="328" r="1.5" fill="#fff" opacity="0.46"/><circle cx="258" cy="357" r="0.8" fill="#fff" opacity="0.59"/><circle cx="830" cy="39" r="0.8" fill="#fff" opacity="0.57"/><circle cx="691" cy="179" r="1.5" fill="#fff" opacity="0.66"/><circle cx="208" cy="291" r="1.5" fill="#fff" opacity="0.43"/><circle cx="946" cy="176" r="0.8" fill="#fff" opacity="0.47"/><circle cx="860" cy="164" r="1.5" fill="#fff" opacity="0.84"/><circle cx="286" cy="128" r="1.1" fill="#fff" opacity="0.47"/><circle cx="764" cy="35" r="1.5" fill="#fff" opacity="0.56"/><circle cx="357" cy="232" r="1.1" fill="#fff" opacity="0.65"/><circle cx="198" cy="54" r="1.5" fill="#fff" opacity="0.54"/><circle cx="657" cy="291" r="1.5" fill="#fff" opacity="0.86"/><circle cx="545" cy="124" r="0.8" fill="#fff" opacity="0.55"/><circle cx="220" cy="12" r="1.1" fill="#fff" opacity="0.59"/><circle cx="834" cy="321" r="0.8" fill="#fff" opacity="0.73"/><circle cx="116" cy="336" r="0.8" fill="#fff" opacity="0.50"/><circle cx="766" cy="108" r="0.8" fill="#fff" opacity="0.80"/><circle cx="380" cy="301" r="1.5" fill="#fff" opacity="0.62"/><circle cx="232" cy="148" r="1.1" fill="#fff" opacity="0.60"/><circle cx="80" cy="25" r="1.5" fill="#fff" opacity="0.45"/><circle cx="85" cy="38" r="1.5" fill="#fff" opacity="0.66"/><circle cx="154" cy="337" r="1.1" fill="#fff" opacity="0.75"/><circle cx="980" cy="23" r="0.8" fill="#fff" opacity="0.86"/><circle cx="341" cy="237" r="0.8" fill="#fff" opacity="0.77"/><circle cx="351" cy="347" r="0.8" fill="#fff" opacity="0.72"/><circle cx="499" cy="22" r="1.5" fill="#fff" opacity="0.42"/><circle cx="965" cy="273" r="1.5" fill="#fff" opacity="0.49"/><circle cx="338" cy="155" r="0.8" fill="#fff" opacity="0.44"/><circle cx="605" cy="179" r="1.1" fill="#fff" opacity="0.80"/><circle cx="381" cy="39" r="1.5" fill="#fff" opacity="0.63"/><circle cx="126" cy="158" r="1.5" fill="#fff" opacity="0.45"/><circle cx="929" cy="203" r="1.1" fill="#fff" opacity="0.63"/><circle cx="51" cy="18" r="0.8" fill="#fff" opacity="0.45"/><circle cx="725" cy="255" r="1.5" fill="#fff" opacity="0.85"/><circle cx="655" cy="299" r="1.5" fill="#fff" opacity="0.45"/><circle cx="968" cy="272" r="1.5" fill="#fff" opacity="0.81"/><circle cx="569" cy="181" r="1.1" fill="#fff" opacity="0.66"/><circle cx="744" cy="233" r="0.8" fill="#fff" opacity="0.54"/><circle cx="296" cy="29" r="1.1" fill="#fff" opacity="0.86"/><circle cx="982" cy="81" r="1.1" fill="#fff" opacity="0.44"/><circle cx="419" cy="268" r="1.5" fill="#fff" opacity="0.83"/><circle cx="516" cy="225" r="1.1" fill="#fff" opacity="0.79"/><circle cx="296" cy="304" r="0.8" fill="#fff" opacity="0.64"/><circle cx="379" cy="211" r="1.1" fill="#fff" opacity="0.50"/><circle cx="397" cy="138" r="1.5" fill="#fff" opacity="0.66"/><circle cx="691" cy="128" r="1.5" fill="#fff" opacity="0.70"/><circle cx="362" cy="154" r="1.1" fill="#fff" opacity="0.81"/><circle cx="507" cy="30" r="0.8" fill="#fff" opacity="0.43"/><circle cx="733" cy="98" r="1.1" fill="#fff" opacity="0.79"/><circle cx="625" cy="297" r="1.1" fill="#fff" opacity="0.54"/><circle cx="825" cy="97" r="1.5" fill="#fff" opacity="0.61"/><circle cx="361" cy="348" r="1.5" fill="#fff" opacity="0.77"/><circle cx="250" cy="293" r="1.5" fill="#fff" opacity="0.66"/><circle cx="195" cy="179" r="0.8" fill="#fff" opacity="0.80"/><circle cx="388" cy="236" r="1.5" fill="#fff" opacity="0.90"/>
+  <text x="500" y="32" font-size="17" font-weight="700" fill="#eceff1" text-anchor="middle">The Solar System (sizes roughly to scale, distances NOT to scale)</text>
+  <circle cx="-330" cy="190" r="420" fill="#ffd54f"/><circle cx="-330" cy="190" r="436" fill="none" stroke="#ffe082" opacity=".4" stroke-width="10"/>
+  <text x="40" y="196" font-size="18" font-weight="800" fill="#5d4037" text-anchor="start">Sun</text>
+  <path d="M130 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="130" cy="190" r="6" fill="#9e9e9e"/>
+  <text x="130" y="252" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Mercury</text>
+  <path d="M170 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="170" cy="190" r="13" fill="#ffcc80"/>
+  <text x="170" y="274" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Venus</text>
+  <path d="M215 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="215" cy="190" r="14" fill="#42a5f5"/>
+  <text x="215" y="252" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Earth</text>
+  <path d="M260 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="260" cy="190" r="8" fill="#e57373"/>
+  <text x="260" y="274" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Mars</text>
+  <path d="M380 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="380" cy="190" r="52" fill="#d7a86e"/>
+  <path d="M332 176H428M330 196H430M336 214H424" stroke="#a1887f" stroke-width="4"/><ellipse cx="396" cy="206" rx="9" ry="5" fill="#bf360c"/>
+  <text x="380" y="290" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Jupiter</text>
+  <path d="M530 70V310" stroke="#263238" stroke-width="1"/>
+  <ellipse cx="530" cy="190" rx="88" ry="22" fill="none" stroke="#d7ccc8" stroke-width="5" transform="rotate(-15 530 190)"/>
+  <circle cx="530" cy="190" r="44" fill="#e6c98d"/>
+  <text x="530" y="290" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Saturn</text>
+  <path d="M660 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="660" cy="190" r="24" fill="#80deea"/>
+  <text x="660" y="270" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Uranus</text>
+  <path d="M760 70V310" stroke="#263238" stroke-width="1"/>
+  <circle cx="760" cy="190" r="23" fill="#5c6bc0"/>
+  <text x="760" y="270" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Neptune</text>
+  <circle cx="300" cy="204" r="1.6" fill="#bcaaa4"/>
+  <circle cx="305" cy="217" r="1.6" fill="#bcaaa4"/>
+  <circle cx="315" cy="104" r="1.6" fill="#bcaaa4"/>
+  <circle cx="291" cy="266" r="1.6" fill="#bcaaa4"/>
+  <circle cx="300" cy="139" r="1.6" fill="#bcaaa4"/>
+  <circle cx="330" cy="189" r="1.6" fill="#bcaaa4"/>
+  <circle cx="323" cy="190" r="1.6" fill="#bcaaa4"/>
+  <circle cx="316" cy="122" r="1.6" fill="#bcaaa4"/>
+  <circle cx="315" cy="272" r="1.6" fill="#bcaaa4"/>
+  <circle cx="311" cy="246" r="1.6" fill="#bcaaa4"/>
+  <circle cx="317" cy="103" r="1.6" fill="#bcaaa4"/>
+  <circle cx="320" cy="214" r="1.6" fill="#bcaaa4"/>
+  <circle cx="302" cy="97" r="1.6" fill="#bcaaa4"/>
+  <circle cx="325" cy="189" r="1.6" fill="#bcaaa4"/>
+  <circle cx="319" cy="275" r="1.6" fill="#bcaaa4"/>
+  <circle cx="319" cy="283" r="1.6" fill="#bcaaa4"/>
+  <circle cx="306" cy="258" r="1.6" fill="#bcaaa4"/>
+  <circle cx="308" cy="286" r="1.6" fill="#bcaaa4"/>
+  <circle cx="325" cy="110" r="1.6" fill="#bcaaa4"/>
+  <circle cx="295" cy="136" r="1.6" fill="#bcaaa4"/>
+  <circle cx="329" cy="182" r="1.6" fill="#bcaaa4"/>
+  <circle cx="315" cy="153" r="1.6" fill="#bcaaa4"/>
+  <circle cx="310" cy="171" r="1.6" fill="#bcaaa4"/>
+  <circle cx="304" cy="213" r="1.6" fill="#bcaaa4"/>
+  <circle cx="313" cy="280" r="1.6" fill="#bcaaa4"/>
+  <circle cx="317" cy="285" r="1.6" fill="#bcaaa4"/>
+  <circle cx="324" cy="298" r="1.6" fill="#bcaaa4"/>
+  <circle cx="317" cy="124" r="1.6" fill="#bcaaa4"/>
+  <circle cx="324" cy="293" r="1.6" fill="#bcaaa4"/>
+  <circle cx="326" cy="210" r="1.6" fill="#bcaaa4"/>
+  <circle cx="319" cy="134" r="1.6" fill="#bcaaa4"/>
+  <circle cx="323" cy="210" r="1.6" fill="#bcaaa4"/>
+  <circle cx="301" cy="103" r="1.6" fill="#bcaaa4"/>
+  <circle cx="324" cy="298" r="1.6" fill="#bcaaa4"/>
+  <circle cx="294" cy="258" r="1.6" fill="#bcaaa4"/>
+  <circle cx="306" cy="122" r="1.6" fill="#bcaaa4"/>
+  <circle cx="302" cy="251" r="1.6" fill="#bcaaa4"/>
+  <circle cx="325" cy="99" r="1.6" fill="#bcaaa4"/>
+  <circle cx="315" cy="99" r="1.6" fill="#bcaaa4"/>
+  <circle cx="319" cy="160" r="1.6" fill="#bcaaa4"/>
+  <circle cx="325" cy="296" r="1.6" fill="#bcaaa4"/>
+  <circle cx="310" cy="300" r="1.6" fill="#bcaaa4"/>
+  <circle cx="302" cy="106" r="1.6" fill="#bcaaa4"/>
+  <circle cx="314" cy="97" r="1.6" fill="#bcaaa4"/>
+  <circle cx="298" cy="176" r="1.6" fill="#bcaaa4"/>
+  <circle cx="314" cy="123" r="1.6" fill="#bcaaa4"/>
+  <circle cx="292" cy="272" r="1.6" fill="#bcaaa4"/>
+  <circle cx="303" cy="291" r="1.6" fill="#bcaaa4"/>
+  <circle cx="326" cy="169" r="1.6" fill="#bcaaa4"/>
+  <circle cx="308" cy="199" r="1.6" fill="#bcaaa4"/>
+  <circle cx="316" cy="215" r="1.6" fill="#bcaaa4"/>
+  <circle cx="312" cy="220" r="1.6" fill="#bcaaa4"/>
+  <circle cx="328" cy="196" r="1.6" fill="#bcaaa4"/>
+  <circle cx="307" cy="241" r="1.6" fill="#bcaaa4"/>
+  <circle cx="300" cy="153" r="1.6" fill="#bcaaa4"/>
+  <circle cx="329" cy="199" r="1.6" fill="#bcaaa4"/>
+  <circle cx="312" cy="92" r="1.6" fill="#bcaaa4"/>
+  <circle cx="307" cy="212" r="1.6" fill="#bcaaa4"/>
+  <circle cx="291" cy="219" r="1.6" fill="#bcaaa4"/>
+  <circle cx="315" cy="103" r="1.6" fill="#bcaaa4"/>
+  <circle cx="315" cy="188" r="1.6" fill="#bcaaa4"/>
+  <circle cx="317" cy="164" r="1.6" fill="#bcaaa4"/>
+  <circle cx="318" cy="245" r="1.6" fill="#bcaaa4"/>
+  <circle cx="291" cy="103" r="1.6" fill="#bcaaa4"/>
+  <circle cx="317" cy="292" r="1.6" fill="#bcaaa4"/>
+  <circle cx="300" cy="186" r="1.6" fill="#bcaaa4"/>
+  <circle cx="314" cy="157" r="1.6" fill="#bcaaa4"/>
+  <circle cx="305" cy="156" r="1.6" fill="#bcaaa4"/>
+  <circle cx="305" cy="215" r="1.6" fill="#bcaaa4"/>
+  <circle cx="302" cy="169" r="1.6" fill="#bcaaa4"/>
+  <text x="310" y="330" font-size="12" font-weight="700" fill="#bcaaa4" text-anchor="middle">Asteroid Belt</text>
+  <text x="195" y="82" font-size="13" font-weight="700" fill="#ffcc80" text-anchor="middle">Rocky (inner) planets</text>
+  <text x="570" y="82" font-size="13" font-weight="700" fill="#90caf9" text-anchor="middle">Giant (outer) planets</text>
+  <path d="M120 90H275M370 90H780" stroke="#78909c" stroke-width="2"/>
+  
+  <text x="880" y="190" font-size="13" font-weight="700" fill="#b0bec5" text-anchor="middle">Kuiper Belt</text>
+  <text x="880" y="208" font-size="13" font-weight="700" fill="#b0bec5" text-anchor="middle">and Pluto →</text>
+</svg>

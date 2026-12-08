@@ -27,6 +27,11 @@ About **70%** of Earth's surface is covered by water. But most of it is not wate
 
 So less than **1%** of Earth's water is fresh water that we can actually reach and use. That is why it is so precious.
 
+<figure markdown="span">
+  ![One hundred cups: 97 blue for oceans, 2 white for ice, 1 brown for groundwater, and a few drops for lakes and rivers](../images/earth-and-space/water-cycle/earths-water-100-cups.svg)
+  <figcaption>Earth's water as 100 cups.</figcaption>
+</figure>
+
 **Fresh water** has very little salt. **Salt water** has lots of dissolved salt, like the ocean. **Groundwater** is water stored underground in soil and rock. **Ice caps** and **glaciers** are large masses of frozen water on land.
 
 !!! misconception "Common mix-up"
@@ -57,7 +62,10 @@ Water is not made or used up. It just keeps moving around. The water in your dri
 | ⬇️ **Infiltration** | Some water soaks down into the soil and rock, becoming **groundwater**. |
 | 🌊 **Collection** (storage) | Water collects in oceans, lakes, ice and underground, ready to start again. |
 
-<!-- DIAGRAM TODO: a labelled water cycle diagram. Show the Sun, the ocean, a lake, a river, a mountain with snow, plants and clouds, with arrows for evaporation, transpiration, condensation, precipitation, run-off, infiltration into groundwater, and collection in the ocean. -->
+<figure markdown="span">
+  ![Animated water cycle: evaporation from the ocean, transpiration from plants, condensation into clouds, rain on mountains, run-off down a river, infiltration into groundwater and collection in the ocean](../images/earth-and-space/water-cycle/water-cycle-animated.svg)
+  <figcaption>The water cycle (animated).</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Clouds are made of water vapour (steam).
@@ -92,6 +100,11 @@ You can see the water cycle in action in a **sealed clear bag** or jar with a li
 
 Notice that no water escapes or is added, just like the Earth.
 
+<figure markdown="span">
+  ![A sealed bag of water taped to a sunny window, with droplets forming at the top and running down the sides](../images/earth-and-space/water-cycle/mini-water-cycle.svg){ width="560" }
+  <figcaption>A water cycle in a bag.</figcaption>
+</figure>
+
 ## Water in Australia
 
 ### The driest inhabited continent
@@ -110,6 +123,11 @@ Notice that no water escapes or is added, just like the Earth.
 | ⬇️ **Groundwater** | The **Great Artesian Basin** is one of the largest underground water stores in the world, lying under about one-fifth of Australia. Many outback towns and farms depend on it. |
 | 🌊 **Desalination** | Removing salt from sea water. Sydney's desalination plant at **Kurnell** can supply part of the city's water, especially in droughts. (Distillation and other separation methods are on the [Mixtures](../chemistry/mixtures.md) page.) |
 | ♻️ **Recycled water** | Treated wastewater used for gardens, parks, farms and industry. |
+
+<figure markdown="span">
+  ![The concrete wall of Warragamba Dam holding back a large reservoir](../images/earth-and-space/water-cycle/warragamba-dam.jpg){ width="560" }
+  <figcaption>Warragamba Dam, which stores most of Sydney's drinking water.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Warragamba_Dam%2C_NSW.jpg">Maksym Kozlenko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 A **catchment** (or **basin**) is an area of land where all the rain drains into the same river system. An **aquifer** is an underground layer of rock that holds groundwater.
 
@@ -141,6 +159,11 @@ Water from dams and rivers contains dirt, leaves, microbes and other substances,
 | 4\. **Filtration** | Water flows through layers of sand and gravel to catch any remaining particles. |
 | 5\. **Disinfection** | A small amount of **chlorine** (or UV light) kills harmful microbes. |
 | 6\. **Extras** | Fluoride is often added to protect teeth, and the pH is adjusted. |
+
+<figure markdown="span">
+  ![Six steps: screening, coagulation, sedimentation, filtration, disinfection, then to your tap](../images/earth-and-space/water-cycle/water-treatment.svg)
+  <figcaption>From dam to tap in six steps.</figcaption>
+</figure>
 
 Then it is pumped through pipes to your home!
 

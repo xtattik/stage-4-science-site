@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Meteoroid, meteor and meteorite</title>
+  <desc id="d">A rock in space is a meteoroid. When it enters Earth's atmosphere and burns up, the streak of light is a meteor. A piece that survives and lands on the ground is a meteorite.</desc>
+  
+  <rect width="860" height="380" rx="16" fill="#0d1b2a"/>
+<rect width="860" height="380" rx="16" fill="#0d1b2a"/>
+  <circle cx="491" cy="69" r="1.5" fill="#fff" opacity="0.41"/><circle cx="398" cy="79" r="1.1" fill="#fff" opacity="0.73"/><circle cx="138" cy="83" r="1.1" fill="#fff" opacity="0.44"/><circle cx="819" cy="119" r="1.1" fill="#fff" opacity="0.42"/><circle cx="740" cy="97" r="1.1" fill="#fff" opacity="0.61"/><circle cx="711" cy="42" r="0.8" fill="#fff" opacity="0.74"/><circle cx="569" cy="21" r="0.8" fill="#fff" opacity="0.88"/><circle cx="527" cy="7" r="0.8" fill="#fff" opacity="0.52"/><circle cx="168" cy="146" r="1.5" fill="#fff" opacity="0.58"/><circle cx="772" cy="50" r="1.5" fill="#fff" opacity="0.63"/><circle cx="404" cy="104" r="1.1" fill="#fff" opacity="0.82"/><circle cx="135" cy="36" r="1.1" fill="#fff" opacity="0.52"/><circle cx="27" cy="48" r="1.5" fill="#fff" opacity="0.73"/><circle cx="459" cy="137" r="0.8" fill="#fff" opacity="0.59"/><circle cx="813" cy="146" r="0.8" fill="#fff" opacity="0.46"/><circle cx="667" cy="15" r="0.8" fill="#fff" opacity="0.89"/><circle cx="164" cy="56" r="1.1" fill="#fff" opacity="0.62"/><circle cx="585" cy="23" r="1.5" fill="#fff" opacity="0.49"/><circle cx="103" cy="73" r="0.8" fill="#fff" opacity="0.73"/><circle cx="811" cy="28" r="0.8" fill="#fff" opacity="0.64"/><circle cx="299" cy="70" r="0.8" fill="#fff" opacity="0.67"/><circle cx="38" cy="144" r="0.8" fill="#fff" opacity="0.44"/><circle cx="385" cy="93" r="1.1" fill="#fff" opacity="0.86"/><circle cx="426" cy="143" r="1.5" fill="#fff" opacity="0.66"/><circle cx="783" cy="83" r="1.5" fill="#fff" opacity="0.65"/><circle cx="143" cy="108" r="1.1" fill="#fff" opacity="0.47"/><circle cx="466" cy="56" r="1.1" fill="#fff" opacity="0.64"/><circle cx="143" cy="71" r="1.1" fill="#fff" opacity="0.81"/><circle cx="750" cy="70" r="0.8" fill="#fff" opacity="0.43"/><circle cx="80" cy="17" r="1.1" fill="#fff" opacity="0.82"/>
+  <rect x="0" y="150" width="860" height="160" fill="#1565c0" opacity=".45"/>
+  <path d="M0 310H860V364a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#8d6e63"/>
+  <text x="430" y="32" font-size="19" font-weight="700" fill="#eceff1" text-anchor="middle">Meteoroid, meteor, meteorite</text>
+  <path d="M120 60l14-6 10 8-4 12-14 2z" fill="#a1887f"/>
+  <text x="140" y="100" font-size="15" font-weight="800" fill="#ffcc80" text-anchor="middle">METEOROID</text>
+  <text x="140" y="120" font-size="13" font-weight="400" fill="#eceff1" text-anchor="middle">a rock in space</text>
+  <path d="M330 160L520 280" stroke="#fff59d" stroke-width="6" stroke-linecap="round"/><path d="M330 160L520 280" stroke="#ff7043" stroke-width="2"/>
+  <circle cx="522" cy="282" r="7" fill="#ffb74d"/>
+  <text x="560" y="200" font-size="15" font-weight="800" fill="#fff59d" text-anchor="start">METEOR</text>
+  <text x="560" y="220" font-size="13" font-weight="400" fill="#eceff1" text-anchor="start">a streak of light as it burns</text>
+  <text x="560" y="238" font-size="13" font-weight="400" fill="#eceff1" text-anchor="start">up in the atmosphere</text>
+  <path d="M700 312l12-8 14 2 6 8z" fill="#4e342e"/>
+  <text x="716" y="340" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">METEORITE: it hit the ground!</text>
+</svg>

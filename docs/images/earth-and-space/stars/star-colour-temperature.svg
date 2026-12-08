@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" width="860" height="260" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Star colour and temperature</title>
+  <desc id="d">Four stars along a colour scale. Red stars (like Betelgeuse) are the coolest, about 3000 degrees Celsius. Yellow stars (like our Sun) are medium. White stars (like Sirius) are hotter. Blue stars (like Rigel) are the hottest, 20,000 degrees or more.</desc>
+  
+  <rect width="860" height="260" rx="16" fill="#0d1b2a"/>
+<rect width="860" height="260" rx="16" fill="#0d1b2a"/>
+  <circle cx="389" cy="146" r="1.1" fill="#fff" opacity="0.63"/><circle cx="735" cy="49" r="1.5" fill="#fff" opacity="0.64"/><circle cx="528" cy="48" r="1.1" fill="#fff" opacity="0.55"/><circle cx="78" cy="211" r="1.5" fill="#fff" opacity="0.72"/><circle cx="512" cy="103" r="1.1" fill="#fff" opacity="0.73"/><circle cx="529" cy="41" r="0.8" fill="#fff" opacity="0.82"/><circle cx="54" cy="9" r="0.8" fill="#fff" opacity="0.70"/><circle cx="669" cy="85" r="1.5" fill="#fff" opacity="0.82"/><circle cx="446" cy="166" r="1.1" fill="#fff" opacity="0.40"/><circle cx="73" cy="170" r="1.1" fill="#fff" opacity="0.90"/><circle cx="856" cy="218" r="1.5" fill="#fff" opacity="0.53"/><circle cx="652" cy="133" r="0.8" fill="#fff" opacity="0.44"/><circle cx="659" cy="104" r="1.1" fill="#fff" opacity="0.59"/><circle cx="824" cy="220" r="0.8" fill="#fff" opacity="0.51"/><circle cx="797" cy="14" r="1.1" fill="#fff" opacity="0.89"/><circle cx="342" cy="19" r="1.5" fill="#fff" opacity="0.50"/><circle cx="580" cy="88" r="1.1" fill="#fff" opacity="0.57"/><circle cx="829" cy="197" r="0.8" fill="#fff" opacity="0.47"/><circle cx="608" cy="3" r="1.1" fill="#fff" opacity="0.80"/><circle cx="153" cy="145" r="1.1" fill="#fff" opacity="0.65"/><circle cx="847" cy="200" r="1.1" fill="#fff" opacity="0.72"/><circle cx="100" cy="109" r="0.8" fill="#fff" opacity="0.40"/><circle cx="743" cy="253" r="1.5" fill="#fff" opacity="0.55"/><circle cx="761" cy="55" r="1.1" fill="#fff" opacity="0.90"/><circle cx="518" cy="150" r="0.8" fill="#fff" opacity="0.89"/><circle cx="183" cy="67" r="1.5" fill="#fff" opacity="0.56"/><circle cx="255" cy="19" r="0.8" fill="#fff" opacity="0.50"/><circle cx="547" cy="4" r="1.1" fill="#fff" opacity="0.59"/><circle cx="390" cy="249" r="1.1" fill="#fff" opacity="0.82"/><circle cx="117" cy="100" r="1.5" fill="#fff" opacity="0.48"/>
+  <text x="430" y="32" font-size="19" font-weight="700" fill="#eceff1" text-anchor="middle">A star's colour tells you its temperature</text>
+  <defs><linearGradient id="tg"><stop offset="0" stop-color="#e53935"/><stop offset=".35" stop-color="#ffb300"/><stop offset=".6" stop-color="#fffde7"/><stop offset="1" stop-color="#64b5f6"/></linearGradient></defs>
+  <rect x="80" y="190" width="700" height="16" rx="8" fill="url(#tg)"/>
+  <text x="80" y="228" font-size="13" font-weight="600" fill="#eceff1" text-anchor="start">cooler (about 3000°C)</text>
+  <text x="780" y="228" font-size="13" font-weight="600" fill="#eceff1" text-anchor="end">hotter (20,000°C or more)</text>
+  <circle cx="140" cy="110" r="38" fill="#ffcdd2" opacity=".3"/><circle cx="140" cy="110" r="26" fill="#ef5350"/>
+  <text x="140" y="166" font-size="15" font-weight="800" fill="#eceff1" text-anchor="middle">Red</text>
+  <text x="140" y="182" font-size="12" font-weight="400" fill="#b0bec5" text-anchor="middle">Betelgeuse</text>
+  <circle cx="330" cy="110" r="38" fill="#fff8e1" opacity=".3"/><circle cx="330" cy="110" r="26" fill="#ffca28"/>
+  <text x="330" y="166" font-size="15" font-weight="800" fill="#eceff1" text-anchor="middle">Yellow</text>
+  <text x="330" y="182" font-size="12" font-weight="400" fill="#b0bec5" text-anchor="middle">our Sun</text>
+  <circle cx="530" cy="110" r="38" fill="#ffffff" opacity=".3"/><circle cx="530" cy="110" r="26" fill="#fffde7"/>
+  <text x="530" y="166" font-size="15" font-weight="800" fill="#eceff1" text-anchor="middle">White</text>
+  <text x="530" y="182" font-size="12" font-weight="400" fill="#b0bec5" text-anchor="middle">Sirius</text>
+  <circle cx="720" cy="110" r="38" fill="#bbdefb" opacity=".3"/><circle cx="720" cy="110" r="26" fill="#64b5f6"/>
+  <text x="720" y="166" font-size="15" font-weight="800" fill="#eceff1" text-anchor="middle">Blue</text>
+  <text x="720" y="182" font-size="12" font-weight="400" fill="#b0bec5" text-anchor="middle">Rigel</text>
+</svg>

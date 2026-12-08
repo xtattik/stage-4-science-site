@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A mini water cycle in a sealed bag</title>
+  <desc id="d">A sealed plastic bag with a little water in it, taped to a sunny window. The Sun warms the water so some evaporates. The vapour condenses into droplets on the cooler top of the bag. The drops run down the sides (precipitation) and collect at the bottom again.</desc>
+  
+  <rect width="800" height="460" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">A mini water cycle in a bag</text>
+  <rect x="40" y="60" width="720" height="380" fill="#b3e5fc" stroke="#90a4ae" stroke-width="8"/>
+  <path d="M400 60V440M40 250H760" stroke="#90a4ae" stroke-width="6"/>
+  <circle cx="680" cy="120" r="40" fill="#ffd54f"/>
+  <path d="M230 110H470L490 390Q350 410 210 390z" fill="#fff" fill-opacity=".55" stroke="#78909c" stroke-width="3"/>
+  <path d="M214 340Q350 350 486 340L490 390Q350 410 210 390z" fill="#42a5f5"/>
+  <rect x="230" y="96" width="240" height="18" fill="#ffcc80"/>
+  <ellipse cx="441" cy="187" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="261" cy="135" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="417" cy="174" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="384" cy="148" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="371" cy="166" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="366" cy="140" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="336" cy="154" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="395" cy="190" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="440" cy="163" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="339" cy="146" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="257" cy="132" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="343" cy="149" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="326" cy="184" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="355" cy="164" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="297" cy="131" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="315" cy="138" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="352" cy="190" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="385" cy="141" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="429" cy="178" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="397" cy="184" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="403" cy="177" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="321" cy="189" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="442" cy="140" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="401" cy="173" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="342" cy="162" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="348" cy="185" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="350" cy="180" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="321" cy="183" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="430" cy="158" rx="3" ry="4" fill="#90caf9"/>
+  <ellipse cx="364" cy="185" rx="3" ry="4" fill="#90caf9"/>
+  <path d="M300.0 330.0L300.0 229.0" stroke="#1565c0" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M300.0 220.0L294.6 229.0L305.4 229.0z" fill="#1565c0"/>
+  <path d="M470.0 200.0L479.3 311.0" stroke="#1565c0" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M480.0 320.0L484.6 310.6L473.9 311.5z" fill="#1565c0"/>
+  <text x="560" y="200" font-size="14" font-weight="700" fill="#263238" text-anchor="start">Condensation: droplets form</text>
+  <text x="560" y="218" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">on the cool top of the bag</text>
+  <text x="560" y="300" font-size="14" font-weight="700" fill="#263238" text-anchor="start">Precipitation: drops run</text>
+  <text x="560" y="318" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">down the sides</text>
+  <text x="110" y="280" font-size="14" font-weight="700" fill="#263238" text-anchor="start">Evaporation:</text>
+  <text x="110" y="298" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">the Sun warms</text>
+  <text x="110" y="314" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">the water</text>
+  <text x="350" y="424" font-size="14" font-weight="700" fill="#0d47a1" text-anchor="middle">Collection: the water gathers at the bottom</text>
+  <text x="350" y="470" font-size="1" font-weight="400" fill="#263238" text-anchor="middle">Tape: sealed bag</text>
+</svg>

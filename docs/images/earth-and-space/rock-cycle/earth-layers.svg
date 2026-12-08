@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Earth's layers</title>
+  <desc id="d">Half of the Earth cut open: a thin rocky crust (5 to 70 km), a thick mantle of hot, slowly flowing rock (about 2900 km), a liquid iron and nickel outer core (about 2200 km) and a solid iron and nickel inner core (about 1200 km radius).</desc>
+  
+  <rect width="800" height="480" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Inside the Earth (layers not to scale)</text>
+  <path d="M24 470A236 236 0 0 1 496 470z" fill="#8d6e63"/>
+  <path d="M34 470A226 226 0 0 1 486 470z" fill="#ef6c00"/>
+  <path d="M130 470A130 130 0 0 1 390 470z" fill="#ffb300"/>
+  <path d="M198 470A62 62 0 0 1 322 470z" fill="#fff176"/>
+  <path d="M420 298L520 110" stroke="#546e7a" stroke-width="1.4"/><text x="528" y="115" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Crust: 5 to 70 km</text><text x="528" y="133" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">thin rocky skin we live on</text>
+  <path d="M410 350L520 190" stroke="#546e7a" stroke-width="1.4"/><text x="528" y="195" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Mantle: about 2900 km</text><text x="528" y="213" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">hot rock that flows very slowly</text>
+  <path d="M350 400L520 270" stroke="#546e7a" stroke-width="1.4"/><text x="528" y="275" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Outer core: about 2200 km</text><text x="528" y="293" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">LIQUID iron and nickel</text>
+  <path d="M290 440L520 350" stroke="#546e7a" stroke-width="1.4"/><text x="528" y="355" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Inner core: about 1200 km</text><text x="528" y="373" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">SOLID iron and nickel</text>
+</svg>

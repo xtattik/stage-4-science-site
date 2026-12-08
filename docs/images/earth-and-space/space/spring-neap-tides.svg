@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Spring tides and neap tides</title>
+  <desc id="d">Left: spring tides, when the Sun, Moon and Earth are in a line at new or full Moon, so their pulls add up and the ocean bulges are biggest. Right: neap tides, when the Moon is at a right angle to the Sun at the quarter Moons, so the bulges are smallest.</desc>
+  
+  <rect width="900" height="360" rx="16" fill="#0d1b2a"/>
+<rect width="900" height="360" rx="16" fill="#0d1b2a"/>
+  <circle cx="714" cy="296" r="1.1" fill="#fff" opacity="0.78"/><circle cx="33" cy="52" r="1.5" fill="#fff" opacity="0.64"/><circle cx="684" cy="134" r="0.8" fill="#fff" opacity="0.54"/><circle cx="722" cy="263" r="1.1" fill="#fff" opacity="0.86"/><circle cx="485" cy="34" r="1.5" fill="#fff" opacity="0.68"/><circle cx="725" cy="96" r="1.5" fill="#fff" opacity="0.74"/><circle cx="760" cy="121" r="0.8" fill="#fff" opacity="0.58"/><circle cx="369" cy="90" r="1.5" fill="#fff" opacity="0.45"/><circle cx="177" cy="229" r="1.1" fill="#fff" opacity="0.45"/><circle cx="41" cy="325" r="1.5" fill="#fff" opacity="0.86"/><circle cx="438" cy="300" r="0.8" fill="#fff" opacity="0.66"/><circle cx="580" cy="251" r="1.5" fill="#fff" opacity="0.89"/><circle cx="26" cy="130" r="1.5" fill="#fff" opacity="0.61"/><circle cx="322" cy="43" r="1.5" fill="#fff" opacity="0.84"/><circle cx="473" cy="42" r="1.5" fill="#fff" opacity="0.53"/><circle cx="647" cy="137" r="0.8" fill="#fff" opacity="0.47"/><circle cx="189" cy="312" r="1.5" fill="#fff" opacity="0.66"/><circle cx="170" cy="61" r="1.5" fill="#fff" opacity="0.57"/><circle cx="814" cy="223" r="1.1" fill="#fff" opacity="0.59"/><circle cx="475" cy="104" r="1.5" fill="#fff" opacity="0.90"/><circle cx="48" cy="152" r="1.5" fill="#fff" opacity="0.90"/><circle cx="86" cy="159" r="0.8" fill="#fff" opacity="0.85"/><circle cx="603" cy="320" r="1.1" fill="#fff" opacity="0.79"/><circle cx="342" cy="28" r="1.1" fill="#fff" opacity="0.64"/><circle cx="635" cy="147" r="0.8" fill="#fff" opacity="0.50"/><circle cx="612" cy="162" r="1.5" fill="#fff" opacity="0.79"/><circle cx="155" cy="8" r="0.8" fill="#fff" opacity="0.53"/><circle cx="722" cy="68" r="1.5" fill="#fff" opacity="0.63"/><circle cx="835" cy="92" r="1.1" fill="#fff" opacity="0.86"/><circle cx="380" cy="175" r="1.5" fill="#fff" opacity="0.64"/>
+  <text x="450" y="34" font-size="19" font-weight="700" fill="#eceff1" text-anchor="middle">Spring tides and neap tides</text>
+  <circle cx="40" cy="170" r="60" fill="#ffd54f"/>
+  <ellipse cx="300" cy="170" rx="70" ry="48" fill="#4fc3f7"/><circle cx="300" cy="170" r="40" fill="#66bb6a"/>
+  <circle cx="190" cy="170" r="12" fill="#cfd8dc"/>
+  <text x="190" y="144" font-size="12" font-weight="600" fill="#eceff1" text-anchor="middle">Moon</text>
+  <text x="200" y="280" font-size="16" font-weight="800" fill="#ffcc80" text-anchor="middle">SPRING TIDES</text>
+  <text x="200" y="302" font-size="13" font-weight="400" fill="#eceff1" text-anchor="middle">Sun, Moon and Earth in a line</text>
+  <text x="200" y="320" font-size="13" font-weight="400" fill="#eceff1" text-anchor="middle">(new or full Moon): biggest tides</text>
+  <circle cx="500" cy="170" r="60" fill="#ffd54f"/>
+  <ellipse cx="740" cy="170" rx="56" ry="50" fill="#4fc3f7"/><circle cx="740" cy="170" r="40" fill="#66bb6a"/>
+  <circle cx="740" cy="80" r="12" fill="#cfd8dc"/>
+  <text x="770" y="84" font-size="12" font-weight="600" fill="#eceff1" text-anchor="start">Moon</text>
+  <text x="700" y="280" font-size="16" font-weight="800" fill="#90caf9" text-anchor="middle">NEAP TIDES</text>
+  <text x="700" y="302" font-size="13" font-weight="400" fill="#eceff1" text-anchor="middle">Sun and Moon at right angles</text>
+  <text x="700" y="320" font-size="13" font-weight="400" fill="#eceff1" text-anchor="middle">(quarter Moons): smallest tides</text>
+  <path d="M450 60V320" stroke="#37474f" stroke-width="2"/>
+</svg>

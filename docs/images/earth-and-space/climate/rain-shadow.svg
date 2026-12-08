@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How mountains make a rain shadow</title>
+  <desc id="d">Moist air blows in from the sea and rises up a mountain range. As it rises it cools, forming clouds and rain, so the near side is wet and forested. The air that comes down the far side is dry, so the land behind the mountains gets little rain: a rain shadow.</desc>
+  
+  <rect width="900" height="380" rx="16" fill="#e3f2fd"/>
+<rect width="900" height="380" rx="16" fill="#e3f2fd"/>
+  <text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">A rain shadow</text>
+  <path d="M0 320L300 320L450 110L600 320H900V364a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#8d6e63"/>
+  <path d="M0 320H900" stroke="#6d4c41"/>
+  <rect x="0" y="320" width="120" height="60" fill="#1e88e5"/>
+  <g fill="#fff" stroke="#b0bec5" stroke-width="2"><ellipse cx="330" cy="120" rx="80" ry="34"/><ellipse cx="380" cy="104" rx="60" ry="34"/></g>
+  <g stroke="#1e88e5" stroke-width="3" stroke-linecap="round"><path d="M300 160l-4 14M330 160l-4 14M360 160l-4 14M390 160l-4 14M315 186l-4 14M345 186l-4 14M375 186l-4 14"/></g>
+  <path d="M60.0 280.0L251.3 232.2" stroke="#0277bd" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M260.0 230.0L250.0 226.9L252.6 237.4z" fill="#0277bd"/>
+  <path d="M280.0 200.0L412.4 114.9" stroke="#0277bd" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M420.0 110.0L409.5 110.3L415.3 119.4z" fill="#0277bd"/>
+  <path d="M480.0 110.0L692.4 245.2" stroke="#ef6c00" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M700.0 250.0L695.3 240.6L689.5 249.7z" fill="#ef6c00"/>
+  <path d="M310 300v-30M350 300v-40M390 300v-30" stroke="#2e7d32" stroke-width="10" stroke-linecap="round"/>
+  <path d="M700 316l6-12 6 12zM760 316l5-10 5 10z" fill="#c0ca33"/>
+  <text x="150" y="210" font-size="13" font-weight="700" fill="#0277bd" text-anchor="middle">moist air from the sea</text>
+  <text x="250" y="70" font-size="13" font-weight="700" fill="#0277bd" text-anchor="middle">rises, cools and rains</text>
+  <text x="640" y="180" font-size="13" font-weight="700" fill="#ef6c00" text-anchor="start">dry air sinks down</text>
+  <text x="300" y="350" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">WET side: forests</text>
+  <text x="700" y="350" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">DRY side: rain shadow</text>
+</svg>

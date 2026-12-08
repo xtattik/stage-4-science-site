@@ -18,6 +18,11 @@ The **Solar System** is the **Sun** and everything that orbits it: **eight plane
 - Its light takes about **8 minutes** to reach Earth.
 - **Never look directly at the Sun.** It can permanently damage your eyes.
 
+<figure markdown="span">
+  ![The Sun photographed in ultraviolet light, glowing gold with bright active regions](../images/earth-and-space/solar-system/sun-sdo.jpg){ width="380" }
+  <figcaption>The Sun, photographed by NASA's Solar Dynamics Observatory.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg">NASA / SDO</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** The Sun is on fire.
 
@@ -33,7 +38,10 @@ Memory trick: "**M**y **V**ery **E**xcellent **M**other **J**ust **S**erved **U*
 
 *Think of it like this:* 🏀 If the Sun were the size of a **basketball**, the Earth would be a tiny bead about 2 millimetres across, **26 metres** away. Neptune would be a small marble almost **800 metres** away. Space is mostly... space!
 
-<!-- DIAGRAM TODO: Solar System diagram. The Sun and the eight planets in order, with their orbits drawn around the Sun, the four small rocky inner planets grouped together, the asteroid belt between Mars and Jupiter, and the four giant outer planets. Note that sizes and distances cannot both be drawn to scale. -->
+<figure markdown="span">
+  ![The Sun and the eight planets in order with the Asteroid Belt between Mars and Jupiter; rocky inner planets are small, giant outer planets are large](../images/earth-and-space/solar-system/solar-system.svg)
+  <figcaption>The Solar System. Planet sizes are roughly right compared with each other, but the distances are far too short!</figcaption>
+</figure>
 
 ## The rocky planets
 
@@ -45,6 +53,30 @@ The four **inner** planets are small and made of **rock and metal**, with solid 
 | **Venus** | The **hottest** planet (about 465°C) because its thick carbon dioxide atmosphere traps heat. Its day is longer than its year! The brightest planet in our night sky. No moons. |
 | **Earth** | The only planet known to have **life** and liquid water on its surface. One moon. |
 | **Mars** | The "Red Planet", because its soil is full of rusty iron oxide. Home to **Olympus Mons**, the biggest volcano in the Solar System. Two small moons. Many rovers have explored it. |
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Grey cratered Mercury](../images/earth-and-space/solar-system/mercury.jpg){ .contain-dark }
+  <figcaption>Mercury<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg">NASA / JHU APL</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Cloudy yellow-white Venus](../images/earth-and-space/solar-system/venus.jpg){ .contain-dark }
+  <figcaption>Venus<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Venus-real_color.jpg">NASA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Earth from space, showing Africa and Antarctica](../images/earth-and-space/solar-system/earth.jpg){ .contain-dark }
+  <figcaption>Earth<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg">NASA / Apollo 17 crew</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Reddish-orange Mars](../images/earth-and-space/solar-system/mars.jpg){ .contain-dark }
+  <figcaption>Mars<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg">ESA & MPS for OSIRIS Team</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/">CC BY-SA 3.0 IGO</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 A **moon** is a natural object that orbits a planet.
 
@@ -67,6 +99,30 @@ The four **outer** planets are **huge**, with no solid surface to stand on. They
 | **Uranus** (ice giant) | Blue-green from methane gas. It is tipped right over, so it **spins on its side**, probably knocked over by a giant collision long ago. |
 | **Neptune** (ice giant) | Deep blue, and the furthest planet from the Sun. It has the **fastest winds** in the Solar System, over 2000 km/h. One year on Neptune is about 165 Earth years. |
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Striped Jupiter with its Great Red Spot](../images/earth-and-space/solar-system/jupiter.jpg){ .contain-dark }
+  <figcaption>Jupiter<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Jupiter_and_its_shrunken_Great_Red_Spot.jpg">NASA, ESA, A. Simon</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Saturn with its rings seen almost edge-on](../images/earth-and-space/solar-system/saturn.jpg){ .contain-dark }
+  <figcaption>Saturn<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg">NASA / JPL / Space Science Institute</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Pale blue-green Uranus](../images/earth-and-space/solar-system/uranus.jpg){ .contain-dark }
+  <figcaption>Uranus<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Uranus_true_colour.jpg">NASA / JPL</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Deep blue Neptune](../images/earth-and-space/solar-system/neptune.jpg){ .contain-dark }
+  <figcaption>Neptune<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg">NASA / JPL</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Only Saturn has rings.
 
@@ -88,12 +144,22 @@ Pluto was discovered in 1930 and called the ninth planet. But astronomers then f
 
 In 2015, the **New Horizons** probe flew past Pluto and found icy mountains and a giant heart-shaped plain.
 
+<figure markdown="span">
+  ![Pluto in true colour, with a large pale heart-shaped plain](../images/earth-and-space/solar-system/pluto.jpg){ width="360" }
+  <figcaption>Pluto's "heart", photographed by New Horizons in 2015.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg">NASA / JHU APL / SwRI</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### The Asteroid Belt
 
 **Asteroids** are rocky and metal objects, leftover building material from when the planets formed. Most orbit in the **Asteroid Belt**, between **Mars and Jupiter**.
 
 - They range from the size of a pebble to hundreds of kilometres across.
 - The biggest object in the belt is the dwarf planet **Ceres**.
+
+<figure markdown="span">
+  ![Grey dwarf planet Ceres with a bright crater](../images/earth-and-space/solar-system/ceres.jpg){ width="320" }
+  <figcaption>Ceres, photographed by the Dawn probe.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg">NASA / JPL-Caltech / UCLA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 - Jupiter's strong gravity stopped these rocks from ever clumping together into a planet.
 
 *Think of it like this:* 🎬 In movies, spaceships dodge through crowded asteroid fields. In reality, asteroids are usually **hundreds of thousands of kilometres apart**. Probes fly straight through the belt without any trouble!
@@ -109,6 +175,11 @@ Beyond Neptune is the **Kuiper Belt** (say "KY-per"). It is a huge ring of **icy
 
 - Pluto, Eris, Haumea and Makemake live out here.
 - In 2019, New Horizons flew past a Kuiper Belt object called **Arrokoth**. It looks like a squashed snowman, made of two lumps stuck together.
+
+<figure markdown="span">
+  ![Arrokoth, a reddish object made of two flattened lobes stuck together](../images/earth-and-space/solar-system/arrokoth.jpg){ width="420" }
+  <figcaption>Arrokoth, the most distant object ever visited by a spacecraft.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png">NASA / JHU APL / SwRI</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 - Kuiper Belt objects are some of the oldest, least-changed objects in the Solar System, so they give clues about how it formed.
 
 **The Oort Cloud**
@@ -123,12 +194,22 @@ A **comet** is a "dirty snowball" of **ice, dust and rock**, usually a few kilom
 - As it gets closer, the Sun's heat turns some ice into gas, making a glowing cloud (the **coma**) and long **tails** that can stretch for millions of kilometres.
 - The tails always point **away from the Sun**, pushed by sunlight and the solar wind.
 
+<figure markdown="span">
+  ![Comet Hale-Bopp in the night sky with a bright white tail and a fainter blue tail](../images/earth-and-space/solar-system/comet-hale-bopp.jpg){ width="380" }
+  <figcaption>Comet Hale-Bopp in 1997, with its two tails.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg">Philipp Salzgeber</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/at/deed.en">CC BY-SA 2.0 AT</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 **Halley's Comet** returns about every 76 years. It was last seen in 1986, and will be back in **2061**.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A comet's tail streams out behind it.
 
     **Actually:** The tail always points **away from the Sun**, so when a comet is heading away from the Sun, its tail is actually in front!
+
+<figure markdown="span">
+  ![A comet at eight places around its orbit, with its tail always pointing directly away from the Sun](../images/earth-and-space/solar-system/comet-tails.svg)
+  <figcaption>Wherever the comet is, its tail points away from the Sun.</figcaption>
+</figure>
 
 ### Meteoroids, meteors and meteorites
 
@@ -140,6 +221,16 @@ A **comet** is a "dirty snowball" of **ice, dust and rock**, usually a few kilom
 
 Memory trick: a meteor**ite** made it all the way to the ground. "It hit!"
 
+<figure markdown="span">
+  ![A meteoroid in space, a meteor streaking through the atmosphere, and a meteorite on the ground](../images/earth-and-space/solar-system/meteoroid-meteor-meteorite.svg)
+  <figcaption>Meteoroid, meteor, meteorite.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Short animation of a meteor streaking across the night sky](../images/earth-and-space/solar-system/meteor-animated.gif){ width="480" }
+  <figcaption>A real meteor (a "shooting star") during the Perseid meteor shower (animated).<br><span class="credit">Animation: <a href="https://commons.wikimedia.org/wiki/File:P10220XX.01.49.MESZ.14.08.2019.Berlin.Perseiden.x1.0.gif">Bautsch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Shooting stars are stars.
 
@@ -149,6 +240,11 @@ Memory trick: a meteor**ite** made it all the way to the ground. "It hit!"
 
 - **Wolfe Creek Crater** in Western Australia is a huge crater made by a meteorite impact about 120,000 years ago.
 - The **Murchison meteorite**, which fell in Victoria in 1969, contained some of the chemical building blocks of life.
+
+<figure markdown="span">
+  ![A dark grey lump of the Murchison meteorite held in gloved hands](../images/earth-and-space/solar-system/murchison-meteorite.jpg){ width="400" }
+  <figcaption>A piece of the Murchison meteorite.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Murchison-meteorite-ANL.jpg">U.S. Department of Energy</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

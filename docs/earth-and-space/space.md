@@ -57,9 +57,19 @@ The Moon **is** falling towards Earth all the time! But it is also moving sidewa
 
 🪀 Or think of swinging a ball on a string around your head. The string (gravity) keeps pulling the ball inwards. If the string snaps, the ball flies off in a straight line.
 
+<figure markdown="span">
+  ![Animated: balls thrown from a tall mountain land further away the faster they go; fast enough, one falls all the way around Earth in an orbit](../images/earth-and-space/space/cannonball-orbit-animated.svg)
+  <figcaption>Newton's cannonball (animated): an orbit is falling around the Earth.</figcaption>
+</figure>
+
 **Astronauts in "zero gravity"**
 
 Astronauts on the International Space Station float around, but gravity up there is still about **90%** as strong as on the ground! They float because they (and the space station) are **falling around the Earth** together, like riders on a drop ride at a theme park.
+
+<figure markdown="span">
+  ![An astronaut floating inside the International Space Station surrounded by floating flutes](../images/earth-and-space/space/astronaut-floating-iss.jpg){ width="480" }
+  <figcaption>Astronaut Cady Coleman floating on the International Space Station. She and the station are falling around Earth together.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Catherine_Coleman_with_flutes_floating_in_space.jpg">NASA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** There is no gravity in space.
@@ -76,6 +86,11 @@ Astronauts on the International Space Station float around, but gravity up there
 
 The **axis** is the imaginary line Earth spins around. To **rotate** means to spin on an axis. To **revolve** means to travel around another object.
 
+<figure markdown="span">
+  ![Animated: Earth seen from above the South Pole, spinning, with the side facing the Sun in daylight and the far side in night](../images/earth-and-space/space/day-night-animated.svg)
+  <figcaption>Day and night (animated): Earth's spin carries you into and out of the sunlight.</figcaption>
+</figure>
+
 ### Why do we have seasons?
 
 The Earth is **tilted**. As it orbits the Sun, sometimes the **Southern Hemisphere** (half of the Earth, where Australia is) is tilted **towards** the Sun, and sometimes **away**.
@@ -84,6 +99,11 @@ The Earth is **tilted**. As it orbits the Sun, sometimes the **Southern Hemisphe
 - **Tilted away from the Sun** (June): sunlight is more spread out and the days are shorter, so it is **winter**.
 
 That is why Christmas is in summer in Australia, but in winter in places like England!
+
+<figure markdown="span">
+  ![Earth tilted on its axis at two places in its orbit: in December the South Pole leans towards the Sun (summer in Australia); in June it leans away (winter)](../images/earth-and-space/space/seasons.svg)
+  <figcaption>The tilt stays the same all year, so the Southern Hemisphere leans towards the Sun in December and away in June.</figcaption>
+</figure>
 
 *Think of it like this:* 🔦 Shine a torch straight down at the floor and you get a small, bright circle. Tilt the torch and the same light spreads over a bigger, dimmer patch. Direct sunlight (summer) is like the bright circle.
 
@@ -105,9 +125,17 @@ The Moon does not make its own light. It **reflects sunlight**. Half of the Moon
 
 A full cycle of phases takes about **29.5 days**, which is roughly a month. (The word "month" comes from "Moon"!)
 
-<!-- DIAGRAM TODO: Moon phases diagram. The Moon at eight positions in its orbit around Earth, with the Sun's light coming from one side, and beside each position the phase we see from Earth (new, waxing crescent, first quarter, waxing gibbous, full, waning gibbous, last quarter, waning crescent). Note: in the Southern Hemisphere the phases look flipped compared with many Northern Hemisphere diagrams, so draw the view as seen from Australia. -->
+<figure markdown="span">
+  ![Earth with the Moon at eight positions around its orbit and sunlight from the right; beside each, the Moon's shape as seen from Australia, with waxing phases lit on the left](../images/earth-and-space/space/moon-phases-southern-hemisphere.svg)
+  <figcaption>The phases of the Moon as seen from Australia. In the Southern Hemisphere, a waxing Moon is lit on the LEFT.</figcaption>
+</figure>
 
 The Moon also always shows us the **same face**, because it spins exactly once each time it goes around the Earth.
+
+<figure markdown="span">
+  ![Earth rising above the grey surface of the Moon, seen from a spacecraft in lunar orbit](../images/earth-and-space/space/earthrise.jpg){ width="440" }
+  <figcaption>"Earthrise": Earth seen from the Moon by the Apollo 8 crew in 1968.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg">NASA / Bill Anders</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Moon phases are caused by Earth's shadow.
@@ -130,7 +158,24 @@ A **tide** is the regular rise and fall of the sea. Tides are caused mainly by t
 
 *Think of it like this:* 🌊 Picture the Earth wrapped in a stretchy water "blanket" that the Moon tugs into a rugby-ball shape. As Earth spins inside the blanket, your beach passes through the high and low parts.
 
-<!-- DIAGRAM TODO: tides diagram. Earth seen from above its pole, with the Moon on one side and the ocean stretched into two bulges (one facing the Moon, one on the opposite side), a low-water band in between, and a beach marked at positions where it has high tide and low tide. -->
+<figure markdown="span">
+  ![Earth from above with the Moon to one side; the ocean bulges towards and away from the Moon (high tides), with low tides in between](../images/earth-and-space/space/tides.svg)
+  <figcaption>Two bulges, two high tides. The bulges are exaggerated here.</figcaption>
+</figure>
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A harbour at low tide with boats sitting on the mud](../images/earth-and-space/space/bay-of-fundy-low-tide.jpg)
+  <figcaption>Low tide in the Bay of Fundy, Canada...<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_Out.jpg">Dylan Kereluk</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The same harbour at high tide, full of water with the boats floating](../images/earth-and-space/space/bay-of-fundy-high-tide.jpg)
+  <figcaption>...and high tide, about six hours later<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_In.jpg">Dylan Kereluk</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 ### Spring and neap tides
 
@@ -138,6 +183,11 @@ The **Sun's** gravity also affects tides (less than the Moon, because it is so f
 
 - **Spring tides** have nothing to do with the season! They happen when the Sun, Moon and Earth **line up** (at new Moon and full Moon). Their pulls add together, giving extra-high high tides and extra-low low tides.
 - **Neap tides** happen when the Sun and Moon pull at **right angles** (at the quarter Moons). The difference between high and low tide is smallest.
+
+<figure markdown="span">
+  ![Spring tides when the Sun, Moon and Earth are in a line; neap tides when the Moon is at a right angle to the Sun](../images/earth-and-space/space/spring-neap-tides.svg)
+  <figcaption>Spring tides (left) and neap tides (right).</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Spring tides only happen in spring.
@@ -157,7 +207,24 @@ An **eclipse** happens when one object moves into the **shadow** of another.
 | **Who can see it** | Only people in a narrow path on Earth | Everyone on the night side of Earth |
 | **Safe to look at?** | ⚠️ **NO!** Only with special eclipse glasses | ✅ Yes, completely safe |
 
-<!-- DIAGRAM TODO: solar and lunar eclipse diagrams. Side-by-side views showing the Sun, Moon and Earth lined up. For a solar eclipse, the Moon is in the middle with its shadow (dark centre and lighter edge) falling on a small spot of Earth. For a lunar eclipse, the Earth is in the middle with its shadow falling on the Moon. -->
+<figure markdown="span">
+  ![Top: Sun, Moon and Earth in a line with the Moon's shadow on Earth (solar eclipse). Bottom: Sun, Earth and Moon in a line with Earth's shadow on the Moon (lunar eclipse)](../images/earth-and-space/space/eclipses.svg)
+  <figcaption>Solar and lunar eclipses.</figcaption>
+</figure>
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A total solar eclipse: the black disc of the Moon surrounded by the Sun's glowing white corona](../images/earth-and-space/space/total-solar-eclipse.jpg){ .contain-dark }
+  <figcaption>A total solar eclipse: the Sun's glowing corona<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_%28AFRC2017-0233-006%29.jpg">NASA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A grid of photos showing the Moon darkening and turning coppery red during a lunar eclipse](../images/earth-and-space/space/lunar-eclipse.jpg){ .contain-dark }
+  <figcaption>A lunar eclipse from start to finish: the Moon turns red<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Blmurch_-_Lunar_Eclipse_%28by%29.jpg">Beatrice Murch</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 **Why is the Moon red in a lunar eclipse?**
 

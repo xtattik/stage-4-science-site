@@ -22,6 +22,11 @@ A **star** is a giant ball of hot gas that makes its own light and heat. Deep in
 | ⚪ White | Hotter, around 10,000°C | Sirius, the brightest star in our night sky |
 | 🔵 Blue | Hottest, 20,000°C or more | Rigel (in the constellation Orion) |
 
+<figure markdown="span">
+  ![Red, yellow, white and blue stars on a colour scale from cooler to hotter](../images/earth-and-space/stars/star-colour-temperature.svg)
+  <figcaption>Star colours from coolest (red) to hottest (blue).</figcaption>
+</figure>
+
 *Think of it like this:* 🔥 Taps use red for hot and blue for cold, but stars work the other way round! In a gas stove flame, the hottest part is **blue**. Stars are the same.
 
 !!! misconception "Common mix-up"
@@ -45,6 +50,11 @@ Stars are born, live for millions or billions of years, and die. How a star live
 
 A **nebula** is a giant cloud of gas and dust in space. Gravity pulls clumps of it together until they get so hot and squashed that fusion starts, and a **star is born**. Nebulae are called "star nurseries". You can see the **Orion Nebula** and the **Carina Nebula** from Australia with binoculars.
 
+<figure markdown="span">
+  ![The Orion Nebula: glowing clouds of gas and dust with many young stars](../images/earth-and-space/stars/orion-nebula.jpg){ width="520" }
+  <figcaption>The Orion Nebula, a star nursery, photographed by Hubble.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg">NASA, ESA, M. Robberto</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### 2. Life
 
 For most of its life, a star steadily fuses hydrogen. Our Sun is about halfway through its life of roughly 10 billion years.
@@ -55,7 +65,10 @@ For most of its life, a star steadily fuses hydrogen. Our Sun is about halfway t
 | --- | --- |
 | Swells into a **red giant**, then gently puffs off its outer layers (a glowing *planetary nebula*), and leaves a **white dwarf** | Swells into a **red supergiant**, then explodes as a **supernova**, and leaves a **neutron star** or a **black hole** |
 
-<!-- DIAGRAM TODO: star life cycle diagram. A nebula at the start, then two branches: a Sun-like star going through main sequence, red giant, planetary nebula and white dwarf; and a massive star going through main sequence, red supergiant, supernova and then a neutron star or black hole. -->
+<figure markdown="span">
+  ![A nebula branching into two paths: a Sun-like star becomes a red giant, planetary nebula and white dwarf; a massive star becomes a red supergiant, supernova, then a neutron star or black hole](../images/earth-and-space/stars/star-life-cycle.svg)
+  <figcaption>The two ways a star's life can go.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The Sun will explode as a supernova.
@@ -66,6 +79,11 @@ For most of its life, a star steadily fuses hydrogen. Our Sun is about halfway t
 
 A **supernova** is the gigantic explosion of a massive star. For a few weeks it can shine brighter than an entire galaxy of billions of stars! Supernovae spread elements like carbon, oxygen and iron across space, and these end up in new stars, planets and people. The iron in your blood was made inside stars. You are literally made of **star stuff**!
 
+<figure markdown="span">
+  ![The Crab Nebula: a tangled cloud of glowing orange and blue filaments](../images/earth-and-space/stars/crab-nebula.jpg){ width="460" }
+  <figcaption>The Crab Nebula: what's left of a supernova seen from Earth in 1054.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg">NASA, ESA, J. Hester and A. Loll</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Black holes
 
 A **black hole** forms when a huge amount of mass is crushed into a tiny space. Its gravity is so strong that **nothing can escape, not even light**. That is why it is black.
@@ -73,6 +91,11 @@ A **black hole** forms when a huge amount of mass is crushed into a tiny space. 
 - Some black holes form when giant stars collapse after a supernova.
 - **Supermassive** black holes, millions or billions of times the mass of the Sun, sit at the centres of most galaxies. Ours is called **Sagittarius A\***.
 - In 2019, scientists released the **first ever image** of a black hole (in a galaxy called M87), taken by linking radio telescopes around the world. In 2022, they imaged Sagittarius A\* too.
+
+<figure markdown="span">
+  ![A blurry orange ring of glowing gas around a dark centre](../images/earth-and-space/stars/m87-black-hole.jpg){ width="360" }
+  <figcaption>The first ever image of a black hole, in the galaxy M87 (2019).<br><span class="credit">Image: <a href="https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg">Event Horizon Telescope</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 *Think of it like this:* 🌊 A black hole is like a **waterfall** in a river. Far upstream, boats are fine. But past a certain point (called the **event horizon**), the current is too strong and no boat can paddle back out.
 
@@ -91,15 +114,44 @@ A **galaxy** is a huge collection of stars, gas, dust and dark matter, held toge
 - **Elliptical**: a smooth oval or ball shape.
 - **Irregular**: no clear shape.
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![The Andromeda Galaxy, a large spiral seen at an angle](../images/earth-and-space/stars/andromeda-galaxy.jpg){ .contain-dark }
+  <figcaption>Spiral: the Andromeda Galaxy<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_%28with_h-alpha%29.jpg">Adam Evans</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A smooth glowing oval elliptical galaxy](../images/earth-and-space/stars/elliptical-galaxy.jpg){ .contain-dark }
+  <figcaption>Elliptical: ESO 325-G004<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Abell_S740%2C_cropped_to_ESO_325-G004.jpg">NASA, ESA, Hubble Heritage Team</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A patchy blue irregular galaxy with no clear shape](../images/earth-and-space/stars/irregular-galaxy.jpg){ .contain-dark }
+  <figcaption>Irregular: NGC 1427A<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Irregular_galaxy_NGC_1427A_%28captured_by_the_Hubble_Space_Telescope%29.jpg">NASA, ESA, Hubble Heritage Team</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 ### The Milky Way
 
 Our Sun is one of **100 to 400 billion** stars in the **Milky Way**, a spiral galaxy. On a dark night away from city lights, you can see it as a glowing band across the sky. That is you looking along the disc of our own galaxy.
+
+<figure markdown="span">
+  ![The bright band of the Milky Way arching over a dark landscape at Streaky Bay, South Australia](../images/earth-and-space/stars/milky-way-streaky-bay.jpg){ width="560" }
+  <figcaption>The Milky Way over Streaky Bay, South Australia.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Milky_Way_Streaky_Bay_%28Unsplash%29.jpg">Thom Schneider</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 From the Southern Hemisphere we can also see two small irregular galaxies with the naked eye: the **Large and Small Magellanic Clouds**.
 
 ### The Emu in the Sky
 
 Aboriginal and Torres Strait Islander peoples have been observing the night sky for tens of thousands of years, and are often described as the world's first astronomers. Many Aboriginal communities see the **Emu in the Sky** in the dark dust lanes of the Milky Way, with its head near the Southern Cross. The Emu's position in the evening sky changes through the year, and for many communities it signals seasonal events, such as when emus lay their eggs.
+
+<figure markdown="span">
+  ![Dark dust lanes in the Milky Way near the Southern Cross that form the head and neck of the Emu in the Sky](../images/earth-and-space/stars/emu-in-the-sky.jpg){ width="420" }
+  <figcaption>The Emu's head: the dark Coalsack beside the Southern Cross.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Emus_Head_in_Aboriginal_Astronomy_Coalsack_Context.jpg">Dylan O'Donnell</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Light-years
 
@@ -149,6 +201,11 @@ A **telescope** collects light from distant objects and makes them look bigger a
 | Galileo's type | Newton's type |
 | Big lenses are very heavy and sag, so they cannot be made very large | Mirrors can be supported from behind, so they can be made **huge**. All big modern telescopes are reflectors. |
 
+<figure markdown="span">
+  ![A refracting telescope with a lens at the front, and a reflecting telescope with a curved mirror at the back](../images/earth-and-space/stars/refracting-vs-reflecting.svg)
+  <figcaption>Lenses or mirrors.</figcaption>
+</figure>
+
 ### Light we can't see
 
 Visible light is only a tiny part of the **electromagnetic spectrum**. Objects in space also give off **radio waves, microwaves, infrared, ultraviolet, X-rays** and **gamma rays**. Each one shows us something different, so astronomers build different telescopes to "see" each type.
@@ -161,6 +218,11 @@ Visible light is only a tiny part of the **electromagnetic spectrum**. Objects i
 | **Infrared** | Cool objects, stars forming inside dusty nebulae, the most distant galaxies |
 | **Visible** | Stars, planets, galaxies (what our eyes see) |
 | **X-ray** | Super-hot gas, material swirling around black holes |
+
+<figure markdown="span">
+  ![The electromagnetic spectrum from radio to gamma rays, with visible light a small band, and the telescopes that see each part](../images/earth-and-space/stars/electromagnetic-spectrum.svg)
+  <figcaption>The electromagnetic spectrum, and which telescopes see which part.</figcaption>
+</figure>
 
 *Think of it like this:* 🎹 Only seeing visible light is like listening to a song with only **one piano key**. Using all types of light lets astronomers hear the whole song.
 
@@ -181,7 +243,10 @@ A **radio telescope** uses a big curved **dish** to collect radio waves from spa
 - It helped discover hundreds of **pulsars** (rapidly spinning neutron stars that send out beams of radio waves). Data from Parkes also led to the discovery of mysterious **fast radio bursts**, which are brief, powerful flashes of radio waves from distant galaxies.
 - In 2020, it was given a Wiradjuri name, **Murriyang**, meaning "Skyworld". The name recognises the Wiradjuri people, the Traditional Owners of the land it stands on.
 
-<!-- DIAGRAM TODO: a photo of the Parkes radio telescope (Murriyang), showing the large white dish on its tower in the paddocks. -->
+<figure markdown="span">
+  ![The large white dish of the Parkes radio telescope pointing at the sky, with the Moon behind](../images/earth-and-space/stars/parkes-radio-telescope.jpg){ width="420" }
+  <figcaption>The Parkes radio telescope, Murriyang.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg">CSIRO</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **The future: the SKA**
 
@@ -206,7 +271,24 @@ Australia is co-hosting the **Square Kilometre Array (SKA)**, which will be one 
 
 Light from the most distant galaxies has been stretched on its long journey across the expanding universe, turning it into **infrared**. Infrared also passes through dust clouds that block visible light. Because infrared is heat, JWST has to stay super cold. It hides behind a five-layer **sunshield** about the size of a tennis court.
 
-<!-- DIAGRAM TODO: photos of the Hubble Space Telescope and the James Webb Space Telescope (showing its gold mirror segments and sunshield), plus one JWST image such as the Carina Nebula "Cosmic Cliffs". -->
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![The Hubble Space Telescope in orbit above Earth](../images/earth-and-space/stars/hubble-space-telescope.jpg)
+  <figcaption>The Hubble Space Telescope in orbit<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:HST-SM4.jpeg">NASA (STS-125 crew)</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Engineers in front of the James Webb telescope's huge gold mirror made of hexagon segments](../images/earth-and-space/stars/jwst-primary-mirror.jpg)
+  <figcaption>JWST's gold mirror during testing<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:James_Webb_Primary_Mirror.jpg">NASA / MSFC / David Higginbotham</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
+<figure markdown="span">
+  ![Glowing orange and blue clouds of gas and dust in the Carina Nebula, studded with stars](../images/earth-and-space/stars/cosmic-cliffs-jwst.jpg)
+  <figcaption>The "Cosmic Cliffs" in the Carina Nebula, a star nursery, imaged in infrared by JWST.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg">NASA, ESA, CSA, STScI</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Space telescopes are in space so they can get closer to the stars.
@@ -247,6 +329,11 @@ Telescopes can only see so much. To get up close, we send robotic **space probes
 | **Hayabusa2** (Japan) | Collected samples from the asteroid Ryugu. Its sample capsule landed in **Woomera, South Australia**, in December 2020! |
 | **Chandrayaan-3** (India, 2023) | Landed near the Moon's south pole, where scientists hope to find frozen water. |
 
+<figure markdown="span">
+  ![Artwork of the Voyager spacecraft with its large white dish antenna](../images/earth-and-space/stars/voyager.jpg){ width="420" }
+  <figcaption>A Voyager probe. Both are now in interstellar space.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg">NASA / JPL</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Voyager has left the Solar System.
 
@@ -264,6 +351,20 @@ Mars is the most explored planet after Earth. Rovers are like robotic geologists
 | **Perseverance** | 2021 | Collecting rock samples in tubes for a future mission to bring back to Earth. It carried **Ingenuity**, a small helicopter that made the **first powered flight on another planet**. |
 | **Zhurong** (China) | 2021 | China's first Mars rover, which studied the ground beneath the surface with radar. |
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Curiosity rover on the red Martian surface, photographed by its own arm camera](../images/earth-and-space/stars/curiosity-selfie.jpg)
+  <figcaption>Curiosity takes a "selfie" on Mars<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg">NASA / JPL-Caltech / MSSS</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Perseverance rover on Mars, with the small Ingenuity helicopter on the ground behind it](../images/earth-and-space/stars/perseverance-ingenuity.jpg)
+  <figcaption>Perseverance, with the Ingenuity helicopter behind it<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ingenuity_near_Perseverance_after_deployment_on_April_7%2C_2021.tiff">NASA / JPL-Caltech / MSSS</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 **Why is driving on Mars so hard?**
 
 Radio signals take between about 3 and 22 minutes to travel between Earth and Mars, depending on where the planets are. So you cannot drive a rover with a joystick in real time! Rovers have to be partly **self-driving**, using cameras and computers to spot hazards and plan their own path. (Sound familiar, robotics fans?)
@@ -276,6 +377,11 @@ Radio signals take between about 3 and 22 minutes to travel between Earth and Ma
 ### Australia in space
 
 Australia set up the **Australian Space Agency** in 2018. Australian scientists and engineers work on many international missions. Tracking stations like the **Canberra Deep Space Communication Complex** help talk to probes all over the Solar System, including the Voyagers.
+
+<figure markdown="span">
+  ![Several large white dish antennas at the Canberra Deep Space Communication Complex](../images/earth-and-space/stars/canberra-deep-space.jpg){ width="560" }
+  <figcaption>The Canberra Deep Space Communication Complex at Tidbinbilla, ACT.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Canberra_Deep_Space_Communication_Complex_-_general_view_%282174403243%29.jpg">Ryan Wick</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

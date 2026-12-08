@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Comet tails always point away from the Sun</title>
+  <desc id="d">A comet at eight places around its long oval orbit. At every position its tail points directly away from the Sun. The tail is longest when the comet is closest to the Sun, and when the comet is moving away from the Sun its tail is in front of it.</desc>
+  
+  <rect width="860" height="420" rx="16" fill="#0d1b2a"/>
+<rect width="860" height="420" rx="16" fill="#0d1b2a"/>
+  <circle cx="398" cy="157" r="0.8" fill="#fff" opacity="0.49"/><circle cx="582" cy="142" r="1.1" fill="#fff" opacity="0.85"/><circle cx="70" cy="233" r="1.5" fill="#fff" opacity="0.75"/><circle cx="626" cy="71" r="1.1" fill="#fff" opacity="0.88"/><circle cx="363" cy="71" r="0.8" fill="#fff" opacity="0.46"/><circle cx="435" cy="388" r="1.5" fill="#fff" opacity="0.43"/><circle cx="592" cy="332" r="0.8" fill="#fff" opacity="0.86"/><circle cx="176" cy="94" r="1.1" fill="#fff" opacity="0.84"/><circle cx="664" cy="383" r="1.1" fill="#fff" opacity="0.54"/><circle cx="696" cy="84" r="0.8" fill="#fff" opacity="0.84"/><circle cx="47" cy="159" r="1.1" fill="#fff" opacity="0.47"/><circle cx="204" cy="309" r="0.8" fill="#fff" opacity="0.88"/><circle cx="3" cy="321" r="0.8" fill="#fff" opacity="0.85"/><circle cx="175" cy="3" r="0.8" fill="#fff" opacity="0.47"/><circle cx="789" cy="210" r="1.5" fill="#fff" opacity="0.65"/><circle cx="792" cy="176" r="1.1" fill="#fff" opacity="0.50"/><circle cx="658" cy="294" r="0.8" fill="#fff" opacity="0.49"/><circle cx="524" cy="402" r="0.8" fill="#fff" opacity="0.53"/><circle cx="588" cy="358" r="1.5" fill="#fff" opacity="0.53"/><circle cx="856" cy="419" r="0.8" fill="#fff" opacity="0.83"/><circle cx="346" cy="381" r="0.8" fill="#fff" opacity="0.71"/><circle cx="37" cy="154" r="1.5" fill="#fff" opacity="0.66"/><circle cx="486" cy="289" r="1.1" fill="#fff" opacity="0.45"/><circle cx="758" cy="154" r="0.8" fill="#fff" opacity="0.60"/><circle cx="848" cy="241" r="0.8" fill="#fff" opacity="0.59"/><circle cx="523" cy="0" r="0.8" fill="#fff" opacity="0.51"/><circle cx="382" cy="136" r="0.8" fill="#fff" opacity="0.55"/><circle cx="245" cy="217" r="0.8" fill="#fff" opacity="0.41"/><circle cx="671" cy="339" r="1.1" fill="#fff" opacity="0.57"/><circle cx="669" cy="238" r="0.8" fill="#fff" opacity="0.61"/><circle cx="199" cy="405" r="1.1" fill="#fff" opacity="0.65"/><circle cx="822" cy="235" r="0.8" fill="#fff" opacity="0.73"/><circle cx="147" cy="354" r="1.1" fill="#fff" opacity="0.41"/><circle cx="808" cy="340" r="1.1" fill="#fff" opacity="0.87"/><circle cx="848" cy="255" r="0.8" fill="#fff" opacity="0.42"/><circle cx="387" cy="330" r="1.1" fill="#fff" opacity="0.71"/><circle cx="831" cy="149" r="0.8" fill="#fff" opacity="0.64"/><circle cx="239" cy="404" r="1.5" fill="#fff" opacity="0.68"/><circle cx="599" cy="28" r="1.1" fill="#fff" opacity="0.47"/><circle cx="483" cy="334" r="1.5" fill="#fff" opacity="0.84"/>
+  <text x="430" y="32" font-size="19" font-weight="700" fill="#eceff1" text-anchor="middle">A comet's tail always points away from the Sun</text>
+  <ellipse cx="460" cy="220" rx="360" ry="140" fill="none" stroke="#546e7a" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="190" cy="220" r="34" fill="#ffd54f"/>
+  <text x="190" y="276" font-size="14" font-weight="700" fill="#eceff1" text-anchor="middle">Sun</text>
+  <path d="M100 220L-22 210L-22 230z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="100" cy="220" r="6" fill="#fff"/>
+  <path d="M184 310L166 431L186 432z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="184" cy="310" r="6" fill="#fff"/>
+  <path d="M184 130L186 8L166 9z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="184" cy="130" r="6" fill="#fff"/>
+  <path d="M397 358L467 416L478 399z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="397" cy="358" r="6" fill="#fff"/>
+  <path d="M397 82L478 41L467 24z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="397" cy="82" r="6" fill="#fff"/>
+  <path d="M736 310L763 325L766 305z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="736" cy="310" r="6" fill="#fff"/>
+  <path d="M736 130L766 135L763 115z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="736" cy="130" r="6" fill="#fff"/>
+  <path d="M820 220L845 230L845 210z" fill="#b3e5fc" opacity=".7"/>
+  <circle cx="820" cy="220" r="6" fill="#fff"/>
+  <text x="430" y="404" font-size="13" font-weight="400" fill="#b0bec5" text-anchor="middle">Closer to the Sun, the tail is longer. Heading away from the Sun, the tail is in front!</text>
+</svg>

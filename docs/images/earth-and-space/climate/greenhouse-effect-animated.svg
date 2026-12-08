@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The greenhouse effect (animated)</title>
+  <desc id="d">Animated. Sunlight from the Sun passes through the atmosphere and warms Earth's surface; some sunlight is reflected straight back to space. The warm surface gives off heat (infrared). Some of this heat escapes to space, but greenhouse gases in the atmosphere send some of it back down, keeping Earth warmer.</desc>
+  <defs><style>@keyframes m{to{stroke-dashoffset:-30}}.sun{stroke-dasharray:14 16;animation:m 1s linear infinite}.ir{stroke-dasharray:6 8;animation:m 1.3s linear infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="900" height="520" rx="16" fill="#0d1b2a"/>
+<rect width="900" height="520" rx="16" fill="#0d1b2a"/>
+  <text x="450" y="34" font-size="20" font-weight="700" fill="#eceff1" text-anchor="middle">The greenhouse effect</text>
+  <circle cx="80" cy="90" r="46" fill="#ffd54f"/>
+  <path d="M0 220H900V300H0z" fill="#90caf9" opacity=".18"/>
+  <text x="820" y="250" font-size="12" font-weight="700" fill="#90caf9" text-anchor="end">atmosphere with</text>
+  <text x="820" y="266" font-size="12" font-weight="700" fill="#90caf9" text-anchor="end">greenhouse gases</text>
+  <g fill="#ce93d8" opacity=".8"><circle cx="300" cy="250" r="5"/><circle cx="420" cy="270" r="5"/><circle cx="560" cy="245" r="5"/><circle cx="660" cy="275" r="5"/><circle cx="200" cy="280" r="5"/></g>
+  <path d="M0 420Q450 380 900 420V504a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#43a047"/>
+  <text x="450" y="470" font-size="15" font-weight="800" fill="#e8f5e9" text-anchor="middle">Earth's surface warms up</text>
+  <path class="sun" d="M110 130L330 410" stroke="#ffd54f" stroke-width="7" fill="none"/>
+  <path class="sun" d="M120 120L360 220L380 120" stroke="#fff59d" stroke-width="5" fill="none" opacity=".7"/>
+  <path class="ir" d="M440 400L520 300L560 240L600 120" stroke="#ff7043" stroke-width="5" fill="none"/>
+  <path class="ir" d="M520 400L600 300L640 250L560 360L520 400" stroke="#ff7043" stroke-width="5" fill="none"/>
+  <path class="ir" d="M640 400L700 300L740 250L700 380" stroke="#ff7043" stroke-width="5" fill="none"/>
+  <text x="240" y="300" font-size="14" font-weight="700" fill="#ffe082" text-anchor="end">1. Sunlight passes through</text>
+  <text x="420" y="116" font-size="12" font-weight="700" fill="#fff59d" text-anchor="start">some sunlight is</text>
+  <text x="420" y="132" font-size="12" font-weight="700" fill="#fff59d" text-anchor="start">reflected to space</text>
+  <text x="610" y="108" font-size="14" font-weight="700" fill="#ff8a65" text-anchor="start">2. Some heat (infrared)</text>
+  <text x="610" y="124" font-size="14" font-weight="700" fill="#ff8a65" text-anchor="start">escapes to space</text>
+  <text x="885" y="340" font-size="14" font-weight="700" fill="#ff8a65" text-anchor="end">3. Greenhouse gases send</text>
+  <text x="885" y="356" font-size="14" font-weight="700" fill="#ff8a65" text-anchor="end">some heat back down</text>
+</svg>

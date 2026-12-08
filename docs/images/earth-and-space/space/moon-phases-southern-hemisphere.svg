@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 665" width="900" height="665" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Phases of the Moon as seen from the Southern Hemisphere</title>
+  <desc id="d">Earth in the middle with the Moon at eight positions around its orbit and sunlight coming from the right. The Sun always lights the half of the Moon facing it. Beside each position is the shape we see from Australia: new Moon, waxing crescent lit on the left, first quarter with the left half lit, waxing gibbous, full Moon, waning gibbous, last quarter with the right half lit, and waning crescent lit on the right.</desc>
+  
+  <rect width="900" height="665" rx="16" fill="#0d1b2a"/>
+<rect width="900" height="665" rx="16" fill="#0d1b2a"/>
+  <circle cx="212" cy="69" r="1.1" fill="#fff" opacity="0.64"/><circle cx="81" cy="13" r="1.5" fill="#fff" opacity="0.86"/><circle cx="720" cy="509" r="0.8" fill="#fff" opacity="0.66"/><circle cx="324" cy="519" r="0.8" fill="#fff" opacity="0.53"/><circle cx="849" cy="17" r="1.5" fill="#fff" opacity="0.80"/><circle cx="720" cy="129" r="1.1" fill="#fff" opacity="0.54"/><circle cx="781" cy="639" r="1.1" fill="#fff" opacity="0.44"/><circle cx="545" cy="447" r="1.5" fill="#fff" opacity="0.52"/><circle cx="223" cy="186" r="1.5" fill="#fff" opacity="0.82"/><circle cx="6" cy="194" r="1.5" fill="#fff" opacity="0.84"/><circle cx="763" cy="338" r="1.1" fill="#fff" opacity="0.61"/><circle cx="259" cy="300" r="0.8" fill="#fff" opacity="0.55"/><circle cx="731" cy="29" r="0.8" fill="#fff" opacity="0.63"/><circle cx="898" cy="345" r="1.5" fill="#fff" opacity="0.64"/><circle cx="309" cy="663" r="0.8" fill="#fff" opacity="0.43"/><circle cx="822" cy="422" r="1.1" fill="#fff" opacity="0.54"/><circle cx="320" cy="497" r="1.1" fill="#fff" opacity="0.72"/><circle cx="179" cy="215" r="0.8" fill="#fff" opacity="0.75"/><circle cx="250" cy="387" r="0.8" fill="#fff" opacity="0.46"/><circle cx="841" cy="193" r="0.8" fill="#fff" opacity="0.42"/><circle cx="628" cy="596" r="1.1" fill="#fff" opacity="0.77"/><circle cx="864" cy="12" r="1.1" fill="#fff" opacity="0.56"/><circle cx="138" cy="434" r="1.5" fill="#fff" opacity="0.74"/><circle cx="70" cy="411" r="1.1" fill="#fff" opacity="0.55"/><circle cx="225" cy="398" r="0.8" fill="#fff" opacity="0.57"/><circle cx="8" cy="30" r="0.8" fill="#fff" opacity="0.58"/><circle cx="724" cy="663" r="1.5" fill="#fff" opacity="0.45"/><circle cx="884" cy="282" r="0.8" fill="#fff" opacity="0.46"/><circle cx="56" cy="490" r="1.5" fill="#fff" opacity="0.74"/><circle cx="135" cy="27" r="1.1" fill="#fff" opacity="0.69"/><circle cx="289" cy="24" r="1.5" fill="#fff" opacity="0.55"/><circle cx="897" cy="433" r="0.8" fill="#fff" opacity="0.64"/><circle cx="218" cy="273" r="0.8" fill="#fff" opacity="0.51"/><circle cx="399" cy="431" r="1.1" fill="#fff" opacity="0.82"/><circle cx="449" cy="21" r="1.1" fill="#fff" opacity="0.53"/><circle cx="473" cy="514" r="1.1" fill="#fff" opacity="0.83"/><circle cx="128" cy="34" r="1.1" fill="#fff" opacity="0.68"/><circle cx="892" cy="268" r="1.5" fill="#fff" opacity="0.73"/><circle cx="712" cy="495" r="1.1" fill="#fff" opacity="0.59"/><circle cx="387" cy="618" r="1.5" fill="#fff" opacity="0.85"/>
+  <text x="450" y="34" font-size="20" font-weight="700" fill="#eceff1" text-anchor="middle">Phases of the Moon, as seen from Australia</text>
+  <rect x="760" y="120" width="120" height="420" rx="10" fill="#ffd54f" opacity=".15"/>
+  <text x="820" y="100" font-size="16" font-weight="800" fill="#ffe082" text-anchor="middle">Sunlight</text>
+  <path d="M780.0 150.0L710.0 150.0" stroke="#ffe082" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M700.0 150.0L710.0 156.0L710.0 144.0z" fill="#ffe082"/>
+  <path d="M780.0 240.0L710.0 240.0" stroke="#ffe082" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M700.0 240.0L710.0 246.0L710.0 234.0z" fill="#ffe082"/>
+  <path d="M780.0 330.0L710.0 330.0" stroke="#ffe082" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M700.0 330.0L710.0 336.0L710.0 324.0z" fill="#ffe082"/>
+  <path d="M780.0 420.0L710.0 420.0" stroke="#ffe082" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M700.0 420.0L710.0 426.0L710.0 414.0z" fill="#ffe082"/>
+  <path d="M780.0 510.0L710.0 510.0" stroke="#ffe082" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M700.0 510.0L710.0 516.0L710.0 504.0z" fill="#ffe082"/>
+  <circle cx="330" cy="330" r="170" fill="none" stroke="#546e7a" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="330" cy="330" r="42" fill="#1e88e5"/><path d="M330 288A42 42 0 0 0 330 372z" fill="#000" opacity=".5"/>
+  <text x="330" y="394" font-size="14" font-weight="700" fill="#eceff1" text-anchor="middle">Earth</text>
+  <circle cx="500" cy="330" r="16" fill="#37474f"/><path d="M500 314A16 16 0 0 1 500 346z" fill="#fff59d"/>
+  <circle cx="562" cy="330" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/>
+  <text x="562" y="370" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">New Moon</text>
+  <circle cx="450" cy="210" r="16" fill="#37474f"/><path d="M450 194A16 16 0 0 1 450 226z" fill="#fff59d"/>
+  <circle cx="494" cy="166" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><path d="M494 144A22 22 0 0 0 494 188A11.0 22 0 0 1 494 144z" fill="#fff59d"/>
+  <text x="494" y="136" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">Waxing crescent</text>
+  <circle cx="330" cy="160" r="16" fill="#37474f"/><path d="M330 144A16 16 0 0 1 330 176z" fill="#fff59d"/>
+  <circle cx="330" cy="98" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><path d="M330 76A22 22 0 0 0 330 120A0.0 22 0 0 0 330 76z" fill="#fff59d"/>
+  <text x="330" y="68" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">First quarter</text>
+  <circle cx="210" cy="210" r="16" fill="#37474f"/><path d="M210 194A16 16 0 0 1 210 226z" fill="#fff59d"/>
+  <circle cx="166" cy="166" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><path d="M166 144A22 22 0 0 0 166 188A11.0 22 0 0 0 166 144z" fill="#fff59d"/>
+  <text x="166" y="136" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">Waxing gibbous</text>
+  <circle cx="160" cy="330" r="16" fill="#37474f"/><path d="M160 314A16 16 0 0 1 160 346z" fill="#fff59d"/>
+  <circle cx="98" cy="330" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><circle cx="98" cy="330" r="22" fill="#fff59d"/>
+  <text x="98" y="370" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">Full Moon</text>
+  <circle cx="210" cy="450" r="16" fill="#37474f"/><path d="M210 434A16 16 0 0 1 210 466z" fill="#fff59d"/>
+  <circle cx="166" cy="494" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><path d="M166 472A22 22 0 0 1 166 516A11.0 22 0 0 1 166 472z" fill="#fff59d"/>
+  <text x="166" y="534" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">Waning gibbous</text>
+  <circle cx="330" cy="500" r="16" fill="#37474f"/><path d="M330 484A16 16 0 0 1 330 516z" fill="#fff59d"/>
+  <circle cx="330" cy="562" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><path d="M330 540A22 22 0 0 1 330 584A0.0 22 0 0 1 330 540z" fill="#fff59d"/>
+  <text x="330" y="602" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">Last quarter</text>
+  <circle cx="450" cy="450" r="16" fill="#37474f"/><path d="M450 434A16 16 0 0 1 450 466z" fill="#fff59d"/>
+  <circle cx="494" cy="494" r="22" fill="#37474f" stroke="#78909c" stroke-width="1.5"/><path d="M494 472A22 22 0 0 1 494 516A11.0 22 0 0 0 494 472z" fill="#fff59d"/>
+  <text x="494" y="534" font-size="12" font-weight="700" fill="#eceff1" text-anchor="middle">Waning crescent</text>
+  <text x="330" y="645" font-size="13" font-weight="400" fill="#b0bec5" text-anchor="middle">Small moons on the orbit: the Sun always lights the half facing it. Big moons: what we see from Earth.</text>
+</svg>

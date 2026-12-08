@@ -22,7 +22,10 @@
 
 *Think of it like this:* 🍑 The Earth is like a **peach**. The thin skin is the crust, the juicy flesh is the mantle, and the hard stone in the middle is the core.
 
-<!-- DIAGRAM TODO: a labelled cross-section of the Earth showing the crust, mantle, outer core and inner core, with approximate thicknesses, drawn like a peach cut in half. -->
+<figure markdown="span">
+  ![Half of the Earth cut open showing the crust, mantle, liquid outer core and solid inner core, with their thicknesses](../images/earth-and-space/rock-cycle/earth-layers.svg)
+  <figcaption>Earth's layers, like a peach: skin, flesh and stone.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The mantle is a sea of liquid lava.
@@ -33,6 +36,11 @@
 
 - **Magma** is melted rock **underground**.
 - **Lava** is melted rock that has come out **onto the surface**, for example from a volcano.
+
+<figure markdown="span">
+  ![Glowing orange lava flowing into the sea in Hawaii](../images/earth-and-space/rock-cycle/lava-meets-ocean.jpg){ width="520" }
+  <figcaption>Lava meeting the ocean in Hawaii. It cools and hardens into new rock.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:P%C4%81hoehoe_lava_meets_Pacific.jpg">Brocken Inaglory</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Magma and lava are the same thing.
@@ -45,6 +53,11 @@ The crust (and the very top of the mantle) is broken into giant pieces called **
 
 Heat from deep inside the Earth makes the mantle slowly churn, which drags the plates along.
 
+<figure markdown="span">
+  ![World map showing the boundaries of the major tectonic plates, including the Indo-Australian Plate, with arrows showing their movement](../images/earth-and-space/rock-cycle/tectonic-plates-map.png)
+  <figcaption>Earth's tectonic plates. Find the Indo-Australian Plate.<br><span class="credit">Map: <a href="https://commons.wikimedia.org/wiki/File:Plates_tect2_en.svg">USGS</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 *Think of it like this:* 🍲 Imagine a pot of thick soup slowly bubbling on the stove, with a skin on top. The bubbling underneath (the mantle) makes pieces of the skin (the plates) drift and crash into each other.
 
 **What happens at plate edges?**
@@ -52,6 +65,11 @@ Heat from deep inside the Earth makes the mantle slowly churn, which drags the p
 - 🌋 **Volcanoes** form where magma can rise up through cracks.
 - 🏔️ **Mountains** form where plates crash together and crumple upwards (like the Himalayas).
 - 💥 **Earthquakes** happen where plates grind past each other and suddenly slip.
+
+<figure markdown="span">
+  ![Three plate boundaries: pulling apart with rising magma, crashing together into mountains, and sliding past with earthquakes](../images/earth-and-space/rock-cycle/plate-boundaries.svg)
+  <figcaption>What happens where plates meet.</figcaption>
+</figure>
 
 Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is why we have no active volcanoes on the mainland, and fewer big earthquakes than places like New Zealand or Indonesia. Our plate is moving north at about 7 cm a year!
 
@@ -74,6 +92,11 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 
 *Think of it like this:* 🥛 Freeze-thaw is like putting a full glass bottle of water in the freezer. The ice expands and cracks the bottle. Water does that to rocks, over and over again.
 
+<figure markdown="span">
+  ![Water in a rock crack, the water freezing and widening the crack, and the rock finally splitting](../images/earth-and-space/rock-cycle/freeze-thaw.svg)
+  <figcaption>Freeze-thaw weathering.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Weathering is caused by the weather, so it only happens in storms.
 
@@ -92,6 +115,11 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 
 **Remember the order:** **Weathering** (break it), then **Erosion** (take it), then **Deposition** (drop it).
 
+<figure markdown="span">
+  ![A rocky hill breaking up, a river carrying the bits away, and the sediment settling where the water slows](../images/earth-and-space/rock-cycle/weathering-erosion-deposition.svg)
+  <figcaption>Break it, take it, drop it.</figcaption>
+</figure>
+
 *Think of it like this:* 🍪 Weathering is **crumbling a biscuit**. Erosion is **the wind blowing the crumbs** off the table. Deposition is the crumbs **landing** on the floor.
 
 !!! misconception "Common mix-up"
@@ -104,6 +132,20 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 - The **Twelve Apostles** in Victoria are limestone stacks carved out of the cliffs by waves.
 - The **Blue Mountains**' deep valleys and cliffs were carved from sandstone by rivers over millions of years.
 - Australia is a very **old, flat** continent. Its mountains have been worn down by weathering and erosion for a very long time.
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Tall limestone stacks standing in the sea off the cliffs of Victoria's coast](../images/earth-and-space/rock-cycle/twelve-apostles.jpg)
+  <figcaption>The Twelve Apostles, carved by waves<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Princetown_%28AU%29%2C_Port_Campbell_National_Park%2C_Twelve_Apostles_--_2019_--_0930.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Three sandstone pillars on a cliff edge above a forested valley in the Blue Mountains](../images/earth-and-space/rock-cycle/three-sisters.jpg)
+  <figcaption>The Three Sisters, carved from sandstone<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1983.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 ## Types of rock
 
@@ -142,6 +184,30 @@ There are **three main types of rock**, grouped by **how they formed**: igneous,
 
 **In Australia:** **Wave Rock** in WA is made of granite. The flat plains west of Melbourne are basalt from ancient lava flows, and **Wollumbin (Mount Warning)** in northern NSW is the core of an ancient volcano.
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A polished slab of granite with large interlocking crystals](../images/earth-and-space/rock-cycle/granite.jpg){ .contain }
+  <figcaption>Granite: big crystals (cooled slowly)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Delicatus_Ice_Granite_%28pegmatitic_granite%29_1_%2834776181494%29.jpg">James St. John</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A dark grey piece of basalt with tiny crystals](../images/earth-and-space/rock-cycle/basalt.jpg){ .contain }
+  <figcaption>Basalt: tiny crystals (cooled quickly)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Basalt_%28GeoDIL_number_-_455%29.jpg">Nessa Eull</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A pale, bubbly piece of pumice](../images/earth-and-space/rock-cycle/pumice.jpg){ .contain }
+  <figcaption>Pumice: full of gas bubbles<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dacitic_pumice_%28Holocene%2C_Mt._St_Helens%29.jpg">ScoriaPumice</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A huge curved granite cliff shaped like a breaking wave](../images/earth-and-space/rock-cycle/wave-rock.jpg)
+  <figcaption>Wave Rock, WA: granite<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Wave_Rock_VC_2018.jpg">Vivien Huey Wen Chen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 ### Sedimentary rocks
 
 **Sedimentary** rocks form from **sediments** that settle in layers, usually under water. The sediments can be bits of sand, mud, pebbles, shells and dead plants.
@@ -152,6 +218,11 @@ There are **three main types of rock**, grouped by **how they formed**: igneous,
 2. **Deposition**: the sediments settle in layers at the bottom of lakes, rivers or the sea.
 3. **Compaction**: more layers pile on top, squashing the bottom layers.
 4. **Cementation**: minerals in the water act like glue, sticking the pieces together into solid rock.
+
+<figure markdown="span">
+  ![Layers of sediment settling, being squashed thinner by layers above, then glued into solid rock](../images/earth-and-space/rock-cycle/sedimentary-rock-formation.svg)
+  <figcaption>Deposition, compaction, cementation.</figcaption>
+</figure>
 
 *Think of it like this:* 🥪 Sedimentary rock is like a **stack of sandwiches** squashed under a heavy book. The layers get pressed together, and the bottom layers are the oldest.
 
@@ -165,6 +236,20 @@ There are **three main types of rock**, grouped by **how they formed**: igneous,
 
 Sedimentary rocks are the only type that usually contain **fossils**, and you can often see their **layers**.
 
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![Uluru, a huge red rock rising from flat desert](../images/earth-and-space/rock-cycle/uluru.jpg)
+  <figcaption>Uluru: a type of sandstone<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Petermann_Ranges_%28AU%29%2C_Uluru-Kata_Tjuta_National_Park%2C_Uluru_--_2019_--_3688.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A fossil shell embedded in pale limestone](../images/earth-and-space/rock-cycle/fossil-limestone.jpg)
+  <figcaption>A fossil shell in limestone<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:21372_Grand_Canyon_Fossil_Brachiopod_in_Kaibab_Limestone_%284748989389%29.jpg">Grand Canyon National Park</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
 ### Metamorphic rocks
 
 **Metamorphic** rocks form when an existing rock is changed by **heat and pressure** deep underground, but **without melting**. *Metamorphic* means "changed form" (like a caterpillar's *metamorphosis* into a butterfly).
@@ -175,6 +260,25 @@ Sedimentary rocks are the only type that usually contain **fossils**, and you ca
 | Shale | **Slate** (splits into flat sheets; used for roof tiles) |
 | Sandstone | **Quartzite** (very hard) |
 | Granite | **Gneiss** (say "nice"; has stripy bands) |
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A piece of white marble](../images/earth-and-space/rock-cycle/marble.jpg){ .contain }
+  <figcaption>Marble (from limestone)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:White_marble_%28GeoDIL_number_-_507%29.jpg">Nessa Eull</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A flat piece of grey slate](../images/earth-and-space/rock-cycle/slate.jpg){ .contain }
+  <figcaption>Slate (from shale)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gray_slate_%28GeoDIL_number_-_15%29.jpg">Dexter Perkins</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A piece of gneiss with light and dark stripy bands](../images/earth-and-space/rock-cycle/gneiss.jpg){ .contain }
+  <figcaption>Gneiss (from granite)<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Granitic_gneiss_%28GeoDIL_number_-_339%29.jpg">Mike Davis</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 Metamorphic rocks are usually harder than the rock they came from, and often have **bands** or **layers** of flattened crystals.
 
@@ -201,7 +305,10 @@ Rocks can also be pushed back up to the surface (**uplift**) when tectonic plate
 
 The rock cycle is **very slow**. Most changes take thousands to millions of years.
 
-<!-- DIAGRAM TODO: a rock cycle diagram. Igneous, sedimentary and metamorphic rock in a triangle, with magma in the middle or beside them, and arrows labelled weathering, erosion and deposition, compaction and cementation, heat and pressure, melting, cooling and hardening, and uplift. Show that there are many paths between the rock types, not just one loop. -->
+<figure markdown="span">
+  ![Igneous, sedimentary and metamorphic rock, sediments and magma joined by labelled arrows showing many paths between them](../images/earth-and-space/rock-cycle/rock-cycle.svg)
+  <figcaption>The rock cycle: there are many paths, not just one loop.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Rocks always go round the cycle in the same order.
@@ -236,6 +343,11 @@ Just like real rocks, you can jump around the cycle. Melted chocolate could be g
 - **water** and **air**
 - billions of **living things**, such as bacteria, fungi, worms and insects
 
+<figure markdown="span">
+  ![A soil profile: humus on top, then topsoil with roots and a worm, subsoil, weathered rock and bedrock](../images/earth-and-space/rock-cycle/soil-layers.svg){ width="560" }
+  <figcaption>The layers in a slice of soil.</figcaption>
+</figure>
+
 It can take hundreds of years to form just a few centimetres of soil. Because Australia is so old and weathered, much of our soil is thin and low in nutrients.
 
 !!! misconception "Common mix-up"
@@ -252,6 +364,11 @@ A **fossil** is the preserved remains or trace of an ancient living thing, found
 3. More layers build up, and over a very long time minerals slowly replace the bone or shell, turning it to stone.
 4. Uplift and erosion eventually bring the fossil back to the surface.
 
+<figure markdown="span">
+  ![An animal buried by sediment, its soft parts rotting, its bones turning to stone under more layers, and the fossil exposed at the surface](../images/earth-and-space/rock-cycle/fossil-formation.svg)
+  <figcaption>How a fossil forms.</figcaption>
+</figure>
+
 Fossils help scientists work out how life on Earth has changed over time. Deeper layers of sedimentary rock are usually older, so fossils in lower layers are usually older too.
 
 !!! misconception "Common mix-up"
@@ -260,6 +377,11 @@ Fossils help scientists work out how life on Earth has changed over time. Deeper
     **Actually:** In most fossils, the original bone or shell has been slowly replaced by minerals. It is a stone copy.
 
 **In Australia:** Australia has some of the oldest evidence of life on Earth. **Stromatolites** (layered rocks built by microbes) in WA's Pilbara are around 3.5 billion years old, and living stromatolites still grow in Shark Bay today. Dinosaur footprints have been found near Broome, and Lightning Ridge in NSW is famous for opalised fossils.
+
+<figure markdown="span">
+  ![Rounded dark mounds of living stromatolites in shallow water at Shark Bay](../images/earth-and-space/rock-cycle/stromatolites-shark-bay.jpg){ width="520" }
+  <figcaption>Living stromatolites at Hamelin Pool, Shark Bay, WA.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Stromatolites_Hamlin_Pool%2C_Shark_Bay.jpg">Philarazzi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Mining and using rocks
 
@@ -275,6 +397,11 @@ We use rocks and minerals every day:
 | Quartz sand | Making **glass** and computer chips |
 | Coal | Burned for electricity and used in steel-making |
 | Gold, opal | Jewellery and electronics (Australia produces most of the world's opal) |
+
+<figure markdown="span">
+  ![A huge stepped open-cut gold mine pit in Kalgoorlie](../images/earth-and-space/rock-cycle/super-pit-kalgoorlie.jpg)
+  <figcaption>The Super Pit gold mine, Kalgoorlie, WA.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kalgoorlie_Super_Pit%2C_October_2023_02.jpg">Chuq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 An **ore** is a rock with enough of a useful mineral in it to be worth mining. Mining is very important to Australia's economy, but it also affects the environment. Mines must be planned carefully, and the land repaired (**rehabilitated**) when they close.
 

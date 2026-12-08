@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Solar and lunar eclipses</title>
+  <desc id="d">Top: a solar eclipse. The Sun, Moon and Earth line up with the Moon in the middle, and the Moon's shadow falls on a small spot on Earth. Bottom: a lunar eclipse. The Sun, Earth and Moon line up with Earth in the middle, and Earth's shadow falls on the Moon, turning it red.</desc>
+  
+  <rect width="900" height="470" rx="16" fill="#0d1b2a"/>
+<rect width="900" height="470" rx="16" fill="#0d1b2a"/>
+  <circle cx="291" cy="71" r="1.5" fill="#fff" opacity="0.42"/><circle cx="739" cy="44" r="1.5" fill="#fff" opacity="0.43"/><circle cx="457" cy="18" r="1.1" fill="#fff" opacity="0.61"/><circle cx="217" cy="259" r="0.8" fill="#fff" opacity="0.81"/><circle cx="111" cy="105" r="1.5" fill="#fff" opacity="0.69"/><circle cx="56" cy="275" r="0.8" fill="#fff" opacity="0.89"/><circle cx="42" cy="403" r="1.1" fill="#fff" opacity="0.61"/><circle cx="487" cy="268" r="1.5" fill="#fff" opacity="0.81"/><circle cx="163" cy="273" r="1.5" fill="#fff" opacity="0.49"/><circle cx="88" cy="335" r="1.5" fill="#fff" opacity="0.43"/><circle cx="185" cy="320" r="1.1" fill="#fff" opacity="0.79"/><circle cx="419" cy="434" r="1.1" fill="#fff" opacity="0.55"/><circle cx="715" cy="329" r="0.8" fill="#fff" opacity="0.44"/><circle cx="270" cy="233" r="1.1" fill="#fff" opacity="0.76"/><circle cx="259" cy="461" r="0.8" fill="#fff" opacity="0.66"/><circle cx="148" cy="161" r="1.1" fill="#fff" opacity="0.61"/><circle cx="866" cy="36" r="1.5" fill="#fff" opacity="0.69"/><circle cx="788" cy="147" r="1.5" fill="#fff" opacity="0.58"/><circle cx="447" cy="375" r="0.8" fill="#fff" opacity="0.82"/><circle cx="850" cy="223" r="1.5" fill="#fff" opacity="0.43"/><circle cx="658" cy="146" r="1.5" fill="#fff" opacity="0.90"/><circle cx="740" cy="134" r="1.1" fill="#fff" opacity="0.84"/><circle cx="312" cy="442" r="1.1" fill="#fff" opacity="0.48"/><circle cx="105" cy="28" r="1.1" fill="#fff" opacity="0.46"/><circle cx="223" cy="184" r="1.1" fill="#fff" opacity="0.44"/><circle cx="404" cy="258" r="0.8" fill="#fff" opacity="0.81"/><circle cx="778" cy="131" r="1.1" fill="#fff" opacity="0.89"/><circle cx="614" cy="179" r="0.8" fill="#fff" opacity="0.48"/><circle cx="159" cy="109" r="0.8" fill="#fff" opacity="0.41"/><circle cx="748" cy="86" r="1.1" fill="#fff" opacity="0.40"/><circle cx="377" cy="174" r="1.5" fill="#fff" opacity="0.56"/><circle cx="113" cy="404" r="1.5" fill="#fff" opacity="0.73"/><circle cx="666" cy="215" r="1.5" fill="#fff" opacity="0.80"/><circle cx="353" cy="188" r="0.8" fill="#fff" opacity="0.64"/><circle cx="360" cy="90" r="0.8" fill="#fff" opacity="0.62"/><circle cx="99" cy="282" r="0.8" fill="#fff" opacity="0.40"/><circle cx="136" cy="48" r="1.1" fill="#fff" opacity="0.71"/><circle cx="63" cy="98" r="1.1" fill="#fff" opacity="0.47"/><circle cx="227" cy="163" r="1.1" fill="#fff" opacity="0.64"/><circle cx="104" cy="229" r="1.1" fill="#fff" opacity="0.64"/>
+  <text x="450" y="34" font-size="19" font-weight="700" fill="#eceff1" text-anchor="middle">Solar and lunar eclipses (not to scale)</text>
+  <circle cx="70" cy="140" r="60" fill="#ffd54f"/>
+  <circle cx="420" cy="140" r="16" fill="#cfd8dc"/>
+  <path d="M70 80L420 124L760 136V144L420 156L70 200z" fill="#fff59d" opacity=".12"/>
+  <path d="M420 124L740 139V141L420 156z" fill="#000" opacity=".85"/><path d="M420 124L760 120V160L420 156z" fill="#000" opacity=".35"/>
+  <circle cx="760" cy="140" r="54" fill="#1e88e5"/>
+  <circle cx="709" cy="140" r="6" fill="#263238"/>
+  <text x="420" y="104" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Moon</text>
+  <text x="760" y="216" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Earth</text>
+  <text x="70" y="220" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Sun</text>
+  <text x="450" y="248" font-size="16" font-weight="800" fill="#ffcc80" text-anchor="middle">SOLAR ECLIPSE: Sun, MOON, Earth</text>
+  <text x="450" y="268" font-size="13" font-weight="400" fill="#eceff1" text-anchor="middle">The Moon's shadow falls on a small part of Earth (at new Moon).</text>
+  <circle cx="70" cy="360" r="60" fill="#ffd54f"/>
+  <circle cx="420" cy="360" r="54" fill="#1e88e5"/>
+  <path d="M420 306L820 340V380L420 414z" fill="#000" opacity=".6"/>
+  <circle cx="760" cy="360" r="16" fill="#bf360c"/>
+  <text x="420" y="436" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Earth</text>
+  <text x="760" y="336" font-size="13" font-weight="700" fill="#eceff1" text-anchor="middle">Moon</text>
+  <text x="450" y="456" font-size="15" font-weight="800" fill="#ff8a65" text-anchor="middle">LUNAR ECLIPSE: Sun, EARTH, Moon. Earth's shadow turns the full Moon red.</text>
+</svg>

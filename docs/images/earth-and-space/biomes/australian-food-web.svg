@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">An Australian food web</title>
+  <desc id="d">Producers at the bottom: grass and gum leaves. Grass is eaten by kangaroos and caterpillars; gum leaves are eaten by koalas and caterpillars. Caterpillars are eaten by kookaburras. Kangaroos are eaten by dingoes and wedge-tailed eagles; koalas by wedge-tailed eagles. Kookaburras and small snakes eat each other, and small snakes are eaten by wedge-tailed eagles. Decomposers break down all dead things.</desc>
+  
+  <rect width="1000" height="580" rx="16" fill="#fafafa"/>
+<text x="500" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">An Australian food web (arrows point from food to eater)</text>
+  <path d="M130.0 440.0L130.0 364.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M130.0 354.0L124.0 364.0L136.0 364.0z" fill="#546e7a"/>
+  <path d="M182.0 470.0L578.0 470.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M588.0 470.0L578.0 464.0L578.0 476.0z" fill="#546e7a"/>
+  <path d="M420.0 440.0L420.0 364.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M420.0 354.0L414.0 364.0L426.0 364.0z" fill="#546e7a"/>
+  <path d="M472.0 470.0L578.0 470.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M588.0 470.0L578.0 464.0L578.0 476.0z" fill="#546e7a"/>
+  <path d="M650.0 440.0L650.0 364.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M650.0 354.0L644.0 364.0L656.0 364.0z" fill="#546e7a"/>
+  <path d="M157.6 294.6L193.6 198.2" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M197.1 188.8L188.0 196.1L199.3 200.3z" fill="#546e7a"/>
+  <path d="M179.4 310.7L551.7 174.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M561.1 170.6L549.6 168.4L553.7 179.6z" fill="#546e7a"/>
+  <path d="M460.6 301.3L564.8 188.6" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M571.6 181.2L560.4 184.5L569.2 192.7z" fill="#546e7a"/>
+  <path d="M702.0 310.0L798.0 310.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M808.0 310.0L798.0 304.0L798.0 316.0z" fill="#546e7a"/>
+  <path d="M818.0 330.0L722.0 330.0" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M712.0 330.0L722.0 336.0L722.0 324.0z" fill="#546e7a"/>
+  <path d="M826.2 303.8L680.0 184.6" stroke="#546e7a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M672.2 178.3L676.2 189.3L683.8 180.0z" fill="#546e7a"/>
+  <rect x="70.0" y="448" width="120" height="44" rx="22" fill="#c5e1a5" stroke="#455a64" stroke-width="2"/>
+  <text x="130" y="475" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Grass</text>
+  <rect x="360.0" y="448" width="120" height="44" rx="22" fill="#a5d6a7" stroke="#455a64" stroke-width="2"/>
+  <text x="420" y="475" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Gum leaves</text>
+  <rect x="590.0" y="448" width="120" height="44" rx="22" fill="#fff59d" stroke="#455a64" stroke-width="2"/>
+  <text x="650" y="475" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Caterpillar</text>
+  <rect x="70.0" y="298" width="120" height="44" rx="22" fill="#ffe0b2" stroke="#455a64" stroke-width="2"/>
+  <text x="130" y="325" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Kangaroo</text>
+  <rect x="360.0" y="298" width="120" height="44" rx="22" fill="#e0e0e0" stroke="#455a64" stroke-width="2"/>
+  <text x="420" y="325" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Koala</text>
+  <rect x="590.0" y="298" width="120" height="44" rx="22" fill="#bbdefb" stroke="#455a64" stroke-width="2"/>
+  <text x="650" y="325" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Kookaburra</text>
+  <rect x="810.0" y="298" width="120" height="44" rx="22" fill="#d7ccc8" stroke="#455a64" stroke-width="2"/>
+  <text x="870" y="325" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Small snake</text>
+  <rect x="170.0" y="138" width="120" height="44" rx="22" fill="#ffcc80" stroke="#455a64" stroke-width="2"/>
+  <text x="230" y="165" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Dingo</text>
+  <rect x="545.0" y="138" width="150" height="44" rx="22" fill="#bcaaa4" stroke="#455a64" stroke-width="2"/>
+  <text x="620" y="165" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Wedge-tailed eagle</text>
+  <rect x="810.0" y="448" width="120" height="44" rx="22" fill="#d1c4e9" stroke="#455a64" stroke-width="2"/>
+  <text x="870" y="475" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">Decomposers</text>
+  <text x="30" y="476" font-size="12" font-weight="800" fill="#33691e" text-anchor="start">PRODUCERS</text>
+  <text x="30" y="326" font-size="12" font-weight="800" fill="#e65100" text-anchor="start">CONSUMERS</text>
+  <text x="30" y="166" font-size="12" font-weight="800" fill="#bf360c" text-anchor="start">APEX</text>
+  <text x="30" y="182" font-size="12" font-weight="800" fill="#bf360c" text-anchor="start">PREDATORS</text>
+  <text x="870" y="512" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">break down all dead things</text>
+  <text x="500" y="560" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">Remove one species and the whole web is affected.</text>
+</svg>

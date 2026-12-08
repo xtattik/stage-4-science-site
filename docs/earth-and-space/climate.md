@@ -44,6 +44,11 @@
 
 In Australia, the **Bureau of Meteorology (BOM)** collects weather data from hundreds of weather stations, satellites and weather balloons. It uses this to make forecasts and to track our climate over time. A **meteorologist** is a scientist who studies and forecasts weather.
 
+<figure markdown="span">
+  ![A white louvred box on legs in a grassy field: a weather instrument shelter at an airport](../images/earth-and-space/climate/stevenson-screen.jpg){ width="300" }
+  <figcaption>A weather station at Wagga Wagga Airport. The white box shades the thermometers.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:AWS_stevenson_screen_at_Wagga_Airport.jpg">Bidgee</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/au/deed.en">CC BY-SA 3.0 AU</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Meteorologists study meteors.
 
@@ -55,7 +60,10 @@ In Australia, the **Bureau of Meteorology (BOM)** collects weather data from hun
 - **Low-pressure systems** (L) usually bring **clouds, wind and rain**.
 - **Cold fronts** (lines with triangles) bring a sudden temperature drop, wind changes and often storms.
 
-<!-- DIAGRAM TODO: a sample Bureau of Meteorology weather map of Australia showing high-pressure (H) and low-pressure (L) systems, isobars and a cold front (a line with triangles), with labels pointing out each one. -->
+<figure markdown="span">
+  ![A simplified weather map of Australia with a high-pressure system over WA, a low south of Tasmania, oval isobars and a cold front with triangles](../images/earth-and-space/climate/weather-map-example.svg)
+  <figcaption>A made-up example weather map. For today's real one, see the Bureau of Meteorology website.</figcaption>
+</figure>
 
 ## What controls climate?
 
@@ -72,6 +80,11 @@ In Australia, the **Bureau of Meteorology (BOM)** collects weather data from hun
 
 *Think of it like this:* 🏊 On a hot day, a swimming pool stays cooler than the concrete around it. On a cold night, the pool stays warmer than the concrete. Water changes temperature slowly. That is why the ocean keeps coastal places mild.
 
+<figure markdown="span">
+  ![Moist sea air rising over a mountain, raining on the near side, then sinking dry on the far side](../images/earth-and-space/climate/rain-shadow.svg)
+  <figcaption>How mountains make a rain shadow.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Mountains are colder because they're further from the ground's heat.
 
@@ -85,7 +98,10 @@ Australia is a big continent with many different climate zones:
 - **Arid and semi-arid interior** (for example Alice Springs) is dry, with very hot summers and cool to cold winter nights. **Arid** means very dry.
 - **Temperate south and east** (for example Sydney, Melbourne and Hobart) has four seasons, with mild to warm summers and cool winters.
 
-<!-- DIAGRAM TODO: a Bureau of Meteorology map of Australia's climate zones, with a key showing the tropical north, the arid and semi-arid interior, and the temperate south and east, and the cities named above marked on it. -->
+<figure markdown="span">
+  ![Map of Australia coloured into the tropical north, the arid interior and the temperate south and east, with major cities marked](../images/earth-and-space/climate/australia-climate-zones.svg)
+  <figcaption>Australia's main climate zones (simplified).</figcaption>
+</figure>
 
 ### Climate drivers: El Niño and La Niña
 
@@ -97,6 +113,11 @@ Changes in the temperature of the **Pacific Ocean** have a huge effect on Austra
 | Usually **drier** in eastern Australia, with a higher risk of **drought** and bushfires | Usually **wetter** in eastern Australia, with a higher risk of **floods** |
 
 These switch back and forth every few years. This is a big reason Australia's rainfall is so variable: "a land of droughts and flooding rains".
+
+<figure markdown="span">
+  ![La Niña: warm water piles up near Australia with rain clouds. El Niño: the warm water moves towards South America and Australia is drier](../images/earth-and-space/climate/el-nino-la-nina.svg)
+  <figcaption>Where the warm water goes decides the rain.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** El Niño means more rain for Australia.
@@ -116,7 +137,10 @@ These switch back and forth every few years. This is a big reason Australia's ra
 
 🚗 Or think of a **car parked in the sun**. Sunlight gets in through the windows easily, but the heat can't get back out as easily, so the inside gets much hotter than outside.
 
-<!-- DIAGRAM TODO: a greenhouse effect diagram. Sunlight arriving at Earth, some reflected back to space, the Earth's surface giving off infrared heat, and greenhouse gases in the atmosphere sending some of that heat back down to the surface, with labelled arrows. -->
+<figure markdown="span">
+  ![Animated: sunlight reaches Earth, some is reflected, the warm surface gives off heat, some escapes to space and greenhouse gases send some back down](../images/earth-and-space/climate/greenhouse-effect-animated.svg)
+  <figcaption>The greenhouse effect (animated).</figcaption>
+</figure>
 
 **The natural greenhouse effect is a GOOD thing!**
 
@@ -136,6 +160,11 @@ Without it, Earth's average temperature would be about **−18°C**, frozen soli
 **The enhanced greenhouse effect**
 
 Since the Industrial Revolution (more than 200 years ago), humans have been adding extra greenhouse gases to the atmosphere, mainly by **burning fossil fuels** and **clearing forests**. The amount of \(\ce{CO2}\) in the air is now about **50% higher** than before the Industrial Revolution.
+
+<figure markdown="span">
+  ![A graph of carbon dioxide in the air rising steadily from about 315 parts per million in 1958 to over 420 today, with a small yearly wiggle](../images/earth-and-space/climate/co2-mauna-loa.png){ width="520" }
+  <figcaption>Carbon dioxide in the air, measured at Mauna Loa, Hawaii, since 1958.<br><span class="credit">Graph: <a href="https://commons.wikimedia.org/wiki/File:Mauna_Loa_CO2_monthly_mean_concentration.svg">Oeneis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 More greenhouse gas means a **thicker blanket**, trapping more heat. This extra warming is called the **enhanced greenhouse effect**.
 
@@ -169,6 +198,11 @@ Carbon moves naturally between the air, plants, animals, oceans and rocks. Plant
 | 💨 **More \(\ce{CO2}\)** | Measured directly in the air since the 1950s, and in tiny bubbles of ancient air trapped in Antarctic ice. |
 | 🪸 **Warmer oceans** | More frequent marine heatwaves and coral bleaching. |
 
+<figure markdown="span">
+  ![Animated world map changing colour from blues to mostly reds over the decades, showing temperatures rising](../images/earth-and-space/climate/global-temperature-animated.gif)
+  <figcaption>Global temperature change from 1880 to today (animated). Red means warmer than average.<br><span class="credit">Animation: <a href="https://commons.wikimedia.org/wiki/File:Global_Temperature_Anomaly_-_slower-500.gif">NASA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 *Think of it like this:* 🎲 Climate change is like playing with **loaded dice**. You can still roll a cold day, but the dice are now weighted towards hot days. Heatwaves and extreme heat turn up more and more often.
 
 !!! misconception "Common mix-up"
@@ -186,6 +220,11 @@ Carbon moves naturally between the air, plants, animals, oceans and rocks. Plant
 - 🔥 **More extreme heat** and longer, more dangerous **bushfire** seasons.
 - 🌧️ Changes to rainfall: drier in parts of southern Australia, and heavier downpours when it does rain.
 - 🪸 **Coral bleaching** on the Great Barrier Reef, caused by marine heatwaves.
+
+<figure markdown="span">
+  ![Branching coral that has turned white from bleaching](../images/earth-and-space/climate/bleached-coral.jpg){ width="480" }
+  <figcaption>Bleached staghorn coral on the Great Barrier Reef.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bleached_Staghorn_Coral.jpg">Matt Kieffer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 - 🏖️ **Rising seas** threatening coastal homes, beaches and low-lying islands, including in the Torres Strait.
 - 🐨 Pressure on plants and animals that can't move or adapt quickly enough.
 - 🌾 Challenges for farmers, water supplies and human health.
@@ -211,6 +250,11 @@ There are two main types of response. **Mitigation** means reducing the cause of
 - Protecting coasts
 
 Australia has more **rooftop solar** per person than almost any other country in the world.
+
+<figure markdown="span">
+  ![Suburban Canberra rooftops covered in solar panels](../images/earth-and-space/climate/rooftop-solar.jpg){ width="480" }
+  <figcaption>Rooftop solar panels across suburban Canberra.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Suburban_rooftop_solar_power_generation_in_Canberra%2C_Australia_%28part_2%29.jpg">Benlisquare</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Things you can do**
 

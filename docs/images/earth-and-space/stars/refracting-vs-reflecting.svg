@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Refracting and reflecting telescopes</title>
+  <desc id="d">Left: a refracting telescope, where light enters through a large lens at the front that bends it to a focus at the eyepiece. Right: a reflecting telescope, where light travels down the tube to a curved mirror at the back, which reflects it to a small flat mirror and out to the eyepiece on the side.</desc>
+  
+  <rect width="900" height="270" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Refracting and reflecting telescopes</text>
+  <rect x="60" y="110" width="300" height="70" rx="6" fill="#eceff1" stroke="#546e7a" stroke-width="3"/>
+  <ellipse cx="70" cy="145" rx="10" ry="34" fill="#b3e5fc" stroke="#0277bd" stroke-width="2"/>
+  <rect x="360" y="132" width="40" height="26" fill="#eceff1" stroke="#546e7a" stroke-width="3"/>
+  <path d="M20 119H70L360 145" stroke="#f9a825" stroke-width="2" fill="none"/>
+  <path d="M20 145H70L360 145" stroke="#f9a825" stroke-width="2" fill="none"/>
+  <path d="M20 171H70L360 145" stroke="#f9a825" stroke-width="2" fill="none"/>
+  <text x="70" y="96" font-size="13" font-weight="700" fill="#0277bd" text-anchor="middle">lens bends the light</text>
+  <text x="380" y="190" font-size="13" font-weight="700" fill="#455a64" text-anchor="middle">eyepiece</text>
+  <text x="210" y="230" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">Refracting: uses a LENS</text>
+  <text x="210" y="250" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">(Galileo's type)</text>
+  <rect x="470" y="100" width="330" height="90" rx="6" fill="#eceff1" stroke="#546e7a" stroke-width="3"/>
+  <path d="M790 100Q770 145 790 190" stroke="#0277bd" stroke-width="6" fill="none"/>
+  <path d="M530 132L546 148" stroke="#0277bd" stroke-width="5"/>
+  <rect x="528" y="70" width="22" height="30" fill="#eceff1" stroke="#546e7a" stroke-width="3"/>
+  <path d="M430 115H782L538 140" stroke="#f9a825" stroke-width="2" fill="none"/>
+  <path d="M430 145H782L538 140" stroke="#f9a825" stroke-width="2" fill="none"/>
+  <path d="M430 175H782L538 140" stroke="#f9a825" stroke-width="2" fill="none"/>
+  <path d="M538 140V80" stroke="#f9a825" stroke-width="2"/>
+  <text x="800" y="92" font-size="13" font-weight="700" fill="#0277bd" text-anchor="end">curved mirror</text>
+  <text x="539" y="62" font-size="13" font-weight="700" fill="#455a64" text-anchor="middle">eyepiece</text>
+  <text x="635" y="230" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">Reflecting: uses a MIRROR</text>
+  <text x="635" y="250" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">(Newton's type; all big modern telescopes)</text>
+</svg>

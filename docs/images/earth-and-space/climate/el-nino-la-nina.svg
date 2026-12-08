@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">El Niño and La Niña</title>
+  <desc id="d">Two views of the Pacific Ocean between Australia and South America. In La Niña, warm water piles up near Australia, bringing clouds and more rain to eastern Australia. In El Niño, the warm water moves away towards South America, so eastern Australia is drier.</desc>
+  
+  <rect width="900" height="520" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">El Niño and La Niña: where the warm water goes</text>
+  <rect x="40" y="130" width="820" height="110" fill="#90caf9"/>
+  <ellipse cx="270" cy="140" rx="220" ry="30" fill="#ef5350" opacity=".75"/>
+  <path d="M40 130h70v-40h-70z" fill="#a1887f"/>
+  <text x="75" y="120" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">AUS</text>
+  <path d="M790 130h70v-40h-70z" fill="#a1887f"/>
+  <text x="825" y="120" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">S. Am.</text>
+  <text x="450" y="190" font-size="14" font-weight="700" fill="#0d47a1" text-anchor="middle">Pacific Ocean</text>
+  <text x="270" y="146" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">warm water</text>
+  <text x="450" y="266" font-size="14" font-weight="800" fill="#1565c0" text-anchor="middle">La Niña: warm water piles up near Australia: MORE rain in the east</text>
+  <g fill="#fff" stroke="#b0bec5" stroke-width="2"><ellipse cx="90" cy="60" rx="50" ry="18"/></g><path d="M70 82l-3 10M90 82l-3 10M110 82l-3 10" stroke="#1e88e5" stroke-width="3"/>
+  <rect x="40" y="360" width="820" height="110" fill="#90caf9"/>
+  <ellipse cx="660" cy="370" rx="220" ry="30" fill="#ef5350" opacity=".75"/>
+  <path d="M40 360h70v-40h-70z" fill="#a1887f"/>
+  <text x="75" y="350" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">AUS</text>
+  <path d="M790 360h70v-40h-70z" fill="#a1887f"/>
+  <text x="825" y="350" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">S. Am.</text>
+  <text x="450" y="420" font-size="14" font-weight="700" fill="#0d47a1" text-anchor="middle">Pacific Ocean</text>
+  <text x="660" y="376" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">warm water</text>
+  <text x="450" y="496" font-size="14" font-weight="800" fill="#c62828" text-anchor="middle">El Niño: warm water moves away towards South America: DRIER in the east</text>
+  <circle cx="80" cy="282" r="18" fill="#ffd54f"/>
+</svg>
