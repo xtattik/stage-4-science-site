@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">What to do about a spill</title>
+  <desc id="d">A decision chart. Is it a liquid or a powder? For a liquid: if it is just water, not hot, with no broken glass, wipe it up with paper towel; otherwise get your teacher. For a powder: if you know exactly what it is, sweep it up with the dustpan; if not, get your teacher before you touch it. Always tell your teacher about broken glass.</desc>
+  
+  <rect width="900" height="370" rx="16" fill="#fafafa"/>
+<text x="450" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Something spilled? What to do</text>
+  <rect x="330" y="60" width="240" height="50" rx="25" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2.5"/>
+  <text x="450" y="91" font-size="15" font-weight="800" fill="#0d47a1" text-anchor="middle">Is it a liquid or a powder?</text>
+  <path d="M380.0 110.0L238.7 147.7" stroke="#78909c" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M230.0 150.0L240.1 152.9L237.3 142.5z" fill="#78909c"/>
+  <path d="M520.0 110.0L661.3 147.7" stroke="#78909c" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M670.0 150.0L662.7 142.5L659.9 152.9z" fill="#78909c"/>
+  <text x="280" y="126" font-size="13" font-weight="700" fill="#455a64" text-anchor="middle">liquid</text>
+  <text x="620" y="126" font-size="13" font-weight="700" fill="#455a64" text-anchor="middle">powder</text>
+  <rect x="110" y="150" width="240" height="56" rx="25" fill="#fff" stroke="#1e88e5" stroke-width="2.5"/>
+  <text x="230" y="175" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Just water, not hot,</text>
+  <text x="230" y="193" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">and no broken glass?</text>
+  <rect x="550" y="150" width="240" height="56" rx="25" fill="#fff" stroke="#1e88e5" stroke-width="2.5"/>
+  <text x="670" y="175" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Do you know exactly</text>
+  <text x="670" y="193" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">what the powder is?</text>
+  <path d="M170.0 206.0L126.1 253.4" stroke="#2e7d32" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M120.0 260.0L130.1 257.1L122.2 249.7z" fill="#2e7d32"/>
+  <path d="M290.0 206.0L333.9 253.4" stroke="#c62828" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M340.0 260.0L337.8 249.7L329.9 257.1z" fill="#c62828"/>
+  <text x="130" y="232" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="middle">yes</text>
+  <text x="330" y="232" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">no</text>
+  <path d="M610.0 206.0L566.1 253.4" stroke="#2e7d32" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M560.0 260.0L570.1 257.1L562.2 249.7z" fill="#2e7d32"/>
+  <path d="M730.0 206.0L773.9 253.4" stroke="#c62828" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M780.0 260.0L777.8 249.7L769.9 257.1z" fill="#c62828"/>
+  <text x="570" y="232" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="middle">yes</text>
+  <text x="770" y="232" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">no</text>
+  <rect x="30" y="260" width="180" height="64" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="120" y="287" font-size="13" font-weight="700" fill="#1b5e20" text-anchor="middle">Wipe it up with</text>
+  <text x="120" y="305" font-size="13" font-weight="700" fill="#1b5e20" text-anchor="middle">paper towel</text>
+  <rect x="250" y="260" width="180" height="64" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+  <text x="340" y="287" font-size="14" font-weight="800" fill="#b71c1c" text-anchor="middle">Get your teacher</text>
+  <text x="340" y="305" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">(hot, unknown, or glass)</text>
+  <rect x="470" y="260" width="180" height="64" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="560" y="287" font-size="13" font-weight="700" fill="#1b5e20" text-anchor="middle">Sweep it up with</text>
+  <text x="560" y="305" font-size="13" font-weight="700" fill="#1b5e20" text-anchor="middle">the dustpan</text>
+  <rect x="690" y="260" width="180" height="64" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+  <text x="780" y="287" font-size="14" font-weight="800" fill="#b71c1c" text-anchor="middle">Get your teacher</text>
+  <text x="780" y="305" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">before you touch it</text>
+  <text x="450" y="352" font-size="14" font-weight="800" fill="#c62828" text-anchor="middle">Always tell your teacher about any broken glass.</text>
+</svg>

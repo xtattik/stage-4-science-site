@@ -28,6 +28,11 @@ There are two general categories of observation:
 - **Qualitative:** the observation is recorded in words or images only. *(Example: the tomato is red and shiny.)*
 - **Quantitative:** the observation involves a measurement and is stated in numbers. *(Example: the tomato has a mass of 150 g.)*
 
+<figure markdown="span">
+  ![A tomato with a qualitative observation (it is red and shiny) on one side and a quantitative observation (its mass is 150 g) on the other](../images/skills/perceiving/qualitative-quantitative.svg)
+  <figcaption>Qualitative (words) and quantitative (numbers) observations of the same tomato.</figcaption>
+</figure>
+
 ## From observations to questions
 
 Observations lead into questions. Have you ever noticed something and thought "Why did it do that?" or "How does it get to that stage?" If so, you've just hit the start of a scientific journey.

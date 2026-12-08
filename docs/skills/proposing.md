@@ -56,6 +56,11 @@ So for the fertiliser and tomatoes example:
 
 *My research suggests tomato plants need high phosphorus content in their ideal fertiliser. So IF I use RichGro Super Phosphate fertiliser, THEN I should see bigger tomatoes and taller plants than when I use generic Seasol or Osmocote fertilisers.*
 
+<figure markdown="span">
+  ![IF the independent variable changes, THEN the dependent variable changes, BECAUSE of the reason from your research, with the tomato example](../images/skills/proposing/if-then-hypothesis.svg)
+  <figcaption>The parts of a hypothesis.</figcaption>
+</figure>
+
 You will learn more about independent and dependent variables in [Planning](planning.md).
 
 !!! misconception "Common mix-up"

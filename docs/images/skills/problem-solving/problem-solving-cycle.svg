@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The problem-solving cycle</title>
+  <desc id="d">Four steps in a loop: 1 Understand (what is it asking, what do I know), 2 Plan (which tool or strategy), 3 Do (carry out the plan one step at a time), 4 Check and reflect (does it make sense, did it work). If it didn't work, go round again.</desc>
+  
+  <rect width="900" height="560" rx="16" fill="#fafafa"/>
+<text x="450.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The problem-solving cycle</text>
+  <path d="M531 150A170 170 0 0 1 600 219" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M605 230L591 220L605 212z" fill="#b0bec5"/>
+  <rect x="355.0" y="90.0" width="190" height="80" rx="14" fill="#fff" stroke="#1e88e5" stroke-width="3"/>
+  <text x="450.0" y="120.0" font-size="17" font-weight="800" fill="#1e88e5" text-anchor="middle">1. Understand</text>
+  <text x="450.0" y="142.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">What is it asking?</text>
+  <text x="450.0" y="159.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">What do I know?</text>
+  <path d="M600 381A170 170 0 0 1 531 450" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M520 455L530 441L538 455z" fill="#b0bec5"/>
+  <rect x="525.0" y="260.0" width="190" height="80" rx="14" fill="#fff" stroke="#8e24aa" stroke-width="3"/>
+  <text x="620.0" y="290.0" font-size="17" font-weight="800" fill="#8e24aa" text-anchor="middle">2. Plan</text>
+  <text x="620.0" y="312.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Which tool or</text>
+  <text x="620.0" y="329.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">strategy?</text>
+  <path d="M369 450A170 170 0 0 1 300 381" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M295 370L309 380L295 388z" fill="#b0bec5"/>
+  <rect x="355.0" y="430.0" width="190" height="80" rx="14" fill="#fff" stroke="#ef6c00" stroke-width="3"/>
+  <text x="450.0" y="460.0" font-size="17" font-weight="800" fill="#ef6c00" text-anchor="middle">3. Do</text>
+  <text x="450.0" y="482.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Carry out the plan,</text>
+  <text x="450.0" y="499.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">one step at a time</text>
+  <path d="M300 219A170 170 0 0 1 369 150" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M380 145L370 159L362 145z" fill="#b0bec5"/>
+  <rect x="185.0" y="260.0" width="190" height="80" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+  <text x="280.0" y="290.0" font-size="17" font-weight="800" fill="#2e7d32" text-anchor="middle">4. Check and reflect</text>
+  <text x="280.0" y="312.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Does it make sense?</text>
+  <text x="280.0" y="329.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Did it work?</text>
+  <text x="450" y="305" font-size="13" font-weight="700" fill="#546e7a" text-anchor="middle">If it didn't work,</text>
+  <text x="450" y="323" font-size="13" font-weight="700" fill="#546e7a" text-anchor="middle">go round again!</text>
+</svg>

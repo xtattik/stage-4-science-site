@@ -10,8 +10,14 @@
 
 Accurately measuring liquids in science often relies on reading the **meniscus**, the curved surface a liquid makes against the container wall. Lining up your reading with the bottom of this curve is the key to precise results.
 
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864461", "alt": "Reading the meniscus at eye level: read the bottom of the curve", "heading": "Measuring Liquid Volume"} -->
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864462", "alt": "Concave meniscus read at the bottom; convex meniscus read at the top", "heading": "Measuring Liquid Volume"} -->
+<figure markdown="span">
+  ![Reading the meniscus at eye level: read the bottom of the curve, which is at 50 mL; looking from too high or too low gives a wrong reading](../images/skills/using-equipment/meniscus-reading.svg){ width="330" }
+  <figcaption>Get your eye level with the bottom of the curve.</figcaption>
+</figure>
+<figure markdown="span">
+  ![A concave meniscus, curving down, is read at the bottom; a convex meniscus, curving up, is read at the top](../images/skills/using-equipment/meniscus-types.svg){ width="360" }
+  <figcaption>Water curves down (read the bottom). Mercury curves up (read the top).</figcaption>
+</figure>
 
 Almost every liquid you'll use at school (like water) curves **down** in the middle, so you read the **bottom** of the curve. A few liquids, like mercury, curve the other way and are read at the top. But you're very unlikely to use those.
 
@@ -24,7 +30,10 @@ Here are step-by-step guides for different measuring tools.
 
 ### 1. Measuring cylinder (graduated cylinder)
 
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864466", "alt": "A 100 mL measuring cylinder with liquid at 60 mL", "heading": "Measuring Liquid Volume"} -->
+<figure markdown="span">
+  ![A 100 mL measuring cylinder with liquid at 60 mL and a wide base that stops it tipping](../images/skills/using-equipment/measuring-cylinder.svg){ width="260" }
+  <figcaption>A 100 mL measuring cylinder reading 60 mL.</figcaption>
+</figure>
 
 - **Stand the cylinder on the bench.** Place it on a flat, level bench so it is perfectly upright. Holding it in your hand tends to tilt it, which gives a wrong reading. Use a clean, dry cylinder for each measurement.
 - **Eye level is key.** Bend down so your eye is level with the surface of the liquid. This lets you read the meniscus from the correct angle.
@@ -34,7 +43,10 @@ Here are step-by-step guides for different measuring tools.
 
 ### 2. Beaker
 
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864465", "alt": "A 250 mL beaker; its markings are only approximate", "heading": "Measuring Liquid Volume"} -->
+<figure markdown="span">
+  ![A 250 mL beaker with a spout; its markings are only approximate](../images/skills/using-equipment/beaker.svg){ width="228" }
+  <figcaption>A beaker's markings are only approximate.</figcaption>
+</figure>
 
 - **Similar steps.** Most steps are like using a measuring cylinder. Stand the beaker on a flat bench, bend down to eye level, look at the bottom of the meniscus and read the volume at the matching line.
 - **Less precise.** Beakers are mainly for holding and mixing liquids, not for very accurate measuring. If an accurate volume matters, use a measuring cylinder instead.
@@ -46,7 +58,10 @@ Here are step-by-step guides for different measuring tools.
 
 ### 3. Volumetric flask
 
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8256481", "alt": "", "heading": "Measuring Liquid Volume"} -->
+<figure markdown="span">
+  ![A 100 mL volumetric flask with a long thin neck, a single fill line and a stopper](../images/skills/using-equipment/volumetric-flask.jpg){ width="220" }
+  <figcaption>A 100 mL volumetric flask. Fill it exactly to the line on the neck.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Brand_volumetric_flask_100ml.jpg">Lucasbosch</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 - **A set volume.** These flasks are made to hold one specific volume (for example 100 mL). They have a single etched line that shows the fill point.
 - **Fill to the line.** Carefully add liquid until the bottom of the meniscus meets the etched line exactly. Don't go over or under the line.
@@ -54,7 +69,10 @@ Here are step-by-step guides for different measuring tools.
 
 ### 4. Pipette
 
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8864470", "alt": "A volumetric pipette with the meniscus on the calibration mark", "heading": "Measuring Liquid Volume"} -->
+<figure markdown="span">
+  ![A volumetric pipette with the meniscus on the calibration mark, a bulb holding 25 mL and a narrow tip](../images/skills/using-equipment/pipette.svg){ width="240" }
+  <figcaption>A volumetric pipette. Always use a pipette filler.</figcaption>
+</figure>
 
 - **Specific volumes.** A pipette can deliver a fixed volume of liquid (for example 5 mL). These have a single **calibration mark**. Some have several marked volumes, depending on what the pipette is for.
 - **Draw up the liquid.** Use the right technique (plunger or bulb squeeze) to draw the liquid up to just above the calibration mark. Always use a pipette filler, **never your mouth**.
@@ -76,6 +94,11 @@ Here are step-by-step guides for different measuring tools.
 3. If you need to put a container on the scale to hold a powder or liquid, do so, then press the Tare or Zero button again.
 4. Once the display reads 0.0, gently place the object you need the mass of on the scale.
 5. Wait until the number stops changing, then record the reading with its unit (g).
+
+<figure markdown="span">
+  ![An electronic balance with a metal pan and a display reading 0.00 g, with tare and on/off buttons](../images/skills/using-equipment/electronic-balance.jpg){ width="400" }
+  <figcaption>An electronic balance, tared to 0.00 g and ready to use.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Waga_elektroniczna.jpg">Stan Zurek</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 6. The scales can only cope with a maximum of 400 g. **Do not** use them to measure heavier objects, or yourself. You will damage them.
 
 ## Measuring length
@@ -88,6 +111,11 @@ Here are step-by-step guides for different measuring tools.
 | **Tape measure** | Longer lengths, curved objects, heights of plants or people | 1 mm or 1 cm |
 | **Trundle wheel** | Long distances outside (for example across the oval) | 1 m (it clicks every metre) |
 | **Digital or vernier callipers** | Very small objects or thicknesses (for example the width of a wire or a seed) | 0.1 mm or better |
+
+<figure markdown="span">
+  ![Animation of vernier callipers measuring a nut, showing how to read the main scale and the sliding vernier scale](../images/skills/using-equipment/vernier-caliper-animated.gif){ width="560" }
+  <figcaption>How to read vernier callipers (animated).<br><span class="credit">Animation: <a href="https://commons.wikimedia.org/wiki/File:Using_the_caliper_new_en.gif">Joaquim Alves Gaspar</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Using a ruler properly
 
@@ -102,7 +130,10 @@ Here are step-by-step guides for different measuring tools.
 
     **Actually:** Line it up with the **zero line**. Many rulers have a gap before the zero, and old rulers have worn ends.
 
-<!-- DIAGRAM TODO: correct ruler placement, with the end of the object lined up at the zero line, and parallax error, showing the reading changing when the eye looks from the side instead of straight down. -->
+<figure markdown="span">
+  ![An object on a ruler lined up with the zero line, reading 7.4 cm; an eye directly above reads correctly, an eye off to the side causes parallax error](../images/skills/using-equipment/ruler-zero-and-parallax.svg)
+  <figcaption>Start at the zero line and look straight down.</figcaption>
+</figure>
 
 ### Measuring curved lines
 
@@ -202,11 +233,19 @@ Meters measure electrical quantities in a circuit:
 
 Always record the reading with its unit, and the range you used.
 
-<!-- DIAGRAM TODO: photos or diagrams of an analogue ammeter scale and a digital multimeter dial, with the scales, range and settings labelled. -->
+<figure markdown="span">
+  ![An analogue ammeter on a 0 to 1 A range with its needle at 0.62 A, and a digital multimeter reading 5.98 V with its dial set to DC volts and leads in COM and V](../images/skills/using-equipment/reading-meters.svg)
+  <figcaption>An analogue ammeter (left) and a digital multimeter (right).</figcaption>
+</figure>
 
 ## Using heating equipment
 
 Read [Lab safety](lab-safety.md) before you heat anything.
+
+<figure markdown="span">
+  ![A labelled Bunsen burner: barrel, air hole, collar, base, gas hose and flame, with a yellow safety flame (air hole closed) and a blue flame (air hole open)](../images/skills/using-equipment/bunsen-burner.svg)
+  <figcaption>The parts of a Bunsen burner and its two flames.</figcaption>
+</figure>
 
 ### Bunsen burners
 
@@ -225,6 +264,11 @@ Read [Lab safety](lab-safety.md) before you heat anything.
 If the Bunsen fails to light, or you accidentally blow it out when you blow out your match, turn the gas off, wait ten seconds for the gas to clear, then repeat steps 3-7.
 
 **Safety flame:** whenever you're not actually heating something, close the air holes to change the flame back to **yellow**. The blue flame is very hard to see, so a yellow flame lets everyone know the Bunsen is still lit.
+
+<figure markdown="span">
+  ![Four Bunsen flames side by side: a tall yellow flame, then flames turning bluer and smaller as the air hole opens](../images/skills/using-equipment/bunsen-flame-types.jpg){ width="360" }
+  <figcaption>From air hole closed (1, yellow safety flame) to fully open (4, hot blue flame).<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bunsen_burner_flame_types.jpg">Arthur Jan Fijałkowski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 While you are using the Bunsen, if you need to move it, grab the **base**, because the top will be hot. After use, leave the Bunsen for a few minutes to cool before you put it back in the cupboard. For packing up in a hurry, see [Putting away a Bunsen burner](lab-safety.md#putting-away-a-bunsen-burner).
 

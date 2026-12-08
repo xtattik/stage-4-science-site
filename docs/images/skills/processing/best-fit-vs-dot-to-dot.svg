@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 345" width="900" height="345" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A line of best fit compared with joining the dots</title>
+  <desc id="d">The same eight data points on two graphs. Left: the points joined dot-to-dot with a zigzag line, which hides the pattern. Right: one smooth straight line of best fit through the middle of the points, with some above and some below, which shows the trend.</desc>
+  
+  <rect width="900" height="345" rx="16" fill="#fafafa"/>
+<text x="450" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Line of best fit, not dot-to-dot</text>
+  <path d="M70 70V290H410" stroke="#263238" stroke-width="2" fill="none"/>
+  <path d="M108 240L146 218L183 210L221 174L259 171L297 136L334 130L372 94" stroke="#c62828" stroke-width="2.5" fill="none"/>
+  <path d="M103 235l10 10M113 235l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M141 213l10 10M151 213l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M178 205l10 10M188 205l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M216 169l10 10M226 169l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M254 166l10 10M264 166l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M292 131l10 10M302 131l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M329 125l10 10M339 125l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M367 89l10 10M377 89l-10 10" stroke="#263238" stroke-width="2"/>
+  <text x="240.0" y="326" font-size="15" font-weight="800" fill="#c62828" text-anchor="middle">✗ Dot-to-dot: hides the pattern</text>
+  <path d="M500 70V290H840" stroke="#263238" stroke-width="2" fill="none"/>
+  <path d="M519 252L821 87" stroke="#2e7d32" stroke-width="3"/>
+  <path d="M533 235l10 10M543 235l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M571 213l10 10M581 213l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M608 205l10 10M618 205l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M646 169l10 10M656 169l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M684 166l10 10M694 166l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M722 131l10 10M732 131l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M759 125l10 10M769 125l-10 10" stroke="#263238" stroke-width="2"/>
+  <path d="M797 89l10 10M807 89l-10 10" stroke="#263238" stroke-width="2"/>
+  <text x="670.0" y="326" font-size="15" font-weight="800" fill="#2e7d32" text-anchor="middle">✓ Line of best fit: shows the trend</text>
+</svg>

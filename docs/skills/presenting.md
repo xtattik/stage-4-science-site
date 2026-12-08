@@ -97,6 +97,11 @@ As a result, your poster will probably have photos or images as well as diagrams
 
 If you need extra room, you can have fold-outs, pop-ups or other extra sections. These also add a little creativity and flair to make your poster attractive to people who might view it.
 
+<figure markdown="span">
+  ![A poster with a big title, then aim and hypothesis, a photo of the set-up and equipment, then method and results, then discussion and conclusion](../images/skills/presenting/poster-layout.svg){ width="560" }
+  <figcaption>One way to lay out a science poster.</figcaption>
+</figure>
+
 This sort of submission is common at science fairs.
 
 ## Slideshows

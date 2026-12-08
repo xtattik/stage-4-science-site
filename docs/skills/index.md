@@ -6,6 +6,11 @@ When scientists don't know the answer to something, they do an experiment to fin
 
 To help, the stages of an investigation all start with the letter **P**. Use them as a checklist and tick them off as you go. Each stage has its own page, so click the one you need.
 
+<figure markdown="span">
+  ![Seven stages in a cycle: perceiving, proposing, planning, performing, processing, problem solving and presenting, with precautions in the middle](../images/skills/index/investigation-stages.svg)
+  <figcaption>The P stages of an investigation. Stay safe the whole way round!</figcaption>
+</figure>
+
 ## Perceiving: make observations
 
 Science nearly always starts with noticing something. You use your senses, and tools like meters and cameras, to collect observations. You record them in words or in numbers. These observations lead to your questions.

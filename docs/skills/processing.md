@@ -53,18 +53,30 @@ If you decide to ignore any outliers, remember to adjust the number of results i
 2. Leave a blank cell below the data.
 3. Select all the data **and** the blank cell.
 
-    <!-- IMAGE TODO {"stem": "images/skills/science-skills/8256350", "alt": "Table data", "heading": "Averages and Other Calculations"} -->
+    <figure markdown="span">
+      ![A spreadsheet with six results in cells C5 to C10 selected, together with the empty cell C11 below](../images/skills/processing/spreadsheet-average-step-1.svg){ width="560" }
+      <figcaption>Select your results and the empty cell below them.</figcaption>
+    </figure>
 
 4. Go to the 'Formulas' tab.
 5. Select the drop-down arrow below the ∑ symbol and click 'Average'.
 6. Done! You can format the decimal places as needed.
 
-    <!-- IMAGE TODO {"stem": "images/skills/science-skills/8256351", "alt": "How to find average button", "heading": "Averages and Other Calculations"} -->
-    <!-- IMAGE TODO {"stem": "images/skills/science-skills/8256352", "alt": "Calculating the average", "heading": "Averages and Other Calculations"} -->
+    <figure markdown="span">
+      ![The Formulas tab open, with the AutoSum drop-down showing Sum, Average, Count Numbers, Max and Min, and Average highlighted](../images/skills/processing/spreadsheet-average-step-2.svg){ width="560" }
+      <figcaption>On the Formulas tab, open the AutoSum (Σ) drop-down and click Average.</figcaption>
+    </figure>
+    <figure markdown="span">
+      ![Cell C11 now shows 4.533333 and the formula bar shows =AVERAGE(C5:C10)](../images/skills/processing/spreadsheet-average-step-3.svg){ width="560" }
+      <figcaption>The mean appears in the empty cell. Round it sensibly (4.53).</figcaption>
+    </figure>
 
 Or you can type `=AVERAGE(cell range)` into the blank cell, where the cell range is the addresses of your Excel cells. For example, if the data is in cells C5 to C10, you would type `=AVERAGE(C5:C10)`.
 
-<!-- IMAGE TODO {"stem": "images/skills/science-skills/8256353", "alt": "average reference", "heading": "Averages and Other Calculations"} -->
+<figure markdown="span">
+  ![The formula =AVERAGE(C5:C10) typed into cell C11, with a dashed border around the cells C5 to C10](../images/skills/processing/spreadsheet-average-step-4.svg){ width="560" }
+  <figcaption>Or type the formula yourself.</figcaption>
+</figure>
 
 ### Other calculations
 
@@ -139,7 +151,10 @@ A good science graph has:
 - A **key** (legend) if there is more than one set of data on the graph.
 - For scatter and line graphs, a smooth **line of best fit** where appropriate.
 
-<!-- DIAGRAM TODO: an example of a well-labelled column graph and a scatter graph with a line of best fit, ticking off each item in the graph checklist. -->
+<figure markdown="span">
+  ![A labelled column graph of average tomato mass for four fertiliser types, and a scatter graph with a line of best fit, with numbered ticks for each checklist item](../images/skills/processing/graph-checklist.svg)
+  <figcaption>Two graphs that tick every box on the checklist.</figcaption>
+</figure>
 
 ### Lines of best fit
 
@@ -151,6 +166,11 @@ A **line of best fit** is a single smooth line (straight or gently curved) that 
     **Wrong idea:** I should join the dots with a zigzag "dot-to-dot" line.
 
     **Actually:** Real data always has a little bit of random error. A smooth line of best fit shows the overall pattern, and a dot-to-dot zigzag hides it.
+
+<figure markdown="span">
+  ![The same data drawn as a zigzag dot-to-dot line, and with one straight line of best fit through the middle](../images/skills/processing/best-fit-vs-dot-to-dot.svg)
+  <figcaption>Same data, two ways. Only one shows the trend.</figcaption>
+</figure>
 
 ### Describing a trend
 
@@ -275,6 +295,11 @@ This table is taken from the NESA website. It is a nice summary of how the terms
     **Wrong idea:** Accurate and reliable mean the same thing.
 
     **Actually:** **Accurate** means close to the **true value**. **Reliable** means close to **each other** when you repeat the experiment. You can get very consistent results that are all wrong, for example if a scale always reads 2 g too high.
+
+<figure markdown="span">
+  ![Four dartboards: darts on the bullseye and close together; close together but off-centre; spread around the bullseye; and scattered everywhere](../images/skills/processing/accuracy-reliability-darts.svg)
+  <figcaption>Accuracy is hitting the bullseye; reliability is landing close together.</figcaption>
+</figure>
 
 ## Conclusion
 

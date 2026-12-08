@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The P stages of a science investigation</title>
+  <desc id="d">Seven stages in a cycle: perceiving (observe), proposing (question and hypothesis), planning (design a fair test), performing (do the experiment), processing (results and graphs), problem solving (work out what to do) and presenting (share your work). In the middle: precautions, staying safe the whole time.</desc>
+  
+  <rect width="900" height="600" rx="16" fill="#fafafa"/>
+<text x="450.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The P stages of a science investigation</text>
+  <path d="M523 123A220 220 0 0 1 567 143" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M577 150L559 149L568 135z" fill="#b0bec5"/>
+  <rect x="355.0" y="70.0" width="190" height="80" rx="14" fill="#fff" stroke="#1e88e5" stroke-width="3"/>
+  <text x="450.0" y="100.0" font-size="17" font-weight="800" fill="#1e88e5" text-anchor="middle">1. Perceiving</text>
+  <text x="450.0" y="122.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">observe</text>
+  <path d="M658 258A220 220 0 0 1 669 305" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M670 317L660 303L677 301z" fill="#b0bec5"/>
+  <rect x="527.0029261429665" y="152.83224359107862" width="190" height="80" rx="14" fill="#fff" stroke="#8e24aa" stroke-width="3"/>
+  <text x="622.0029261429665" y="182.83224359107862" font-size="17" font-weight="800" fill="#8e24aa" text-anchor="middle">2. Proposing</text>
+  <text x="622.0029261429665" y="204.83224359107862" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">question, hypothesis</text>
+  <path d="M636 448A220 220 0 0 1 606 485" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M598 494L602 477L614 489z" fill="#b0bec5"/>
+  <rect x="569.4841406800012" y="338.9546054703892" width="190" height="80" rx="14" fill="#fff" stroke="#00897b" stroke-width="3"/>
+  <text x="664.4841406800012" y="368.9546054703892" font-size="17" font-weight="800" fill="#00897b" text-anchor="middle">3. Planning</text>
+  <text x="664.4841406800012" y="390.9546054703892" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">design a fair test</text>
+  <path d="M474 549A220 220 0 0 1 426 549" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M414 547L430 541L428 557z" fill="#b0bec5"/>
+  <rect x="450.45442260586276" y="488.2131509385322" width="190" height="80" rx="14" fill="#fff" stroke="#ef6c00" stroke-width="3"/>
+  <text x="545.4544226058628" y="518.2131509385322" font-size="17" font-weight="800" fill="#ef6c00" text-anchor="middle">4. Performing</text>
+  <text x="545.4544226058628" y="540.2131509385322" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">do the experiment</text>
+  <path d="M294 485A220 220 0 0 1 264 448" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M258 437L273 446L259 455z" fill="#b0bec5"/>
+  <rect x="259.54557739413724" y="488.2131509385322" width="190" height="80" rx="14" fill="#fff" stroke="#c62828" stroke-width="3"/>
+  <text x="354.54557739413724" y="518.2131509385322" font-size="17" font-weight="800" fill="#c62828" text-anchor="middle">5. Processing</text>
+  <text x="354.54557739413724" y="540.2131509385322" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">results, graphs</text>
+  <path d="M231 305A220 220 0 0 1 242 258" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M246 247L249 264L233 258z" fill="#b0bec5"/>
+  <rect x="140.5158593199988" y="338.9546054703892" width="190" height="80" rx="14" fill="#fff" stroke="#6d4c41" stroke-width="3"/>
+  <text x="235.5158593199988" y="368.9546054703892" font-size="17" font-weight="800" fill="#6d4c41" text-anchor="middle">6. Problem solving</text>
+  <text x="235.5158593199988" y="390.9546054703892" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">work out what to do</text>
+  <path d="M333 143A220 220 0 0 1 377 123" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M388 119L376 132L371 116z" fill="#b0bec5"/>
+  <rect x="182.99707385703346" y="152.83224359107865" width="190" height="80" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+  <text x="277.99707385703346" y="182.83224359107865" font-size="17" font-weight="800" fill="#2e7d32" text-anchor="middle">7. Presenting</text>
+  <text x="277.99707385703346" y="204.83224359107865" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">share your work</text>
+  <circle cx="450" cy="330" r="74" fill="#fff8e1" stroke="#f9a825" stroke-width="3"/>
+  <text x="450" y="322" font-size="17" font-weight="800" fill="#f57f17" text-anchor="middle">Precautions</text>
+  <text x="450" y="342" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">stay safe the</text>
+  <text x="450" y="358" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">whole time</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Accuracy and reliability shown with darts</title>
+  <desc id="d">Four dartboards. Accurate and reliable: all darts clustered on the bullseye. Reliable but not accurate: darts clustered tightly together but away from the bullseye. Accurate but not reliable: darts spread out around the bullseye. Neither: darts scattered far from the bullseye and each other.</desc>
+  
+  <rect width="900" height="340" rx="16" fill="#fafafa"/>
+<text x="450" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Accuracy and reliability: think darts</text>
+  <circle cx="120" cy="160" r="90" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="120" cy="160" r="70" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="120" cy="160" r="50" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="120" cy="160" r="30" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="120" cy="160" r="12" fill="#c62828" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="120" cy="160" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="126" cy="156" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="115" cy="165" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="124" cy="166" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="114" cy="157" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <text x="120" y="286" font-size="14" font-weight="800" fill="#2e7d32" text-anchor="middle">Accurate AND reliable</text>
+  <circle cx="340" cy="160" r="90" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="340" cy="160" r="70" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="340" cy="160" r="50" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="340" cy="160" r="30" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="340" cy="160" r="12" fill="#c62828" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="388" cy="120" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="394" cy="116" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="384" cy="126" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="392" cy="124" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="386" cy="114" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <text x="340" y="286" font-size="14" font-weight="800" fill="#ef6c00" text-anchor="middle">Reliable, NOT accurate</text>
+  <circle cx="560" cy="160" r="90" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="560" cy="160" r="70" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="560" cy="160" r="50" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="560" cy="160" r="30" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="560" cy="160" r="12" fill="#c62828" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="520" cy="190" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="605" cy="170" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="565" cy="110" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="530" cy="125" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="585" cy="205" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <text x="560" y="286" font-size="14" font-weight="800" fill="#ef6c00" text-anchor="middle">Accurate, NOT reliable</text>
+  <circle cx="780" cy="160" r="90" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="780" cy="160" r="70" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="780" cy="160" r="50" fill="#fff" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="780" cy="160" r="30" fill="#ef9a9a" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="780" cy="160" r="12" fill="#c62828" stroke="#78909c" stroke-width="1.5"/>
+  <circle cx="840" cy="200" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="725" cy="140" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="800" cy="220" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="760" cy="215" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="850" cy="150" r="6" fill="#263238" stroke="#fff" stroke-width="1.5"/>
+  <text x="780" y="286" font-size="14" font-weight="800" fill="#c62828" text-anchor="middle">Neither</text>
+  <text x="450" y="318" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Accurate = close to the true value (the bullseye).   Reliable = close to each other when repeated.</text>
+</svg>

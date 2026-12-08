@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The engineering design process</title>
+  <desc id="d">Six steps in a loop: Ask (problem, criteria, constraints), Imagine (brainstorm lots of ideas), Plan (choose one, draw and label it), Create (build a prototype), Test (does it meet the criteria) and Improve (fix it and test again).</desc>
+  
+  <rect width="900" height="580" rx="16" fill="#fafafa"/>
+<text x="450.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The engineering design process</text>
+  <path d="M531 116A210 210 0 0 1 577 143" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M587 150L570 148L580 134z" fill="#b0bec5"/>
+  <rect x="355.0" y="60.0" width="190" height="80" rx="14" fill="#fff" stroke="#1e88e5" stroke-width="3"/>
+  <text x="450.0" y="90.0" font-size="17" font-weight="800" fill="#1e88e5" text-anchor="middle">1. Ask</text>
+  <text x="450.0" y="112.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">problem, criteria,</text>
+  <text x="450.0" y="129.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">constraints</text>
+  <path d="M658 283A210 210 0 0 1 658 337" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M657 349L650 332L667 335z" fill="#b0bec5"/>
+  <rect x="536.8653347947321" y="165.0" width="190" height="80" rx="14" fill="#fff" stroke="#8e24aa" stroke-width="3"/>
+  <text x="631.8653347947321" y="195.0" font-size="17" font-weight="800" fill="#8e24aa" text-anchor="middle">2. Imagine</text>
+  <text x="631.8653347947321" y="217.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">brainstorm lots</text>
+  <text x="631.8653347947321" y="234.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">of ideas</text>
+  <path d="M577 477A210 210 0 0 1 531 504" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M520 508L531 495L537 510z" fill="#b0bec5"/>
+  <rect x="536.8653347947321" y="375.0" width="190" height="80" rx="14" fill="#fff" stroke="#00897b" stroke-width="3"/>
+  <text x="631.8653347947321" y="405.0" font-size="17" font-weight="800" fill="#00897b" text-anchor="middle">3. Plan</text>
+  <text x="631.8653347947321" y="427.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">choose one, draw</text>
+  <text x="631.8653347947321" y="444.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">and label it</text>
+  <path d="M369 504A210 210 0 0 1 323 477" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M313 470L330 472L320 486z" fill="#b0bec5"/>
+  <rect x="355.0" y="480.0" width="190" height="80" rx="14" fill="#fff" stroke="#ef6c00" stroke-width="3"/>
+  <text x="450.0" y="510.0" font-size="17" font-weight="800" fill="#ef6c00" text-anchor="middle">4. Create</text>
+  <text x="450.0" y="532.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">build a</text>
+  <text x="450.0" y="549.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">prototype</text>
+  <path d="M242 337A210 210 0 0 1 242 283" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M243 271L250 288L233 285z" fill="#b0bec5"/>
+  <rect x="173.13466520526788" y="375.00000000000006" width="190" height="80" rx="14" fill="#fff" stroke="#c62828" stroke-width="3"/>
+  <text x="268.1346652052679" y="405.00000000000006" font-size="17" font-weight="800" fill="#c62828" text-anchor="middle">5. Test</text>
+  <text x="268.1346652052679" y="427.00000000000006" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">does it meet</text>
+  <text x="268.1346652052679" y="444.00000000000006" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">the criteria?</text>
+  <path d="M323 143A210 210 0 0 1 369 116" fill="none" stroke="#b0bec5" stroke-width="5"/>
+  <path d="M380 112L369 125L363 110z" fill="#b0bec5"/>
+  <rect x="173.13466520526788" y="164.99999999999997" width="190" height="80" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+  <text x="268.1346652052679" y="194.99999999999997" font-size="17" font-weight="800" fill="#2e7d32" text-anchor="middle">6. Improve</text>
+  <text x="268.1346652052679" y="216.99999999999997" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">fix it and</text>
+  <text x="268.1346652052679" y="233.99999999999997" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">test again</text>
+  <text x="450" y="316" font-size="13" font-weight="700" fill="#546e7a" text-anchor="middle">Failure is part of the process!</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Parts of a Bunsen burner and its two flames</title>
+  <desc id="d">A labelled Bunsen burner: the barrel, the air hole and the collar that opens or closes it, the base (hold it here because the top gets hot), the gas hose and the flame. On the right: with the air hole closed it gives a tall yellow safety flame that is easy to see; with the air hole open it gives a hot blue flame for heating.</desc>
+  
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+<text x="500" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Parts of a Bunsen burner</text>
+  <rect x="278" y="120" width="44" height="250" fill="#cfd8dc" stroke="#455a64" stroke-width="3"/>
+  <rect x="270" y="300" width="60" height="34" fill="#90a4ae" stroke="#455a64" stroke-width="3"/>
+  <circle cx="300" cy="317" r="8" fill="#263238"/>
+  <path d="M210 370H390V396H210z" fill="#78909c" stroke="#455a64" stroke-width="3"/>
+  <path d="M390 382H460" stroke="#ff8a65" stroke-width="12"/>
+  <path d="M300 118q-34-46 0-100q34 54 0 100z" fill="#90caf9" opacity=".8"/><path d="M300 116q-16-24 0-50q16 26 0 50z" fill="#1e88e5"/>
+  <path d="M278 200L180 190" stroke="#546e7a" stroke-width="1.4"/><text x="172" y="195" font-size="15" font-weight="700" fill="#263238" text-anchor="end">Barrel (chimney)</text>
+  <path d="M308 317L440 300" stroke="#546e7a" stroke-width="1.4"/><text x="448" y="305" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Air hole</text><text x="448" y="323" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">open it for a blue flame</text>
+  <path d="M330 330L440 340" stroke="#546e7a" stroke-width="1.4"/><text x="448" y="345" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Collar</text><text x="448" y="363" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">turn it to open or close the hole</text>
+  <path d="M240 383L180 410" stroke="#546e7a" stroke-width="1.4"/><text x="172" y="415" font-size="15" font-weight="700" fill="#263238" text-anchor="end">Base</text><text x="172" y="433" font-size="13" font-weight="400" fill="#546e7a" text-anchor="end">hold it here</text>
+  <path d="M450 382L490 410" stroke="#546e7a" stroke-width="1.4"/><text x="498" y="415" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Gas hose</text>
+  <path d="M320 60L440 70" stroke="#546e7a" stroke-width="1.4"/><text x="448" y="75" font-size="15" font-weight="700" fill="#263238" text-anchor="start">Flame</text>
+  <text x="820" y="80" font-size="15" font-weight="800" fill="#f57f17" text-anchor="middle">Air hole CLOSED</text>
+  <path d="M790 300q-60-90 30-200q90 110 30 200z" fill="#ffca28" opacity=".9"/>
+  <path d="M800 300q-40-70 20-150q60 80 20 150z" fill="#ff7043" opacity=".7"/>
+  <text x="820" y="330" font-size="14" font-weight="800" fill="#e65100" text-anchor="middle">yellow SAFETY flame</text>
+  <text x="820" y="350" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">easy to see; use it when not heating</text>
+  <text x="960" y="80" font-size="15" font-weight="800" fill="#1565c0" text-anchor="end">OPEN</text>
+  <path d="M930 300q-30-60 10-130q40 70 10 130z" fill="#90caf9"/>
+  <path d="M936 300q-14-30 4-60q18 30 4 60z" fill="#1e88e5"/>
+  <text x="940" y="330" font-size="14" font-weight="800" fill="#1565c0" text-anchor="middle">blue</text>
+  <text x="940" y="350" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">hot, for heating</text>
+</svg>

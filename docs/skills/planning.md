@@ -20,6 +20,11 @@ There are 4 broad categories of variables.
 - **Uncontrolled variables**  
     These are things that change in the experiment and are beyond your control. They are generally unwanted. Bad. Get rid of them... unless you can't.
 
+<figure markdown="span">
+  ![Four tomato plants in pots, one with no fertiliser (the control) and three with different fertilisers, with boxes explaining the independent, dependent and controlled variables](../images/skills/planning/fair-test-variables.svg)
+  <figcaption>The variables in the tomato experiment.</figcaption>
+</figure>
+
 ### More about uncontrolled variables
 
 Say we plant our tomatoes outside. We can't control the weather, the temperature or the amount of sunlight, and those things could all affect the results.
@@ -76,7 +81,10 @@ A good diagram of your equipment set-up can save a lot of words in your method, 
 
 *Think of it like this:* a scientific diagram is like a map, not a photo. A map leaves out all the unnecessary detail so it's easier to find your way. Your diagram should show what's needed to set up the experiment, and nothing else.
 
-<!-- DIAGRAM TODO: examples of standard 2D lab equipment symbols and a well-labelled set-up diagram, for example a beaker on a tripod and gauze over a Bunsen burner. -->
+<figure markdown="span">
+  ![Ten pencil-style 2D symbols for lab equipment, and a labelled diagram of a beaker of water with a thermometer on a gauze mat and tripod over a Bunsen burner](../images/skills/planning/lab-equipment-symbols.svg)
+  <figcaption>Standard 2D symbols, and a labelled set-up drawn the scientific way.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A good science diagram is a nice piece of art, with colour, shading and a 3D look.

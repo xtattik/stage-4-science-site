@@ -32,6 +32,11 @@ Almost any problem can be tackled with four steps:
 
 If step 4 shows it didn't work, that's fine! Go back around the cycle with what you've learned. That's why it's a **cycle**, not a straight line.
 
+<figure markdown="span">
+  ![Four steps in a loop: understand, plan, do, check and reflect](../images/skills/problem-solving/problem-solving-cycle.svg)
+  <figcaption>The problem-solving cycle.</figcaption>
+</figure>
+
 *Think of it like this:* 🚗 It's like planning a road trip. First you work out **where** you're going (understand). Then you choose a **route** on the map (plan). Then you **drive** (do). And at the end you check that you **arrived** at the right place, and remember the shortcut for next time (check and reflect). If you hit a road closure, you don't give up. You find another route.
 
 !!! misconception "Common mix-up"
@@ -66,6 +71,11 @@ When the problem is about **making** or **improving** something, scientists and 
 4. **Create:** Build a first version, called a **prototype**.
 5. **Test:** Try it out. Does it meet the criteria? Use a fair test and record your results.
 6. **Improve:** Use what you learned to make it better, then test again.
+
+<figure markdown="span">
+  ![Six steps in a loop: ask, imagine, plan, create, test, improve](../images/skills/problem-solving/engineering-design-process.svg)
+  <figcaption>The engineering design process.</figcaption>
+</figure>
 
 **Example: the holiday tomato problem**
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Standard 2D symbols for lab equipment and a labelled set-up diagram</title>
+  <desc id="d">Ten pencil-style 2D symbols: beaker, conical flask, test tube, measuring cylinder, filter funnel, evaporating basin, tripod, gauze mat, Bunsen burner and thermometer. Below, a labelled diagram of a beaker of water with a thermometer, on a gauze mat on a tripod over a Bunsen burner, with ruled label lines on the right.</desc>
+  
+  <rect width="900" height="700" rx="16" fill="#ffffff"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Scientific diagrams: standard 2D symbols (pencil, ruler, no shading)</text>
+  <g transform="translate(40,60)"><path d="M10 20V100H70V20M4 14L10 20M76 14L70 20" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="80" y="190" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Beaker</text>
+  <g transform="translate(210,60)"><path d="M30 10V40L8 100H72L50 40V10" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="250" y="190" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Conical flask</text>
+  <g transform="translate(380,60)"><path d="M28 10V92A12 12 0 0 0 52 92V10" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="420" y="190" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Test tube</text>
+  <g transform="translate(550,60)"><path d="M26 6V104M54 6V104M18 104H62M26 30H34M26 50H34M26 70H34M26 90H34" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="590" y="190" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Measuring cylinder</text>
+  <g transform="translate(720,60)"><path d="M4 20H76L46 60V104M34 60V104M34 60L4 20" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="760" y="190" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Filter funnel</text>
+  <g transform="translate(40,220)"><path d="M4 50Q40 110 76 50" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="80" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Evaporating basin</text>
+  <g transform="translate(210,220)"><path d="M4 40H76M12 40L4 104M68 40L76 104M40 40V104" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="250" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Tripod</text>
+  <g transform="translate(380,220)"><path d="M0 60H80M0 66H80" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="420" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Gauze mat</text>
+  <g transform="translate(550,220)"><path d="M30 20V90M50 20V90M30 60H50M10 104H70V90H10z" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="590" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Bunsen burner</text>
+  <g transform="translate(720,220)"><path d="M36 6V84M44 6V84M36 6A4 4 0 0 1 44 6M40 96m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="760" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Thermometer</text>
+  <text x="450" y="390" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">A labelled set-up: heating water in a beaker</text>
+  <path d="M380 560V630M400 560V630M360 644H420V630H360z" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M390 560q-12-18 0-30q12 12 0 30" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M320 550H460M330 550L318 644M450 550L462 644" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M316 544H464" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M340 450V544H440V450M334 444L340 450" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M340 490H440" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+  <path d="M410 420V530M418 420V530" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418 440L590 440" stroke="#263238" stroke-width="1.2"/><text x="596" y="445" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Thermometer</text>
+  <path d="M440 510L590 495" stroke="#263238" stroke-width="1.2"/><text x="596" y="500" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Beaker</text>
+  <path d="M420 490L590 470" stroke="#263238" stroke-width="1.2"/><text x="596" y="475" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Water</text>
+  <path d="M464 546L590 530" stroke="#263238" stroke-width="1.2"/><text x="596" y="535" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Gauze mat</text>
+  <path d="M456 600L590 575" stroke="#263238" stroke-width="1.2"/><text x="596" y="580" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Tripod</text>
+  <path d="M420 638L590 620" stroke="#263238" stroke-width="1.2"/><text x="596" y="625" font-size="14" font-weight="400" fill="#263238" text-anchor="start">Bunsen burner</text>
+  <text x="450" y="680" font-size="13" font-weight="400" fill="#546e7a" text-anchor="middle">Label lines are ruled, touch the item, never cross, and have no arrowheads.</text>
+</svg>

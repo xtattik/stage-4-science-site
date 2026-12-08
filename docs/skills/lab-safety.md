@@ -46,6 +46,11 @@ Accidents happen. It's mostly not a big deal. There is just some mess to clean u
 - **A dry powder that you know** (for example salt): get the dustpan from the front of the lab, sweep up the powder and put it in the bin.
 - **A powder you don't know:** let your teacher know. They can probably just sweep it up, but a few chemicals need special care, so it is better to check first.
 
+<figure markdown="span">
+  ![A decision chart: water with no glass, wipe it up; a known powder, sweep it up; anything hot, unknown or with broken glass, get your teacher](../images/skills/lab-safety/spills-decision-chart.svg)
+  <figcaption>Spilled something? Follow the chart.</figcaption>
+</figure>
+
 ## Smelling chemicals
 
 *Short answer: don't!*
@@ -54,6 +59,11 @@ If you are told you may smell a chemical you are using or have made:
 
 1. Hold the container about 20-30 cm away from your face.
 2. Gently **waft** some of the odour towards your nose with your hand.
+
+<figure markdown="span">
+  ![A beaker held 20 to 30 cm from a person's face, with a hand wafting the vapour towards their nose](../images/skills/lab-safety/wafting.svg)
+  <figcaption>Waft, don't sniff.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The best way to smell a chemical is to put my nose near it and breathe in.

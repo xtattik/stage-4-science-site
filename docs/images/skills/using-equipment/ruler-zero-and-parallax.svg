@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 294" width="900" height="294" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Using a ruler correctly</title>
+  <desc id="d">An object lined up on a ruler with its end at the zero line, not the end of the ruler, so it reads 7.4 cm. An eye directly above the reading looks straight down (correct). An eye off to the side looks at an angle, causing parallax error.</desc>
+  
+  <rect width="900" height="294" rx="16" fill="#fafafa"/>
+<text x="450" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Using a ruler: start at zero, look straight down</text>
+  <g transform="translate(0,44)">
+  <rect x="60" y="120" width="600" height="60" rx="4" fill="#fff8e1" stroke="#8d6e63" stroke-width="2"/>
+  <path d="M90 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="90" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">0</text>
+  <path d="M95 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M100 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M105 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M110 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M115 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M120 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M125 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M130 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M135 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M140 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="140" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">1</text>
+  <path d="M145 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M150 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M155 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M160 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M165 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M170 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M175 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M180 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M185 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M190 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="190" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">2</text>
+  <path d="M195 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M200 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M205 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M210 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M215 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M220 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M225 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M230 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M235 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M240 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="240" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">3</text>
+  <path d="M245 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M250 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M255 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M260 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M265 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M270 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M275 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M280 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M285 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M290 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="290" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">4</text>
+  <path d="M295 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M300 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M305 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M310 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M315 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M320 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M325 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M330 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M335 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M340 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="340" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">5</text>
+  <path d="M345 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M350 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M355 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M360 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M365 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M370 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M375 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M380 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M385 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M390 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="390" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">6</text>
+  <path d="M395 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M400 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M405 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M410 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M415 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M420 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M425 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M430 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M435 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M440 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="440" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">7</text>
+  <path d="M445 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M450 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M455 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M460 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M465 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M470 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M475 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M480 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M485 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M490 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="490" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">8</text>
+  <path d="M495 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M500 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M505 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M510 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M515 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M520 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M525 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M530 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M535 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M540 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="540" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">9</text>
+  <path d="M545 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M550 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M555 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M560 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M565 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M570 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M575 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M580 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M585 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M590 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="590" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">10</text>
+  <path d="M595 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M600 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M605 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M610 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M615 120v15" stroke="#263238" stroke-width="1"/>
+  <path d="M620 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M625 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M630 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M635 120v9" stroke="#263238" stroke-width="1"/>
+  <path d="M640 120v22" stroke="#263238" stroke-width="1.6"/>
+  <text x="640" y="158" font-size="12" font-weight="700" fill="#263238" text-anchor="middle">11</text>
+  <rect x="90" y="80" width="372" height="40" rx="6" fill="#81c784" stroke="#2e7d32" stroke-width="2"/>
+  <text x="276" y="106" font-size="14" font-weight="700" fill="#1b5e20" text-anchor="middle">object</text>
+  <path d="M90 70V190" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="98" y="208" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="start">end lined up with the ZERO line,</text>
+  <text x="98" y="226" font-size="13" font-weight="400" fill="#455a64" text-anchor="start">not the end of the ruler</text>
+  <path d="M462 70V190" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="470" y="208" font-size="14" font-weight="800" fill="#2e7d32" text-anchor="start">reads 7.4 cm</text>
+  <ellipse cx="462" cy="40" rx="18" ry="10" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/><circle cx="462" cy="40" r="5" fill="#2e7d32"/>
+  <path d="M462 52V78" stroke="#2e7d32" stroke-width="2"/>
+  <text x="490" y="45" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="start">✓ straight down</text>
+  <ellipse cx="600" cy="40" rx="18" ry="10" fill="#fff" stroke="#c62828" stroke-width="2.5"/><circle cx="600" cy="40" r="5" fill="#c62828"/>
+  <path d="M588 50L474 120" stroke="#c62828" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="620" y="45" font-size="13" font-weight="800" fill="#c62828" text-anchor="start">✗ from the side: parallax error,</text>
+  <text x="620" y="63" font-size="13" font-weight="400" fill="#455a64" text-anchor="start">the reading looks wrong</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Building a hypothesis with IF and THEN</title>
+  <desc id="d">Two linked boxes. IF: I change the independent variable, for example IF I use RichGro fertiliser. THEN: I expect a change in the dependent variable, for example THEN the tomatoes will be bigger. Below, BECAUSE: the reason from your research, for example because tomato plants need lots of phosphorus.</desc>
+  
+  <rect width="900" height="350" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Building a hypothesis: IF... THEN...</text>
+  <rect x="30" y="80" width="400" height="150" rx="14" fill="#f3e5f5" stroke="#8e24aa" stroke-width="3"/>
+  <text x="60" y="120" font-size="30" font-weight="800" fill="#6a1b9a" text-anchor="start">IF</text>
+  <text x="110" y="116" font-size="15" font-weight="700" fill="#263238" text-anchor="start">I change the</text>
+  <text x="110" y="136" font-size="15" font-weight="800" fill="#6a1b9a" text-anchor="start">INDEPENDENT variable...</text>
+  <text x="60" y="190" font-size="14" font-weight="400" fill="#455a64" text-anchor="start">e.g. IF I use RichGro fertiliser</text>
+  <path d="M436.0 155.0L457.0 155.0" stroke="#90a4ae" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M466.0 155.0L457.0 149.6L457.0 160.4z" fill="#90a4ae"/>
+  <rect x="470" y="80" width="400" height="150" rx="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+  <text x="500" y="120" font-size="30" font-weight="800" fill="#1b5e20" text-anchor="start">THEN</text>
+  <text x="590" y="116" font-size="15" font-weight="700" fill="#263238" text-anchor="start">I expect a change in the</text>
+  <text x="590" y="136" font-size="15" font-weight="800" fill="#2e7d32" text-anchor="start">DEPENDENT variable.</text>
+  <text x="500" y="190" font-size="14" font-weight="400" fill="#455a64" text-anchor="start">e.g. THEN the tomatoes will be bigger</text>
+  <rect x="30" y="260" width="840" height="70" rx="14" fill="#fffde7" stroke="#f9a825" stroke-width="2"/>
+  <text x="450" y="290" font-size="15" font-weight="800" fill="#f57f17" text-anchor="middle">BECAUSE... (the reason, from your research)</text>
+  <text x="450" y="312" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">e.g. because tomato plants need lots of phosphorus, and RichGro is high in phosphorus</text>
+</svg>

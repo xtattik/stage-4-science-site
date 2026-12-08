@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How to waft a smell safely</title>
+  <desc id="d">A person's face on the left and a beaker of chemical on the right, held 20 to 30 centimetres away. A hand gently waves the vapour from the top of the beaker towards the person's nose. Only smell a chemical when your teacher says you can.</desc>
+  
+  <rect width="900" height="350" rx="16" fill="#fafafa"/>
+<text x="450" y="32" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">How to smell a chemical safely: waft, don't sniff</text>
+  <circle cx="190" cy="170" r="70" fill="#ffccbc" stroke="#bf8a75" stroke-width="3"/><path d="M250 166l20 14-20 6" fill="#ffccbc" stroke="#bf8a75" stroke-width="3"/>
+  <circle cx="215" cy="140" r="7" fill="#263238"/><path d="M230 205q-14 8-30 2" stroke="#6d4c41" stroke-width="3" fill="none"/>
+  <path d="M560 140V250H640V140" fill="#e1f5fe" stroke="#546e7a" stroke-width="3"/><rect x="562" y="190" width="76" height="58" fill="#ce93d8" opacity=".7"/>
+  <path d="M590 130q-10-20 4-34q10 14 0 34M620 126q-10-20 4-34q10 14 0 34" stroke="#ab47bc" stroke-width="3" fill="none"/>
+  <path d="M470 120q30-30 70-10q-20 10-30 30q-20 0-40-20z" fill="#ffccbc" stroke="#bf8a75" stroke-width="2.5"/>
+  <path d="M470.0 112.0L308.8 148.0" stroke="#ab47bc" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M300.0 150.0L310.0 153.3L307.6 142.8z" fill="#ab47bc"/>
+  <path d="M480.0 132.0L308.8 172.9" stroke="#ab47bc" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M300.0 175.0L310.0 178.2L307.5 167.7z" fill="#ab47bc"/>
+  <path d="M290 270H560" stroke="#546e7a" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="425" y="262" font-size="14" font-weight="800" fill="#263238" text-anchor="middle">20 to 30 cm away</text>
+  <text x="450" y="312" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">Hold the container away from your face and gently wave the air towards your nose.</text>
+  <text x="450" y="332" font-size="14" font-weight="800" fill="#c62828" text-anchor="middle">Only smell a chemical when your teacher says you can.</text>
+</svg>
