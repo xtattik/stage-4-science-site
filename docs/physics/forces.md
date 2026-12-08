@@ -63,7 +63,10 @@ If one force is bigger than all of the others put together, it wins the tug of w
 
 Forces can change an object's shape too. Balanced forces can do this as well. For example, if you squeeze a sponge between your hands, the forces on it are balanced, but the sponge still changes shape.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256441", "alt": "", "heading": "Balanced vs Unbalanced"} -->
+<figure markdown="span">
+  ![Animated: a crate pushed equally from both sides stays still; a crate pushed harder from one side slides that way](../images/physics/forces/balanced-unbalanced-animated.svg)
+  <figcaption>Balanced forces (left) cancel out. Unbalanced forces (right) change the motion (animated).</figcaption>
+</figure>
 
 ## Drawing and measuring forces
 
@@ -75,11 +78,20 @@ Scientists draw forces as special arrows called **vectors**. The direction of th
 
 We usually start each arrow either at the **centre of mass** of the object (roughly the middle of it) or at the surface. A diagram that shows all the forces acting on an object is called a **free body diagram**.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256438", "alt": "", "heading": "Forces - Skills"} -->
+<figure markdown="span">
+  ![Free body diagram of a book on a desk: weight 10 N down, normal force 10 N up](../images/physics/forces/fbd-book-on-desk.svg){ width="520" }
+  <figcaption>A book on a desk: two balanced forces.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256439", "alt": "", "heading": "Forces - Skills"} -->
+<figure markdown="span">
+  ![Free body diagram of a car at steady speed: driving force forward equals friction and drag backward; weight down equals normal force up](../images/physics/forces/fbd-car-steady-speed.svg)
+  <figcaption>A car at a steady speed: four forces, all balanced.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256366", "alt": "", "heading": "Forces - Skills"} -->
+<figure markdown="span">
+  ![Two skydivers: just after jumping, weight is bigger than air resistance; falling fast, the two forces are equal](../images/physics/forces/fbd-skydiver.svg)
+  <figcaption>A skydiver: unbalanced forces at first, then balanced once they're falling fast.</figcaption>
+</figure>
 
 ### Measuring forces
 
@@ -87,7 +99,10 @@ A spring gets shorter when it is squashed and longer when a pull stretches it. T
 
 All forces are measured in **newtons**, named after the English scientist Sir Isaac Newton. The unit is written as **N**.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256440", "alt": "", "heading": "Forces - Skills"} -->
+<figure markdown="span">
+  ![A spring balance with a mass hanging from it; the pointer on the newton scale reads 5 N](../images/physics/forces/spring-balance.svg){ width="560" }
+  <figcaption>A spring balance (newton meter). The heavier the pull, the further the spring stretches.</figcaption>
+</figure>
 
 ## Contact forces
 
@@ -103,9 +118,15 @@ Friction is probably the most common force you meet in a day.
 
 **How does it work?** Imagine rubbing your hands together. Tiny bumps and valleys on both surfaces catch onto each other. This makes it harder to slide one surface over the other. The rougher the surfaces, the more friction there is.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256417", "alt": "", "heading": "Friction"} -->
+<figure markdown="span">
+  ![A crate pushed right with friction pointing left, and a zoomed-in view showing the bumpy surfaces of crate and floor catching on each other](../images/physics/forces/friction-close-up.svg)
+  <figcaption>Friction up close: tiny bumps on both surfaces catch on each other.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256418", "alt": "", "heading": "Friction"} -->
+<figure markdown="span">
+  ![Close-up of a mountain bike tyre with deep, knobbly tread](../images/physics/forces/tyre-tread.jpg){ width="480" }
+  <figcaption>Helpful friction: knobbly tyres grip the ground.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mountain_bike_tyre_tread_maxxis_assegai.jpg">Alextredz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **Helpful friction:** This is the most-used force in everyday life. Friction between the ground and our feet or tyres lets us walk, cycle and drive. It is also what makes the brakes on most vehicles work. (Maglev trains, which float above the track, mostly brake in a different way.)
 
@@ -121,7 +142,10 @@ People have done lots of research over the years into increasing and reducing fr
 
 Imagine you are trying to run really fast. As you speed up, you feel the air pushing against you, making it harder to go faster. That's **air resistance**. It's like a sticky, invisible hand trying to slow you down.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256421", "alt": "", "heading": "Air Resistance (Drag)"} -->
+<figure markdown="span">
+  ![Animated: a cyclist moving right as air particles stream towards and hit them; air resistance points backwards](../images/physics/forces/air-resistance-animated.svg)
+  <figcaption>Air resistance (animated): air particles bump into you as you move.</figcaption>
+</figure>
 
 **How does it work?** Air is made of tiny particles. When something moves through the air, these particles bump into it. The faster you go, the more particles you bump into each second, so air resistance gets stronger the faster you go.
 
@@ -129,11 +153,20 @@ Imagine you are trying to run really fast. As you speed up, you feel the air pus
 
 **When is it annoying?** Most of the time we try to cut down air resistance. Cars, for example, are shaped to slip through the air as smoothly as possible. This helps them go faster and use less fuel. Cyclists also wear special clothes to reduce air resistance so they can ride faster.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256424", "alt": "", "heading": "Air Resistance (Drag)"} -->
+<figure markdown="span">
+  ![A parachutist under an open canopy floating down into a stadium](../images/physics/forces/parachute.jpg){ width="520" }
+  <figcaption>A parachute's big canopy catches lots of air, so the air resistance is huge.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:US_Navy_070308-N-4163T-011_A_member_of_the_U.S._Navy_Parachute_Demonstration_Team_Leap_Frogs_begins_his_descent_into_San_Diego%27s_Qualcomm_Stadium_as_part_of_a_training_session.jpg">U.S. Navy</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256422", "alt": "", "heading": "Air Resistance (Drag)"} -->
+<figure markdown="span">
+  ![Air swirling behind a boxy shape compared with air flowing smoothly around a streamlined teardrop shape](../images/physics/forces/streamlining.svg)
+  <figcaption>Streamlined shapes let air flow past smoothly, so there's less drag.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256423", "alt": "", "heading": "Air Resistance (Drag)"} -->
+<figure markdown="span">
+  ![A skydiver in a bright green suit in freefall with arms and legs spread out](../images/physics/forces/skydiver-freefall.jpg){ width="420" }
+  <figcaption>Spreading out catches more air, which slows a skydiver's fall.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Skydiver_in_Freefall_Wearing_Bright_Green_Suit.jpg">Rstpch</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 So air resistance is like a double-edged sword. It can be helpful, like with a parachute, or it can be a pain, like when you are riding a bike into a strong wind!
 
@@ -145,9 +178,15 @@ The same idea applies to anything moving through a **fluid**. A fluid is a liqui
 
 **How does it work?** When you pull on one end of a rope, the pull passes along the rope to whatever is attached to the other end. The harder you pull, the more tension there is. Tension always acts along the rope (or string or cable). In a light rope or string, the tension is the same all along its length.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256425", "alt": "", "heading": "Tension"} -->
+<figure markdown="span">
+  ![Left: a mass hanging from a rope with tension up and weight down. Right: a tug of war with tension pulling each person towards the middle](../images/physics/forces/tension.svg)
+  <figcaption>Tension pulls along the rope.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256426", "alt": "", "heading": "Tension"} -->
+<figure markdown="span">
+  ![Sydney's Anzac Bridge with fans of steel cables running from two tall towers to the road deck](../images/physics/forces/anzac-bridge-cables.jpg){ width="560" }
+  <figcaption>Sydney's Anzac Bridge: the road hangs from steel cables in tension.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Anzac_bridge_sydney.JPG">Adam.J.W.C.</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 **When is it helpful?** Tension is really useful. A guitar string uses tension to make sound. A bow and arrow uses tension to launch the arrow. Even your muscles use tension to move your body.
 
@@ -161,17 +200,26 @@ A **spring** is a coil of springy metal. When you stretch or squash a spring, it
 
 **How does it work?** Stretching or squashing a spring changes its shape. The spring tries to go back to its normal shape, so it pulls back against your hand (if you stretched it) or pushes back (if you squashed it). The more you stretch it, the stronger the pull back.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256419", "alt": "", "heading": "Spring Force"} -->
+<figure markdown="span">
+  ![Three springs: normal length with no force, stretched and pulling back up, squashed and pushing back down](../images/physics/forces/spring-force.svg)
+  <figcaption>Stretch a spring and it pulls back; squash it and it pushes back.</figcaption>
+</figure>
 
 **When is it helpful?** Springs are super useful because they help us store energy. A bouncy ball isn't a spring, but it acts a bit like one. When it hits the ground it squashes, and that stores energy. Then it springs back into shape and pushes off the ground, making the ball bounce.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256420", "alt": "", "heading": "Spring Force"} -->
+<figure markdown="span">
+  ![A bouncing basketball photographed many times with a strobe light, tracing a series of arcs](../images/physics/forces/bouncing-ball-strobe.jpg){ width="520" }
+  <figcaption>A bouncing ball, photographed 25 times a second. Each bounce, it squashes and springs back.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg">MichaelMaggs, edited by Richard Bartz</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Buoyancy
 
 **Buoyancy** is the upward push that makes things float. It might seem like magic, but it's actually science!
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256416", "alt": "", "heading": "Buoyancy"} -->
+<figure markdown="span">
+  ![A wooden block floating, with buoyancy equal to weight, and a metal block sinking, with weight bigger than buoyancy](../images/physics/forces/buoyancy.svg)
+  <figcaption>Buoyancy pushes up. If it can balance the weight, the object floats.</figcaption>
+</figure>
 
 **How does it work?** Water is made of tiny particles. When you put something in water, the water particles push up on it. This upward push is called buoyancy. If the upward push can balance the weight of the object, the object floats. If it can't, the object sinks.
 
@@ -179,7 +227,10 @@ The size of the upward push depends on how much water the object pushes out of t
 
 **When is it helpful?** Buoyancy is amazing! It's why boats float on water. It's also why you can float in a swimming pool. Even huge ships use buoyancy to stay afloat.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256428", "alt": "", "heading": "Buoyancy"} -->
+<figure markdown="span">
+  ![A large container ship loaded with containers in Fremantle Harbour](../images/physics/forces/container-ship-fremantle.jpg){ width="560" }
+  <figcaption>A container ship in Fremantle Harbour, WA: thousands of tonnes, held up by buoyancy.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Container_ship_Express_Black_Sea_in_Fremantle_Harbour%2C_April_2026_01.jpg">Calistemon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 We mostly think of buoyancy in water, but it works in any fluid, or mix of fluids. Air is a fluid too. That is why helium balloons float. Air pushes up on the balloon with a buoyancy force, and when the balloon is filled with helium, that force is enough to beat the weight of the balloon.
 
@@ -189,15 +240,16 @@ Imagine you are standing on the ground. You don't just sink into it, right? Some
 
 It's like the ground is pushing back up at you with the same amount of force that you are pushing down on it. You push down, and the ground pushes back up, so the forces balance.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256430", "alt": "", "heading": "Normal Force"} -->
-
 This happens with anything that is resting on something else. Your book on a desk and a glass on a table are both being pushed up by a normal force.
 
 So the normal force is just the ground (or whatever surface you are on) pushing back up at you. It's like an invisible hand stopping you from falling through the floor!
 
 **The normal force always acts at \(90^\circ\) to the surface (at right angles to it), even if the surface is on a slope.** This is why it is called "normal": in maths, "normal" means "at right angles".
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256431", "alt": "", "heading": "Normal Force"} -->
+<figure markdown="span">
+  ![Left: a person standing on flat ground with weight down and the normal force straight up. Right: a block on a slope with the normal force at 90 degrees to the slope](../images/physics/forces/normal-force.svg)
+  <figcaption>The normal force always points at 90° to the surface, on flat ground or on a slope.</figcaption>
+</figure>
 
 ## Non-contact (field) forces
 
@@ -215,9 +267,15 @@ Imagine a big trampoline. If you put a heavy ball in the middle, it makes a big 
 
 Gravity works a bit like that trampoline dip. (This is only a model to help you picture it.) Gravity is a force that pulls things together. Everything with mass, like Earth, the Moon or you, makes its own kind of dip in space. That's gravity.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256432", "alt": "", "heading": "Gravity"} -->
+<figure markdown="span">
+  ![Animated: a stretched grid sags around a heavy ball, and a small ball rolls down into the dip](../images/physics/forces/gravity-trampoline-animated.svg)
+  <figcaption>The trampoline model of gravity (animated).</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256433", "alt": "", "heading": "Gravity"} -->
+<figure markdown="span">
+  ![Earth with people standing all around it and arrows pointing to the centre of Earth](../images/physics/forces/gravity-towards-centre.svg){ width="520" }
+  <figcaption>Gravity pulls towards the centre of Earth, wherever you are.</figcaption>
+</figure>
 
 Earth is really big and has a lot of mass, so it makes a big dip in space. That's why things like apples fall to the ground when you drop them. They are pulled by Earth's gravity. It's also why you stay on the ground instead of floating away!
 
@@ -232,6 +290,11 @@ Weight is a force, so it is measured like all other forces: in **newtons (N)**.
 Weight depends on mass. The more massive something is, the heavier it is. This means elephants and whales have a greater weight than a mosquito or an ant.
 
 Weight also depends on where you are, because the gravity on each planet and moon is different. The Moon is much smaller than Earth, and its gravity is about one-sixth as strong. So your weight on the Moon is only one-sixth of your weight on Earth. (That is why you could jump about six times higher there!) You are exactly the same person, though, so your **mass** has not changed.
+
+<figure markdown="span">
+  ![Astronaut John Young jumping high off the Moon's surface beside the American flag and the lunar module](../images/physics/forces/astronaut-jumping-moon.jpg){ width="480" }
+  <figcaption>Apollo 16 astronaut John Young jumping on the Moon in 1972. Lower gravity, same mass!<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:John_W._Young_on_the_Moon.jpg">Charlie Duke, NASA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 Of all the planets in the solar system, Jupiter has the strongest gravity (about 2.5 times Earth's). Mercury has only about one-third of Earth's gravity. Venus, Saturn, Uranus and Neptune all have gravity roughly the same as Earth's.
 
@@ -258,7 +321,10 @@ The **electrostatic force** is the part of the electromagnetic force that deals 
 - **Like charges repel:** Two objects that both have a negative charge (or both have a positive charge) push away from each other. It's like trying to push the same poles of two magnets together.
 - **Opposite charges attract:** An object with a positive charge and an object with a negative charge pull towards each other. It's like a north magnet pole attracting a south pole.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256436", "alt": "", "heading": "Electrostatic"} -->
+<figure markdown="span">
+  ![Hanging charged balls: a positive and a negative swing together; two negatives swing apart; two positives swing apart](../images/physics/forces/charges-attract-repel.svg)
+  <figcaption>Opposite charges attract; like charges repel.</figcaption>
+</figure>
 
 **Everyday examples**
 
@@ -279,9 +345,15 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
 
 **Magnetic field lines:** Think of magnetic field lines as invisible paths that show the direction of the magnetic force. They are drawn starting at the north pole of a magnet and ending at the south pole. The closer together the lines are, the stronger the magnetic force at that point.
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256442", "alt": "", "heading": "Magnetic"} -->
+<figure markdown="span">
+  ![A bar magnet with curved field lines from north to south, and pairs of magnets attracting (N facing S) and repelling (N facing N)](../images/physics/forces/magnet-field-lines.svg)
+  <figcaption>Field lines run from N to S. Opposite poles attract; like poles repel.</figcaption>
+</figure>
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256443", "alt": "", "heading": "Magnetic"} -->
+<figure markdown="span">
+  ![Iron filings scattered around a bar magnet, lining up in curved lines between its poles](../images/physics/forces/iron-filings-bar-magnet.jpg){ width="560" }
+  <figcaption>Iron filings line up along a magnet's field lines, so you can see them.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg">MikeRun, Vera Wurmsdobler</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Stretch: the strong nuclear force
 
@@ -289,7 +361,10 @@ You are made of atoms, and so is everything else. (Check out [Atoms and elements
 
 Protons are positive, and we saw in the electrostatic section that two positive charges repel each other. So how does a nucleus stay together?
 
-<!-- IMAGE TODO {"stem": "images/physics/forces/8256367", "alt": "", "heading": "Strong Nuclear Force"} -->
+<figure markdown="span">
+  ![A nucleus: protons push away from each other, but the strong nuclear force links all the protons and neutrons together](../images/physics/forces/strong-nuclear-force.svg)
+  <figcaption>Protons repel each other, but the strong nuclear force is stronger up close.</figcaption>
+</figure>
 
 The answer is the **strong nuclear force**. It is a very powerful attractive force that only works over very short distances. It holds the nucleus together, and it also holds the protons and neutrons themselves together! Nucleons are made of even smaller particles called **quarks**. The strong nuclear force keeps the quarks stuck together to form each nucleon, and then glues the nucleons together.
 

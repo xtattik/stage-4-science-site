@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Free body diagram of a car moving at a steady speed</title>
+  <desc id="d">A car with four force arrows. The driving force forward and friction plus drag backward are the same length. Weight down and the normal force up are the same length. All the forces are balanced, so the car keeps a steady speed.</desc>
+  
+  <rect width="800" height="380" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Free body diagram: a car at a steady speed</text>
+  <rect x="40" y="260" width="720" height="16" fill="#d7ccc8"/><path d="M40 260H760" stroke="#6d4c41" stroke-width="3"/>
+  <path d="M250 240V200Q252 182 280 180L330 150Q345 140 370 140H460Q485 140 500 155L540 182Q560 186 566 200V240z" fill="#ef5350" stroke="#b71c1c" stroke-width="3"/>
+  <path d="M345 150H410V180H320zM420 150H470Q485 150 495 162L512 180H420z" fill="#e3f2fd" stroke="#b71c1c" stroke-width="2"/>
+  <circle cx="310" cy="244" r="20" fill="#37474f"/><circle cx="510" cy="244" r="20" fill="#37474f"/><circle cx="310" cy="244" r="8" fill="#b0bec5"/><circle cx="510" cy="244" r="8" fill="#b0bec5"/>
+  <path d="M566.0 200.0L674.0 200.0" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M690.0 200.0L674.0 190.4L674.0 209.6z" fill="#ef6c00"/><text x="640" y="190" font-size="15" font-weight="700" fill="#ef6c00" text-anchor="middle">Driving force</text>
+  <path d="M250.0 200.0L142.0 200.0" stroke="#c62828" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M126.0 200.0L142.0 209.6L142.0 190.4z" fill="#c62828"/><text x="170" y="190" font-size="15" font-weight="700" fill="#c62828" text-anchor="middle">Friction + drag</text>
+  <path d="M408.0 210.0L408.0 314.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M408.0 330.0L417.6 314.0L398.4 314.0z" fill="#7b1fa2"/><text x="420" y="322" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <path d="M408.0 140.0L408.0 76.0" stroke="#2e7d32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M408.0 60.0L398.4 76.0L417.6 76.0z" fill="#2e7d32"/><text x="420" y="74" font-size="15" font-weight="700" fill="#2e7d32" text-anchor="start">Normal force</text>
+  <text x="400" y="360" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Forward force = backward force, and up = down: all balanced, so the speed stays steady.</text>
+</svg>

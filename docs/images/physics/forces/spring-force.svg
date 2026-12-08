@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A spring at normal length, stretched and squashed</title>
+  <desc id="d">Three springs hanging from a bar. At normal length there is no spring force. When stretched by a pull downwards, the spring pulls back upwards. When squashed by a push upwards, the spring pushes back downwards.</desc>
+  
+  <rect width="900" height="440" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Spring force: springs push or pull back</text>
+  <rect x="60" y="60" width="780" height="12" fill="#78909c"/>
+  <path d="M161 72V82" stroke="#757575" stroke-width="3"/><path d="M161 82l18 10.0l-18 10.0l18 10.0l-18 10.0l18 10.0l-18 10.0l18 10.0l-18 10.0l18 10.0l-18 10.0l18 10.0l-18 10.0l18 10.0l-18 10.0l18 10.0l-18 10.0l-18 0" fill="none" stroke="#757575" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="140" y="242" width="60" height="16" rx="4" fill="#90a4ae"/>
+  <text x="170" y="400" font-size="18" font-weight="800" fill="#263238" text-anchor="middle">Normal length</text>
+  <text x="170" y="422" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">no force</text>
+  <path d="M441 72V82" stroke="#757575" stroke-width="3"/><path d="M441 82l18 15.6l-18 15.6l18 15.6l-18 15.6l18 15.6l-18 15.6l18 15.6l-18 15.6l18 15.6l-18 15.6l18 15.6l-18 15.6l18 15.6l-18 15.6l18 15.6l-18 15.6l-18 0" fill="none" stroke="#757575" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="420" y="332" width="60" height="16" rx="4" fill="#90a4ae"/>
+  <path d="M500.0 332.0L500.0 258.0" stroke="#ad1457" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M500.0 242.0L490.4 258.0L509.6 258.0z" fill="#ad1457"/><text x="512" y="262" font-size="15" font-weight="700" fill="#ad1457" text-anchor="start">Spring force</text>
+  <path d="M400.0 342.0L400.0 396.0" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M400.0 412.0L409.6 396.0L390.4 396.0z" fill="#ef6c00"/><text x="388" y="402" font-size="15" font-weight="700" fill="#ef6c00" text-anchor="end">Your pull</text>
+  <text x="450" y="400" font-size="18" font-weight="800" fill="#263238" text-anchor="middle">Stretched</text>
+  <text x="450" y="422" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">pulls back up</text>
+  <path d="M721 72V82" stroke="#757575" stroke-width="3"/><path d="M721 82l18 5.6l-18 5.6l18 5.6l-18 5.6l18 5.6l-18 5.6l18 5.6l-18 5.6l18 5.6l-18 5.6l18 5.6l-18 5.6l18 5.6l-18 5.6l18 5.6l-18 5.6l-18 0" fill="none" stroke="#757575" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="700" y="172" width="60" height="16" rx="4" fill="#90a4ae"/>
+  <path d="M780.0 182.0L780.0 246.0" stroke="#ad1457" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M780.0 262.0L789.6 246.0L770.4 246.0z" fill="#ad1457"/><text x="792" y="252" font-size="15" font-weight="700" fill="#ad1457" text-anchor="start">Spring force</text>
+  <path d="M680.0 292.0L680.0 218.0" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M680.0 202.0L670.4 218.0L689.6 218.0z" fill="#ef6c00"/><text x="668" y="232" font-size="15" font-weight="700" fill="#ef6c00" text-anchor="end">Your push</text>
+  <text x="730" y="400" font-size="18" font-weight="800" fill="#263238" text-anchor="middle">Squashed</text>
+  <text x="730" y="422" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">pushes back down</text>
+</svg>

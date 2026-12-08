@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" width="800" height="465" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Friction at a zoomed-in level</title>
+  <desc id="d">A crate being pushed to the right, with friction pointing to the left. A magnified circle shows where the crate meets the floor: both surfaces are covered in tiny bumps and valleys that catch on each other, making it hard to slide.</desc>
+  
+  <rect width="800" height="465" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Why friction happens</text>
+  <rect x="40" y="250" width="290" height="16" fill="#d7ccc8"/><path d="M40 250H330" stroke="#6d4c41" stroke-width="3"/>
+  <rect x="110" y="170" width="120" height="80" rx="6" fill="#ffcc80" stroke="#e65100" stroke-width="3"/><path d="M110 170L230 250M230 170L110 250" stroke="#e65100" stroke-width="1.5" opacity=".4"/>
+  <path d="M232.0 210.0L296.0 210.0" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M312.0 210.0L296.0 200.4L296.0 219.6z" fill="#ef6c00"/><text x="270" y="200" font-size="15" font-weight="700" fill="#ef6c00" text-anchor="middle">Push</text>
+  <path d="M108.0 236.0L64.0 236.0" stroke="#c62828" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M48.0 236.0L64.0 245.6L64.0 226.4z" fill="#c62828"/><text x="78" y="226" font-size="15" font-weight="700" fill="#c62828" text-anchor="middle">Friction</text>
+  <circle cx="170" cy="250" r="34" fill="none" stroke="#263238" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M204 250L430 120M204 252L430 380" stroke="#263238" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="600" cy="250" r="170" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <clipPath id="c"><circle cx="600" cy="250" r="168"/></clipPath>
+  <g clip-path="url(#c)"><path d="M430 250L430 254L442 256L455 260L464 250L478 254L488 266L500 263L512 260L521 260L536 258L550 261L558 262L571 255L579 264L591 262L606 261L622 256L636 257L651 264L660 252L670 265L682 260L692 258L703 256L716 259L731 261L746 264L762 261L770 90L430 90z" fill="#ffcc80" stroke="#e65100" stroke-width="2.5"/><path d="M430 254L430 250L439 248L448 253L459 239L474 242L483 245L494 251L503 251L518 241L532 241L542 249L555 242L570 240L578 244L592 246L601 246L610 239L625 245L635 239L648 240L663 246L674 244L685 251L696 241L704 253L717 250L730 246L740 238L750 247L759 244L770 248L770 420L430 420z" fill="#d7ccc8" stroke="#6d4c41" stroke-width="2.5"/></g>
+  <text x="600" y="160" font-size="16" font-weight="700" fill="#e65100" text-anchor="middle">crate</text>
+  <text x="600" y="350" font-size="16" font-weight="700" fill="#6d4c41" text-anchor="middle">floor</text>
+  <text x="400" y="450" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">Zoomed in, even smooth surfaces are bumpy. The bumps catch on each other.</text>
+</svg>

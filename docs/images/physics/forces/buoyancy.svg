@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Buoyancy on a floating object and a sinking object</title>
+  <desc id="d">A tank of water. A wooden block floats at the surface: the buoyancy arrow up is the same length as the weight arrow down. A metal block sinks to the bottom: its weight arrow down is longer than the buoyancy arrow up.</desc>
+  
+  <rect width="800" height="500" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Buoyancy: water pushes up</text>
+  <rect x="40" y="150" width="720" height="210" fill="#bbdefb"/><path d="M40 150H760" stroke="#1e88e5" stroke-width="3"/>
+  <rect x="160" y="125" width="100" height="60" rx="6" fill="#d7a86e" stroke="#8d6e63" stroke-width="3"/>
+  <path d="M210.0 155.0L210.0 229.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M210.0 245.0L219.6 229.0L200.4 229.0z" fill="#7b1fa2"/><text x="222" y="240" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <path d="M194.0 185.0L194.0 111.0" stroke="#00838f" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M194.0 95.0L184.4 111.0L203.6 111.0z" fill="#00838f"/><text x="182" y="105" font-size="15" font-weight="700" fill="#00838f" text-anchor="end">Buoyancy</text>
+  <text x="210" y="390" font-size="16" font-weight="700" fill="#2e7d32" text-anchor="middle">Floats: buoyancy = weight</text>
+  <rect x="550" y="300" width="80" height="56" rx="6" fill="#78909c" stroke="#37474f" stroke-width="3"/>
+  <path d="M590.0 328.0L590.0 432.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M590.0 448.0L599.6 432.0L580.4 432.0z" fill="#7b1fa2"/>
+  <text x="602" y="436" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <path d="M574.0 300.0L574.0 274.0" stroke="#00838f" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M574.0 258.0L564.4 274.0L583.6 274.0z" fill="#00838f"/><text x="562" y="268" font-size="15" font-weight="700" fill="#00838f" text-anchor="end">Buoyancy</text>
+  <text x="590" y="390" font-size="1" font-weight="400" fill="#263238" text-anchor="middle"></text>
+  <text x="590" y="478" font-size="16" font-weight="700" fill="#c62828" text-anchor="middle">Sinks: weight is bigger than buoyancy</text>
+</svg>

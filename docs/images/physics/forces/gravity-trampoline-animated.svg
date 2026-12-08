@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 375" width="900" height="375" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The trampoline model of gravity (animated)</title>
+  <desc id="d">Animated. A grid stretched like a trampoline sags into a deep dip around a heavy ball in the middle. A small ball placed near the edge rolls down into the dip towards the heavy ball.</desc>
+  <defs><style>@keyframes roll{0%{transform:translate(0,0)}35%{transform:translate(150px,30px)}60%{transform:translate(250px,80px)}80%{transform:translate(300px,115px)}88%,100%{transform:translate(318px,130px)}}.rb{animation:roll 5s ease-in infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="900" height="375" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">A model of gravity: a heavy ball on a trampoline</text>
+  <path d="M80 100Q450 102 820 100" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 128Q450 140 820 128" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 156Q450 210 820 156" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 184Q450 332 820 184" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 212Q450 456 820 212" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 240Q450 484 820 240" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 268Q450 416 820 268" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M80 296Q450 350 820 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M120 100Q268 260 120 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M202 100Q314 260 202 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M284 100Q359 260 284 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M366 100Q404 260 366 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M448 100Q449 260 448 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M530 100Q494 260 530 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M612 100Q539 260 612 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M694 100Q584 260 694 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <path d="M776 100Q629 260 776 296" fill="none" stroke="#b0bec5" stroke-width="1.6"/>
+  <circle cx="450" cy="250" r="54" fill="#5c6bc0" stroke="#283593" stroke-width="3"/>
+  <text x="450" y="256" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Heavy</text>
+  <g class="rb"><circle cx="120" cy="110" r="16" fill="#ffb74d" stroke="#e65100" stroke-width="2"/></g>
+  <text x="120" y="80" font-size="14" font-weight="700" fill="#e65100" text-anchor="middle">small ball rolls in</text>
+  <text x="450" y="340" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">Big masses make a big dip, so things nearby are pulled towards them.</text>
+  <text x="450" y="360" font-size="13" font-weight="400" fill="#78909c" text-anchor="middle">(This is only a model to help you picture gravity.)</text>
+</svg>

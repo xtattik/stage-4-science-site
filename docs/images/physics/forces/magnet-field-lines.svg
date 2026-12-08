@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Magnetic field lines around a bar magnet, and magnets attracting and repelling</title>
+  <desc id="d">A bar magnet with its north pole (red) on the left and south pole (blue) on the right. Curved field lines loop from north to south around the magnet, closest together near the poles. Below, a north pole facing a south pole attract, and two north poles facing each other repel.</desc>
+  
+  <rect width="900" height="480" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Magnetic field lines and poles</text>
+  <rect x="330" y="160" width="120" height="60" fill="#e53935"/><rect x="450" y="160" width="120" height="60" fill="#1e88e5"/>
+  <text x="390" y="200" font-size="28" font-weight="800" fill="#fff" text-anchor="middle">N</text>
+  <text x="510" y="200" font-size="28" font-weight="800" fill="#fff" text-anchor="middle">S</text>
+  <path d="M335 175C300 110 600 110 565 175" fill="none" stroke="#546e7a" stroke-width="2"/>
+  <path d="M335 205C300 270 600 270 565 205" fill="none" stroke="#546e7a" stroke-width="2"/>
+  <path d="M440.0 120.5L453.0 120.5" stroke="#546e7a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M462.0 120.5L453.0 115.1L453.0 125.9z" fill="#546e7a"/>
+  <path d="M440.0 259.5L453.0 259.5" stroke="#546e7a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M462.0 259.5L453.0 254.1L453.0 264.9z" fill="#546e7a"/>
+  <path d="M335 171C250 65 650 65 565 171" fill="none" stroke="#546e7a" stroke-width="2"/>
+  <path d="M335 209C250 315 650 315 565 209" fill="none" stroke="#546e7a" stroke-width="2"/>
+  <path d="M440.0 86.8L453.0 86.8" stroke="#546e7a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M462.0 86.8L453.0 81.3L453.0 92.2z" fill="#546e7a"/>
+  <path d="M440.0 293.2L453.0 293.2" stroke="#546e7a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M462.0 293.2L453.0 287.9L453.0 298.6z" fill="#546e7a"/>
+  <path d="M335 167C200 20 700 20 565 167" fill="none" stroke="#546e7a" stroke-width="2"/>
+  <path d="M335 213C200 360 700 360 565 213" fill="none" stroke="#546e7a" stroke-width="2"/>
+  <path d="M440.0 53.0L453.0 53.0" stroke="#546e7a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M462.0 53.0L453.0 47.6L453.0 58.4z" fill="#546e7a"/>
+  <path d="M440.0 327.0L453.0 327.0" stroke="#546e7a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M462.0 327.0L453.0 321.6L453.0 332.4z" fill="#546e7a"/>
+  <text x="450" y="360" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">Field lines go from N to S. They are closest together (strongest) near the poles.</text>
+  <rect x="90" y="400" width="60" height="34" fill="#1e88e5"/><rect x="150" y="400" width="60" height="34" fill="#e53935"/><text x="120" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">S</text><text x="180" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">N</text>
+  <rect x="226" y="400" width="60" height="34" fill="#1e88e5"/><rect x="286" y="400" width="60" height="34" fill="#e53935"/><text x="256" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">S</text><text x="316" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">N</text>
+  <text x="218" y="460" font-size="15" font-weight="800" fill="#2e7d32" text-anchor="middle">N and S: ATTRACT</text>
+  <path d="M214.0 390.0L222.0 390.0" stroke="#263238" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M230.0 390.0L222.0 385.2L222.0 394.8z" fill="#263238"/>
+  <path d="M230.0 390.0L214.1 390.0" stroke="#263238" stroke-width="0.1" fill="none" stroke-linecap="round"/><path d="M214.0 390.0L214.1 390.1L214.1 389.9z" fill="#263238"/>
+  <rect x="520" y="400" width="60" height="34" fill="#1e88e5"/><rect x="580" y="400" width="60" height="34" fill="#e53935"/><text x="550" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">S</text><text x="610" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">N</text>
+  <rect x="690" y="400" width="60" height="34" fill="#e53935"/><rect x="750" y="400" width="60" height="34" fill="#1e88e5"/><text x="720" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">N</text><text x="780" y="424" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">S</text>
+  <text x="670" y="460" font-size="15" font-weight="800" fill="#c62828" text-anchor="middle">N and N: REPEL</text>
+  <path d="M660.0 390.0L648.0 390.0" stroke="#263238" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M640.0 390.0L648.0 394.8L648.0 385.2z" fill="#263238"/>
+  <path d="M674.0 390.0L686.0 390.0" stroke="#263238" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M694.0 390.0L686.0 385.2L686.0 394.8z" fill="#263238"/>
+</svg>

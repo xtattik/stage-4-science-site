@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Electric current flowing in a simple circuit (animated)</title>
+  <desc id="d">Animated. A cell connected by copper wire in a complete loop to a lamp. Blue dots representing electrons move steadily around the loop, and the lamp glows.</desc>
+  <defs><style>@keyframes flow{to{stroke-dashoffset:-30}}.e{fill:none;stroke:#1565c0;stroke-width:6;stroke-linecap:round;stroke-dasharray:0.1 30;animation:flow .9s linear infinite}@keyframes glow{0%,100%{opacity:.75}50%{opacity:1}}.g{animation:glow 1.2s ease-in-out infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="800" height="400" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Current: charge flowing around a complete loop</text>
+  <path d="M200 120H600V340H200z" fill="none" stroke="#b87333" stroke-width="10" stroke-linejoin="round"/>
+  <path class="e" d="M200 120H600V340H200z"/>
+  <rect x="170" y="190" width="60" height="90" rx="6" fill="#455a64"/><rect x="186" y="180" width="28" height="12" rx="2" fill="#455a64"/>
+  <text x="200" y="240" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">+</text>
+  <text x="200" y="270" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">−</text>
+  <circle class="g" cx="600" cy="230" r="40" fill="#fff59d"/><circle cx="600" cy="230" r="22" fill="#fff" stroke="#757575" stroke-width="3"/>
+  <path d="M588 230q6-12 12 0t12 0" stroke="#f57f17" stroke-width="3" fill="none"/>
+  <text x="130" y="240" font-size="16" font-weight="700" fill="#263238" text-anchor="end">Cell</text>
+  <text x="130" y="260" font-size="13" font-weight="400" fill="#546e7a" text-anchor="end">gives the push</text>
+  <text x="660" y="230" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Lamp</text>
+  <text x="660" y="250" font-size="13" font-weight="400" fill="#546e7a" text-anchor="start">lights up</text>
+  <text x="400" y="105" font-size="14" font-weight="700" fill="#8d4e1a" text-anchor="middle">copper wire (a conductor)</text>
+  <text x="400" y="380" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">The blue dots are electrons, flowing around the loop as long as there are no gaps.</text>
+</svg>

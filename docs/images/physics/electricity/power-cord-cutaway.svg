@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Inside a power cord</title>
+  <desc id="d">A power cord cut open. The outer plastic sheath and the coloured plastic coatings on each wire are insulators. Inside each coating is copper wire, a conductor that carries the current.</desc>
+  
+  <rect width="860" height="360" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Conductors inside, insulators outside</text>
+  <rect x="80" y="120" width="560" height="110" rx="55" fill="#455a64"/>
+  <rect x="300" y="132" width="420" height="24" rx="12" fill="#a1887f"/><rect x="380" y="164" width="340" height="24" rx="12" fill="#1e88e5"/><rect x="340" y="196" width="380" height="24" rx="12" fill="#43a047"/>
+  <path d="M640 144h60M720 176h50M720 208h50" stroke="#b87333" stroke-width="10" stroke-linecap="round"/>
+  <path d="M700 144h70" stroke="#b87333" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 230L160 300" stroke="#546e7a" stroke-width="1.4"/>
+  <text x="150" y="320" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Outer plastic sheath</text>
+  <text x="150" y="340" font-size="13" font-weight="400" fill="#546e7a" text-anchor="middle">insulator: keeps you safe</text>
+  <path d="M420 160L420 80" stroke="#546e7a" stroke-width="1.4"/>
+  <text x="420" y="72" font-size="16" font-weight="700" fill="#263238" text-anchor="middle">Coloured plastic coatings</text>
+  <text x="420" y="92" font-size="1" font-weight="400" fill="#263238" text-anchor="middle"></text>
+  <path d="M760 176L760 290" stroke="#546e7a" stroke-width="1.4"/>
+  <text x="700" y="310" font-size="16" font-weight="700" fill="#b87333" text-anchor="middle">Copper wires</text>
+  <text x="700" y="330" font-size="13" font-weight="400" fill="#546e7a" text-anchor="middle">conductor: carries the current</text>
+</svg>

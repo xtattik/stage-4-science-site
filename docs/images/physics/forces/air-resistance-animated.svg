@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 345" width="800" height="345" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Air resistance on a cyclist (animated)</title>
+  <desc id="d">A cyclist moving to the right. Animated air particles stream towards the cyclist and bump into them. An arrow labelled air resistance points backwards, opposite to the motion.</desc>
+  <defs><style>@keyframes air{from{transform:translate(0,0)}to{transform:translate(-160px,0)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <rect width="800" height="345" rx="16" fill="#fafafa"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Air resistance: air particles push back</text>
+  <circle cx="554" cy="152" r="4" fill="#90caf9" style="animation:air 0.97s linear -1.21s infinite"/>
+  <circle cx="363" cy="181" r="4" fill="#90caf9" style="animation:air 1.35s linear -0.11s infinite"/>
+  <circle cx="593" cy="206" r="4" fill="#90caf9" style="animation:air 0.92s linear -0.53s infinite"/>
+  <circle cx="655" cy="169" r="4" fill="#90caf9" style="animation:air 1.26s linear -0.22s infinite"/>
+  <circle cx="460" cy="94" r="4" fill="#90caf9" style="animation:air 1.15s linear -1.29s infinite"/>
+  <circle cx="608" cy="240" r="4" fill="#90caf9" style="animation:air 1.09s linear -1.04s infinite"/>
+  <circle cx="403" cy="134" r="4" fill="#90caf9" style="animation:air 1.24s linear -1.02s infinite"/>
+  <circle cx="537" cy="89" r="4" fill="#90caf9" style="animation:air 1.03s linear -0.29s infinite"/>
+  <circle cx="478" cy="248" r="4" fill="#90caf9" style="animation:air 1.00s linear -1.24s infinite"/>
+  <circle cx="729" cy="82" r="4" fill="#90caf9" style="animation:air 1.09s linear -0.69s infinite"/>
+  <circle cx="370" cy="163" r="4" fill="#90caf9" style="animation:air 1.35s linear -0.16s infinite"/>
+  <circle cx="611" cy="97" r="4" fill="#90caf9" style="animation:air 1.19s linear -1.25s infinite"/>
+  <circle cx="445" cy="72" r="4" fill="#90caf9" style="animation:air 0.94s linear -0.76s infinite"/>
+  <circle cx="367" cy="89" r="4" fill="#90caf9" style="animation:air 1.15s linear -1.29s infinite"/>
+  <circle cx="536" cy="158" r="4" fill="#90caf9" style="animation:air 1.22s linear -0.13s infinite"/>
+  <circle cx="604" cy="108" r="4" fill="#90caf9" style="animation:air 1.20s linear -1.34s infinite"/>
+  <circle cx="383" cy="192" r="4" fill="#90caf9" style="animation:air 1.20s linear -0.21s infinite"/>
+  <circle cx="473" cy="289" r="4" fill="#90caf9" style="animation:air 1.40s linear -0.17s infinite"/>
+  <circle cx="656" cy="279" r="4" fill="#90caf9" style="animation:air 1.02s linear -0.86s infinite"/>
+  <circle cx="378" cy="151" r="4" fill="#90caf9" style="animation:air 1.24s linear -0.83s infinite"/>
+  <circle cx="685" cy="89" r="4" fill="#90caf9" style="animation:air 1.07s linear -1.21s infinite"/>
+  <circle cx="605" cy="169" r="4" fill="#90caf9" style="animation:air 1.10s linear -1.38s infinite"/>
+  <circle cx="601" cy="74" r="4" fill="#90caf9" style="animation:air 1.30s linear -0.46s infinite"/>
+  <circle cx="542" cy="117" r="4" fill="#90caf9" style="animation:air 1.12s linear -0.45s infinite"/>
+  <circle cx="397" cy="208" r="4" fill="#90caf9" style="animation:air 0.95s linear -1.10s infinite"/>
+  <circle cx="371" cy="242" r="4" fill="#90caf9" style="animation:air 1.30s linear -0.70s infinite"/>
+  <circle cx="658" cy="125" r="4" fill="#90caf9" style="animation:air 1.27s linear -0.60s infinite"/>
+  <circle cx="457" cy="282" r="4" fill="#90caf9" style="animation:air 1.10s linear -0.52s infinite"/>
+  <circle cx="721" cy="151" r="4" fill="#90caf9" style="animation:air 1.23s linear -0.24s infinite"/>
+  <circle cx="714" cy="127" r="4" fill="#90caf9" style="animation:air 0.93s linear -1.37s infinite"/>
+  <circle cx="433" cy="278" r="4" fill="#90caf9" style="animation:air 1.39s linear -0.85s infinite"/>
+  <circle cx="365" cy="83" r="4" fill="#90caf9" style="animation:air 1.00s linear -0.54s infinite"/>
+  <circle cx="617" cy="283" r="4" fill="#90caf9" style="animation:air 1.08s linear -0.20s infinite"/>
+  <circle cx="596" cy="100" r="4" fill="#90caf9" style="animation:air 0.94s linear -0.78s infinite"/>
+  <circle cx="652" cy="84" r="4" fill="#90caf9" style="animation:air 1.13s linear -0.99s infinite"/>
+  <circle cx="681" cy="154" r="4" fill="#90caf9" style="animation:air 1.34s linear -0.24s infinite"/>
+  <circle cx="660" cy="240" r="4" fill="#90caf9" style="animation:air 1.34s linear -0.69s infinite"/>
+  <circle cx="402" cy="81" r="4" fill="#90caf9" style="animation:air 1.16s linear -0.24s infinite"/>
+  <circle cx="624" cy="89" r="4" fill="#90caf9" style="animation:air 1.29s linear -0.31s infinite"/>
+  <circle cx="365" cy="109" r="4" fill="#90caf9" style="animation:air 1.13s linear -0.78s infinite"/>
+  <circle cx="523" cy="108" r="4" fill="#90caf9" style="animation:air 1.14s linear -1.33s infinite"/>
+  <circle cx="585" cy="277" r="4" fill="#90caf9" style="animation:air 0.91s linear -1.39s infinite"/>
+  <circle cx="733" cy="190" r="4" fill="#90caf9" style="animation:air 1.16s linear -0.75s infinite"/>
+  <circle cx="742" cy="84" r="4" fill="#90caf9" style="animation:air 1.22s linear -0.76s infinite"/>
+  <circle cx="486" cy="229" r="4" fill="#90caf9" style="animation:air 1.26s linear -0.14s infinite"/>
+  <circle cx="654" cy="170" r="4" fill="#90caf9" style="animation:air 1.15s linear -0.89s infinite"/>
+  <rect x="20" y="60" width="330" height="240" fill="#fafafa"/>
+  <circle cx="230" cy="250" r="34" fill="none" stroke="#37474f" stroke-width="6"/><circle cx="330" cy="250" r="34" fill="none" stroke="#37474f" stroke-width="6"/>
+  <path d="M230 250L270 190L330 250M270 190H316L330 250M270 190L262 176" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 176L300 140L330 178" stroke="#1e88e5" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="314" cy="124" r="14" fill="#ffccbc" stroke="#6d4c41" stroke-width="2"/>
+  <path d="M196.0 196.0L106.0 196.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M90.0 196.0L106.0 205.6L106.0 186.4z" fill="#1565c0"/><text x="140" y="184" font-size="15" font-weight="700" fill="#1565c0" text-anchor="middle">Air resistance</text>
+  <path d="M220.0 86.0L314.0 86.0" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M330.0 86.0L314.0 76.4L314.0 95.6z" fill="#ef6c00"/><text x="260" y="76" font-size="15" font-weight="700" fill="#ef6c00" text-anchor="middle">Motion</text>
+  <text x="400" y="325" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">The faster you go, the more air particles hit you each second, so air resistance grows.</text>
+</svg>

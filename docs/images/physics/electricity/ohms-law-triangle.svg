@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The Ohm's law triangle</title>
+  <desc id="d">A triangle split by a horizontal line. V (voltage) is in the top part. I (current) and R (resistance) sit side by side in the bottom part. Cover the letter you want: V equals I times R, I equals V divided by R, R equals V divided by I.</desc>
+  
+  <rect width="760" height="400" rx="16" fill="#fafafa"/>
+<text x="380" y="36" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The Ohm's law triangle</text>
+  <path d="M380 70L590 380H170z" fill="#fff8e1" stroke="#f57f17" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M262 240H498M380 240V380" stroke="#f57f17" stroke-width="4"/>
+  <text x="380" y="195" font-size="64" font-weight="800" fill="#c62828" text-anchor="middle">V</text>
+  <text x="300" y="340" font-size="64" font-weight="800" fill="#1565c0" text-anchor="middle">I</text>
+  <text x="460" y="340" font-size="64" font-weight="800" fill="#2e7d32" text-anchor="middle">R</text>
+  <text x="380" y="218" font-size="14" font-weight="600" fill="#c62828" text-anchor="middle">voltage (V)</text>
+  <text x="300" y="364" font-size="14" font-weight="600" fill="#1565c0" text-anchor="middle">current (A)</text>
+  <text x="460" y="364" font-size="14" font-weight="600" fill="#2e7d32" text-anchor="middle">resistance (Ω)</text>
+  <text x="60" y="130" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Cover the one you want:</text>
+  <text x="60" y="160" font-size="18" font-weight="700" fill="#c62828" text-anchor="start">V = I × R</text>
+  <text x="60" y="190" font-size="18" font-weight="700" fill="#1565c0" text-anchor="start">I = V ÷ R</text>
+  <text x="60" y="220" font-size="18" font-weight="700" fill="#2e7d32" text-anchor="start">R = V ÷ I</text>
+</svg>

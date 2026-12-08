@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The normal force on flat ground and on a slope</title>
+  <desc id="d">Left: a person standing on flat ground. Weight points down and the normal force from the ground points straight up. Right: a block resting on a slope. Weight still points straight down, but the normal force points away from the slope at 90 degrees to its surface.</desc>
+  
+  <rect width="900" height="400" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The normal force pushes at 90° to the surface</text>
+  <rect x="40" y="300" width="360" height="16" fill="#d7ccc8"/><path d="M40 300H400" stroke="#6d4c41" stroke-width="3"/>
+  <circle cx="220" cy="140" r="20" fill="#ffccbc" stroke="#6d4c41" stroke-width="2"/><path d="M220 160V240M220 180L190 220M220 180L250 220M220 240L200 298M220 240L240 298" stroke="#1e88e5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M220.0 210.0L220.0 324.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M220.0 340.0L229.6 324.0L210.4 324.0z" fill="#7b1fa2"/><text x="232" y="334" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <path d="M250.0 298.0L250.0 186.0" stroke="#2e7d32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M250.0 170.0L240.4 186.0L259.6 186.0z" fill="#2e7d32"/><text x="262" y="184" font-size="15" font-weight="700" fill="#2e7d32" text-anchor="start">Normal force</text>
+  <text x="220" y="380" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Flat ground: normal force points straight up</text>
+  <path d="M480 330L843 161L843 330z" fill="#d7ccc8" stroke="#6d4c41" stroke-width="3"/>
+  <g transform="rotate(-25.0 652 250)"><rect x="612" y="190" width="80" height="60" rx="5" fill="#ffcc80" stroke="#e65100" stroke-width="3"/></g>
+  <path d="M639.5 222.5L595.6 128.3" stroke="#2e7d32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M588.8 113.8L586.9 132.3L604.3 124.2z" fill="#2e7d32"/><text x="578.8057402758586" y="107.7563622137696" font-size="15" font-weight="700" fill="#2e7d32" text-anchor="end">Normal force</text>
+  <path d="M639.5 222.5L639.5 326.5" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M639.5 342.5L649.1 326.5L629.9 326.5z" fill="#7b1fa2"/><text x="651.5199316847426" y="334.51329665816763" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <path d="M669 242" />
+  <text x="690" y="380" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">On a slope: still at 90° to the surface</text>
+  <path d="M637.7 256.5l-5.1 -10.9" stroke="#263238" stroke-width="0"/>
+</svg>

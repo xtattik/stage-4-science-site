@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Free body diagrams of a skydiver</title>
+  <desc id="d">Left: a skydiver who has just jumped. Weight is a long arrow down and air resistance is a short arrow up, so the forces are unbalanced and the skydiver speeds up. Right: a skydiver falling fast. Air resistance has grown until it is as long as the weight arrow, so the forces are balanced and the speed stays steady.</desc>
+  
+  <rect width="900" height="420" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Free body diagram: a skydiver</text>
+  <text x="230" y="70" font-size="18" font-weight="800" fill="#c62828" text-anchor="middle">Just jumped</text>
+  <circle cx="230" cy="158" r="13" fill="#ffccbc" stroke="#6d4c41" stroke-width="2"/><path d="M212 172h36l6 34h-48z" fill="#5c6bc0" stroke="#283593" stroke-width="2"/><path d="M212 176L182 156M248 176L278 156M220 206L204 234M240 206L256 234" stroke="#283593" stroke-width="8" stroke-linecap="round"/>
+  <path d="M230.0 140.0L230.0 128.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M230.0 112.0L220.4 128.0L239.6 128.0z" fill="#1565c0"/><text x="246" y="112" font-size="15" font-weight="700" fill="#1565c0" text-anchor="start">Air resistance (small)</text>
+  <path d="M230.0 230.0L230.0 324.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M230.0 340.0L239.6 324.0L220.4 324.0z" fill="#7b1fa2"/><text x="246" y="330" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <text x="230" y="380" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Unbalanced: weight wins,</text>
+  <text x="230" y="400" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">so they speed up.</text>
+  <text x="650" y="70" font-size="18" font-weight="800" fill="#2e7d32" text-anchor="end">Falling fast</text>
+  <circle cx="670" cy="158" r="13" fill="#ffccbc" stroke="#6d4c41" stroke-width="2"/><path d="M652 172h36l6 34h-48z" fill="#5c6bc0" stroke="#283593" stroke-width="2"/><path d="M652 176L622 156M688 176L718 156M660 206L644 234M680 206L696 234" stroke="#283593" stroke-width="8" stroke-linecap="round"/>
+  <path d="M670.0 140.0L670.0 66.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M670.0 50.0L660.4 66.0L679.6 66.0z" fill="#1565c0"/><text x="686" y="100" font-size="15" font-weight="700" fill="#1565c0" text-anchor="start">Air resistance</text>
+  <path d="M670.0 230.0L670.0 304.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M670.0 320.0L679.6 304.0L660.4 304.0z" fill="#7b1fa2"/><text x="686" y="312" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight</text>
+  <text x="670" y="380" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Balanced: air resistance has grown to</text>
+  <text x="670" y="400" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">match weight, so the speed stays steady.</text>
+</svg>

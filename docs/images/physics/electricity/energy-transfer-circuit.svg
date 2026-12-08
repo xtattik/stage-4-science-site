@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Energy transfers in a circuit</title>
+  <desc id="d">A battery stores chemical energy, which becomes electrical energy in the wires. Different components then turn it into other forms: a lamp into light and heat, a speaker into sound, a motor into movement, and a heater into heat.</desc>
+  
+  <rect width="860" height="400" rx="16" fill="#fafafa"/>
+<text x="450" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">A circuit transfers energy</text>
+  <rect x="40" y="170" width="170" height="64" rx="12" fill="#fff" stroke="#2e7d32" stroke-width="3"/><text x="125.0" y="198" font-size="16" font-weight="800" fill="#2e7d32" text-anchor="middle">Battery</text><text x="125.0" y="218" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">chemical energy</text>
+  <path d="M214.0 202.0L291.0 202.0" stroke="#90a4ae" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M300.0 202.0L291.0 196.6L291.0 207.4z" fill="#90a4ae"/>
+  <rect x="304" y="170" width="170" height="64" rx="12" fill="#fff" stroke="#1565c0" stroke-width="3"/><text x="389.0" y="198" font-size="16" font-weight="800" fill="#1565c0" text-anchor="middle">Wires</text><text x="389.0" y="218" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">electrical energy</text>
+  <path d="M478.0 202.0L600.9 107.5" stroke="#90a4ae" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M608.0 102.0L597.6 103.2L604.2 111.8z" fill="#90a4ae"/>
+  <rect x="612" y="70" width="200" height="64" rx="12" fill="#fff" stroke="#f9a825" stroke-width="3"/><text x="712.0" y="98" font-size="16" font-weight="800" fill="#f9a825" text-anchor="middle">Lamp</text><text x="712.0" y="118" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">light (and heat)</text>
+  <path d="M478.0 202.0L599.1 183.4" stroke="#90a4ae" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M608.0 182.0L598.3 178.0L599.9 188.7z" fill="#90a4ae"/>
+  <rect x="612" y="150" width="200" height="64" rx="12" fill="#fff" stroke="#8e24aa" stroke-width="3"/><text x="712.0" y="178" font-size="16" font-weight="800" fill="#8e24aa" text-anchor="middle">Speaker</text><text x="712.0" y="198" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">sound</text>
+  <path d="M478.0 202.0L599.8 258.2" stroke="#90a4ae" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M608.0 262.0L602.1 253.3L597.6 263.1z" fill="#90a4ae"/>
+  <rect x="612" y="230" width="200" height="64" rx="12" fill="#fff" stroke="#ef6c00" stroke-width="3"/><text x="712.0" y="258" font-size="16" font-weight="800" fill="#ef6c00" text-anchor="middle">Motor</text><text x="712.0" y="278" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">movement</text>
+  <path d="M478.0 202.0L601.9 335.4" stroke="#90a4ae" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M608.0 342.0L605.8 331.7L597.9 339.1z" fill="#90a4ae"/>
+  <rect x="612" y="310" width="200" height="64" rx="12" fill="#fff" stroke="#c62828" stroke-width="3"/><text x="712.0" y="338" font-size="16" font-weight="800" fill="#c62828" text-anchor="middle">Heater</text><text x="712.0" y="358" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">heat</text>
+</svg>

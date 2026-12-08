@@ -25,6 +25,11 @@ Protons are locked tightly in the nucleus, but **electrons** on the outside can 
 
 For example, rub a balloon on your hair. Electrons move from your hair onto the balloon. The balloon becomes negative, and your hair becomes positive.
 
+<figure markdown="span">
+  ![Before rubbing, a balloon and hair each have equal plus and minus charges. After rubbing, the balloon has extra minus charges and the hair has extra plus charges](../images/physics/electricity/charging-by-rubbing.svg)
+  <figcaption>Rubbing moves electrons from your hair onto the balloon.</figcaption>
+</figure>
+
 *Think of it like this:* 🏷️ Electrons are like **stickers** that can be rubbed off one thing and end up stuck on another. Whoever ends up with extra stickers is negative. Whoever lost stickers is positive.
 
 !!! misconception "Common mix-up"
@@ -48,11 +53,30 @@ This build-up of charge that stays in one place is called **static electricity**
 
 Memory trick: **"Opposites attract, likes repel."** It works just like the ends of magnets.
 
+<figure markdown="span">
+  ![Hanging charged balls: a positive and a negative swing together; two negatives swing apart; two positives swing apart](../images/physics/forces/charges-attract-repel.svg)
+  <figcaption>Opposite charges attract; like charges repel.</figcaption>
+</figure>
+
 **Static electricity in action**
 
 - 🎈 A rubbed balloon **sticks to a wall**. Its negative charge attracts the wall.
 - 💇 Your hair **stands on end** after you take off a woolly jumper or bounce on a trampoline. Each hair has the same charge, so the hairs repel each other.
 - ⚡ You get a small **zap** when you touch a car door or metal handle. The built-up charge jumps across all at once.
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A rubbed red balloon held near someone's hair, with strands of hair lifting up towards it](../images/physics/forces/balloon-hair-static.jpg)
+  <figcaption>A charged balloon pulls hair towards it<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Attractive-electric-force-between-hair-and-balloon.jpg">MikeRun</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A man touching a Van de Graaff generator, his long hair standing out from his head](../images/physics/electricity/van-de-graaff-hair.jpg)
+  <figcaption>Same charge on every hair, so they all repel<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Muller_Van_de_Graaff_generator_demonstration.jpg">Drbaker171</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
 
 ### Discharge and lightning
 
@@ -64,6 +88,11 @@ When enough charge builds up, it can suddenly jump to another object to balance 
 - The bottom of the cloud builds up a huge **negative** charge.
 - When the charge gets big enough, it jumps to the ground (or another cloud) as a giant spark. That is **lightning**!
 - Lightning heats the air so fast that the air expands with a boom. That is **thunder**.
+
+<figure markdown="span">
+  ![Several bright lightning bolts against a dark night sky](../images/chemistry/states-of-matter/lightning.jpg){ width="520" }
+  <figcaption>Lightning: a giant discharge of static electricity.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg">C. Clark, NOAA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Lightning never strikes the same place twice.
@@ -94,6 +123,11 @@ A steady flow of charge is called an **electric current**.
 
 A path that electricity can flow around is called a **circuit** (like a racing circuit: it goes round and round).
 
+<figure markdown="span">
+  ![Animated: blue dots for electrons flow around a loop of copper wire from a cell through a glowing lamp](../images/physics/electricity/current-flow-animated.svg)
+  <figcaption>Current (animated): electrons flow around a complete loop.</figcaption>
+</figure>
+
 *Think of it like this:* 🚂 A circuit is like a **train track loop**. The battery is the engine that keeps the train moving. If even one piece of track is missing, the whole train stops.
 
 !!! misconception "Common mix-up"
@@ -120,6 +154,11 @@ A **switch** simply opens or closes a gap in the circuit.
 
 A power cord uses **both**: a copper conductor inside to carry the current, and a plastic insulator outside to keep you safe.
 
+<figure markdown="span">
+  ![A power cord cut open: an outer plastic sheath and coloured plastic coatings (insulators) around copper wires (conductors)](../images/physics/electricity/power-cord-cutaway.svg)
+  <figcaption>Inside a power cord.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Water is always a good conductor.
 
@@ -133,6 +172,11 @@ A circuit is really an **energy transfer** system. A battery stores **chemical e
 - A speaker or buzzer turns it into **sound**.
 - A motor turns it into **movement** (kinetic energy).
 - A heater turns it into **heat** (thermal energy).
+
+<figure markdown="span">
+  ![Chemical energy in a battery becomes electrical energy in the wires, then light, sound, movement or heat in a lamp, speaker, motor or heater](../images/physics/electricity/energy-transfer-circuit.svg)
+  <figcaption>Where the energy goes.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A battery is full of electricity.
@@ -297,6 +341,11 @@ Circuits are hard to picture because you can't see electrons. Analogies help! He
 - A stronger pump (**more voltage**) pushes **more water** (current) through.
 - A narrower pipe (**more resistance**) lets **less water** (current) through.
 
+<figure markdown="span">
+  ![Animated: a spinning pump pushes water around a loop of pipe with a narrow section and a tap](../images/physics/electricity/water-pipe-analogy-animated.svg)
+  <figcaption>The water pipe analogy (animated).</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Voltage and current are the same thing.
 
@@ -350,7 +399,10 @@ You can rearrange the rule to find the other quantities:
 
 *Tip:* you can use a triangle with \(V\) on top and \(I\) and \(R\) side by side along the bottom, just like the density triangle (see the [Density](../chemistry/density.md) page). Cover up the letter you want to find, and what is left tells you what to do.
 
-<!-- DIAGRAM TODO: the Ohm's law triangle. A triangle split into two parts, with V in the top part and I and R side by side in the bottom part. -->
+<figure markdown="span">
+  ![The Ohm's law triangle: V on top, I and R side by side underneath, with the three rearranged formulas](../images/physics/electricity/ohms-law-triangle.svg){ width="520" }
+  <figcaption>Cover the letter you want to find.</figcaption>
+</figure>
 
 **Worked example**
 

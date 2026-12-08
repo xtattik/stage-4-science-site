@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Free body diagram of a book resting on a desk</title>
+  <desc id="d">A book on a desk with two force arrows of equal length: weight (10 newtons) pointing down from the middle of the book, and the normal force from the desk (10 newtons) pointing up. The forces are balanced.</desc>
+  
+  <rect width="600" height="380" rx="16" fill="#fafafa"/>
+<text x="300" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Free body diagram: a book on a desk</text>
+  <rect x="120" y="240" width="360" height="18" fill="#a1887f" stroke="#6d4c41" stroke-width="2"/><rect x="140" y="258" width="16" height="80" fill="#a1887f"/><rect x="444" y="258" width="16" height="80" fill="#a1887f"/>
+  <rect x="230" y="196" width="140" height="44" rx="4" fill="#42a5f5" stroke="#0d47a1" stroke-width="3"/><path d="M240 205H360" stroke="#e3f2fd" stroke-width="3"/>
+  <circle cx="300" cy="218" r="5" fill="#263238"/>
+  <path d="M300.0 218.0L300.0 304.0" stroke="#7b1fa2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M300.0 320.0L309.6 304.0L290.4 304.0z" fill="#7b1fa2"/><text x="312" y="312" font-size="15" font-weight="700" fill="#7b1fa2" text-anchor="start">Weight (gravity) 10 N</text>
+  <path d="M300.0 196.0L300.0 112.0" stroke="#2e7d32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M300.0 96.0L290.4 112.0L309.6 112.0z" fill="#2e7d32"/><text x="312" y="108" font-size="15" font-weight="700" fill="#2e7d32" text-anchor="start">Normal force 10 N</text>
+  <text x="300" y="360" font-size="14" font-weight="700" fill="#263238" text-anchor="middle">Same length arrows, opposite directions: balanced.</text>
+</svg>
