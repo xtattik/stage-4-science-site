@@ -47,6 +47,10 @@ Ice, liquid water and steam look very different, but they're **all water**. Melt
 - Dissolve salt in water → evaporate the water to get the salt back.
 - Mix sand and iron filings → separate them with a magnet.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3lHHOiTdmK4?rel=0" title="Vacation or Conservation (of Mass) (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Vacation or Conservation (of Mass)</strong> (Crash Course Kids; 4:08)</p>
+
 Some physical changes are hard to undo (you can't easily un-cut paper or un-smash a glass). But the pieces are **still the same substance**, so it's still a physical change.
 
 !!! misconception "Common mix-up"
@@ -67,6 +71,10 @@ A **chemical change** is when substances change into **one or more brand new sub
 - 🎂 **Baking a cake.** You start with flour, eggs, sugar and milk. After baking, you've got cake: something totally new, with a different taste, texture and look. And you can't "un-bake" it to get your eggs back!
 - 📄 **Burning paper.** Remember scrunching paper was a physical change? **Burning** paper is different. You end up with ash and smoke, which are new substances. There's no way to turn the ash back into paper.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/37pir0ej_SE?rel=0" title="Chemical Changes (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Chemical Changes</strong> (Crash Course Kids; 3:51)</p>
+
 ### Reactants and products
 
 - **Reactants** are the substances you **start** with.
@@ -80,6 +88,10 @@ For example: *wood + oxygen → ash + smoke + carbon dioxide + water vapour*
   ![Animated: two hydrogen molecules and one oxygen molecule break apart and their atoms rejoin as two water molecules](../images/chemistry/chemical-reactions/atoms-rearranging-animated.svg)
   <figcaption>Inside a reaction (animated): the atoms break apart and rejoin in new ways. None are made or lost.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/JCyjLPYXl1I?rel=0" title="What Is the Law of Conservation of Mass? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is the Law of Conservation of Mass?</strong> (FuseSchool; 3:47)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** In a reaction, the stuff just disappears.
@@ -168,10 +180,26 @@ We can't see particles, so we can't actually *watch* new substances forming. So 
 
 Use your senses! You can **see** it (colour, light, bubbles, solid), **hear** it (pop, bang, fizz), **feel** it (hot or cold) and **smell** it (new smell). *(But never taste or touch chemicals in a science lab!)*
 
+**Hot or cold? Exothermic and endothermic**
+
+Every chemical reaction involves **energy**. Scientists sort reactions by which way the heat goes:
+
+| | Exothermic | Endothermic |
+| --- | --- | --- |
+| **Heat goes...** | **Out** of the reaction, into the surroundings | **Into** the reaction, from the surroundings |
+| **It feels...** | Hot (or warm) | Cold (or cool), or it needs heat put in the whole time |
+| **Examples** | Burning wood or gas, fireworks, rusting (hand warmers use rusting iron powder) | Bicarb soda and vinegar (it gets slightly colder), cooking an egg, baking a cake |
+
+**Memory trick:** **EX**othermic: heat **EX**its. **EN**dothermic: heat **EN**ters.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Reactions always get hot.
 
     **Actually:** Some reactions take in heat and get **colder**. Any temperature change (hot *or* cold) can be a sign.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eJXL0IrbtqE?end=190&amp;rel=0" title="What Are Endothermic and Exothermic Reactions? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Are Endothermic and Exothermic Reactions?</strong> (FuseSchool, 0:00 to 3:10; about 3 min)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** If I can't see anything happening, there's no reaction.
@@ -217,6 +245,10 @@ Some **physical** changes show these signs too! A good detective doesn't jump to
   ![Left: ice melting, where the same water molecules just rearrange. Right: hydrogen burning, where atoms swap partners to make new water molecules](../images/chemistry/chemical-reactions/physical-vs-chemical-particles.svg)
   <figcaption>The difference at the particle level: same molecules (physical) or new molecules (chemical).</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/n5cZ5CWuUJA?rel=0" title="Physical and Chemical Changes (Khan Academy)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Physical and Chemical Changes</strong> (Khan Academy; 4:38)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Melting is a chemical change because the solid turns into something different.
@@ -282,4 +314,6 @@ Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice i
 | Evidence | Clues that help show something is true. |
 | Gas | A substance with no fixed shape or volume. A gas is often given off as bubbles or fizzing in a reaction. |
 | Energy | Can be given off as heat, light or sound in a reaction. |
+| Exothermic | A reaction that gives out heat, so the surroundings get warmer. |
+| Endothermic | A reaction that takes in heat, so the surroundings get colder. |
 | Precipitate | A solid that forms when two liquids are mixed. |

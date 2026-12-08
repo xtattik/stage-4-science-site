@@ -28,6 +28,10 @@ Atoms are **far** too small to see, even with the microscopes we use at school.
 - About **half a million** carbon atoms lined up side by side would only be as wide as one human hair.
 - A single grain of sand contains more atoms than there are grains of sand on every beach on Earth!
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yQP4UJhNn0I?rel=0" title="Just How Small is an Atom? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Just How Small is an Atom?</strong> (TED-Ed; 5:28)</p>
+
 ## Inside an atom
 
 Democritus thought atoms couldn't be cut. Around 2000 years later, scientists found out that atoms are actually made of **even smaller particles**. There are **three** of them:
@@ -43,6 +47,10 @@ Democritus thought atoms couldn't be cut. Around 2000 years later, scientists fo
 - **P**rotons are **P**ositive.
 - **N**eutrons are **N**eutral (no charge).
 - That leaves **electrons** as the negative ones.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cpBb2bgFO6I?rel=0" title="Parts of an Atom (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Parts of an Atom</strong> (FuseSchool; 2:23)</p>
 
 ### What does an atom look like?
 
@@ -87,6 +95,10 @@ What makes a gold atom different from a carbon atom? **The number of protons!**
 The number of protons is called the **atomic number**. If you change the number of protons, you change what the atom *is*. (This is the "it changes what it is" bit from the start of the page!)
 
 *Think of it like this:* 💳 The atomic number is like your **student ID number**. Nobody else in the school has your number. If you swapped it, the school would think you were a completely different person!
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_S7ov25y3_M?rel=0" title="Atomic Number and Mass Number (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Atomic Number and Mass Number</strong> (FuseSchool; 3:23)</p>
 
 ### Three steps to work out what's inside an atom
 
@@ -179,6 +191,10 @@ The **periodic table** is a chart of every element. A Russian scientist named **
 Today the elements are lined up in order of their **atomic number** (number of protons): hydrogen is 1, helium is 2, lithium is 3, and so on.
 
 *Think of it like this:* 🛒 The periodic table is like a **supermarket**. Things that are alike are kept in the same aisle (all the cereals together, all the drinks together). In the periodic table, elements that behave alike are kept in the same column.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fPnwBITSmgU?rel=0" title="The genius of Mendeleev's periodic table (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The genius of Mendeleev's periodic table</strong> (TED-Ed; 4:24)</p>
 
 !!! tip "Download: the NESA periodic table"
     📄 [NESA periodic table (PDF)](../files/nesa-periodic-table.pdf){ download }: the same periodic table you'll be given in senior Chemistry exams. Print it out and keep it handy while you work through this page.
@@ -317,6 +333,10 @@ When elements join to make a compound, the compound is **completely different** 
 | **Sodium**: a soft metal that explodes in water! | **Chlorine**: a poisonous green gas | **Sodium chloride**: table salt, which we put on our chips! |
 | **Hydrogen**: a gas that burns very easily | **Oxygen**: the gas that things need to burn | **Water**: a liquid we use to put out fires! |
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7IT2I3LtlNE?rel=0" title="Sodium (Periodic Videos)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Sodium</strong> (Periodic Videos; 4:42)</p>
+
 ### Compound or mixture?
 
 |  | Mixture | Compound |
@@ -331,6 +351,10 @@ When elements join to make a compound, the compound is **completely different** 
   ![Four particle boxes: an element of identical atoms, an element made of identical molecules, a compound of joined different atoms, and a mixture of unjoined different particles](../images/chemistry/atoms-and-elements/elements-compounds-mixtures.svg)
   <figcaption>Elements, compounds and mixtures as particles.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DZ6Ap8Zyb9w?rel=0" title="What Is an Element, Mixture and Compound? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is an Element, Mixture and Compound?</strong> (FuseSchool; 5:05)</p>
 
 *Think of it like this:*
 

@@ -164,6 +164,10 @@ When particles spread out from where there are lots of them to where there are f
   <figcaption>The same particles in all three states (animated). Only their spacing and movement change.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/21CR01rlmv4?rel=0" title="States of Matter: Solids, Liquids and Gases (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>States of Matter: Solids, Liquids and Gases</strong> (FuseSchool; 2:43)</p>
+
 ## Changing state
 
 ### Heat, energy and movement
@@ -205,6 +209,10 @@ When particles spread out from where there are lots of them to where there are f
   <figcaption>All six changes of state. Red arrows need heating; blue arrows need cooling.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/s2ObEtQKePI?rel=0" title="Changes of State (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Changes of State</strong> (FuseSchool; 4:28)</p>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** The white cloud coming out of the kettle is steam.
 
@@ -229,6 +237,10 @@ When particles spread out from where there are lots of them to where there are f
   ![Animated: in evaporation a few particles escape slowly from the surface; in boiling, bubbles of gas form all through the heated liquid](../images/chemistry/states-of-matter/evaporation-vs-boiling-animated.svg)
   <figcaption>Evaporation (left) and boiling (right), animated.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/KCL8zqjXbME?rel=0" title="States of Matter (Veritasium)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>States of Matter</strong> (Veritasium; 4:53)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The bubbles in boiling water are air.
@@ -259,6 +271,10 @@ If you heat a gas to **extremely** high temperatures (or zap it with lots of ele
 </figure>
 
 </div>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/tJplytSR-ww?rel=0" title="Solid, liquid, gas and... plasma? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Solid, liquid, gas and... plasma?</strong> (TED-Ed; 3:52)</p>
 
 *Think of it like this:* If a gas is students running around the oval, plasma is like the students running so wildly that their backpacks fly off!
 

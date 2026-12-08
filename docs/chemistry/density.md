@@ -27,6 +27,10 @@
   <figcaption>High density (left): lots packed into the space. Low density (right): fewer particles, more space.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nVrsgESZh-Y?end=161&amp;rel=0" title="Density of Different States (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Density of Different States</strong> (FuseSchool, 0:00 to 2:41; about 3 min)</p>
+
 ### Density and states of matter
 
 Remember the particle model? For most substances:
@@ -296,6 +300,10 @@ A displacement can is a can with a spout sticking out of the side.
   <figcaption>The two displacement methods.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ijj58xD5fDI?rel=0" title="How taking a bath led to Archimedes' principle (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How taking a bath led to Archimedes' principle</strong> (TED-Ed; 3:01)</p>
+
 **Worked example**
 
 A rock has a mass of **45 g**. When it is placed in a measuring cylinder, the water rises from **50 mL** to **65 mL**.
@@ -349,6 +357,10 @@ If you carefully pour liquids that don't mix into a tall glass, they stack up in
   <figcaption>A density column: the densest liquid sinks to the bottom and the least dense floats on top.<br><span class="credit">Illustration: <a href="https://commons.wikimedia.org/wiki/File:Artsy_density_column.png">Kelvinsong</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pWccFmzRdno?rel=0" title="Liquid Density (Mini Max) (Science Max)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Liquid Density (Mini Max)</strong> (Science Max; 3:06)</p>
+
 ### Gases float too!
 
 A **helium balloon** floats up because helium is less dense than air. A **hot air balloon** rises because hot air is less dense than the cold air around it (the particles spread out when they are heated).
@@ -370,6 +382,10 @@ The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When
   ![A ball of scrunched foil sitting on the bottom of the water, and the same foil folded into a boat floating on top](../images/chemistry/density/foil-ball-vs-boat.svg)
   <figcaption>Same foil, same mass, different shape.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Z3vgsp4vKQs?rel=0" title="Why do big ships float? (Casual Navigation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Why do big ships float?</strong> (Casual Navigation; 4:20)</p>
 
 **What happens if a ship springs a leak?** Water fills up the spaces where the air used to be. The ship's average density goes up, and once it is more than the water's, the ship sinks.
 

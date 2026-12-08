@@ -23,6 +23,10 @@ A **mixture** is **two or more substances mixed together**, but **not joined** t
   <figcaption>A pure substance (left) has only one kind of particle. A mixture (right) has two or more kinds, jumbled but not joined.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/jA0PzblYPUM?rel=0" title="The Great Picnic Mix Up (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Great Picnic Mix Up</strong> (Crash Course Kids; 4:10)</p>
+
 *Think of it like this:*
 
 - 🍎 **A fruit salad.** You've got apple, banana and grapes all mixed in a bowl. But the apple is still apple, and the grapes are still grapes. You could pick out all the grapes if you wanted to. That's a mixture!
@@ -72,6 +76,10 @@ Mixtures can be sorted into groups depending on **how big the bits are** that ar
   ![Three glasses with a torch shining through: a clear solution, a cloudy colloid where the beam glows, and a murky suspension with bits settling](../images/chemistry/mixtures/solution-colloid-suspension.svg)
   <figcaption>Solution, colloid and suspension, with the torch test.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vt7lN4QPU0k?rel=0" title="The science of macaroni salad: What's in a mixture? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The science of macaroni salad: What's in a mixture?</strong> (TED-Ed; 3:57)</p>
 
 ### Solutions
 
@@ -265,6 +273,10 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 | Boiling point (you want to keep the **liquid**) | **Distillation** | Fresh water from sea water |
 | Solubility (how well dyes dissolve and travel) | **Chromatography** | Colours in a marker's ink |
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XC1RxloV0Mo?rel=0" title="How to Separate Solutions, Mixtures and Emulsions (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How to Separate Solutions, Mixtures and Emulsions</strong> (FuseSchool; 4:07)</p>
+
 ### Sieving
 
 **Property used:** Particle size
@@ -322,6 +334,9 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 **Separating funnel**
 
 **Used for:** two liquids that **don't mix** and form layers (like oil and water).
+
+??? note "Word for later: immiscible"
+    Liquids that don't mix, like oil and water, are called **immiscible** (*im-* = not, *miscible* = able to mix). Liquids that do mix, like water and cordial, are **miscible**. You won't need these words in Year 7 or 8, but you'll see them in some videos and in later years.
 
 **How it works:** The denser liquid sinks to the bottom. A tap at the bottom of the funnel lets you drain out the bottom layer, then close the tap before the top layer comes out.
 
@@ -403,10 +418,17 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 
 The pure liquid you collect is called the **distillate**.
 
+??? note "Word for later: volatile"
+    A liquid that **evaporates easily** (it has a low boiling point) is called **volatile**. Methylated spirits and nail polish remover are volatile: you can smell them because they evaporate so quickly. In distillation, the **more volatile** liquid boils off first. You won't need this word in Year 7 or 8, but you'll see it in some videos and in later years.
+
 <figure markdown="span">
   ![Salt water heated in a flask; steam rises into a sloping condenser cooled by cold water, condenses, and drips into a beaker as pure water](../images/chemistry/mixtures/distillation-animated.svg)
   <figcaption>Distillation (animated). Steam leaves the salt behind, then condenses back into pure water.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RMiGiSzAqKs?rel=0" title="Separating Solutions: Distillation (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Separating Solutions: Distillation</strong> (Next Generation Science; 3:37)</p>
 
 *Think of it like this:* 🚿 After a hot shower, the bathroom mirror gets covered in water drops. The steam hit the cold mirror and turned back into water. If you collected those drops, you'd have distilled water!
 
@@ -439,6 +461,10 @@ The pure liquid you collect is called the **distillate**.
   ![A real paper chromatogram: black ink has spread up wet paper into green and red bands](../images/chemistry/mixtures/ink-chromatography.jpg){ width="400" }
   <figcaption>A real result: this "black" ink has red and green dyes hiding in it.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:BlackInkChromatography.jpg">Oscar</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ByJ6lzD2Vbg?end=68&amp;rel=0" title="Paper and Thin Layer Chromatography (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Paper and Thin Layer Chromatography</strong> (FuseSchool, 0:00 to 1:08; about 1 min)</p>
 
 *Think of it like this:* 🏃 **A running race.** All the dyes start on the same line. Some dyes "love" the water and run fast and far up the paper. Others "love" the paper, so they keep stopping and only travel a short way. At the end, everyone is spread out along the track.
 
@@ -489,3 +515,5 @@ The pure liquid you collect is called the **distillate**.
 | Condenser | The cold tube in distillation that turns gas back into liquid. |
 | Distillate | The pure liquid collected by distillation. |
 | Chromatography | Separating dyes by how far they travel up paper. |
+| Immiscible *(word for later)* | Liquids that don't mix and form layers, like oil and water. |
+| Volatile *(word for later)* | Evaporates easily because it has a low boiling point. |
