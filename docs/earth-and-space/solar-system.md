@@ -258,6 +258,53 @@ Memory trick: a meteor**ite** made it all the way to the ground. "It hit!"
 
 <p class="video-caption">🎥 <strong>What&#x27;s the Difference Between Comets, Asteroids, Meteoroids, Meteors and Meteorites?</strong> (Astronimate; 3:44)</p>
 
+## How our model of the Solar System changed
+
+A **model** is a way of explaining how something works, based on the evidence available. When new evidence turns up, scientists change the model. Our picture of the Solar System has changed a lot over time.
+
+### Earth at the centre
+
+The ancient Greeks watched the Sun, Moon and planets move across the sky. It looked as if everything circled Earth, and Earth felt as if it was standing still. So they built a **geocentric** ("Earth-centred") model. The most famous version was written down by **Ptolemy** around 150 CE. Planets sometimes seem to move backwards for a while, and Ptolemy added small extra circles (epicycles) to explain this. His model predicted where the planets would be well enough that people used it for about 1400 years.
+
+A Greek thinker called **Aristarchus** suggested around 270 BCE that Earth went around the Sun. Hardly anyone agreed, because there was no evidence for it yet.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Until Columbus, everyone believed that Earth was flat.
+
+    **Actually:** The ancient Greeks already knew that Earth was round. They saw ships disappear hull-first over the horizon, and noticed that Earth's shadow on the Moon during a lunar eclipse is always curved. The debate was about whether Earth was at the **centre**, not about its **shape**.
+
+### The Sun at the centre
+
+In 1543, **Nicolaus Copernicus** published a **heliocentric** ("Sun-centred") model, with Earth and the other planets orbiting the Sun. It also explained why planets seem to move backwards. This is because Earth overtakes them as they all orbit the Sun.
+
+The telescope then gave the evidence that people needed:
+
+- **1609 to 1619, Johannes Kepler** used careful measurements to show that planets travel in **ellipses** (stretched circles), not perfect circles.
+- **1610, Galileo Galilei** pointed one of the first telescopes at the sky. He saw **four moons orbiting Jupiter**, so not everything circled Earth. He also saw that Venus has phases, like the Moon, which only makes sense if Venus orbits the Sun.
+- **1687, Isaac Newton** explained **why** the planets orbit the Sun: gravity.
+
+<figure markdown="span">
+  ![Two models side by side: the geocentric model with Earth at the centre and everything circling it, and the heliocentric model with the Sun at the centre and the planets circling it](../images/earth-and-space/solar-system/solar-system-models.svg)
+  <figcaption>The geocentric and heliocentric models.</figcaption>
+</figure>
+
+### New discoveries
+
+| Year | What happened |
+| --- | --- |
+| **1781** | William Herschel discovers **Uranus**, the first planet found with a telescope. |
+| **1846** | **Neptune** is found. Scientists had worked out where it must be from the way Uranus's orbit wobbled, and astronomers then found it right where the maths said. |
+| **1930** | **Pluto** is discovered and called the ninth planet. |
+| **1992** | The first object in the **Kuiper Belt** is found. Many more are found, some as big as Pluto. |
+| **2006** | The International Astronomical Union decides that Pluto is a **dwarf planet**, because it has not cleared its orbit of other objects. |
+| **1995 and after** | Astronomers find thousands of **exoplanets**: planets that orbit other stars. |
+
+The model is still changing today. For example, scientists are looking for a possible extra planet far beyond Neptune. This is how science works: models are improved or replaced when better evidence is found.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/khIzr6610cQ?rel=0" title="How We Figured Out That Earth Goes Around the Sun (SciShow Space)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How We Figured Out That Earth Goes Around the Sun</strong> (SciShow Space; 4:40)</p>
+
 ## Key words
 
 | Term | Meaning |
@@ -278,3 +325,8 @@ Memory trick: a meteor**ite** made it all the way to the ground. "It hit!"
 | Meteoroid | A small rock or dust particle in space. |
 | Meteor | The streak of light made when a meteoroid burns up in the atmosphere. |
 | Meteorite | A space rock that lands on the ground. |
+| Model | An explanation of how something works, based on the evidence we have. |
+| Geocentric | Earth-centred. The old model with Earth at the centre. |
+| Heliocentric | Sun-centred. The model with the Sun at the centre and the planets orbiting it. |
+| Ellipse | A stretched circle. Planets orbit the Sun in ellipses. |
+| Exoplanet | A planet that orbits a star other than the Sun. |

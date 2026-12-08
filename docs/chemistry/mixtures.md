@@ -115,6 +115,7 @@ A **solution** forms when one substance **dissolves** in another. It looks the s
 - **Dilute:** only a little solute (weak cordial).
 - **Concentrated:** lots of solute (strong cordial).
 - **Saturated:** so much solute that no more can dissolve. Extra just sits on the bottom.
+- **Supersaturated:** holding **more** solute than it normally could at that temperature. This is unstable (see [Solubility and temperature](#solubility-and-temperature) below).
 
 <figure markdown="span">
   ![Three beakers: dilute with a few solute particles, concentrated with many, saturated with extra solid on the bottom](../images/chemistry/mixtures/dilute-concentrated-saturated.svg)
@@ -131,6 +132,34 @@ A **solution** forms when one substance **dissolves** in another. It looks the s
 - **Gas in liquid:** soft drink (carbon dioxide dissolved in water).
 - **Gas in gas:** air (oxygen and other gases in nitrogen).
 - **Solid in solid:** alloys like brass (see [Solids in solids](#solids-in-solids) below).
+
+### Solubility and temperature
+
+**Solubility** is how much of a solute can dissolve in a certain amount of solvent at a given temperature. Temperature has a big effect on it.
+
+**Solids in liquids:** for most solids, **more dissolves in warmer water**. You can dissolve far more sugar in a cup of hot tea than in a glass of cold water. How much the solubility changes depends on the substance. In the graph, sugar's solubility rises steeply as the water gets hotter, but salt's hardly changes.
+
+<figure markdown="span">
+  ![A line graph: the mass of sugar that dissolves in 100 grams of water rises from about 180 grams at 0 degrees to about 490 grams at 100 degrees, while salt stays at about 36 to 39 grams](../images/chemistry/mixtures/solubility-temperature.svg)
+  <figcaption>Sugar is much more soluble in hot water. Salt is almost the same at every temperature.</figcaption>
+</figure>
+
+**Gases in liquids:** it is the other way round. **Less gas dissolves in warm water.** A warm soft drink loses its fizz quickly, because the carbon dioxide escapes. It is also why fish can struggle to get enough oxygen in water that is too warm.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Stirring (or crushing the solid) makes more of it dissolve.
+
+    **Actually:** Stirring, crushing and heating all make a solid dissolve **faster**. But only the **temperature** changes **how much** can dissolve in the end.
+
+**Supersaturated solutions**
+
+A saturated solution at 80 °C holds a lot of dissolved sugar. If you cool it slowly and carefully, the sugar sometimes stays dissolved, even though cooler water should only hold less. This solution is **supersaturated**: it has more solute dissolved than it normally could at that temperature.
+
+A supersaturated solution is **unstable**. A single tiny crystal, a speck of dust or a knock is enough to start the extra solute coming out as **crystals**, all at once. This is how rock candy is made: a string dipped into a supersaturated sugar solution grows large crystals. Some reusable hand warmers use a supersaturated solution of sodium acetate. Clicking the metal disc starts the crystals forming, and this gives off heat.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/clEIbStD8Q0?rel=0" title="Saturated, Unsaturated and Supersaturated Solutions (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Saturated, Unsaturated and Supersaturated Solutions</strong> (MooMooMath and Science; 1:51)</p>
 
 ### Suspensions
 
@@ -209,6 +238,20 @@ Mixing metals can make them **stronger**, **harder** or **less likely to rust**.
   ![Left: a pure metal with neat layers of identical atoms that can slide. Right: an alloy with some larger atoms that stop the layers sliding](../images/chemistry/mixtures/alloy-particles.svg)
   <figcaption>Why alloys are stronger: different-sized atoms stop the layers sliding.</figcaption>
 </figure>
+
+**Choosing materials: properties and availability**
+
+Engineers do not pick a material only because of its properties. They also ask whether there is **enough of it**, how much it **costs**, and what happens to it when we have finished with it.
+
+| Material | Useful properties | Availability |
+| --- | --- | --- |
+| **Iron and steel** | Strong, cheap, easy to shape | Iron ore is common, and Australia is the world's biggest exporter. Steel is easy to recycle. |
+| **Aluminium** | Light, doesn't rust, conducts well | It is made from bauxite, which Australia mines in large amounts. Making it new takes a lot of electricity, so **recycling** saves energy. |
+| **Copper** | Excellent conductor of electricity, bends into wire | Less common than iron or aluminium, so it costs more. Reused copper wire is worth money. |
+| **Gold** | Doesn't corrode, conducts well | Very rare, so very expensive. It is used only in small amounts, such as in electronics. |
+| **Plastics** | Light, waterproof, cheap to mould | Made from oil, which is a limited resource. Many plastics are hard to recycle. |
+
+When a material is rare or hard to get, people look for **substitutes**, recycle the material, or design products that use less of it.
 
 ## Physical properties
 
@@ -432,7 +475,7 @@ The pure liquid you collect is called the **distillate**.
 
 *Think of it like this:* 🚿 After a hot shower, the bathroom mirror gets covered in water drops. The steam hit the cold mirror and turned back into water. If you collected those drops, you'd have distilled water!
 
-**In real life:** some desalination plants (places that turn sea water into drinking water) use distillation; oil refineries separate crude oil into petrol, diesel and more.
+**In real life:** some desalination plants (places that turn sea water into drinking water) use distillation; oil refineries separate crude oil into petrol, diesel and more (see [Separation in industry](#separation-in-industry)).
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Evaporation and distillation are the same thing.
@@ -477,6 +520,30 @@ The pure liquid you collect is called the **distillate**.
 
     **Actually:** Use **pencil**. Pen ink would run up the paper and mix with your results!
 
+### Separation in industry
+
+The same ideas that you use in a classroom are used on a giant scale in industry. In each case the method matches a **physical property** that is different in each part of the mixture.
+
+| Industry | The mixture | Separation technique | Property used |
+| --- | --- | --- | --- |
+| **Oil refinery** | Crude oil | **Fractional distillation** | Boiling point |
+| **Desalination plant** | Sea water | Distillation, or pushing the water through a very fine filter (reverse osmosis) | Boiling point, or particle size |
+| **Water treatment** | River or dam water | Settling, **filtration** and adding chlorine | Particle size (the chlorine kills germs) |
+| **Mining (iron ore)** | Crushed rock | **Magnetic separation** | Magnetism |
+| **Sugar mill** | Sugar cane juice | **Evaporation** and crystallisation | Solubility and boiling point |
+| **Recycling centre** | Mixed rubbish | Magnets for steel cans, and floating or sinking for plastics | Magnetism, density |
+
+**Fractional distillation of crude oil.** Crude oil is a mixture of thousands of substances. At the refinery it is heated until it is mostly a hot vapour, and pumped into a tall tower. The tower is **hotter at the bottom and cooler at the top**. As the vapour rises, each part cools and **condenses** back to a liquid at the height where it is cooler than its boiling point. Substances with **low boiling points** (such as petrol) rise a long way up the tower. Substances with **high boiling points** (such as bitumen for roads) condense low down. Each part is called a **fraction**.
+
+<figure markdown="span">
+  ![A distillation tower at an oil refinery with hot crude oil vapour entering at the bottom and fractions leaving at different heights: gases, petrol, kerosene, diesel, lubricating oil and bitumen](../images/chemistry/mixtures/fractional-distillation.svg)
+  <figcaption>Fractional distillation separates crude oil by boiling point.</figcaption>
+</figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PYMWUz7TC3A?rel=0" title="Fractional Distillation (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Fractional Distillation</strong> (FuseSchool; 4:05)</p>
+
 ## Key words
 
 | Term | Meaning |
@@ -491,6 +558,10 @@ The pure liquid you collect is called the **distillate**.
 | Solvent | The substance it dissolves into. |
 | Soluble / insoluble | Can dissolve / can't dissolve. |
 | Dilute / concentrated | A little solute / lots of solute. |
+| Solubility | How much of a solute can dissolve in a certain amount of solvent at a given temperature. |
+| Supersaturated | Holding more dissolved solute than it normally could at that temperature. It is unstable. |
+| Fractional distillation | Separating a mixture of liquids by their different boiling points, using a tall tower. |
+| Fraction | One of the parts that a mixture is separated into by fractional distillation. |
 | Saturated | No more solute can dissolve. |
 | Suspension | A mixture with bits big enough to settle and be filtered out. |
 | Colloid | An in-between mixture with bits too small to settle but too big to dissolve. |

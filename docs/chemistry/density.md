@@ -399,6 +399,34 @@ The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When
 
     **Actually:** Solid steel sinks. Ships float because they're hollow and full of air, so their **average density** is less than water.
 
+### Surface tension: a skin on the water
+
+Some things that are denser than water can still float on its surface, such as a **water strider** (an insect that walks on ponds) or a carefully placed **paperclip**. They are not floating because of their density. They are being held up by **surface tension**.
+
+Water particles attract each other. A particle in the middle of the water is pulled equally in all directions. A particle at the **surface** has no water particles above it, so it is only pulled sideways and downwards. This pulls the surface into a tight, stretchy "skin".
+
+<figure markdown="span">
+  ![Water particles in a tank. A particle inside is pulled equally in all directions, but a particle at the surface is pulled sideways and down, making a skin that holds up a water strider](../images/chemistry/density/surface-tension.svg)
+  <figcaption>Surface tension comes from the attraction between water particles.</figcaption>
+</figure>
+
+Surface tension is also the reason that:
+
+- raindrops and dewdrops are round (the "skin" pulls the water into the smallest possible surface),
+- you can fill a glass slightly above the rim before it spills,
+- soap makes water better at cleaning. **Soap and detergent reduce the surface tension**, so water can spread out and soak into fabric instead of sitting in beads.
+
+Surface tension, density and buoyancy are three different **physical properties of water**. Density and buoyancy decide whether an object floats **in** the water. Surface tension lets small, light things rest **on** top of it.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A paperclip floats on water because it is less dense than water.
+
+    **Actually:** Metal is much **denser** than water. A paperclip stays on the surface only because of surface tension. Push it through the surface and it sinks.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5NCOnr3VSAY?rel=0" title="What is Surface Tension? (BBC Earth Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What is Surface Tension?</strong> (BBC Earth Science; 3:51)</p>
+
 ## Density in real life
 
 - 🧊 **Ice floats:** water is unusual, because it gets *less* dense when it freezes (\(0.92\ \text{g/cm}^3\)). That's why ice cubes float in your drink, and why lakes freeze from the top down, letting fish survive underneath.
@@ -439,6 +467,7 @@ The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When
 | Irregular solid | An odd-shaped object you can't measure with a ruler. |
 | Measuring cylinder | A tall, narrow container with a scale, for measuring the volume of a liquid. |
 | Meniscus | The curved surface of a liquid in a measuring cylinder. |
+| Surface tension | The "skin" on a liquid's surface, caused by the attraction between its particles. |
 | Displacement | Pushing water out of the way. The water moved is equal to the object's volume. |
 | Displacement can (Eureka can) | A can with a side spout that lets displaced water overflow into a cylinder. |
 | Submerged | Completely underwater. |

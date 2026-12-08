@@ -80,6 +80,31 @@ We usually draw atoms like this (this is called the **Bohr model**):
 
     **Actually:** The Bohr model is a helpful **picture**, but real electrons move more like a buzzing cloud around the nucleus.
 
+### How our model of the atom has changed
+
+Nobody has ever seen an atom with their own eyes. The Bohr model we use today is the latest in a long line of **models** that scientists changed as new **evidence** and new **technology** came along.
+
+| Year | Scientist | Idea | Evidence or technology |
+| --- | --- | --- | --- |
+| About 400 BCE | **Democritus** (Greek thinker) | Everything is made of tiny, unbreakable pieces called *atomos*. | Just an idea, with no experiments. |
+| 1803 | **John Dalton** | Each element is made of its own kind of tiny, solid ball. | Measuring the masses of chemicals in reactions. |
+| 1897 | **J. J. Thomson** | Atoms contain tiny negative **electrons**. He pictured them like plums stuck in a positive pudding. | The **cathode ray tube**, which pulled a stream of electrons out of atoms. |
+| 1911 | **Ernest Rutherford** | Atoms have a tiny, dense, positive **nucleus**, with the electrons far away. Atoms are mostly empty space. | The **gold foil experiment**: tiny particles fired at thin gold foil. A few bounced straight back. |
+| 1913 | **Niels Bohr** | Electrons travel around the nucleus in fixed **shells**. | Studying the colours of light given off by heated gases. |
+| 1932 | **James Chadwick** | The nucleus also contains **neutrons**. | Experiments with radiation from radioactive materials. |
+| 1920s and after | **Many scientists** | Electrons are better described as a **cloud** around the nucleus. | Maths, and **particle accelerators** that smash atoms to see what is inside. |
+
+<figure markdown="span">
+  ![Five models of the atom in order: Dalton's solid ball, Thomson's plum pudding, Rutherford's nucleus, Bohr's shells and the modern electron cloud, each with its evidence](../images/chemistry/atoms-and-elements/atomic-models-timeline.svg)
+  <figcaption>How the model of the atom changed as scientists found new evidence.</figcaption>
+</figure>
+
+Better **technology** led to better models. Today, powerful tools such as the **scanning tunnelling microscope** (invented in 1981) can make images of individual atoms on a surface, and giant **particle accelerators** show us that protons and neutrons are made of even smaller particles called **quarks**.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xazQRcSCRaY?rel=0" title="The 2,400-year search for the atom (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The 2,400-year search for the atom</strong> (TED-Ed; 5:23)</p>
+
 ### Why don't atoms fly apart?
 
 Opposites attract! The **positive** protons in the nucleus pull on the **negative** electrons, a bit like magnets. That keeps the electrons zooming around the nucleus instead of flying away.
@@ -222,6 +247,31 @@ Some famous groups:
 
     **Actually:** It's the other way: **periods** are rows (across), **groups** are columns (down).
 
+### Patterns in the periodic table
+
+Elements in the same group have **similar properties**, and the properties change in a pattern as you move down the group. That means you can **predict** the properties of an element from its position.
+
+- **Group 1 (alkali metals) get more reactive going down.** Lithium reacts gently with water, sodium reacts fast, and potassium reacts so strongly that the hydrogen gas it makes catches fire. Rubidium is even more reactive.
+- **Group 17 (halogens) get less reactive going down.** Fluorine is the most reactive of all the non-metals, chlorine is less reactive, then bromine, and iodine is the least reactive of these.
+- **Group 18 (noble gases)** are all unreactive. Helium, neon and argon hardly react with anything.
+- **Across a period**, the elements change from **metals** on the left, through a metalloid, to **non-metals** on the right.
+
+<figure markdown="span">
+  ![Four panels of periodic table patterns: alkali metals more reactive going down, halogens less reactive going down, noble gases all unreactive, and metals to non-metals across period 3](../images/chemistry/atoms-and-elements/periodic-table-patterns.svg)
+  <figcaption>Patterns in the periodic table.</figcaption>
+</figure>
+
+**Predicting from position:**
+
+- *Where would you expect rubidium (Rb) to fit?* It is in Group 1, below potassium, so it should be a soft metal that is **even more reactive** than potassium.
+- *Which is more reactive, chlorine or bromine?* Both are in Group 17, and chlorine is **above** bromine, so chlorine is more reactive.
+- *Is krypton (Kr) likely to react with other elements?* It is in Group 18, so it is likely to be **unreactive**.
+- *Is magnesium (Mg) likely to be a good conductor?* It is on the left of the table, so it is a metal, and metals conduct electricity well.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/CmiitvJiCPc?rel=0" title="Group 1: The Alkali Metals (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Group 1: The Alkali Metals</strong> (FuseSchool; 4:20)</p>
+
 ### Reading an element's box
 
 Each box on the periodic table usually shows:
@@ -283,6 +333,27 @@ There's a **staircase line** on the right side of the periodic table. Elements t
 | Can be bent or hammered into shape (malleable) | Brittle (snap or crumble) if solid |
 | Almost all solid at room temperature (except mercury) | Many are gases (oxygen, nitrogen) |
 | Examples: iron, copper, gold, aluminium | Examples: oxygen, carbon, sulfur, chlorine |
+
+**Testing an element: metal or non-metal?** If you have a sample of an unknown element, you can use simple tests to decide.
+
+| Test | A metal | A non-metal |
+| --- | --- | --- |
+| **Appearance** (look at a freshly cut or cleaned surface) | Shiny (lustrous) | Dull |
+| **Conductivity:** connect it into a simple circuit with a battery and a bulb | The bulb lights up | The bulb stays off (carbon in the form of graphite is the exception) |
+| **Hit it with a hammer** | Bends or flattens (malleable) | Shatters or crumbles (brittle) |
+| **Pull it into a wire (stretch it)** | Can be drawn into a wire (ductile) | Snaps |
+| **Magnet test** | Only iron, cobalt and nickel are attracted | Not attracted |
+| **Add dilute acid** | Many metals fizz and give off hydrogen gas | No reaction |
+| **Tap it** | Often makes a ringing sound | A dull thud |
+
+No single test is enough. For example, graphite is a non-metal that conducts electricity, and mercury is a metal that is a liquid. Scientists use **several** tests and look at the **pattern** of results.
+
+!!! warning "Safety"
+    Only test the acid reaction under teacher supervision, with eye protection. Never test unknown samples by tasting or smelling them.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ROQKZ_d1C2k?rel=0" title="KS3 Chemistry: Metals and Non-metals (Cognito)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>KS3 Chemistry: Metals and Non-metals</strong> (Cognito; 4:30)</p>
 
 **Fun fact: where do the names come from?** Elements are named after all sorts of things: **planets** (uranium, neptunium, plutonium), **places** (americium, francium after France, germanium after Germany), **scientists** (einsteinium, curium) and **myths** (titanium, after the Titans).
 

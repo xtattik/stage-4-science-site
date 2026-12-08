@@ -13,7 +13,17 @@ Cells were first spotted way back in the 1600s by a scientist named Robert Hooke
 
 *Think of it like this:* 🧱 Each cell is a little like a LEGO brick. It is a complete unit on its own, and there are hundreds to thousands of different types of LEGO brick. Just like LEGO bricks can be put together to make countless structures, different types of cells come together to form **tissues**, then **organs**, and finally an entire **organism** (a whole living thing).
 
-Different types of cells have slightly different sets of organelles and are **specialised** for different jobs. Muscle cells, for instance, have lots of mitochondria to make the energy needed for movement, while nerve cells have long extensions to send messages quickly. The varied but well-coordinated work of all these cells is what makes living things so complex.
+Over the next 200 years, scientists looked at more and more living things, and found the same thing every time. Their evidence built up into the **cell theory**, which has three main ideas:
+
+1. All living things are made of one or more **cells**.
+2. The cell is the basic unit of structure and function in living things. (It is the smallest thing that can be alive.)
+3. All cells come from **other cells** that already exist. (Cells are made when a cell divides.)
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/4OpBylwH9DU?rel=0" title="The wacky history of cell theory (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The wacky history of cell theory</strong> (TED-Ed; 6:12)</p>
+
+Different types of cells have slightly different sets of organelles and are **specialised** for different jobs (see [Specialised cells](#specialised-cells) below). Muscle cells, for instance, have lots of mitochondria to make the energy needed for movement, while nerve cells have long extensions to send messages quickly. The varied but well-coordinated work of all these cells is what makes living things so complex.
 
 ## Inside a cell: organelles
 
@@ -144,6 +154,35 @@ So, next time you hear about bacteria, remember they're more than just simple bl
 
 <p class="video-caption">🎥 <strong>Prokaryotic vs. Eukaryotic Cells</strong> (Amoeba Sisters; 5:28)</p>
 
+## Specialised cells
+
+A human body starts as one cell, the zygote. As the baby grows, its cells divide many times, and then they **differentiate**. This means they change into different types of cells, each one **specialised** (suited) for a particular job. Your body has about 200 different cell types.
+
+A specialised cell's **structure** (its shape and parts) helps it do its **function** (its job). Scientists often say that **structure matches function**.
+
+| Cell | Structure | How it helps the function |
+| --- | --- | --- |
+| **Red blood cell** | A round disc with no nucleus, full of a protein called haemoglobin | There is more room for haemoglobin, which carries oxygen around the body. |
+| **Nerve cell (neuron)** | Long fibres with branches at the ends | The long fibre carries messages a long way, and the branches connect to other cells. |
+| **Muscle cell** | Long and thin, with lots of mitochondria | The cell can shorten (contract) to pull on bones. The mitochondria supply the energy for it. |
+| **Sperm cell** | A streamlined head and a long tail | The tail swims the cell towards the egg cell. |
+| **Root hair cell** (plant) | A long, thin extension from the cell | It gives a large surface to take in water and minerals from the soil. |
+| **Palisade cell** (plant leaf) | Tall, and packed with chloroplasts | It catches a lot of light and makes food by photosynthesis. |
+
+<figure markdown="span">
+  ![Six specialised cells with their structure and function: red blood, nerve, muscle, root hair, sperm and leaf palisade cells](../images/biology/cells/specialised-cells.svg)
+  <figcaption>Structure matches function.</figcaption>
+</figure>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Different types of cell contain different DNA.
+
+    **Actually:** Almost all of your cells contain the same DNA. Different cells simply use different parts of it, so they make different proteins and end up with different shapes and jobs.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wNe6RuK0FfA?rel=0" title="Specialized Cells: Significance and Examples (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Specialized Cells: Significance and Examples</strong> (Amoeba Sisters; 9:11)</p>
+
 ## How cells reproduce: mitosis
 
 Imagine you have a super cool toy building set with all the instructions needed to build amazing things. What if you wanted to share the fun and build two of the same creation? That's kind of what happens in cells with **mitosis**!
@@ -184,7 +223,9 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
 | Tissue | A group of similar cells that work together to do one job. |
 | Organ | A part of the body, made of tissues, that has a particular job. |
 | Organism | A whole living thing. |
+| Cell theory | The idea that all living things are made of cells, the cell is the basic unit of life, and all cells come from other cells. |
 | Specialised | Having a particular shape and set of organelles that suit a particular job. |
+| Differentiate | When a cell changes to become a specialised cell with a particular job. |
 | Organelle | A tiny part inside a cell that has its own job. |
 | Nucleus | The organelle that holds the cell's DNA and controls the cell. |
 | DNA | The genetic material that holds the instructions for the cell. |

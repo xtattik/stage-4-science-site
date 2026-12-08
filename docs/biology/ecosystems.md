@@ -1,0 +1,192 @@
+# Ecosystems
+
+**An ecosystem is a community of living things and the non-living world around them, all linked together. Energy flows through an ecosystem in one direction and is lost along the way, while matter such as carbon is used again and again.** The numbers of each species also keep changing, and people can change them a lot.
+
+!!! info "Before you start"
+    - A **food chain** shows how energy passes from a **producer** to **consumers**, and a **food web** joins many food chains together (see [Biomes](../earth-and-space/biomes.md#food-chains-and-webs)).
+    - Plants make food by **photosynthesis**, and living things release energy from food by **respiration** (see [Plant systems](plant-systems.md) and [Cells](cells.md)).
+    - **Energy** is never made or destroyed. It moves and changes form (see [Energy](../physics/energy.md)).
+
+## Energy flows through an ecosystem
+
+### Trophic levels
+
+Nearly all the energy in an ecosystem comes from the **Sun**. Producers, such as grass and phytoplankton, capture sunlight and store it as chemical energy in the food they make. When an animal eats a plant, and another animal eats that animal, the energy moves along the food chain.
+
+Each step along the food chain is called a **trophic level** ("trophic" means to do with feeding):
+
+| Trophic level | Who is in it | Example |
+| --- | --- | --- |
+| 1st | **Producers** | Grass |
+| 2nd | **Primary consumers** (herbivores) | Grasshopper |
+| 3rd | **Secondary consumers** (carnivores that eat herbivores) | Bearded dragon |
+| 4th | **Tertiary consumers** (carnivores that eat other carnivores) | Kookaburra |
+
+**Decomposers**, such as fungi and bacteria, feed on dead things and waste from every level.
+
+### Energy pyramids
+
+An **energy pyramid** shows how much energy is available at each trophic level. Each bar is wider when there is more energy.
+
+<figure markdown="span">
+  ![An energy pyramid with grass at the bottom holding 10000 kilojoules, then a grasshopper with 1000, a bearded dragon with 100 and a kookaburra with 10 at the top](../images/biology/ecosystems/energy-pyramid.svg)
+  <figcaption>An energy pyramid. Each level holds about 10% of the energy of the level below.</figcaption>
+</figure>
+
+When one organism is eaten by another, only about **10%** of its energy ends up in the body of the animal that ate it. The other 90% is:
+
+- used by the organism for **life processes**, such as moving, growing and keeping warm (through respiration)
+- **lost as heat** to the surroundings
+- left in the parts that the animal **did not eat or could not digest**, such as bones, roots or fur
+
+**Worked example:** The grass in a paddock stores 20 000 kJ of energy. How much reaches the third trophic level?
+
+- Grass (1st level): 20 000 kJ
+- Primary consumer (2nd level): 10% of 20 000 = 2000 kJ
+- Secondary consumer (3rd level): 10% of 2000 = **200 kJ**
+
+This explains why food chains are short, usually with only four or five levels. By the top there is not enough energy left to support another level. It also explains why there are many more grasshoppers than kookaburras in an ecosystem.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Energy is recycled in an ecosystem, just like matter.
+
+    **Actually:** Energy flows **one way**. It comes in as sunlight and leaves as heat. Matter, such as carbon, is **recycled**. The ecosystem needs a constant supply of energy from the Sun.
+
+??? extension "Extension: pyramids of numbers and biomass"
+
+    Energy is not the only thing that can be drawn as a pyramid. A **pyramid of numbers** counts the individual organisms at each level. A **pyramid of biomass** shows the total mass of living material at each level.
+
+    Pyramids of numbers can look strange. One large tree (one producer) can feed thousands of insects, so the pyramid is the wrong way up! The energy pyramid does not have this problem, because the energy at each level always gets smaller as you go up.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-oVavgmveyY?rel=0" title="Food Webs and Energy Pyramids: Bedrocks of Biodiversity (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Food Webs and Energy Pyramids: Bedrocks of Biodiversity</strong> (Amoeba Sisters; 5:49)</p>
+
+## Matter is cycled
+
+Unlike energy, matter does not leave the ecosystem. The atoms in a living thing were once part of other living things, and the air, water and soil. When an organism dies, **decomposers** break its body down and return nutrients to the soil, where plants can take them up again.
+
+| | Energy | Matter (for example carbon) |
+| --- | --- | --- |
+| Where it starts | The Sun | The air, water and soil |
+| What happens | Flows through the ecosystem in one direction | Is cycled around and used again |
+| What happens at the end | Leaves as heat | Returns to the air, water and soil |
+
+### The carbon cycle
+
+**Carbon** is in all living things. It is the main building block of the molecules in your body, such as sugars, proteins and fats. In the air, carbon is found in the gas **carbon dioxide** (CO₂). The **carbon cycle** is how carbon moves between the air, living things and the ground.
+
+1. **Photosynthesis:** plants and phytoplankton take carbon dioxide from the air and use it to make food (sugar).
+2. **Eating:** the carbon passes along the food chain when animals eat plants and other animals.
+3. **Respiration:** plants, animals and decomposers all release carbon dioxide back to the air when they respire.
+4. **Death and decay:** when living things die, decomposers break them down and release carbon dioxide into the air.
+5. **Burning fossil fuels:** coal, oil and gas are made from ancient dead plants and animals. When we burn them, the stored carbon goes back into the air as carbon dioxide.
+
+<figure markdown="span">
+  ![The carbon cycle: carbon dioxide in the air is used by plants for photosynthesis, passed to animals by eating, and returned to the air by respiration, decomposers and burning fossil fuels](../images/biology/ecosystems/carbon-cycle.svg)
+  <figcaption>The carbon cycle.</figcaption>
+</figure>
+
+Before people burned large amounts of fossil fuels, photosynthesis and respiration kept the amount of carbon dioxide in the air fairly steady. Burning fossil fuels adds extra carbon dioxide faster than plants and the ocean can remove it, which is a main cause of the enhanced greenhouse effect and climate change (see [Climate](../earth-and-space/climate.md)).
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/aAD6owrwd_0?rel=0" title="Carbon Cycle for Kids (Learn Bright)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Carbon Cycle for Kids</strong> (Learn Bright; 5:36)</p>
+
+## Populations
+
+A **population** is all the individuals of one species living in an area, for example all the koalas in a forest. Population sizes go up and down.
+
+### What changes the size of a population?
+
+A population grows when more individuals are **born** or **arrive** (immigration) than die or leave (emigration). Things that cause these changes include:
+
+| Factor | What it does | Example |
+| --- | --- | --- |
+| **Food** | Less food means fewer survive and fewer are born. | A drought kills the grass, so kangaroo numbers fall. |
+| **Predators** | More predators means more prey get eaten. | Fox numbers rise and bilby numbers fall. |
+| **Competition** | Species that need the same food or space compete. | Rabbits and native animals compete for plants. |
+| **Disease** | Disease spreads quickly through a crowded population. | The disease that harms Tasmanian devils. |
+| **Weather and climate** | Floods, droughts and fires can wipe out part of a population. | A bushfire reduces koala numbers. |
+| **Humans** | People clear land, hunt, pollute and introduce new species. | Land clearing removes habitat. |
+
+**Analysing secondary data:** Rabbits were released in Australia in 1859. By 1950 there were an estimated 600 million of them. In 1950, scientists released a rabbit virus (myxomatosis) to control them, and the numbers dropped to about 100 million. Later, the numbers rose again. When you look at data like this, ask:
+
+- What is the trend (going up, going down or steady)?
+- What happened at the time of any big change?
+- Why might the numbers have risen again afterwards? (Hint: some rabbits survived the disease and passed on their resistance to their young.)
+
+### Introduced species
+
+An **introduced species** (also called an **exotic** or **non-native** species) is one that people have brought to a place it did not live before, on purpose or by accident. Many introduced species, like wheat and sheep, do no harm. Others become **invasive**, which means they spread and cause damage.
+
+Invasive species can thrive because they have no natural predators or diseases in their new home. They can:
+
+- **eat** native species (foxes and feral cats eat small native mammals and birds)
+- **compete** with native species for food and shelter (rabbits and feral goats)
+- **poison** the animals that eat them (cane toads, which were brought to Queensland in 1935 to control a beetle, are toxic to native predators such as quolls and goannas)
+- **change the habitat** (feral pigs and camels trample and damage the ground and waterholes)
+
+People try to control invasive species by trapping, fencing, hunting and using bait or disease. Each method has to be carefully tested, because it can also harm native animals.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** An introduced species is always a pest.
+
+    **Actually:** Only some introduced species become **invasive**. Many, like crops and farm animals, were introduced on purpose and do not take over. The problem species are the ones that spread widely and have a bad effect on native species.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Kdtkk7cTDMg?rel=0" title="The Expensive Feral Species Problem (Behind the News)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Expensive Feral Species Problem</strong> (Behind the News; 3:55)</p>
+
+## Endangered and extinct species
+
+A species is **extinct** when the last individual has died. A species is **threatened** if it is at risk of becoming extinct. Scientists sort threatened species into groups according to how close to extinction they are: **vulnerable**, **endangered** and **critically endangered**.
+
+### Why are so many Australian species at risk?
+
+Australia has one of the worst records in the world for losing species, especially mammals. There are several reasons:
+
+- **Many species live nowhere else.** Australia was isolated for millions of years, so most of its mammals, reptiles and plants are found only here. (A species found in only one place is called **endemic**.) If they die out here, they are gone for good.
+- **Introduced predators.** Foxes and cats arrived with Europeans in the last 250 years. Native animals had not evolved to cope with them.
+- **Habitat loss.** Forests and grasslands have been cleared for farms, mines and towns.
+- **Changed fire patterns.** Large, hot fires have replaced the smaller, cooler fires that Aboriginal people lit across the landscape.
+- **Climate change and disease.** The bramble cay melomys, a small rodent from the Great Barrier Reef, lost its island home to rising seas and storms, and was declared extinct in 2016.
+
+The **thylacine** (Tasmanian tiger) is probably the most famous example. The last known one died in a zoo in Hobart in 1936. The **koala** is now listed as endangered in New South Wales, Queensland and the ACT.
+
+### Saving species
+
+- Protecting habitat in **national parks** and reserves.
+- **Controlling** feral predators, and building fenced **sanctuaries** that keep them out.
+- **Captive breeding programs** that breed animals in zoos and release them into the wild.
+- **Restoring habitat** by replanting native vegetation.
+- Laws that protect threatened species, such as the national **EPBC Act**.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/O5UPlFhEz1w?rel=0" title="Extinction Report (Behind the News)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Extinction Report</strong> (Behind the News; 4:21)</p>
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Ecosystem | Living things and their non-living surroundings in an area, interacting. |
+| Trophic level | A step in a food chain, such as producer or primary consumer. |
+| Producer | An organism that makes its own food from sunlight. |
+| Primary consumer | An organism that eats producers (a herbivore). |
+| Secondary consumer | An organism that eats primary consumers. |
+| Tertiary consumer | An organism that eats secondary consumers. |
+| Decomposer | An organism, such as a fungus or bacterium, that breaks down dead things and waste. |
+| Energy pyramid | A diagram that shows how much energy is available at each trophic level. |
+| 10% rule | About 10% of the energy at one trophic level is passed to the next. |
+| Carbon cycle | The movement of carbon between the air, living things and the ground. |
+| Photosynthesis | How plants use sunlight, water and carbon dioxide to make food. |
+| Respiration | How living things release energy from food. It gives off carbon dioxide. |
+| Fossil fuel | A fuel such as coal, oil or gas, made from ancient dead plants and animals. |
+| Population | All the individuals of one species in an area. |
+| Introduced species | A species that humans have brought to a place it did not live before. |
+| Invasive species | An introduced species that spreads and harms the environment. |
+| Endemic | Found naturally in only one place. |
+| Threatened species | A species at risk of becoming extinct. |
+| Endangered | At a very high risk of becoming extinct. |
+| Extinct | When the last individual of a species has died. |

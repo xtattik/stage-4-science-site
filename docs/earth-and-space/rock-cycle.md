@@ -36,6 +36,28 @@
 
 <p class="video-caption">🎥 <strong>Structure of the Earth</strong> (The Dr. Binocs Show; 3:13)</p>
 
+### What is Earth made of?
+
+Everything on Earth is made of **elements** (see [Atoms and elements](../chemistry/atoms-and-elements.md)). Four elements make up about 90% of the whole planet: **iron, oxygen, silicon and magnesium**.
+
+They are not mixed evenly. When Earth was young and hot, the heavy metals **iron and nickel** sank to the middle and formed the core. The lighter elements stayed nearer the surface. This is why the crust is mostly **oxygen and silicon**. (They are not found as the gas you breathe. They are combined with other elements in the minerals that make up rock, such as quartz.)
+
+<figure markdown="span">
+  ![Two bars: the whole Earth is mostly iron, oxygen, silicon and magnesium, while the crust is mostly oxygen, silicon and aluminium](../images/earth-and-space/rock-cycle/earth-composition.svg)
+  <figcaption>The elements in the whole Earth and in its crust.</figcaption>
+</figure>
+
+**Comparing Earth and Mars.** Mars is also a rocky planet with a crust, mantle and core, so it is made of many of the same elements.
+
+| | Earth | Mars |
+| --- | --- | --- |
+| **Crust and mantle** | Rock rich in oxygen, silicon, magnesium and iron | Rock rich in the same elements |
+| **Core** | Iron and nickel (solid inner core, liquid outer core) | Iron and nickel, with sulfur |
+| **Surface colour** | Blues, greens and browns | Red-orange, because the iron in the soil has rusted (iron oxide) |
+| **Atmosphere** | About 78% nitrogen and 21% oxygen | About 95% carbon dioxide, and very thin |
+
+The gas giants are different. Jupiter and Saturn are made mostly of the elements **hydrogen and helium** (see [The Solar System](solar-system.md)).
+
 ### Magma and lava
 
 - **Magma** is melted rock **underground**.
@@ -89,6 +111,31 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kwfNGatxUJI?rel=0" title="Plate Tectonics Explained (MinuteEarth)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Plate Tectonics Explained</strong> (MinuteEarth; 2:37)</p>
+
+### The evidence for plate tectonics
+
+In 1912, a German scientist called **Alfred Wegener** proposed that all the continents were once joined together in one giant landmass, which we now call **Pangaea**, and have slowly drifted apart. This idea was called **continental drift**. Many scientists did not believe it at first, because Wegener could not explain **how** whole continents could move. Over the next 50 years, more and more evidence was found. By the 1960s it was built into the **theory of plate tectonics**.
+
+| Evidence | What scientists found |
+| --- | --- |
+| **Fit of the continents** | The coastlines of South America and Africa fit together like jigsaw pieces. The fit is even better if you use the edge of the continental shelf under the sea. |
+| **Matching fossils** | The same fossils are found on continents that are now far apart. *Glossopteris* (a plant) is found in Australia, Antarctica, India, Africa and South America. *Mesosaurus* (a small freshwater reptile) is found only in South America and Africa. It could not have swum across an ocean. |
+| **Matching rocks and mountains** | Rock types and mountain ranges line up across oceans, like the Appalachians in North America and mountains in Scotland and Norway. |
+| **Matching climate clues** | Scratches left by glaciers are found in warm places today, such as India, Africa and Australia. These continents were once joined together nearer the South Pole. |
+| **Sea-floor spreading** | The sea floor is youngest at the ridges in the middle of the oceans and gets older further away. New rock is made at the ridges as the plates move apart. |
+| **Magnetic stripes** | As lava cools at a ridge, iron minerals line up with Earth's magnetic field. The field flips every few hundred thousand years, so the rock records stripes that are a mirror image on each side of the ridge. |
+| **Earthquakes and volcanoes** | They are mostly found in belts along plate edges, such as the "Ring of Fire" around the Pacific Ocean. |
+
+<figure markdown="span">
+  ![Cross-section of a mid-ocean ridge: magma rises, the plates move apart, and the sea-floor rock gets older with distance from the ridge, with matching stripes on both sides](../images/earth-and-space/rock-cycle/sea-floor-spreading.svg)
+  <figcaption>Sea-floor spreading: new rock at the ridge, older rock further away.</figcaption>
+</figure>
+
+Today, scientists can measure plate movement directly. **GPS** stations show Australia moving north at about 7 cm each year.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/KXWCZXAyJVI?rel=0" title="Evidence for Continental Drift (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Evidence for Continental Drift</strong> (MooMooMath and Science; 3:06)</p>
 
 ## Weathering and erosion
 
@@ -393,7 +440,7 @@ A **fossil** is the preserved remains or trace of an ancient living thing, found
   <figcaption>How a fossil forms.</figcaption>
 </figure>
 
-Fossils help scientists work out how life on Earth has changed over time. Deeper layers of sedimentary rock are usually older, so fossils in lower layers are usually older too.
+Fossils help scientists work out how life on Earth has changed over time. Deeper layers of sedimentary rock are usually older, so fossils in lower layers are usually older too (see [The law of superposition](#the-law-of-superposition)).
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Fossils are the actual bones.
@@ -410,6 +457,30 @@ Fossils help scientists work out how life on Earth has changed over time. Deeper
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ID7qhn1ipmw?rel=0" title="How Do Fossils Form? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How Do Fossils Form?</strong> (FuseSchool; 2:49)</p>
+
+### The law of superposition
+
+Sedimentary rock forms in layers (called **strata**), one on top of the other. The **law of superposition** says that in layers that have not been disturbed, the **oldest layer is at the bottom** and each layer above it is younger. That is because the bottom layer had to be laid down first.
+
+Scientists use this to work out the **relative age** of rocks and fossils. This means whether something is older or younger than something else. In the diagram, the fossil in layer D is older than the fossil in layer C, and the fossil in layer B is the youngest of the three.
+
+<figure markdown="span">
+  ![Five layers of rock, A at the top to E at the bottom, with a shell in B, a fish in C and a trilobite in D. The top is youngest and the bottom is oldest](../images/earth-and-space/rock-cycle/rock-layers-superposition.svg)
+  <figcaption>Younger rock is at the top and older rock is at the bottom.</figcaption>
+</figure>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The layers tell us exactly how old a fossil is in years.
+
+    **Actually:** The law of superposition only gives the **relative age** (older or younger). To find an age in years, scientists use other methods, such as measuring the radioactive atoms in the rock.
+
+??? extension "Extension: when layers get disturbed"
+
+    Rock layers do not always stay flat. Earth movements can **tilt** or **fold** layers, or break them along a crack called a **fault**. A layer of rock that cuts across other layers, such as an igneous intrusion (magma that pushed in and cooled), is **younger** than the layers it cuts through. Geologists look for these clues to work out the order of events, and to check that the layers have not been turned upside down.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XRL2vQQ5J7s?rel=0" title="Law of Superposition (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Law of Superposition</strong> (MooMooMath and Science; 3:09)</p>
 
 ### Mining and using rocks
 
@@ -443,6 +514,9 @@ An **ore** is a rock with enough of a useful mineral in it to be worth mining. M
 | Magma | Melted rock underground. |
 | Lava | Melted rock on the surface. |
 | Tectonic plates | Giant moving pieces of Earth's outer layer. |
+| Continental drift | The idea that the continents were once joined and have slowly moved apart. |
+| Pangaea | The giant supercontinent that Wegener said all the land was once joined in. |
+| Sea-floor spreading | New rock forming at ridges in the ocean floor as plates move apart. |
 | Weathering | The breaking down of rock where it is. |
 | Sediment | Small pieces of rock, sand, mud or shells. |
 | Physical weathering | Rock broken into smaller pieces by forces, without changing the substance. |
@@ -465,5 +539,8 @@ An **ore** is a rock with enough of a useful mineral in it to be worth mining. M
 | Soil | A mixture of weathered rock, humus, water, air and living things. |
 | Humus | Rotting plant and animal material in soil. |
 | Fossil | The preserved remains or traces of an ancient living thing in rock. |
+| Strata | Layers of sedimentary rock. |
+| Law of superposition | In undisturbed layers of rock, the oldest layer is at the bottom. |
+| Relative age | Whether something is older or younger than something else, without giving its age in years. |
 | Ore | Rock containing enough of a useful mineral to be worth mining. |
 | Rehabilitation | Repairing land after mining. |

@@ -291,6 +291,45 @@ Some organs help digestion without food passing through them:
 
 The whole journey from mouth to toilet usually takes about **1 to 3 days**.
 
+## The excretory system
+
+### Getting rid of waste
+
+Your cells make **waste** all the time. If it built up, it would poison you. **Excretion** is the removal of waste that your cells have made. Your body has a few ways to excrete:
+
+- The **lungs** breathe out carbon dioxide (from respiration) and some water.
+- The **skin** loses water, salts and a little urea in sweat.
+- The **kidneys** filter waste out of the blood and make urine.
+
+The **excretory system** (also called the **urinary system**) is the set of organs that make and remove urine. It has these main parts:
+
+- Two **kidneys** filter the blood. They take out waste such as **urea** (made when the liver breaks down proteins), and also extra water and salts.
+- Two **ureters** are tubes that carry the urine from the kidneys down to the bladder.
+- The **bladder** is a stretchy bag that stores urine until you go to the toilet.
+- The **urethra** is the tube that carries urine out of the body.
+
+<figure markdown="span">
+  ![The excretory system: two kidneys, two ureters, a bladder and a urethra, with labels](../images/biology/body-systems/excretory-system.svg)
+  <figcaption>The excretory (urinary) system.</figcaption>
+</figure>
+
+### How the kidneys work
+
+Your blood flows through your kidneys all day, and all of it is cleaned many times. Each kidney has about a million tiny filters called **nephrons**. Water, salts, glucose and waste pass out of the blood into the nephron. The body then takes back the things it needs (such as glucose and most of the water). What is left is **urine**.
+
+The kidneys also keep the amount of water in your body steady. If you drink a lot, you make plenty of pale urine. If you have not drunk much, your kidneys keep the water, and your urine is a darker yellow and there is less of it.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Poo is a waste product that your body excretes.
+
+    **Actually:** Faeces is mostly undigested food that never entered your cells, so removing it is called **egestion**, not excretion. Excretion is getting rid of the waste that your **cells** make.
+
+If both kidneys stop working, waste builds up in the blood. A **dialysis** machine can filter the blood instead, or a person can receive a **kidney transplant**. (You can live a healthy life with only one kidney.)
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/FN3MFhYPWWo?rel=0" title="How do your kidneys work? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How do your kidneys work?</strong> (TED-Ed; 3:55)</p>
+
 ## The skeletal and muscular systems
 
 ### The skeleton
@@ -573,13 +612,26 @@ No body system works alone. They're like players in a **sports team**. Each has 
 
     **Actually:** Some organs help more than one system. The pancreas helps digestion and also controls blood sugar.
 
+### When a part is damaged or removed
+
+Because the systems depend on each other, taking out or damaging one part affects the rest of the body.
+
+| Part | What changes | What the body does |
+| --- | --- | --- |
+| One **kidney** removed | The other kidney has to do the work of two. | It grows a little bigger, so most people stay healthy. |
+| Both **kidneys** fail | Waste and extra water build up in the blood. | A dialysis machine or a transplant does the kidneys' job. |
+| A **lung** removed | There is less surface area for gas exchange. | The person has less oxygen to use, so they get puffed more easily. |
+| The **appendix** or **gall bladder** removed | Very little changes. | Digestion carries on, though a person with no gall bladder may need to eat less fat at a time. |
+| A damaged **heart valve** | Blood can leak back, so the heart pumps less well. | The person may feel tired. A surgeon can repair or replace the valve. |
+
+If one part of a system is damaged, the other systems feel it too. For example, if the heart does not pump well, the cells in the lungs, kidneys and muscles get less oxygen and food.
+
 ### Other body systems
 
 There are a few more body systems you may hear about:
 
 | System | Main organs | Job |
 | --- | --- | --- |
-| **Excretory (urinary)** | Kidneys, bladder | The kidneys filter waste out of the blood, making urine. |
 | **Integumentary** | Skin, hair, nails | Protects the body, helps control temperature (sweating), and senses touch. Skin is your body's biggest organ! |
 | **Endocrine** | Glands (for example the pancreas and thyroid) | Makes **hormones**: chemical messengers carried in the blood that control things like growth and blood sugar. |
 
@@ -664,7 +716,12 @@ There are a few more body systems you may hear about:
 | Lymph | The clear fluid carried in lymph vessels. |
 | Lymph node | A small "checkpoint" full of white blood cells. |
 | Spleen | An organ that filters the blood. |
-| Excretory system | The system that removes waste from the blood (kidneys, bladder). |
+| Excretory system | The system that removes waste from the blood (kidneys, ureters, bladder and urethra). Also called the urinary system. |
+| Excretion | Getting rid of the waste that cells make. |
+| Egestion | Getting rid of undigested food as faeces. |
+| Kidney | An organ that filters the blood and makes urine. |
+| Urea | A waste chemical made when proteins are broken down. It leaves the body in urine. |
+| Dialysis | Using a machine to filter the blood when the kidneys have failed. |
 | Integumentary system | Skin, hair and nails. |
 | Endocrine system | Glands that make hormones. |
 | Hormone | A chemical messenger carried in the blood. |

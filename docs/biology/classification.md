@@ -111,6 +111,33 @@ One way to remember this is with a **mnemonic** (a memory trick), like the one s
 
 Each layer of classification is more specific about the features and contains fewer kinds of organisms. Some layers are so large or complex that they have extra layers between them. These are often called sub-layers, such as subfamily and subspecies. Not every classification path has sub-layers though.
 
+### Naming species: the binomial system
+
+Common names can be confusing. A "magpie" in Australia is a different animal from a "magpie" in Europe, and one animal can have many names in different languages. So scientists give every species its own **scientific name**.
+
+The system we use was developed by the Swedish scientist **Carl Linnaeus** in the 1700s. It is called the **binomial system** ("bi" means two, "nomial" means name) because every name has two parts:
+
+1. The **genus** comes first and starts with a **capital letter**. It names a group of close relatives.
+2. The **species** comes second and starts with a **small letter**. It picks out one particular kind of organism within the genus.
+
+For example, the red kangaroo is *Macropus rufus* and the eastern grey kangaroo is *Macropus giganteus*. They share the same genus, *Macropus*, because they are close relatives. Humans are *Homo sapiens*.
+
+<figure markdown="span">
+  ![The scientific name Macropus rufus split into genus Macropus and species rufus, with examples of the red kangaroo, eastern grey kangaroo and human](../images/biology/classification/binomial-name.svg)
+  <figcaption>The two parts of a scientific name: genus, then species.</figcaption>
+</figure>
+
+**How to write a scientific name:** the whole name is written in *italics*, or underlined if you are handwriting it. Only the genus has a capital letter. The first time you use a name you write it in full, and after that the genus can be shortened to its first letter (for example, *M. rufus*).
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The word "species" is just the second word of the name.
+
+    **Actually:** A **species** is a whole kind of organism. The full two-part name (*Macropus rufus*) is the name of that species. The second word on its own, *rufus*, only makes sense together with the genus.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/b9YRjUEJKE4?rel=0" title="Binomial nomenclature: how scientific names work (Stile Education)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Binomial nomenclature: how scientific names work</strong> (Stile Education; 2:37)</p>
+
 ### A brief look at the five kingdoms
 
 **Animals**
@@ -302,6 +329,7 @@ How you set out your key depends on the type of key you are creating, but they n
 | Family | The group that each order is split into. |
 | Genus | The group that each family is split into. |
 | Species | The smallest group in classification. Each species is its own kind of organism. |
+| Binomial system | The way of naming a species with two parts: the genus (capital letter) then the species (small letter), such as *Homo sapiens*. |
 | Mnemonic | A memory trick, such as a sentence that helps you remember a list in order. |
 | Animals | The kingdom of multicellular organisms that mostly move around and eat other organisms. |
 | Plants | The kingdom of multicellular organisms that make their own food using sunlight. |

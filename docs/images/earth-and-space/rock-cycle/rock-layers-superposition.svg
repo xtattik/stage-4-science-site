@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The law of superposition</title>
+  <desc id="d">Five layers of rock labelled A at the top to E at the bottom. The top layer is the youngest and the bottom layer is the oldest. Fossils in layers B, C and D show that D is older than C and C is older than B.</desc>
+  <rect width="860" height="400" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The law of superposition</text>
+<rect x="60" y="70" width="420" height="62" fill="#d7ccc8" stroke="#78909c" stroke-width="2"/>
+<text x="90" y="108" font-size="24" font-weight="800" fill="#37474f" text-anchor="middle">A</text>
+<text x="130" y="106" font-size="15" font-weight="600" fill="#37474f" text-anchor="start">Topsoil and sand</text>
+<rect x="60" y="132" width="420" height="62" fill="#ffe0b2" stroke="#78909c" stroke-width="2"/>
+<text x="90" y="170" font-size="24" font-weight="800" fill="#37474f" text-anchor="middle">B</text>
+<text x="130" y="168" font-size="15" font-weight="600" fill="#37474f" text-anchor="start">Sandstone</text>
+<path d="M374 174Q390 142 406 174z" fill="#fff" stroke="#8d6e63" stroke-width="2.5"/>
+<rect x="60" y="194" width="420" height="62" fill="#bcaaa4" stroke="#78909c" stroke-width="2"/>
+<text x="90" y="232" font-size="24" font-weight="800" fill="#37474f" text-anchor="middle">C</text>
+<text x="130" y="230" font-size="15" font-weight="600" fill="#37474f" text-anchor="start">Shale</text>
+<ellipse cx="390" cy="225" rx="20" ry="10" fill="#fff" stroke="#8d6e63" stroke-width="2.5"/><path d="M410 225l14 -10v20z" fill="#fff" stroke="#8d6e63" stroke-width="2.5"/>
+<rect x="60" y="256" width="420" height="62" fill="#cfd8dc" stroke="#78909c" stroke-width="2"/>
+<text x="90" y="294" font-size="24" font-weight="800" fill="#37474f" text-anchor="middle">D</text>
+<text x="130" y="292" font-size="15" font-weight="600" fill="#37474f" text-anchor="start">Limestone</text>
+<ellipse cx="390" cy="287" rx="22" ry="13" fill="#fff" stroke="#8d6e63" stroke-width="2.5"/><path d="M380 276v22" stroke="#8d6e63" stroke-width="2"/><path d="M390 276v22" stroke="#8d6e63" stroke-width="2"/><path d="M400 276v22" stroke="#8d6e63" stroke-width="2"/>
+<rect x="60" y="318" width="420" height="62" fill="#90a4ae" stroke="#78909c" stroke-width="2"/>
+<text x="90" y="356" font-size="24" font-weight="800" fill="#37474f" text-anchor="middle">E</text>
+<text x="130" y="354" font-size="15" font-weight="600" fill="#37474f" text-anchor="start">Granite or older rock</text>
+<path d="M520.0 340.0L520.0 94.0" stroke="#2e7d32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M520.0 80.0L527.7 94.0L512.3 94.0z" fill="#2e7d32"/>
+<text x="534" y="94" font-size="15" font-weight="800" fill="#2e7d32" text-anchor="start">Younger</text>
+<text x="534" y="112" font-size="13" font-weight="400" fill="#455a64" text-anchor="start">at the top</text>
+<path d="M520.0 80.0L520.0 326.0" stroke="#c62828" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M520.0 340.0L512.3 326.0L527.7 326.0z" fill="#c62828"/>
+<text x="534" y="330" font-size="15" font-weight="800" fill="#c62828" text-anchor="start">Older</text>
+<text x="534" y="348" font-size="13" font-weight="400" fill="#455a64" text-anchor="start">at the bottom</text>
+<rect x="620" y="80" width="220" height="250" rx="14" fill="#fff" stroke="#00838f" stroke-width="3"/>
+<text x="730" y="112" font-size="16" font-weight="800" fill="#00838f" text-anchor="middle">Law of superposition</text>
+<text x="730" y="142" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">In layers of rock that have</text>
+<text x="730" y="160" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">not been disturbed, the</text>
+<text x="730" y="178" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">bottom layer was laid down</text>
+<text x="730" y="196" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">first, so it is the oldest.</text>
+<text x="730" y="214" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle"></text>
+<text x="730" y="232" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Layer D is older than C.</text>
+<text x="730" y="250" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Layer B is younger than C.</text>
+<text x="730" y="268" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle"></text>
+<text x="730" y="286" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">This gives the relative age:</text>
+<text x="730" y="304" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">older or younger, not years.</text>
+</svg>

@@ -279,7 +279,7 @@ The arrows mean "**is eaten by**". They point in the direction the energy goes.
 
 A **consumer** is any living thing that eats other living things. A **herbivore** eats plants, a **carnivore** eats animals, and an **omnivore** eats both.
 
-In real life, most animals eat (and are eaten by) more than one thing, so food chains link together into a **food web**.
+In real life, most animals eat (and are eaten by) more than one thing, so food chains link together into a **food web**. (To see how much energy passes along a food chain, and how carbon is cycled, see [Ecosystems](../biology/ecosystems.md).)
 
 *Think of it like this:* 🕸️ A food web is like a **spider's web**. Tug on one thread and the whole web wobbles. Remove one species, and many others are affected.
 
@@ -315,6 +315,8 @@ In real life, most animals eat (and are eaten by) more than one thing, so food c
 | 🐇 **Introduced species** | Animals or plants brought from elsewhere spread and out-compete or eat native species | Cane toads, rabbits, feral cats and foxes; Australia has one of the world's worst records of mammal extinctions |
 | 🛢️ **Pollution** | Chemicals, plastics and run-off harm living things | Plastic in oceans; fertiliser run-off reaching the Great Barrier Reef |
 | 🌡️ **Climate change** | Warming changes conditions faster than many species can adapt | Coral bleaching (corals turning white when stressed by hot water) on the Great Barrier Reef; more intense bushfires |
+
+To learn more about introduced species, falling populations and extinction, see [Ecosystems](../biology/ecosystems.md#populations).
 
 **Protecting biomes**
 

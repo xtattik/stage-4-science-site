@@ -48,7 +48,8 @@
           points: [
             "Name the main parts (organelles) of a cell, such as the nucleus, mitochondria, cell membrane, cell wall, chloroplasts and vacuole, and say what each one does.",
             "Compare plant cells, animal cells and bacterial cells, including which parts each one has or does not have.",
-            "Explain how cells reproduce by mitosis to make two identical daughter cells."
+            "Explain how cells reproduce by mitosis to make two identical daughter cells.",
+            "State the cell theory, and explain how the structure of a specialised cell (such as a red blood cell or nerve cell) suits its function."
           ]
         },
         {
@@ -58,7 +59,8 @@
           points: [
             "Explain why scientists sort living things into groups, and name the five kingdoms (animals, plants, fungi, protists and monera).",
             "Put the levels of classification in order, from kingdom down to species.",
-            "Use a dichotomous key to identify something, and build a simple key of your own."
+            "Use a dichotomous key to identify something, and build a simple key of your own.",
+            "Write a scientific name in the binomial system (genus then species)."
           ]
         },
         {
@@ -68,7 +70,8 @@
           points: [
             "Describe the levels of organisation in the body: cells, tissues, organs, organ systems and the whole organism.",
             "Explain the main job of the circulatory, respiratory, digestive, skeletal, muscular, nervous and immune systems, and name key parts of each.",
-            "Explain how body systems work together, for example how breathing and blood carry oxygen to cells."
+            "Explain how body systems work together, for example how breathing and blood carry oxygen to cells.",
+            "Describe the excretory system and what happens to the body if a part is damaged or removed."
           ]
         },
         {
@@ -79,6 +82,17 @@
             "Describe what the roots, stem and leaves do, and how xylem and phloem move water and food around the plant.",
             "Explain transpiration, and how stomata let gases in and out of a leaf.",
             "Explain photosynthesis (carbon dioxide and water, using sunlight, make glucose and oxygen) and how it links to respiration."
+          ]
+        },
+        {
+          code: "biology/ecosystems",
+          name: "Ecosystems",
+          branch: "Biology",
+          points: [
+            "Explain how energy flows through trophic levels, and use an energy pyramid and the 10% rule to say why food chains are short.",
+            "Describe how carbon is cycled through living things and the air, including the role of decomposers and fossil fuels.",
+            "Explain what can change the size of a population, including introduced species.",
+            "Describe why a species becomes endangered or extinct, and why Australia has lost so many species."
           ]
         },
         {
@@ -100,7 +114,8 @@
           points: [
             "Describe how the particles are arranged and how they move in a solid, a liquid and a gas.",
             "Use the particle model to explain properties such as fixed shape, flowing and being squashed.",
-            "Name the changes of state (melting, freezing, evaporation, condensation and others) and explain what happens to the particles when heat is added or removed."
+            "Name the changes of state (melting, freezing, evaporation, condensation and others) and explain what happens to the particles when heat is added or removed.",
+            "Explain how the strength of the attractive forces between particles differs in solids, liquids and gases."
           ]
         },
         {
@@ -109,8 +124,9 @@
           branch: "Chemistry",
           points: [
             "Describe an atom's protons, neutrons and electrons, and use the atomic number to work out how many particles an atom has.",
-            "Find and read an element's box on the periodic table, and tell metals from non-metals.",
-            "Explain the difference between elements, compounds and molecules, read a simple chemical formula, and write a word equation."
+            "Find and read an element's box on the periodic table, and tell metals from non-metals, including simple tests to tell them apart.",
+            "Explain the difference between elements, compounds and molecules, read a simple chemical formula, and write a word equation.",
+            "Describe how the model of the atom changed over time, and use patterns in the periodic table (such as reactivity in Groups 1 and 17) to predict an element's properties."
           ]
         },
         {
@@ -120,7 +136,8 @@
           points: [
             "Explain the difference between a pure substance and a mixture, and between solutions, suspensions and colloids.",
             "Use words like solute, solvent, soluble and insoluble correctly.",
-            "Choose the best way to separate a mixture (sieving, filtration, decanting, magnet, evaporation, distillation or chromatography) by matching it to a physical property."
+            "Choose the best way to separate a mixture (sieving, filtration, decanting, magnet, evaporation, distillation or chromatography) by matching it to a physical property.",
+            "Explain how temperature affects solubility, tell saturated from supersaturated solutions, and give an industrial example of separation such as fractional distillation."
           ]
         },
         {
@@ -131,7 +148,7 @@
             "Explain density as how much mass is packed into a certain volume, using particle pictures.",
             "Calculate density using density = mass / volume, with the right units (g/cm3 or g/mL).",
             "Measure mass and volume, including the water displacement method for irregular solids.",
-            "Predict whether something will float or sink by comparing densities."
+            "Predict whether something will float or sink by comparing densities, and explain surface tension as a different property of water."
           ]
         },
         {
@@ -209,7 +226,8 @@
           points: [
             "Name the Sun and the eight planets in order, and compare the rocky planets with the gas and ice giants.",
             "Describe dwarf planets, asteroids, comets, the Asteroid Belt and the Kuiper Belt.",
-            "Tell meteoroids, meteors and meteorites apart."
+            "Tell meteoroids, meteors and meteorites apart.",
+            "Compare the geocentric and heliocentric models, and explain how new evidence changed our model of the Solar System."
           ]
         },
         {
@@ -227,9 +245,10 @@
           name: "Rock cycle",
           branch: "Earth and Space",
           points: [
-            "Describe the layers of the Earth and the role of tectonic plates.",
+            "Describe the layers of the Earth, what the Earth and one other planet are made of, and the role of tectonic plates.",
             "Explain weathering, erosion and deposition.",
-            "Explain how igneous, sedimentary and metamorphic rocks form, and how rocks change from one type to another in the rock cycle."
+            "Explain how igneous, sedimentary and metamorphic rocks form, and how rocks change from one type to another in the rock cycle.",
+            "Describe the evidence for plate tectonics, and use the law of superposition to work out the relative age of rock layers."
           ]
         },
         {

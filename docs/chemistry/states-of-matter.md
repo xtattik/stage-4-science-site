@@ -158,6 +158,7 @@ When particles spread out from where there are lots of them to where there are f
 | **Can be squashed?** | No | Hardly | Yes |
 | **Particles** | Tightly packed in rows | Close together, jumbled | Far apart |
 | **Movement** | Vibrate on the spot | Slide past each other | Move fast in all directions |
+| **Attractive forces between particles** | Strong | Medium | Almost none |
 
 <figure markdown="span">
   ![Three animated containers: solid particles vibrating in rows, liquid particles sliding past each other, gas particles zooming far apart](../images/chemistry/states-of-matter/three-states-particles-animated.svg)
@@ -167,6 +168,22 @@ When particles spread out from where there are lots of them to where there are f
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/21CR01rlmv4?rel=0" title="States of Matter: Solids, Liquids and Gases (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>States of Matter: Solids, Liquids and Gases</strong> (FuseSchool; 2:43)</p>
+
+### Forces between particles
+
+Particles attract each other, a bit like tiny magnets. The **strength of this attraction** decides which state a substance is in at a given temperature.
+
+- In a **solid**, the attractive forces are strong. They hold the particles in place, so they can only vibrate.
+- In a **liquid**, the attractive forces are weaker. The particles stay close together, but they have enough energy to slide past each other.
+- In a **gas**, the particles are so far apart, and moving so fast, that the attractive forces hardly matter. The particles fly off in all directions.
+
+*Think of it like this:* 🧲 A crowd of people holding hands is like a solid: they can wobble, but they stay put. If they let go but stay close, they are like a liquid. If they all run around the field, they are like a gas.
+
+The stronger the attraction between the particles, the more energy it takes to pull them apart. That is why substances with strong forces between their particles, such as iron, have very high melting points. Substances with weak forces, such as oxygen, are gases at room temperature.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ixNoDpD02WU?rel=0" title="Particle Motion in Matter (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Particle Motion in Matter</strong> (Next Generation Science; 1:51)</p>
 
 ## Changing state
 
@@ -321,6 +338,7 @@ When particles spread out from where there are lots of them to where there are f
 | Flow | To move smoothly, like pouring. |
 | Container | Something that holds things (cup, bottle, bowl). |
 | Viscosity | How thick or runny a liquid is. |
+| Attractive force | A pull between particles that holds them together. |
 | Diffusion | When particles spread out from where there are lots of them to where there are fewer (like a smell spreading across a room). |
 | Random | In no pattern; any direction. |
 | Pressure | The push from gas particles hitting the walls of their container. |

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 430" width="870" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Patterns in the periodic table</title>
+  <desc id="d">Four columns of patterns. Group 1 alkali metals get more reactive going down. Group 17 halogens get less reactive going down. Group 18 noble gases are all unreactive. Across period 3 the elements go from metals to non-metals.</desc>
+  <rect width="870" height="430" rx="16" fill="#fafafa"/>
+  <text x="435.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Patterns in the periodic table</text>
+<rect x="20" y="56" width="200" height="320" rx="14" fill="#fff" stroke="#ef6c00" stroke-width="3"/>
+<text x="120" y="86" font-size="15" font-weight="800" fill="#ef6c00" text-anchor="middle">Group 1: alkali metals</text>
+<rect x="50" y="108" width="64" height="48" rx="8" fill="#ef6c00" opacity="0.15"/><rect x="50" y="108" width="64" height="48" rx="8" fill="none" stroke="#ef6c00" stroke-width="2.5"/>
+<text x="82" y="137" font-size="20" font-weight="800" fill="#ef6c00" text-anchor="middle">Li</text>
+<text x="130" y="138" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">lithium</text>
+<rect x="50" y="164" width="64" height="48" rx="8" fill="#ef6c00" opacity="0.15"/><rect x="50" y="164" width="64" height="48" rx="8" fill="none" stroke="#ef6c00" stroke-width="2.5"/>
+<text x="82" y="193" font-size="20" font-weight="800" fill="#ef6c00" text-anchor="middle">Na</text>
+<text x="130" y="194" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">sodium</text>
+<rect x="50" y="220" width="64" height="48" rx="8" fill="#ef6c00" opacity="0.15"/><rect x="50" y="220" width="64" height="48" rx="8" fill="none" stroke="#ef6c00" stroke-width="2.5"/>
+<text x="82" y="249" font-size="20" font-weight="800" fill="#ef6c00" text-anchor="middle">K</text>
+<text x="130" y="250" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">potassium</text>
+<rect x="50" y="276" width="64" height="48" rx="8" fill="#ef6c00" opacity="0.15"/><rect x="50" y="276" width="64" height="48" rx="8" fill="none" stroke="#ef6c00" stroke-width="2.5"/>
+<text x="82" y="305" font-size="20" font-weight="800" fill="#ef6c00" text-anchor="middle">Rb</text>
+<text x="130" y="306" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">rubidium</text>
+<path d="M36.0 112.0L36.0 319.0" stroke="#37474f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M36.0 330.0L29.9 319.0L42.0 319.0z" fill="#37474f"/>
+<text x="120" y="358" font-size="12.5" font-weight="700" fill="#37474f" text-anchor="middle">More reactive going down</text>
+<rect x="240" y="56" width="200" height="320" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="340" y="86" font-size="15" font-weight="800" fill="#2e7d32" text-anchor="middle">Group 17: halogens</text>
+<rect x="270" y="108" width="64" height="48" rx="8" fill="#2e7d32" opacity="0.15"/><rect x="270" y="108" width="64" height="48" rx="8" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="302" y="137" font-size="20" font-weight="800" fill="#2e7d32" text-anchor="middle">F</text>
+<text x="350" y="138" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">fluorine</text>
+<rect x="270" y="164" width="64" height="48" rx="8" fill="#2e7d32" opacity="0.15"/><rect x="270" y="164" width="64" height="48" rx="8" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="302" y="193" font-size="20" font-weight="800" fill="#2e7d32" text-anchor="middle">Cl</text>
+<text x="350" y="194" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">chlorine</text>
+<rect x="270" y="220" width="64" height="48" rx="8" fill="#2e7d32" opacity="0.15"/><rect x="270" y="220" width="64" height="48" rx="8" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="302" y="249" font-size="20" font-weight="800" fill="#2e7d32" text-anchor="middle">Br</text>
+<text x="350" y="250" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">bromine</text>
+<rect x="270" y="276" width="64" height="48" rx="8" fill="#2e7d32" opacity="0.15"/><rect x="270" y="276" width="64" height="48" rx="8" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="302" y="305" font-size="20" font-weight="800" fill="#2e7d32" text-anchor="middle">I</text>
+<text x="350" y="306" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">iodine</text>
+<path d="M256.0 112.0L256.0 319.0" stroke="#37474f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M256.0 330.0L249.9 319.0L262.1 319.0z" fill="#37474f"/>
+<text x="340" y="358" font-size="12.5" font-weight="700" fill="#37474f" text-anchor="middle">Less reactive going down</text>
+<rect x="460" y="56" width="200" height="320" rx="14" fill="#fff" stroke="#7b1fa2" stroke-width="3"/>
+<text x="560" y="86" font-size="15" font-weight="800" fill="#7b1fa2" text-anchor="middle">Group 18: noble gases</text>
+<rect x="490" y="108" width="64" height="48" rx="8" fill="#7b1fa2" opacity="0.15"/><rect x="490" y="108" width="64" height="48" rx="8" fill="none" stroke="#7b1fa2" stroke-width="2.5"/>
+<text x="522" y="137" font-size="20" font-weight="800" fill="#7b1fa2" text-anchor="middle">He</text>
+<text x="570" y="138" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">helium</text>
+<rect x="490" y="164" width="64" height="48" rx="8" fill="#7b1fa2" opacity="0.15"/><rect x="490" y="164" width="64" height="48" rx="8" fill="none" stroke="#7b1fa2" stroke-width="2.5"/>
+<text x="522" y="193" font-size="20" font-weight="800" fill="#7b1fa2" text-anchor="middle">Ne</text>
+<text x="570" y="194" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">neon</text>
+<rect x="490" y="220" width="64" height="48" rx="8" fill="#7b1fa2" opacity="0.15"/><rect x="490" y="220" width="64" height="48" rx="8" fill="none" stroke="#7b1fa2" stroke-width="2.5"/>
+<text x="522" y="249" font-size="20" font-weight="800" fill="#7b1fa2" text-anchor="middle">Ar</text>
+<text x="570" y="250" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">argon</text>
+<rect x="490" y="276" width="64" height="48" rx="8" fill="#7b1fa2" opacity="0.15"/><rect x="490" y="276" width="64" height="48" rx="8" fill="none" stroke="#7b1fa2" stroke-width="2.5"/>
+<text x="522" y="305" font-size="20" font-weight="800" fill="#7b1fa2" text-anchor="middle">Kr</text>
+<text x="570" y="306" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">krypton</text>
+<text x="560" y="358" font-size="12.5" font-weight="700" fill="#37474f" text-anchor="middle">All very unreactive</text>
+<rect x="680" y="56" width="170" height="320" rx="14" fill="#fff" stroke="#00838f" stroke-width="3"/>
+<text x="765" y="86" font-size="15" font-weight="800" fill="#00838f" text-anchor="middle">Across period 3</text>
+<rect x="700" y="102" width="48" height="30" rx="6" fill="#1565c0" opacity="0.2"/><rect x="700" y="102" width="48" height="30" rx="6" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<text x="724" y="123" font-size="16" font-weight="800" fill="#1565c0" text-anchor="middle">Na</text>
+<text x="760" y="122" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">metal</text>
+<rect x="700" y="136" width="48" height="30" rx="6" fill="#1565c0" opacity="0.2"/><rect x="700" y="136" width="48" height="30" rx="6" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<text x="724" y="157" font-size="16" font-weight="800" fill="#1565c0" text-anchor="middle">Mg</text>
+<text x="760" y="156" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">metal</text>
+<rect x="700" y="170" width="48" height="30" rx="6" fill="#1565c0" opacity="0.2"/><rect x="700" y="170" width="48" height="30" rx="6" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<text x="724" y="191" font-size="16" font-weight="800" fill="#1565c0" text-anchor="middle">Al</text>
+<text x="760" y="190" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">metal</text>
+<rect x="700" y="204" width="48" height="30" rx="6" fill="#f9a825" opacity="0.2"/><rect x="700" y="204" width="48" height="30" rx="6" fill="none" stroke="#f9a825" stroke-width="2.5"/>
+<text x="724" y="225" font-size="16" font-weight="800" fill="#f9a825" text-anchor="middle">Si</text>
+<text x="760" y="224" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">metalloid</text>
+<rect x="700" y="238" width="48" height="30" rx="6" fill="#2e7d32" opacity="0.2"/><rect x="700" y="238" width="48" height="30" rx="6" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="724" y="259" font-size="16" font-weight="800" fill="#2e7d32" text-anchor="middle">P</text>
+<text x="760" y="258" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">non-metal</text>
+<rect x="700" y="272" width="48" height="30" rx="6" fill="#2e7d32" opacity="0.2"/><rect x="700" y="272" width="48" height="30" rx="6" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="724" y="293" font-size="16" font-weight="800" fill="#2e7d32" text-anchor="middle">S</text>
+<text x="760" y="292" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">non-metal</text>
+<rect x="700" y="306" width="48" height="30" rx="6" fill="#2e7d32" opacity="0.2"/><rect x="700" y="306" width="48" height="30" rx="6" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="724" y="327" font-size="16" font-weight="800" fill="#2e7d32" text-anchor="middle">Cl</text>
+<text x="760" y="326" font-size="12" font-weight="400" fill="#455a64" text-anchor="start">non-metal</text>
+<path d="M690.0 106.0L690.0 333.0" stroke="#37474f" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M690.0 342.0L685.0 333.0L695.0 333.0z" fill="#37474f"/>
+<text x="765" y="364" font-size="12" font-weight="700" fill="#37474f" text-anchor="middle">Metals to non-metals</text>
+<text x="430" y="410" font-size="13" font-weight="600" fill="#455a64" text-anchor="middle">Elements in the same group behave in a similar way, so a pattern lets you predict an element you have not met.</text>
+</svg>

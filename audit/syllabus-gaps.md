@@ -60,7 +60,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | OTU-10 | Follow instructions to safely investigate how changing the independent variable changes the dependent variable | covered | skills/planning#variables |  |
 | OTU-11 | Make a series of observations over time using scientific tools | practical |  | Practical. |
 | OTU-12 | Tabulate and graph data to identify trends, patterns and relationships and draw conclusions | covered | skills/processing#graphing |  |
-| OTU-13 | Compare historical and current models of the solar system and how new evidence changed them | missing |  | The Solar System page describes today's model only. |
+| OTU-13 | Compare historical and current models of the solar system and how new evidence changed them | covered | earth-and-space/solar-system#how-our-model-of-the-solar-system-changed |  |
 | OTU-14 | Explain that Earth phenomena are caused by the relative positions of the Sun, Earth and Moon | covered | earth-and-space/space#days-years-and-seasons |  |
 | OTU-15 | Use physical models or simulations to explain lunar phases and eclipses | covered | earth-and-space/space#phases-of-the-moon | Eclipses are in the Eclipses section. |
 | OTU-16 | Compare First Nations accounts of Moon phases and tides with mainstream science | missing |  | First Nations content is needed here. Nathan to decide how and with whom to source it. |
@@ -88,12 +88,12 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | FOR-19 | Investigate forces and magnetism in familiar contexts | covered | physics/forces#contact-forces |  |
 | CC-01 | Describe the characteristics of living things | covered | biology/living-things#is-it-alive |  |
 | CC-02 | Discuss the role and importance of classification | covered | biology/classification#why-classify |  |
-| CC-03 | Classify species using the binomial system and the seven levels from kingdom to species | thin | biology/classification#the-levels-of-classification | The seven levels are covered. Binomial naming (genus plus species, for example Homo sapiens) is not. |
+| CC-03 | Classify species using the binomial system and the seven levels from kingdom to species | covered | biology/classification#naming-species-the-binomial-system |  |
 | CC-04 | Investigate structural similarities and differences within and between groups of organisms | practical |  | Practical. |
 | CC-05 | Investigate how organisms in an Australian habitat are adapted and write a report | practical |  | Practical. Adaptations are covered in Earth and Space (Biomes). |
 | CC-06 | Interpret dichotomous keys to identify organisms | covered | biology/classification#dichotomous-keys |  |
 | CC-07 | Explain how First Nations Cultures classify plants and animals by use, form and function | missing |  | First Nations content needed. |
-| CC-08 | Outline cell theory | thin | biology/cells#what-is-a-cell | Hooke and "all living things are made of cells" are there. The three statements of cell theory are not stated together. |
+| CC-08 | Outline cell theory | covered | biology/cells#what-is-a-cell |  |
 | CC-09 | Identify structures and organelles common to plant and animal cells | covered | biology/cells#inside-a-cell-organelles |  |
 | CC-10 | Describe the functions of membrane, cytoplasm, nucleus with DNA, mitochondria and chloroplasts | covered | biology/cells#inside-a-cell-organelles |  |
 | CC-11 | Compare plant and animal cells | covered | biology/cells#plant-cells-and-animal-cells-compared |  |
@@ -102,59 +102,59 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | CC-14 | Draw single-celled organisms seen under a microscope | practical |  | Practical. |
 | CC-15 | Describe the role of specialised cells in multicellular organisms and why they are needed | covered | biology/body-systems#types-of-tissue |  |
 | CC-16 | Represent the arrangement of specialised cells in tissues and organs | covered | biology/body-systems#from-cells-to-systems |  |
-| CC-17 | Examine the structure-function relationship for a range of specialised cells | thin | biology/body-systems#types-of-tissue | Only a few examples (nerve, red blood, muscle). |
+| CC-17 | Examine the structure-function relationship for a range of specialised cells | covered | biology/cells#specialised-cells | Six examples with a diagram. |
 | CC-18 | Observe and compare prepared slides of specialised cells | practical |  | Practical. |
 | CC-19 | Research an organism to explain its classification and how it shows the characteristics of living things | practical |  | Research task. |
 | SM-01 | Identify the three states of matter and how they show up in the movement of water on Earth | covered | earth-and-space/water-cycle#the-stages |  |
 | SM-02 | Measure and graph water temperature as it is heated to identify changes of state | practical |  | Practical. |
 | SM-03 | Represent changes of state using particle arrangement and movement | covered | chemistry/states-of-matter#changing-state |  |
-| SM-04 | Compare properties of the states, including the relative strength of attractive forces between particles | thin | chemistry/states-of-matter#solids-liquids-and-gases-side-by-side | Particle arrangement and movement are covered. Attractive forces between particles are not named. |
-| SM-05 | Investigate other physical properties of water: density, buoyancy and surface tension | thin | chemistry/density#floating-and-sinking | Density and buoyancy are covered. Surface tension is missing. |
+| SM-04 | Compare properties of the states, including the relative strength of attractive forces between particles | covered | chemistry/states-of-matter#forces-between-particles |  |
+| SM-05 | Investigate other physical properties of water: density, buoyancy and surface tension | covered | chemistry/density#surface-tension-a-skin-on-the-water |  |
 | SM-06 | Measure the density of water and other substances and compare with SI data | covered | chemistry/density#measuring-density | The Densities of common substances table gives the comparison data. |
 | SM-07 | Find volume and mass of regular and irregular objects and calculate density | covered | chemistry/density#calculating-density |  |
 | SM-08 | Investigate what dissolves in water using the terms soluble, insoluble, solubility, solute, solvent and solution | covered | chemistry/mixtures#solutions |  |
 | SM-09 | Measure the solubility of different solutes and present the data | practical |  | Practical. |
-| SM-10 | Qualitatively investigate the effect of temperature on solubility | missing |  |  |
+| SM-10 | Qualitatively investigate the effect of temperature on solubility | covered | chemistry/mixtures#solubility-and-temperature | The investigation itself is a practical. |
 | SM-11 | Describe how solutions are modelled by particle theory | covered | chemistry/mixtures#solutions |  |
-| SM-12 | Compare dilute, concentrated, saturated and supersaturated solutions | thin | chemistry/mixtures#solutions | Supersaturated is missing. |
+| SM-12 | Compare dilute, concentrated, saturated and supersaturated solutions | covered | chemistry/mixtures#solutions | Supersaturated is in the solubility and temperature section. |
 | SM-13 | Distinguish atoms, mixtures and compounds using particle theory | covered | chemistry/atoms-and-elements#compound-or-mixture |  |
 | SM-14 | Classify matter as pure substances (elements, compounds) or mixtures | covered | chemistry/mixtures#pure-substances-and-mixtures |  |
 | SM-15 | Explain how physical properties are used to separate mixtures | covered | chemistry/mixtures#properties-used-to-separate-mixtures |  |
 | SM-16 | Explore common techniques for separating mixtures | practical |  | Practical. The techniques are explained in Separation techniques. |
 | SM-17 | Investigate techniques First Nations Peoples use to separate mixtures | missing |  | First Nations content needed. |
-| SM-18 | Investigate an industrial separation technique | thin | chemistry/mixtures#distillation | Oil refineries and desalination get one line each. |
+| SM-18 | Investigate an industrial separation technique | covered | chemistry/mixtures#separation-in-industry |  |
 | SM-19 | Model how water becomes polluted and investigate removing the pollutants | practical |  | Practical. Pollution and cleaning water are touched on in the Water cycle page. |
 | LS-01 | Explain the interrelationship of cells, tissues and organs | covered | biology/body-systems#from-cells-to-systems |  |
-| LS-02 | Identify the role of the digestive, circulatory, respiratory and excretory systems and their major organs | thin | biology/body-systems#quick-summary-of-all-the-systems | Digestive, circulatory and respiratory are covered in depth. The excretory system is one table row. |
+| LS-02 | Identify the role of the digestive, circulatory, respiratory and excretory systems and their major organs | covered | biology/body-systems#the-excretory-system |  |
 | LS-03 | Draw or annotate models of organ systems to describe processes and functions | practical |  | Practical. |
 | LS-04 | Describe how structures and specialised cells in organ systems enable their functions | covered | biology/body-systems#gas-exchange |  |
-| LS-05 | Explain how a disease or removing a component affects a body system and the organism | thin | biology/microbes-and-disease#disease-and-body-systems | Disease is covered. The effect of removing a component is not. |
+| LS-05 | Explain how a disease or removing a component affects a body system and the organism | covered | biology/body-systems#when-a-part-is-damaged-or-removed |  |
 | LS-06 | Describe how components of each body system interact for efficient functioning | covered | biology/body-systems#a-team-effort |  |
 | LS-07 | Determine the role, structure and function of plant components, including xylem and phloem | covered | biology/plant-systems#xylem-and-phloem |  |
 | LS-08 | Use scientific tools to observe specialised plant cells and tissues | practical |  | Practical. |
 | LS-09 | Identify the components of an ecosystem | covered | earth-and-space/biomes#biomes-ecosystems-and-habitats |  |
 | LS-10 | Investigate interactions of biotic and abiotic factors in an ecosystem | covered | earth-and-space/biomes#biotic-and-abiotic-factors |  |
-| LS-11 | Identify how matter and energy are cycled through an ecosystem | missing |  | Food chains are covered. Energy flow and matter cycling (for example the carbon cycle) are not. |
-| LS-12 | Create a food web and an ecological energy pyramid from local observations | thin | earth-and-space/biomes#food-chains-and-webs | Food webs are covered. Energy pyramids are not. |
-| LS-13 | Write texts explaining how energy pyramids show energy or matter at each trophic level | missing |  | Trophic levels and energy pyramids missing. |
-| LS-14 | Examine secondary data on what changes populations, including introduced species | thin | earth-and-space/biomes#humans-and-biomes | Introduced species get a table row. No population data to analyse. |
-| LS-15 | Investigate why a species becomes endangered or extinct and why Australia has high rates of decline | thin | earth-and-space/biomes#humans-and-biomes | Extinction and endangered are touched on only. |
+| LS-11 | Identify how matter and energy are cycled through an ecosystem | covered | biology/ecosystems#matter-is-cycled | Energy flow is in the section above it. |
+| LS-12 | Create a food web and an ecological energy pyramid from local observations | covered | biology/ecosystems#energy-pyramids | Food webs are on the Biomes page. Making them from local observations is a practical. |
+| LS-13 | Write texts explaining how energy pyramids show energy or matter at each trophic level | covered | biology/ecosystems#energy-pyramids |  |
+| LS-14 | Examine secondary data on what changes populations, including introduced species | covered | biology/ecosystems#what-changes-the-size-of-a-population | One worked data example (rabbits). More datasets would help. |
+| LS-15 | Investigate why a species becomes endangered or extinct and why Australia has high rates of decline | covered | biology/ecosystems#why-are-so-many-australian-species-at-risk |  |
 | PT-01 | Identify common elements in everyday objects | covered | chemistry/atoms-and-elements#what-is-an-element |  |
 | PT-02 | Investigate and compare physical properties of metals, non-metals and metalloids | practical |  | Practical. Properties are covered in Metals and non-metals. |
 | PT-03 | Explain how properties of elements, compounds and alloys relate to their uses | covered | chemistry/atoms-and-elements#metals-and-non-metals | Alloys are in Mixtures (Solids in solids). |
 | PT-04 | Identify the atom as the smallest unit of an element that keeps its properties | covered | chemistry/atoms-and-elements#what-is-an-atom |  |
 | PT-05 | Identify protons, neutrons and electrons as subatomic particles | covered | chemistry/atoms-and-elements#inside-an-atom |  |
 | PT-06 | Describe the location, relative charge and mass of subatomic particles in the planetary model | covered | chemistry/atoms-and-elements#what-does-an-atom-look-like |  |
-| PT-07 | Outline how models of atomic structure have changed over time | thin | chemistry/atoms-and-elements#what-does-an-atom-look-like | Only the Bohr model is named. |
-| PT-08 | Explain how new technologies led to a more detailed understanding of atomic structure | missing |  |  |
-| PT-09 | Outline patterns in the periodic table, including reactivity | thin | chemistry/atoms-and-elements#rows-and-columns | Rows, columns and the halogens are covered. Reactivity trends are not. |
-| PT-10 | Predict element properties from position on the periodic table | thin | chemistry/atoms-and-elements#rows-and-columns | Groups are described, but there is no practice predicting properties from position. |
+| PT-07 | Outline how models of atomic structure have changed over time | covered | chemistry/atoms-and-elements#how-our-model-of-the-atom-has-changed |  |
+| PT-08 | Explain how new technologies led to a more detailed understanding of atomic structure | covered | chemistry/atoms-and-elements#how-our-model-of-the-atom-has-changed |  |
+| PT-09 | Outline patterns in the periodic table, including reactivity | covered | chemistry/atoms-and-elements#patterns-in-the-periodic-table |  |
+| PT-10 | Predict element properties from position on the periodic table | covered | chemistry/atoms-and-elements#patterns-in-the-periodic-table |  |
 | PT-11 | Identify the symbols of a range of elements | covered | chemistry/atoms-and-elements#chemical-symbols |  |
 | PT-12 | Use the periodic table to identify the elements in common compounds | covered | chemistry/atoms-and-elements#chemical-formulas-the-recipe-for-a-molecule |  |
-| PT-13 | Investigate tests to identify metal and non-metal elements | missing |  | Properties are listed, but no tests. |
+| PT-13 | Investigate tests to identify metal and non-metal elements | covered | chemistry/atoms-and-elements#metals-and-non-metals | A table of tests is given. Doing them is a practical. |
 | PT-14 | Model the atomic structure of the first 18 elements | covered | chemistry/atoms-and-elements#what-does-an-atom-look-like | Electron shells are in the Filling the shells extension box. |
 | PT-15 | Describe how the periodic table developed historically | covered | chemistry/atoms-and-elements#putting-the-elements-in-order |  |
-| PT-16 | Investigate how properties and availability of materials influence their uses | thin | chemistry/mixtures#solids-in-solids | Alloys are covered. Availability is not. |
+| PT-16 | Investigate how properties and availability of materials influence their uses | covered | chemistry/mixtures#solids-in-solids |  |
 | CH-01 | Identify conduction, convection and radiation as ways energy is transferred | covered | physics/energy#conduction | New Energy page, 2026-12-08. |
 | CH-02 | Describe stored energy (thermal, elastic, chemical, gravitational) using potential and kinetic energy | covered | physics/energy#potential-energy-stored-energy |  |
 | CH-03 | Identify examples of energy changing from one form to another | covered | physics/energy#energy-transformations |  |
@@ -167,14 +167,14 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | CH-10 | Investigate energy changes in different chemical reactions | covered | chemistry/chemical-reactions#the-clues | Exothermic and endothermic are in the clues. |
 | CH-11 | Model respiration and photosynthesis and report findings | practical |  | Practical. Both processes are covered in Plant systems. |
 | CH-12 | Describe the processes associated with tectonic plate movement | covered | earth-and-space/rock-cycle#tectonic-plates |  |
-| CH-13 | Identify the evidence used to develop the theory of plate tectonics | missing |  | Plates are described but not the evidence (matching coastlines and fossils, sea-floor spreading). |
+| CH-13 | Identify the evidence used to develop the theory of plate tectonics | covered | earth-and-space/rock-cycle#the-evidence-for-plate-tectonics |  |
 | CH-14 | Identify earthquakes and volcanoes as evidence of change in Earth's crust | covered | earth-and-space/rock-cycle#tectonic-plates |  |
 | CH-15 | Describe how First Nations accounts record earthquakes and volcanoes on Country or under the sea | missing |  | First Nations content needed. |
 | CH-16 | Compare the properties of minerals and rocks | covered | earth-and-space/rock-cycle#minerals-and-rocks |  |
 | CH-17 | Use the rock cycle to explain how rocks form and transform | covered | earth-and-space/rock-cycle#how-rocks-change |  |
 | CH-18 | Model fossil formation and explain how fossils show past organisms | covered | earth-and-space/rock-cycle#fossils |  |
-| CH-19 | Recognise that the law of superposition gives the relative age of rock strata | missing |  | Fossils mentions deeper layers being older. The law is not named. |
-| CH-20 | Describe the elemental composition of Earth and one other planet | thin | earth-and-space/rock-cycle#earths-layers | Earth's core and crust are described. Composition of another planet is not. |
+| CH-19 | Recognise that the law of superposition gives the relative age of rock strata | covered | earth-and-space/rock-cycle#the-law-of-superposition |  |
+| CH-20 | Describe the elemental composition of Earth and one other planet | covered | earth-and-space/rock-cycle#what-is-earth-made-of |  |
 | CH-21 | Observe or design a chain reaction machine to represent energy stores and transfers | practical |  | Practical. The Energy page has a short section on chain reaction machines. |
 | DS-01 | Examine a range of data sources and their applications | missing |  | Data science focus area is not covered on the site. |
 | DS-02 | Examine the digital footprint of online activities and safe engagement with digital systems | missing |  |  |
@@ -191,4 +191,4 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | DS-13 | Analyse student datasets for patterns and test consistency with a prediction | covered | skills/processing#describing-a-trend |  |
 | DS-14 | Create a model that explains an observable phenomenon | practical |  | Practical. |
 
-**Totals:** covered 101, thin 29, missing 26, practical 21 (177 content points).
+**Totals:** covered 126, thin 12, missing 18, practical 21 (177 content points).

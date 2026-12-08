@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How temperature changes solubility</title>
+  <desc id="d">A line graph of the mass of sugar and salt that dissolve in 100 grams of water from 0 to 100 degrees Celsius. Sugar rises steeply from about 180 grams to about 490 grams. Salt stays almost flat at about 36 to 39 grams.</desc>
+  <rect width="860" height="430" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Solubility and temperature</text>
+<path d="M120 350.0H780" stroke="#e0e0e0" stroke-width="1.5"/>
+<text x="110" y="355.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="end">0</text>
+<path d="M120 294.0H780" stroke="#e0e0e0" stroke-width="1.5"/>
+<text x="110" y="299.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="end">100</text>
+<path d="M120 238.0H780" stroke="#e0e0e0" stroke-width="1.5"/>
+<text x="110" y="243.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="end">200</text>
+<path d="M120 182.0H780" stroke="#e0e0e0" stroke-width="1.5"/>
+<text x="110" y="187.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="end">300</text>
+<path d="M120 126.0H780" stroke="#e0e0e0" stroke-width="1.5"/>
+<text x="110" y="131.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="end">400</text>
+<path d="M120 70.0H780" stroke="#e0e0e0" stroke-width="1.5"/>
+<text x="110" y="75.0" font-size="13" font-weight="400" fill="#455a64" text-anchor="end">500</text>
+<path d="M120.0 350v6" stroke="#90a4ae" stroke-width="2"/>
+<text x="120.0" y="374" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">0</text>
+<path d="M252.0 350v6" stroke="#90a4ae" stroke-width="2"/>
+<text x="252.0" y="374" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">20</text>
+<path d="M384.0 350v6" stroke="#90a4ae" stroke-width="2"/>
+<text x="384.0" y="374" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">40</text>
+<path d="M516.0 350v6" stroke="#90a4ae" stroke-width="2"/>
+<text x="516.0" y="374" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">60</text>
+<path d="M648.0 350v6" stroke="#90a4ae" stroke-width="2"/>
+<text x="648.0" y="374" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">80</text>
+<path d="M780.0 350v6" stroke="#90a4ae" stroke-width="2"/>
+<text x="780.0" y="374" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">100</text>
+<path d="M120 70V350H780" stroke="#607d8b" stroke-width="2.5" fill="none"/>
+<text x="450.0" y="402" font-size="14" font-weight="700" fill="#37474f" text-anchor="middle">Temperature of the water (°C)</text>
+<text x="40" y="210.0" font-size="14" font-weight="700" fill="#37474f" text-anchor="middle" transform="rotate(-90 40 210.0)">Mass that dissolves in 100 g of water (g)</text>
+<path d="M120.0 249.8L252.0 235.8L384.0 216.7L516.0 189.3L648.0 147.3L780.0 77.3" stroke="#ef6c00" stroke-width="4.5" fill="none" stroke-linejoin="round"/>
+<circle cx="120.0" cy="249.8" r="5.5" fill="#ef6c00"/>
+<circle cx="252.0" cy="235.8" r="5.5" fill="#ef6c00"/>
+<circle cx="384.0" cy="216.7" r="5.5" fill="#ef6c00"/>
+<circle cx="516.0" cy="189.3" r="5.5" fill="#ef6c00"/>
+<circle cx="648.0" cy="147.3" r="5.5" fill="#ef6c00"/>
+<circle cx="780.0" cy="77.3" r="5.5" fill="#ef6c00"/>
+<path d="M120.0 330.0L252.0 329.9L384.0 329.6L516.0 329.2L648.0 328.7L780.0 328.0" stroke="#1565c0" stroke-width="4.5" fill="none" stroke-linejoin="round"/>
+<circle cx="120.0" cy="330.0" r="5.5" fill="#1565c0"/>
+<circle cx="252.0" cy="329.9" r="5.5" fill="#1565c0"/>
+<circle cx="384.0" cy="329.6" r="5.5" fill="#1565c0"/>
+<circle cx="516.0" cy="329.2" r="5.5" fill="#1565c0"/>
+<circle cx="648.0" cy="328.7" r="5.5" fill="#1565c0"/>
+<circle cx="780.0" cy="328.0" r="5.5" fill="#1565c0"/>
+<text x="772.0" y="63.27999999999997" font-size="16" font-weight="800" fill="#ef6c00" text-anchor="end">Sugar</text>
+<text x="772.0" y="314.048" font-size="16" font-weight="800" fill="#1565c0" text-anchor="end">Salt</text>
+<text x="463.2" y="266.0" font-size="14" font-weight="700" fill="#ef6c00" text-anchor="start">Sugar: much more dissolves in hot water</text>
+<text x="384.0" y="296.8" font-size="14" font-weight="700" fill="#1565c0" text-anchor="start">Salt: hardly changes with temperature</text>
+</svg>
