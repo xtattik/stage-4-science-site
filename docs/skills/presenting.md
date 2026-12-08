@@ -88,6 +88,38 @@ Summarise your key findings and restate your conclusion. Did your experiment sup
 - **Visuals are your friends.** Include clear diagrams, photos and well-labelled graphs to improve your report.
 - **Be honest and objective.** Report both expected and unexpected results. Honesty is a cornerstone of science!
 
+## Acknowledging your sources
+
+When you use information, a picture or an idea from somewhere else, you need to say where it came from. This is called **acknowledging** or **referencing** your sources. It is important because:
+
+- it is fair to the person who created it
+- it shows that your information comes from reliable places
+- it lets your reader check the information, or find out more
+- using someone else's work without saying so is **plagiarism**, even if you rewrite it in your own words
+
+**Keep track as you go.** Write down the source of every fact and picture **when you find it**. It is much harder to find them again later.
+
+**What to include.** A reference to a website usually needs:
+
+1. the **author** or organisation (for example NASA or the Bureau of Meteorology)
+2. the **year** it was published or updated
+3. the **title** of the page
+4. the **website** name and the **URL** (web address)
+5. the **date you looked at it**
+
+**Example:**
+
+> Bureau of Meteorology (2024) *Climate Education*, Bureau of Meteorology website, https://www.bom.gov.au, accessed 3 March 2025.
+
+Put your references in a list at the end of your report or poster, in alphabetical order. Your school may use a particular style, such as Harvard, so check what your teacher wants.
+
+**Other tips:**
+
+- If you use someone's exact words, put them in "quotation marks", and say who said them. Usually it is better to explain the idea **in your own words**, and still give the source.
+- Give credit under **pictures and diagrams** too. Say who made it and where you found it (for example "Photo: NASA, public domain").
+- If you used an **AI tool** to help, follow your school's rules, and say how you used it.
+- Choose sources that are reliable. See the [five questions to ask about any claim](problem-solving.md#five-questions-to-ask-about-any-claim).
+
 ## Poster presentations
 
 Poster presentations can be very similar to written reports, but the sections are often scattered around the poster. Make the order of the sections logical though, or your poster will be hard to read.
@@ -138,3 +170,5 @@ The other option is a self-guided presentation, where you are not there to speak
 | Equipment list | A list of all the materials you used, with brand names, sizes and quantities. |
 | Poster | A display of your investigation with the sections arranged on one large sheet. |
 | Self-guided presentation | Slides that people read on their own, without a presenter. |
+| Reference | A note that says where information, a picture or an idea came from. |
+| Plagiarism | Using someone else's work as if it were your own, without saying where it came from. |

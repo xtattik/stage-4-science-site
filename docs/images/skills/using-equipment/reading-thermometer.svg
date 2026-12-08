@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Reading a thermometer</title>
+  <desc id="d">A liquid-in-glass thermometer with a scale from 20 to 30 degrees Celsius. The red liquid reaches the mark for 26 degrees. An eye is level with the top of the liquid. Each small mark is one degree.</desc>
+  <rect width="700" height="420" rx="16" fill="#fafafa"/>
+  <text x="350.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Reading a thermometer</text>
+<rect x="250" y="64" width="32" height="290" rx="16" fill="#fff" stroke="#546e7a" stroke-width="3"/>
+<circle cx="266" cy="372" r="26" fill="#e53935" stroke="#546e7a" stroke-width="3"/>
+<rect x="259" y="184" width="14" height="188" fill="#e53935"/>
+<path d="M232 340h24" stroke="#37474f" stroke-width="2.5"/>
+<text x="222" y="345" font-size="15" font-weight="700" fill="#37474f" text-anchor="end">20</text>
+<path d="M232 314h16" stroke="#37474f" stroke-width="2.5"/>
+<path d="M232 288h24" stroke="#37474f" stroke-width="2.5"/>
+<text x="222" y="293" font-size="15" font-weight="700" fill="#37474f" text-anchor="end">22</text>
+<path d="M232 262h16" stroke="#37474f" stroke-width="2.5"/>
+<path d="M232 236h24" stroke="#37474f" stroke-width="2.5"/>
+<text x="222" y="241" font-size="15" font-weight="700" fill="#37474f" text-anchor="end">24</text>
+<path d="M232 210h16" stroke="#37474f" stroke-width="2.5"/>
+<path d="M232 184h24" stroke="#37474f" stroke-width="2.5"/>
+<text x="222" y="189" font-size="15" font-weight="700" fill="#37474f" text-anchor="end">26</text>
+<path d="M232 158h16" stroke="#37474f" stroke-width="2.5"/>
+<path d="M232 132h24" stroke="#37474f" stroke-width="2.5"/>
+<text x="222" y="137" font-size="15" font-weight="700" fill="#37474f" text-anchor="end">28</text>
+<path d="M232 106h16" stroke="#37474f" stroke-width="2.5"/>
+<path d="M232 80h24" stroke="#37474f" stroke-width="2.5"/>
+<text x="222" y="85" font-size="15" font-weight="700" fill="#37474f" text-anchor="end">30</text>
+<text x="222" y="62" font-size="15" font-weight="800" fill="#37474f" text-anchor="end">°C</text>
+<path d="M60 184H245" stroke="#7b1fa2" stroke-width="2.5" stroke-dasharray="7 5"/>
+<ellipse cx="62" cy="184" rx="26" ry="14" fill="#fff" stroke="#7b1fa2" stroke-width="3"/><circle cx="68" cy="184" r="7" fill="#7b1fa2"/>
+<text x="62" y="222" font-size="13" font-weight="700" fill="#7b1fa2" text-anchor="middle">Eye level with</text>
+<text x="62" y="238" font-size="13" font-weight="700" fill="#7b1fa2" text-anchor="middle">the top of the liquid</text>
+<path d="M430.0 184.0L299.0 184.0" stroke="#e53935" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M288.0 184.0L299.0 177.9L299.0 190.1z" fill="#e53935"/>
+<text x="440" y="189" font-size="16" font-weight="800" fill="#c62828" text-anchor="start">Top of the liquid: 26 °C</text>
+<path d="M300 314V340M294 314h12M294 340h12" stroke="#00838f" stroke-width="2.5" fill="none"/>
+<text x="316" y="332.0" font-size="14" font-weight="800" fill="#00838f" text-anchor="start">Each small mark is 1 °C</text>
+<text x="316" y="350.0" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="start">(10 spaces from 20 to 30)</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The branches of science and the fields between them</title>
+  <desc id="d">Four boxes: biology, chemistry, physics, and Earth and space science. Lines between them are labelled with fields that use more than one branch: biochemistry, materials science, astrophysics and geophysics, ecology and palaeontology, biophysics and geochemistry.</desc>
+  <rect width="860" height="420" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The branches of science</text>
+<path d="M170 120L690 120" stroke="#b0bec5" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M690 120L690 330" stroke="#b0bec5" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M690 330L170 330" stroke="#b0bec5" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M170 330L170 120" stroke="#b0bec5" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M170 120L690 330" stroke="#b0bec5" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M690 120L170 330" stroke="#b0bec5" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+<rect x="374.6" y="92.0" width="110.8" height="28" rx="14" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+<text x="430.0" y="111.0" font-size="13" font-weight="700" fill="#37474f" text-anchor="middle">Biochemistry</text>
+<rect x="616.1" y="211.0" width="147.8" height="28" rx="14" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+<text x="690.0" y="230.0" font-size="13" font-weight="700" fill="#37474f" text-anchor="middle">Materials science</text>
+<rect x="330.2" y="336.0" width="199.6" height="28" rx="14" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+<text x="430.0" y="355.0" font-size="13" font-weight="700" fill="#37474f" text-anchor="middle">Astrophysics, geophysics</text>
+<rect x="77.6" y="211.0" width="184.8" height="28" rx="14" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+<text x="170.0" y="230.0" font-size="13" font-weight="700" fill="#37474f" text-anchor="middle">Ecology, palaeontology</text>
+<rect x="278.0" y="169.0" width="96.0" height="28" rx="14" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+<text x="326.0" y="188.0" font-size="13" font-weight="700" fill="#37474f" text-anchor="middle">Biophysics</text>
+<rect x="478.6" y="169.0" width="110.8" height="28" rx="14" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+<text x="534.0" y="188.0" font-size="13" font-weight="700" fill="#37474f" text-anchor="middle">Geochemistry</text>
+<rect x="65" y="80" width="210" height="80" rx="16" fill="#fff" stroke="#2e7d32" stroke-width="4"/>
+<text x="170" y="116" font-size="20" font-weight="800" fill="#2e7d32" text-anchor="middle">Biology</text>
+<text x="170" y="140" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Living things</text>
+<rect x="585" y="80" width="210" height="80" rx="16" fill="#fff" stroke="#ef6c00" stroke-width="4"/>
+<text x="690" y="116" font-size="20" font-weight="800" fill="#ef6c00" text-anchor="middle">Chemistry</text>
+<text x="690" y="140" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Matter and reactions</text>
+<rect x="585" y="290" width="210" height="80" rx="16" fill="#fff" stroke="#1565c0" stroke-width="4"/>
+<text x="690" y="326" font-size="20" font-weight="800" fill="#1565c0" text-anchor="middle">Physics</text>
+<text x="690" y="350" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Forces and energy</text>
+<rect x="65" y="290" width="210" height="80" rx="16" fill="#fff" stroke="#7b1fa2" stroke-width="4"/>
+<text x="170" y="326" font-size="20" font-weight="800" fill="#7b1fa2" text-anchor="middle">Earth and Space</text>
+<text x="170" y="350" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Earth, planets and stars</text>
+<rect x="290" y="204" width="280" height="56" rx="14" fill="#fff" stroke="#b2dfdb" stroke-width="2"/>
+<text x="430" y="226" font-size="17" font-weight="800" fill="#00695c" text-anchor="middle">Science is connected</text>
+<text x="430" y="246" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Many fields use more than one branch</text>
+</svg>

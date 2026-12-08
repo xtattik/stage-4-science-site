@@ -15,7 +15,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | --- | --- | --- | --- | --- |
 | WS-01 | Make observations with the senses to compare properties of objects, living things and events | covered | skills/perceiving#two-kinds-of-observation |  |
 | WS-02 | Show competence using scientific equipment to make observations | covered | skills/using-equipment#measuring-liquid-volume |  |
-| WS-03 | Make observations and measure length, mass, temperature and volume | thin | skills/using-equipment#measuring-mass | Length, mass and volume are covered. There is no section on reading a thermometer. |
+| WS-03 | Make observations and measure length, mass, temperature and volume | covered | skills/using-equipment#measuring-temperature |  |
 | WS-04 | Make a series of observations and measurements that answer a posed question | covered | skills/performing#during-the-experiment |  |
 | WS-05 | Identify questions and problems that can be investigated scientifically | covered | skills/proposing#asking-a-good-question |  |
 | WS-06 | Make predictions based on scientific knowledge and observations | covered | skills/proposing#hypotheses-and-predictions |  |
@@ -28,14 +28,14 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | WS-13 | Assemble and use appropriate equipment and resources | covered | skills/performing#get-ready-checklist |  |
 | WS-14 | Follow the planned procedure, including measuring and controlling variables | covered | skills/performing#the-order-to-work-in |  |
 | WS-15 | Record observations and measurements accurately with correct units | covered | skills/performing#recording-your-results |  |
-| WS-16 | Use a range of reliable secondary sources and acknowledge them | thin | skills/problem-solving#five-questions-to-ask-about-any-claim | Checking sources is covered. There is no guidance on referencing or acknowledging sources. |
-| WS-17 | Extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia | thin | skills/processing#cleaning-your-data | No page teaches reading flow charts, databases or multimedia sources. |
+| WS-16 | Use a range of reliable secondary sources and acknowledge them | covered | skills/presenting#acknowledging-your-sources |  |
+| WS-17 | Extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia | covered | skills/data-science#finding-information-in-different-sources |  |
 | WS-18 | Organise data using graphs, keys, models, diagrams, tables and spreadsheets | covered | skills/processing#graphing |  |
 | WS-19 | Include sources, titles, labels and scales when displaying data in a graph | covered | skills/processing#graph-checklist |  |
 | WS-20 | Select the best graph type for a single dataset and justify the choice | covered | skills/processing#choosing-the-right-graph |  |
 | WS-21 | Calculate the mean and range of a dataset | covered | skills/processing#averages-and-other-calculations |  |
 | WS-22 | Convert between units of measurement | covered | skills/using-equipment#converting-units |  |
-| WS-23 | Assess the reliability of data by comparing it with other sources, including published science | thin | skills/processing#reliability | Reliability through repeated trials is covered. Comparing results with published sources is not. |
+| WS-23 | Assess the reliability of data by comparing it with other sources, including published science | covered | skills/processing#compare-your-results-with-other-sources |  |
 | WS-24 | Identify patterns and relationships in graphs, keys, models, diagrams, tables and spreadsheets | covered | skills/processing#describing-a-trend |  |
 | WS-25 | Identify data that supports or refutes a testable statement or proposed solution | covered | skills/processing#part-1-how-do-our-results-relate-to-our-aim-or-hypothesis |  |
 | WS-26 | Use scientific understanding to draw conclusions from student data and secondary sources | covered | skills/processing#conclusion |  |
@@ -44,19 +44,19 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | WS-29 | Identify problems and devise possible strategies or solutions | covered | skills/problem-solving#the-problem-solving-cycle |  |
 | WS-30 | Use strategies to suggest solutions to a familiar problem | covered | skills/problem-solving#thinking-tools |  |
 | WS-31 | Use given evaluation criteria to select optimal solutions | covered | skills/problem-solving#design-problems-the-engineering-design-process |  |
-| WS-32 | Identify cause-and-effect relationships and develop models to explain phenomena | thin | skills/problem-solving#things-that-happen-together | Cause and effect is covered. Developing models is not (see Data science 1). |
+| WS-32 | Identify cause-and-effect relationships and develop models to explain phenomena | covered | skills/data-science#what-is-a-scientific-model |  |
 | WS-33 | Evaluate the suitability of strategies for solving a problem using given criteria | covered | skills/problem-solving#design-problems-the-engineering-design-process |  |
 | WS-34 | Present findings in a range of communication forms using scientific terms, diagrams and graphs | covered | skills/presenting#science-reports |  |
 | WS-35 | Create written texts using conventional scientific text structures | covered | skills/presenting#written-reports |  |
-| OTU-01 | Purpose of science is to build knowledge of the world and Universe through observation, experiment and analysis | missing |  | No page says what science is for. A short "What is science?" section on the Skills home page would fit. |
-| OTU-02 | Scientific knowledge sits in branches (biology, chemistry, physics, geology) and is interdisciplinary | thin | skills/index#good-lab-practices | The site is organised by branch, but nothing explains the branches or that they overlap. |
-| OTU-03 | Scientific research is usually collaborative and builds on others' work | missing |  |  |
-| OTU-04 | Theories and laws are based on repeated experiments and observations | missing |  | Also needed for Data science 1 (how theories come from models). |
+| OTU-01 | Purpose of science is to build knowledge of the world and Universe through observation, experiment and analysis | covered | skills/how-science-works#what-science-is-for |  |
+| OTU-02 | Scientific knowledge sits in branches (biology, chemistry, physics, geology) and is interdisciplinary | covered | skills/how-science-works#the-branches-of-science |  |
+| OTU-03 | Scientific research is usually collaborative and builds on others' work | covered | skills/how-science-works#scientists-work-together |  |
+| OTU-04 | Theories and laws are based on repeated experiments and observations | covered | skills/how-science-works#theories-and-laws |  |
 | OTU-05 | Practising science means using the Working scientifically processes | covered | skills/index#perceiving-make-observations |  |
-| OTU-06 | Use analogue and digital measuring devices and compare range, sensitivity and accuracy | thin | skills/using-equipment#reading-meters | Analogue and digital meters are covered. Comparing range, sensitivity and accuracy is not. |
-| OTU-07 | Compare accuracy and reliability of senses with measuring equipment | thin | skills/perceiving#two-kinds-of-observation | Qualitative and quantitative observations are covered. Comparing senses against instruments for accuracy and reliability is not. |
+| OTU-06 | Use analogue and digital measuring devices and compare range, sensitivity and accuracy | covered | skills/using-equipment#comparing-measuring-devices |  |
+| OTU-07 | Compare accuracy and reliability of senses with measuring equipment | covered | skills/perceiving#senses-or-measuring-tools |  |
 | OTU-08 | Explain how observations lead to inferences and testable predictions | covered | skills/proposing#making-an-inference |  |
-| OTU-09 | Explore different approaches scientists use, including controlled experiments | missing |  | Only the controlled experiment is taught. Other approaches (fieldwork, modelling, observation-only studies) are not. |
+| OTU-09 | Explore different approaches scientists use, including controlled experiments | covered | skills/how-science-works#different-ways-of-doing-science |  |
 | OTU-10 | Follow instructions to safely investigate how changing the independent variable changes the dependent variable | covered | skills/planning#variables |  |
 | OTU-11 | Make a series of observations over time using scientific tools | practical |  | Practical. |
 | OTU-12 | Tabulate and graph data to identify trends, patterns and relationships and draw conclusions | covered | skills/processing#graphing |  |
@@ -176,19 +176,19 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | CH-19 | Recognise that the law of superposition gives the relative age of rock strata | covered | earth-and-space/rock-cycle#the-law-of-superposition |  |
 | CH-20 | Describe the elemental composition of Earth and one other planet | covered | earth-and-space/rock-cycle#what-is-earth-made-of |  |
 | CH-21 | Observe or design a chain reaction machine to represent energy stores and transfers | practical |  | Practical. The Energy page has a short section on chain reaction machines. |
-| DS-01 | Examine a range of data sources and their applications | missing |  | Data science focus area is not covered on the site. |
-| DS-02 | Examine the digital footprint of online activities and safe engagement with digital systems | missing |  |  |
-| DS-03 | Recognise data science as an interdisciplinary field using statistics, scientific methods and algorithms | missing |  |  |
-| DS-04 | Compare scientific inquiry with non-scientific approaches | thin | skills/problem-solving#five-questions-to-ask-about-any-claim | Evaluating claims is covered. Scientific versus non-scientific inquiry is not framed. |
-| DS-05 | Identify that a scientific model is a representation based on data and observations | missing |  |  |
-| DS-06 | Identify examples of types of models used by scientists | missing |  |  |
-| DS-07 | Analyse a model to identify data and trends and generate predictions | missing |  |  |
-| DS-08 | Identify that computer-based models simulate phenomena and let variables be changed | missing |  |  |
-| DS-09 | Identify the data and observations scientists use to develop a model | missing |  |  |
-| DS-10 | Outline how scientists develop workable theories from models | missing |  |  |
-| DS-11 | Formulate scientific questions that can be addressed with data | thin | skills/proposing#asking-a-good-question | Asking testable questions is covered. Questions answerable with data (datasets) are not. |
+| DS-01 | Examine a range of data sources and their applications | covered | skills/data-science#where-does-scientific-data-come-from |  |
+| DS-02 | Examine the digital footprint of online activities and safe engagement with digital systems | covered | skills/data-science#safe-use-of-data-online-your-digital-footprint |  |
+| DS-03 | Recognise data science as an interdisciplinary field using statistics, scientific methods and algorithms | covered | skills/data-science#what-is-data-science |  |
+| DS-04 | Compare scientific inquiry with non-scientific approaches | covered | skills/how-science-works#scientific-and-non-scientific-ways-of-finding-out |  |
+| DS-05 | Identify that a scientific model is a representation based on data and observations | covered | skills/data-science#what-is-a-scientific-model |  |
+| DS-06 | Identify examples of types of models used by scientists | covered | skills/data-science#types-of-models |  |
+| DS-07 | Analyse a model to identify data and trends and generate predictions | covered | skills/data-science#analysing-a-model |  |
+| DS-08 | Identify that computer-based models simulate phenomena and let variables be changed | covered | skills/data-science#computer-models |  |
+| DS-09 | Identify the data and observations scientists use to develop a model | covered | skills/data-science#from-model-to-theory |  |
+| DS-10 | Outline how scientists develop workable theories from models | covered | skills/data-science#from-model-to-theory |  |
+| DS-11 | Formulate scientific questions that can be addressed with data | covered | skills/data-science#asking-questions-that-data-can-answer |  |
 | DS-12 | Run repeated trials, compare mean and range across groups, and discuss accuracy and reliability | covered | skills/processing#can-we-trust-our-results |  |
 | DS-13 | Analyse student datasets for patterns and test consistency with a prediction | covered | skills/processing#describing-a-trend |  |
 | DS-14 | Create a model that explains an observable phenomenon | practical |  | Practical. |
 
-**Totals:** covered 126, thin 12, missing 18, practical 21 (177 content points).
+**Totals:** covered 149, practical 21, missing 5, thin 2 (177 content points).

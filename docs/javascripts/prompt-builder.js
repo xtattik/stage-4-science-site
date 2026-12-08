@@ -290,6 +290,7 @@
           points: [
             "Make careful observations using your senses and measuring tools.",
             "Tell qualitative observations (descriptions) from quantitative observations (measurements).",
+            "Compare what your senses can tell you with what measuring tools can tell you.",
             "Turn observations into questions that could be investigated."
           ]
         },
@@ -330,7 +331,7 @@
           points: [
             "Clean your data (spot outliers) and calculate the mean, median, mode and range.",
             "Choose the right type of graph, put the variables on the correct axes, and draw a line of best fit.",
-            "Explain accuracy, reliability and validity, and use them to decide whether you can trust your results.",
+            "Explain accuracy, reliability and validity, and compare your results with published values (percentage difference) to decide whether you can trust them.",
             "Write a discussion that links the results to the aim or hypothesis, and a conclusion."
           ]
         },
@@ -350,7 +351,28 @@
           branch: "Skills",
           points: [
             "Write a science report in the right order: title, aim, hypothesis, equipment, method, results, discussion and conclusion.",
-            "Present your work as a poster or a slideshow in a clear and honest way."
+            "Present your work as a poster or a slideshow in a clear and honest way.",
+            "Acknowledge your sources with a reference, and avoid plagiarism."
+          ]
+        },
+        {
+          code: "skills/how-science-works",
+          name: "How science works",
+          branch: "Skills",
+          points: [
+            "Explain what science is for and how the branches of science overlap.",
+            "Describe how scientists collaborate, and the different approaches they use, including fieldwork and models.",
+            "Tell a scientific theory from a law, and scientific inquiry from non-scientific approaches."
+          ]
+        },
+        {
+          code: "skills/data-science",
+          name: "Data science and models",
+          branch: "Skills",
+          points: [
+            "Describe data science and where scientific data comes from, and find information in tables, graphs, flow charts and databases.",
+            "Explain what a digital footprint is and how to stay safe online.",
+            "Identify the types of scientific model, analyse a model to make a prediction, and describe how a model can become a theory."
           ]
         },
         {
@@ -370,6 +392,7 @@
           points: [
             "Measure liquids with the right piece of equipment, reading the meniscus at eye level.",
             "Measure mass with a balance (using tare) and length with a ruler, and choose the best tool for the job.",
+            "Read a thermometer correctly, and compare measuring devices by range, sensitivity and accuracy.",
             "Set up and use a power pack and meters (ammeter, voltmeter, multimeter), and use Bunsen burners and hot plates safely."
           ]
         }

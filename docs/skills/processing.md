@@ -266,6 +266,28 @@ Think of it like building a Lego castle. If you use unreliable bricks that somet
 
 **Remember:** perfect reliability is rare, like always getting strikes in bowling. But like bowling a decent score consistently, small variations don't mean the game isn't fun or informative!
 
+### Compare your results with other sources
+
+Another good way to judge your results is to compare them with **other sources**. If other people's results agree with yours, it is more likely that your results are reliable.
+
+- **Other groups in your class** who did the same experiment. Are their results close to yours? If one group is very different, check what they did differently.
+- **Published values** in a reliable source, such as a science textbook, a government or university website, or a museum. For example, the density of water is about 1 g/mL, and the boiling point of pure water is 100 °C at sea level.
+- **Published science.** Look for an experiment on the same topic that a scientist has done, and see whether your trend matches theirs.
+
+If your result is different, don't just ignore it, and don't change your numbers. Instead, write in your discussion **how** it is different and think about **why**. Maybe your equipment was not accurate, or a variable changed, or the published value was found under different conditions.
+
+You can work out how far off you are with a **percentage difference**:
+
+\[ \text{percentage difference} = \frac{|\text{your result} - \text{published value}|}{\text{published value}} \times 100 \]
+
+**Worked example:** A group finds that aluminium has a density of 2.9 g/cm³. The published value is 2.7 g/cm³.
+
+\( \text{difference} = 2.9 - 2.7 = 0.2 \) g/cm³
+
+\( \text{percentage difference} = 0.2 \div 2.7 \times 100 = 7.4\% \)
+
+A difference of about 7% is quite small. It suggests the method was reasonably accurate, but you should still say what might have caused the small difference.
+
 ### Validity
 
 Imagine you're playing detective, trying to solve a mystery. You gather clues: fingerprints, witness statements, maybe even a suspicious-looking feather. But what if those clues don't actually lead you to the culprit? That's like **validity** in science experiments.
@@ -338,3 +360,4 @@ Using our tomato plant and fertiliser example, an appropriate conclusion could r
 | Precision | How close repeated measurements within one experiment are to each other (internal reliability). |
 | Validity | Whether your experiment measures what you meant it to measure. |
 | Conclusion | A short final statement that sums up your investigation and refers back to your aim or hypothesis. |
+| Percentage difference | How far your result is from a published value, as a percentage of the published value. |

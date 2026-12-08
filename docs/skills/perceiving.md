@@ -33,6 +33,22 @@ There are two general categories of observation:
   <figcaption>Qualitative (words) and quantitative (numbers) observations of the same tomato.</figcaption>
 </figure>
 
+## Senses or measuring tools?
+
+Your senses are very good at noticing that something has changed, but they are not good at measuring **how much**. Measuring tools are usually more **accurate** (closer to the true value) and more **reliable** (they give the same answer each time you repeat the measurement).
+
+**Try this thought experiment.** Put one hand in a bowl of cold water, and one hand in a bowl of hot water. Wait a minute. Now put both hands into a bowl of lukewarm water. The hand that was in the cold water says the lukewarm water is **warm**. The hand that was in the hot water says it is **cool**. Your senses gave two different answers about the same water! A thermometer would give you one answer.
+
+| | Senses | Measuring tools |
+| --- | --- | --- |
+| **Accuracy** | Often poor. They are easily fooled (as in the two-hand test). | Usually good, if the tool is used and read correctly. |
+| **Reliability** | Different people sense different things, and the same person can change from day to day. | Different people get similar results. |
+| **What they can detect** | Only a narrow range. You can't see ultraviolet light, hear very high sounds or sense magnetic fields. | Many tools detect what we can't (for example thermometers, meters, microscopes and Geiger counters). |
+| **Results** | Mostly qualitative (words). | Quantitative (numbers with units). |
+| **Good for** | Quick checks, noticing changes, smells and tastes (never taste in the lab!). | Comparing, recording and sharing results. |
+
+Good scientists use **both**. Your senses notice the unexpected, and measuring tools then check it. See [Using equipment](using-equipment.md) for how to use the common tools.
+
 ## From observations to questions
 
 Observations lead into questions. Have you ever noticed something and thought "Why did it do that?" or "How does it get to that stage?" If so, you've just hit the start of a scientific journey.
@@ -47,3 +63,5 @@ Many people decide not to take that journey. But if you do, you move on to the n
 | Observation | Something you notice using your senses or measuring tools. |
 | Qualitative | Recorded in words or images only. |
 | Quantitative | Involving measurements, stated in numbers. |
+| Accuracy | How close a measurement is to the true value. |
+| Reliability | How consistent repeated measurements are. |

@@ -59,6 +59,13 @@ The eighth P is **Precautions**: the steps you take to keep yourself and others 
 
 [Go to Lab safety](lab-safety.md)
 
+## Thinking like a scientist
+
+Behind every investigation is a bigger picture. These two pages explain how science works as a whole, and how scientists use data and models.
+
+- [How science works](how-science-works.md): what science is for, the branches of science, how scientists collaborate, the different ways of doing science, and the difference between a theory and a law.
+- [Data science and models](data-science.md): where scientific data comes from, how to find information in different sources, staying safe with your digital footprint, and how models help scientists explain and predict.
+
 ## Good lab practices
 
 Good scientists also work safely and use their equipment properly. These two pages are your guide to doing both.

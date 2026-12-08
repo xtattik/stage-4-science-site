@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">What data science is</title>
+  <desc id="d">Three overlapping circles: statistics, science methods and computing. Data science is where they all meet.</desc>
+  <rect width="860" height="470" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Data science combines three fields</text>
+<circle cx="330" cy="180" r="130" fill="#2e7d32" opacity="0.22" stroke="#2e7d32" stroke-width="3"/>
+<circle cx="530" cy="180" r="130" fill="#1565c0" opacity="0.22" stroke="#1565c0" stroke-width="3"/>
+<circle cx="430" cy="330" r="130" fill="#ef6c00" opacity="0.22" stroke="#ef6c00" stroke-width="3"/>
+<text x="250" y="130" font-size="18" font-weight="800" fill="#2e7d32" text-anchor="middle">Statistics</text>
+<text x="250" y="150" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="middle">Maths for finding</text>
+<text x="250" y="166" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="middle">patterns in numbers</text>
+<text x="610" y="130" font-size="18" font-weight="800" fill="#1565c0" text-anchor="middle">Science methods</text>
+<text x="610" y="150" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="middle">Questions, evidence,</text>
+<text x="610" y="166" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="middle">fair tests</text>
+<text x="430" y="425" font-size="18" font-weight="800" fill="#ef6c00" text-anchor="middle">Computing</text>
+<text x="430" y="443" font-size="12.5" font-weight="400" fill="#455a64" text-anchor="middle">Algorithms to handle large amounts of data</text>
+<text x="430" y="232" font-size="19" font-weight="800" fill="#37474f" text-anchor="middle">Data science</text>
+<text x="430" y="252" font-size="12.5" font-weight="600" fill="#37474f" text-anchor="middle">is where all</text>
+<text x="430" y="268" font-size="12.5" font-weight="600" fill="#37474f" text-anchor="middle">three meet</text>
+</svg>

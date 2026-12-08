@@ -152,6 +152,38 @@ Lay a piece of string along the curve and mark where it ends. Then straighten th
 
 Always use the **same unit** for all the measurements in one experiment. Don't mix cm and mm in the same column!
 
+## Measuring temperature
+
+**Temperature** tells us how hot or cold something is. It is measured in degrees Celsius (°C) with a **thermometer**. Laboratories usually have two types:
+
+- **Liquid-in-glass thermometers** have a bulb of coloured alcohol at the bottom of a thin glass tube. When it gets warmer, the liquid expands and rises up the tube.
+- **Digital thermometers** have a metal probe, and show the temperature on a screen.
+
+### Reading a thermometer
+
+1. Find the **scale** and work out what **each small mark is worth**. Look at the numbers on two marks that are labelled, and count the spaces between them. If there are 10 spaces between 20 °C and 30 °C, each mark is **1 °C**. If there are 5 spaces, each is 2 °C.
+2. Wait until the liquid **stops moving** (or the digital reading stops changing). This can take about 30 seconds.
+3. Read with your **eye level with the top of the liquid**, to avoid parallax error (reading from a different angle makes the liquid look higher or lower than it is).
+4. Read the top of the liquid and write down the value with its unit, for example 26 °C. For a liquid-in-glass thermometer you can estimate **half** a division.
+
+<figure markdown="span">
+  ![A liquid-in-glass thermometer with the scale from 20 to 30 degrees Celsius. The liquid is level with the mark for 26 degrees. An eye is level with the top of the liquid](../images/skills/using-equipment/reading-thermometer.svg)
+  <figcaption>Reading a thermometer: work out what each mark is worth, and read at eye level.</figcaption>
+</figure>
+
+### Using a thermometer
+
+- Put the bulb (or probe) **in the middle of the liquid**. Do not let it touch the bottom or sides of the container, because the glass can be hotter or colder than the liquid.
+- **Do not use a thermometer to stir.** It can break. Use a stirring rod.
+- Do not lift the thermometer out of the liquid to read it. The temperature will change straight away.
+- Do not use it for temperatures above its top mark.
+- If a thermometer breaks, tell your teacher. Do not touch the pieces.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Temperature and heat are the same thing.
+
+    **Actually:** **Temperature** is how hot something is. **Heat** is the energy that moves from something hotter to something colder (see [Energy](../physics/energy.md)). A bath of warm water and a cup of warm water can have the same temperature, but the bath has much more thermal energy.
+
 ## Using power packs and accessories
 
 A **power pack** plugs into the wall and turns the dangerous 230 V mains electricity into a **low, safe voltage** (usually 2-12 V) for experiments. Most can supply both **DC** (one direction, like a battery) and **AC** (switching back and forth). Unless your method says otherwise, use **DC**.
@@ -242,6 +274,27 @@ Always record the reading with its unit, and the range you used.
   <figcaption>An analogue ammeter (left) and a digital multimeter (right).</figcaption>
 </figure>
 
+## Comparing measuring devices
+
+Before you start an investigation, you may have a choice of tools that measure the same thing (for example a 100 mL measuring cylinder and a 10 mL one). To pick the best one, compare three features:
+
+- **Range:** the smallest and biggest values it can measure. A 30 cm ruler cannot measure the length of a classroom.
+- **Sensitivity:** the smallest change it can show. A ruler marked in millimetres is more sensitive than one marked only in centimetres. A device that shows to two decimal places is more sensitive than one that shows to one.
+- **Accuracy:** how close the reading is to the true value. A tool can be sensitive but still not accurate, for example if it has not been zeroed or calibrated.
+
+| Tool | Range | Sensitivity | Good for |
+| --- | --- | --- | --- |
+| 10 mL measuring cylinder | 0 to 10 mL | 0.2 mL (or finer) | Small amounts, with good detail |
+| 100 mL measuring cylinder | 0 to 100 mL | 1 mL | Bigger amounts, but less detail |
+| 30 cm ruler | 0 to 30 cm | 1 mm | Pencils, books and small objects |
+| Trundle wheel | Up to hundreds of metres | About 10 cm | Long distances, like a school oval |
+| Analogue scale (needle) | Up to a few kg | About 10 g, and hard to read | Rough checks |
+| Digital balance | 0 to 500 g | 0.01 g | Small masses, with good detail |
+
+**Analogue and digital devices.** An analogue device (with a needle or a marked scale) shows the measurement as a **position**. You have to read it carefully, and you can estimate between the marks. A digital device shows the measurement as **numbers**. It is quicker and easier to read, and two people will read the same number. But a digital device may show lots of digits that are not all accurate, and its battery can go flat.
+
+The best choice depends on the job. Choose a tool with a **range** that fits your measurements, the highest **sensitivity** that you need, and check it is **accurate** by testing it on something with a known value.
+
 ## Using heating equipment
 
 Read [Lab safety](lab-safety.md) before you heat anything.
@@ -307,3 +360,6 @@ Remember: hot plates are slower to change temperature than Bunsen burners. They 
 | Multimeter | A meter that can measure current, voltage and resistance. |
 | Range | The span of values a meter can show on one setting. |
 | Safety flame | The yellow Bunsen flame, which is easy to see when you aren't heating anything. |
+| Thermometer | A tool that measures temperature. |
+| Sensitivity | The smallest change that a measuring tool can show. |
+| Accuracy | How close a measurement is to the true value. |

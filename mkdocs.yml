@@ -70,6 +70,9 @@ nav:
           - Processing: skills/processing.md
           - Problem solving: skills/problem-solving.md
           - Presenting: skills/presenting.md
+      - Thinking like a scientist:
+          - How science works: skills/how-science-works.md
+          - Data science and models: skills/data-science.md
       - Good lab practices:
           - Lab safety: skills/lab-safety.md
           - Using equipment: skills/using-equipment.md
