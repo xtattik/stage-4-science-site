@@ -70,21 +70,21 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | FOR-01 | Explain forces as direct (contact) or indirect (non-contact) | covered | physics/forces#what-is-a-force |  |
 | FOR-02 | Investigate the effects of direct and indirect forces | practical |  | Practical. |
 | FOR-03 | Use force diagrams to model balanced and unbalanced forces | covered | physics/forces#drawing-forces |  |
-| FOR-04 | Analyse force diagrams to make predictions | thin | physics/forces#unbalanced-forces | Diagrams are drawn and read, but there is no practice predicting motion from a force diagram. |
+| FOR-04 | Analyse force diagrams to make predictions | covered | physics/forces#predicting-motion-from-the-forces |  |
 | FOR-05 | Examine the relationship between force and energy | covered | physics/energy#energy-and-forces |  |
 | FOR-06 | Describe the electrostatic and gravitational forces between objects | covered | physics/forces#gravity |  |
 | FOR-07 | Use forces to describe the motion of objects in orbit | covered | earth-and-space/space#gravity-and-orbits |  |
-| FOR-08 | Define weight force as mass times the acceleration due to gravity (F = mg) | thin | earth-and-space/space#mass-and-weight | Mass and weight are covered. The equation F = mg and g are not. |
-| FOR-09 | Calculate with F = mg to solve for unknowns | missing |  | Needs worked examples (Newtons, g = 9.8 N/kg). |
+| FOR-08 | Define weight force as mass times the acceleration due to gravity (F = mg) | covered | physics/forces#gravity |  |
+| FOR-09 | Calculate with F = mg to solve for unknowns | covered | physics/forces#gravity | Two worked examples. Solving for mass or g is not shown. |
 | FOR-10 | Describe how magnets attract or repel by polarity | covered | physics/forces#magnetic-force |  |
 | FOR-11 | Investigate the effect of distance on a magnet | practical |  | Practical. |
 | FOR-12 | Observe and map magnetic fields of magnets | covered | physics/forces#magnetic-force | Field lines and iron filings are shown. The mapping practical is Canvas. |
-| FOR-13 | Construct electromagnets and compare their strength | missing |  | Electromagnetism is mentioned as a force but electromagnets are not covered. |
-| FOR-14 | Explore the role of simple machines, past and present, in everyday life | missing |  |  |
+| FOR-13 | Construct electromagnets and compare their strength | covered | physics/forces#electromagnets | The three ways to strengthen one are covered. Building and comparing is a practical. |
+| FOR-14 | Explore the role of simple machines, past and present, in everyday life | covered | physics/simple-machines#simple-machines-past-and-present |  |
 | FOR-15 | Investigate the action of forces using simple machines | practical |  | Practical. |
-| FOR-16 | Investigate how levers and pulleys change the force needed for a task | missing |  | Whole simple-machines topic is missing. |
-| FOR-17 | Identify examples of First Nations application of knowledge about forces | missing |  | First Nations content needed (for example spear throwers, boomerangs). |
-| FOR-18 | Investigate how simple machines solve everyday problems | missing |  |  |
+| FOR-16 | Investigate how levers and pulleys change the force needed for a task | covered | physics/simple-machines#levers | Levers and pulleys are explained. The investigation itself is a practical. |
+| FOR-17 | Identify examples of First Nations application of knowledge about forces | thin | physics/simple-machines#first-nations-australians-and-simple-machines | Woomera, digging stick, stone axe and boomerang are included as starting examples. Needs checking against community sources before it is relied on. |
+| FOR-18 | Investigate how simple machines solve everyday problems | covered | physics/simple-machines#what-is-a-simple-machine |  |
 | FOR-19 | Investigate forces and magnetism in familiar contexts | covered | physics/forces#contact-forces |  |
 | CC-01 | Describe the characteristics of living things | covered | biology/living-things#is-it-alive |  |
 | CC-02 | Discuss the role and importance of classification | covered | biology/classification#why-classify |  |
@@ -191,4 +191,4 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | DS-13 | Analyse student datasets for patterns and test consistency with a prediction | covered | skills/processing#describing-a-trend |  |
 | DS-14 | Create a model that explains an observable phenomenon | practical |  | Practical. |
 
-**Totals:** covered 94, thin 30, missing 32, practical 21 (177 content points).
+**Totals:** covered 101, thin 29, missing 26, practical 21 (177 content points).

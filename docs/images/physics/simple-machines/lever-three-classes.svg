@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The three classes of lever</title>
+  <desc id="d">Three lever diagrams. In a first class lever the fulcrum is in the middle, with load and effort at the ends. In a second class lever the load is in the middle, with the fulcrum at one end and the effort at the other. In a third class lever the effort is in the middle, with the fulcrum at one end and the load at the other.</desc>
+  <rect width="860" height="520" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">The three classes of lever</text>
+<rect x="30" y="56" width="260" height="420" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="160" y="90" font-size="19" font-weight="800" fill="#2e7d32" text-anchor="middle">1st class lever</text>
+<text x="160" y="112" font-size="14" font-weight="600" fill="#455a64" text-anchor="middle">Fulcrum in the middle</text>
+<rect x="55" y="270" width="210" height="12" rx="4" fill="#8d6e63"/>
+<path d="M75.0 190.0L75.0 254.0" stroke="#c62828" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M75.0 266.0L68.4 254.0L81.6 254.0z" fill="#c62828"/>
+<path d="M245.0 190.0L245.0 254.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M245.0 266.0L238.4 254.0L251.6 254.0z" fill="#1565c0"/>
+<polygon points="160,284 144,320 176,320" fill="#90a4ae" stroke="#546e7a" stroke-width="2"/><text x="160" y="338" font-size="12" font-weight="700" fill="#546e7a" text-anchor="middle">Fulcrum</text>
+<text x="75" y="180" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Load</text>
+<text x="245" y="180" font-size="13" font-weight="800" fill="#1565c0" text-anchor="middle">Effort</text>
+<text x="160" y="420" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="middle">Examples:</text>
+<text x="160" y="440" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">Seesaw, scissors, crowbar</text>
+<rect x="310" y="56" width="260" height="420" rx="14" fill="#fff" stroke="#1565c0" stroke-width="3"/>
+<text x="440" y="90" font-size="19" font-weight="800" fill="#1565c0" text-anchor="middle">2nd class lever</text>
+<text x="440" y="112" font-size="14" font-weight="600" fill="#455a64" text-anchor="middle">Load in the middle</text>
+<rect x="335" y="270" width="210" height="12" rx="4" fill="#8d6e63"/>
+<path d="M420.0 190.0L420.0 254.0" stroke="#c62828" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M420.0 266.0L413.4 254.0L426.6 254.0z" fill="#c62828"/>
+<path d="M525.0 360.0L525.0 298.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M525.0 286.0L531.6 298.0L518.4 298.0z" fill="#1565c0"/>
+<polygon points="339,284 323,320 355,320" fill="#90a4ae" stroke="#546e7a" stroke-width="2"/><text x="339" y="338" font-size="12" font-weight="700" fill="#546e7a" text-anchor="middle">Fulcrum</text>
+<text x="420" y="180" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Load</text>
+<text x="525" y="378" font-size="13" font-weight="800" fill="#1565c0" text-anchor="middle">Effort</text>
+<text x="440" y="420" font-size="13" font-weight="800" fill="#1565c0" text-anchor="middle">Examples:</text>
+<text x="440" y="440" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">Wheelbarrow, nutcracker, bottle opener</text>
+<rect x="590" y="56" width="260" height="420" rx="14" fill="#fff" stroke="#ef6c00" stroke-width="3"/>
+<text x="720" y="90" font-size="19" font-weight="800" fill="#ef6c00" text-anchor="middle">3rd class lever</text>
+<text x="720" y="112" font-size="14" font-weight="600" fill="#455a64" text-anchor="middle">Effort in the middle</text>
+<rect x="615" y="270" width="210" height="12" rx="4" fill="#8d6e63"/>
+<path d="M805.0 190.0L805.0 254.0" stroke="#c62828" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M805.0 266.0L798.4 254.0L811.6 254.0z" fill="#c62828"/>
+<path d="M700.0 360.0L700.0 298.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M700.0 286.0L706.6 298.0L693.4 298.0z" fill="#1565c0"/>
+<polygon points="619,284 603,320 635,320" fill="#90a4ae" stroke="#546e7a" stroke-width="2"/><text x="619" y="338" font-size="12" font-weight="700" fill="#546e7a" text-anchor="middle">Fulcrum</text>
+<text x="805" y="180" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Load</text>
+<text x="700" y="378" font-size="13" font-weight="800" fill="#1565c0" text-anchor="middle">Effort</text>
+<text x="720" y="420" font-size="13" font-weight="800" fill="#ef6c00" text-anchor="middle">Examples:</text>
+<text x="720" y="440" font-size="12" font-weight="400" fill="#455a64" text-anchor="middle">Tweezers, fishing rod, your forearm</text>
+<text x="430" y="500" font-size="14" font-weight="600" fill="#455a64" text-anchor="middle">Memory trick: 1, 2, 3 = F, L, E. The part in the middle goes Fulcrum, Load, Effort.</text>
+</svg>

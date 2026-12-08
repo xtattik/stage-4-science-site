@@ -72,6 +72,21 @@ Forces can change an object's shape too. Balanced forces can do this as well. Fo
 
 <p class="video-caption">🎥 <strong>Balanced and Unbalanced Forces</strong> (FuseSchool; 2:35)</p>
 
+### Predicting motion from the forces
+
+You can predict what will happen to an object by adding up the forces on it. The overall force is called the **net force**.
+
+1. Find the forces that act in the **same** direction and add them together.
+2. Do the same for the forces in the **opposite** direction.
+3. Subtract the smaller total from the larger one. The result is the net force, and it points the same way as the bigger side.
+
+If the net force is **zero**, the forces are balanced. An object that is still stays still, and an object that is moving keeps moving at the **same speed in the same direction**. If the net force is **not zero**, the object speeds up when the net force points the way it is moving, and slows down when the net force points against its motion.
+
+<figure markdown="span">
+  ![Three cars with force arrows: 600 N forward and 600 N friction gives a net force of 0 N and steady speed; 800 N forward and 500 N friction gives 300 N forward and speeding up; 200 N forward and 700 N friction gives 500 N backwards and slowing down](../images/physics/forces/predict-motion-net-force.svg)
+  <figcaption>Add up the forces, find the difference, and predict the motion.</figcaption>
+</figure>
+
 ## Drawing and measuring forces
 
 ### Drawing forces
@@ -316,6 +331,42 @@ Weight also depends on where you are, because the gravity on each planet and moo
 
 Of all the planets in the solar system, Jupiter has the strongest gravity (about 2.5 times Earth's). Mercury has only about one-third of Earth's gravity. Venus, Saturn, Uranus and Neptune all have gravity roughly the same as Earth's.
 
+**Calculating weight: F = mg**
+
+We can work out an object's weight from its mass and the **gravitational field strength** of the planet it is on. This number tells you how many newtons of gravity pull on each kilogram of mass. It is written as **g**, and it is measured in **newtons per kilogram (N/kg)**.
+
+\[ F_g = m \times g \]
+
+- \(F_g\) is the weight force, in newtons (N)
+- \(m\) is the mass, in kilograms (kg)
+- \(g\) is the gravitational field strength, in N/kg
+
+On Earth's surface, \(g\) is about **9.8 N/kg**. Every kilogram of mass is pulled down with about 9.8 N of force. (You will often see 10 N/kg used to make the maths quicker.)
+
+| Place | g (N/kg) |
+| --- | --- |
+| Earth | 9.8 |
+| Moon | 1.6 |
+| Mars | 3.7 |
+| Jupiter | 24.8 |
+
+**Worked example 1:** What is the weight of a 5 kg bag of rice on Earth?
+
+\( F_g = m \times g = 5 \times 9.8 = 49 \) N
+
+**Worked example 2:** What is the weight of the same bag of rice on the Moon?
+
+\( F_g = 5 \times 1.6 = 8 \) N
+
+The bag has the same **mass** (5 kg) in both places, but its **weight** changes because gravity is different.
+
+<figure markdown="span">
+  ![A 60 kg person on Earth with weight 60 times 9.8 equals 588 newtons, and on the Moon with weight 60 times 1.6 equals 96 newtons](../images/physics/forces/weight-earth-vs-moon.svg)
+  <figcaption>Same mass, different weight: the weight is mass × g, so it depends on the planet.</figcaption>
+</figure>
+
+When a scientist says "weight", they mean this force in newtons. In everyday life we say things like "I weigh 60 kilograms", but kilograms measure **mass**. The bathroom scale does a quick calculation for you.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Mass and weight are the same thing.
 
@@ -381,6 +432,38 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
 
 <p class="video-caption">🎥 <strong>Magnets for Kids</strong> (Learn Bright; 5:45)</p>
 
+#### Electromagnets
+
+A magnet does not have to be made of a magnetic material. An **electromagnet** is a magnet that works only when an electric current flows. It is made by wrapping a coil of wire around an iron core, such as a nail, and connecting the wire to a battery or power supply.
+
+An electric current always makes a magnetic field around the wire. Coiling the wire packs these fields together so they add up. Switch the current off and the magnetism almost disappears. That is what makes electromagnets so useful: you can turn them on and off, and change their strength.
+
+You can make an electromagnet **stronger** by:
+
+- adding more turns of wire to the coil
+- increasing the current (for example, using more cells)
+- putting an iron core inside the coil
+
+<figure markdown="span">
+  ![An iron nail wrapped in a coil of wire connected to a battery, with paperclips hanging from the nail and three boxes: more turns, more current and an iron core each make the electromagnet stronger](../images/physics/forces/electromagnet.svg)
+  <figcaption>An electromagnet: a coil of wire, a current, and an iron core.</figcaption>
+</figure>
+
+Electromagnets are used in scrapyard cranes that lift cars, electric doorbells and locks, speakers, MRI scanners, and maglev trains.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The battery makes an electromagnet magnetic, so the battery must be a magnet.
+
+    **Actually:** The battery only supplies the **current**. It is the moving charge in the coil that makes the magnetic field. The iron core just makes that field stronger.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cxELqN7wjS0?rel=0" title="How does an Electromagnet Work? (Science Buddies)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How does an Electromagnet Work?</strong> (Science Buddies; 2:56)</p>
+
+### The forces inside atoms
+
+The forces so far all act on things you can see. Two more forces act deep inside atoms.
+
 ??? extension "Extension: the strong nuclear force"
 
     You are made of atoms, and so is everything else. (Check out [Atoms and elements](../chemistry/atoms-and-elements.md) if you need a reminder.) Atoms have two main regions. The **nucleus** contains protons and neutrons, which are together called **nucleons**. Electrons move around the outside in clouds.
@@ -431,7 +514,10 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
 | Normal force | The push of a surface on an object resting on it, at right angles to the surface. |
 | Field | An invisible area around an object in which its force can be felt. |
 | Gravity | A force that pulls objects with mass towards each other. |
+| Net force | The overall force on an object after all the forces are added up, taking direction into account. |
 | Weight | The force of gravity pulling on a mass, measured in newtons. |
+| Gravitational field strength (g) | The weight force on each kilogram of mass, in N/kg. On Earth it is about 9.8 N/kg. |
+| Electromagnet | A magnet made by passing an electric current through a coil of wire, usually around an iron core. |
 | Electromagnetic force | The force between electric charges and between magnets. It has two parts, electrostatic and magnetic. |
 | Electrostatic force | The force between electric charges that are not moving. |
 | Magnetic force | The force between magnets, and between magnets and magnetic materials. |
@@ -440,3 +526,10 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
 | Strong nuclear force | The very strong, short-range force that holds nucleons (and the quarks inside them) together. |
 | Nucleon | A proton or a neutron in the nucleus of an atom. |
 | Weak nuclear force | A nuclear force involved in radioactive decay. |
+
+## Explore more
+
+- 🖥️ PhET: [Forces and Motion: Basics](https://phet.colorado.edu/en/simulations/forces-and-motion-basics). Push a crate with different forces and see the net force change its motion.
+- 🖥️ PhET: [Friction](https://phet.colorado.edu/en/simulations/friction). Rub surfaces together and watch the particles heat up.
+- 🖥️ PhET: [Gravity Force Lab: Basics](https://phet.colorado.edu/en/simulations/gravity-force-lab-basics). Change the masses and distance to see how the gravitational force changes.
+- 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.

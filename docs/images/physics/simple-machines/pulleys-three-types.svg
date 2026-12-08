@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Three kinds of pulley</title>
+  <desc id="d">A fixed pulley only changes the direction of the force, so the effort equals the 100 newton load. A movable pulley has two ropes sharing the load, so the effort is 50 newtons but the rope is pulled twice as far. A block and tackle has four ropes sharing the load, so the effort is 25 newtons and the rope is pulled four times as far.</desc>
+  <rect width="860" height="480" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Pulleys</text>
+<rect x="30" y="56" width="260" height="400" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="160" y="88" font-size="19" font-weight="800" fill="#2e7d32" text-anchor="middle">Fixed pulley</text>
+<rect x="60" y="104" width="200" height="10" fill="#90a4ae"/>
+<text x="160" y="358" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Load: 100 N</text>
+<path d="M160 114V138" stroke="#546e7a" stroke-width="4"/><circle cx="160" cy="160" r="22" fill="#fff" stroke="#2e7d32" stroke-width="5"/><circle cx="160" cy="160" r="4" fill="#2e7d32"/><path d="M138 160V300M182 160V270" stroke="#8d6e63" stroke-width="4"/><rect x="122" y="300" width="32" height="30" fill="#c62828"/><path d="M182.0 270.0L182.0 317.0" stroke="#2e7d32" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M182.0 330.0L174.8 317.0L189.2 317.0z" fill="#2e7d32"/>
+<text x="194" y="320" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="start">Effort</text>
+<text x="160" y="392" font-size="14" font-weight="700" fill="#455a64" text-anchor="middle">Changes the direction only</text>
+<text x="160" y="416" font-size="13" font-weight="800" fill="#2e7d32" text-anchor="middle">Effort = 100 N (same as the load)</text>
+<rect x="310" y="56" width="260" height="400" rx="14" fill="#fff" stroke="#1565c0" stroke-width="3"/>
+<text x="440" y="88" font-size="19" font-weight="800" fill="#1565c0" text-anchor="middle">Movable pulley</text>
+<rect x="340" y="104" width="200" height="10" fill="#90a4ae"/>
+<text x="440" y="358" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Load: 100 N</text>
+<path d="M418 114V250" stroke="#8d6e63" stroke-width="4"/><path d="M418 250A22 22 0 0 0 462 250" stroke="#8d6e63" stroke-width="4" fill="none"/><path d="M462 250V150" stroke="#8d6e63" stroke-width="4"/><circle cx="440" cy="250" r="22" fill="none" stroke="#1565c0" stroke-width="5"/><circle cx="440" cy="250" r="4" fill="#1565c0"/><path d="M440 254V292" stroke="#546e7a" stroke-width="4"/><rect x="424" y="292" width="32" height="30" fill="#c62828"/><path d="M462.0 190.0L462.0 145.0" stroke="#1565c0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M462.0 132.0L469.1 145.0L454.9 145.0z" fill="#1565c0"/>
+<text x="474" y="150" font-size="13" font-weight="800" fill="#1565c0" text-anchor="start">Effort</text>
+<text x="440" y="392" font-size="14" font-weight="700" fill="#455a64" text-anchor="middle">2 ropes share the load</text>
+<text x="440" y="416" font-size="13" font-weight="800" fill="#1565c0" text-anchor="middle">Effort = 50 N, pulled twice as far</text>
+<rect x="590" y="56" width="260" height="400" rx="14" fill="#fff" stroke="#ef6c00" stroke-width="3"/>
+<text x="720" y="88" font-size="19" font-weight="800" fill="#ef6c00" text-anchor="middle">Block and tackle</text>
+<rect x="620" y="104" width="200" height="10" fill="#90a4ae"/>
+<text x="720" y="358" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Load: 100 N</text>
+<path d="M694 114V132M746 114V132" stroke="#546e7a" stroke-width="4"/><rect x="676" y="132" width="88" height="30" rx="8" fill="#fff" stroke="#ef6c00" stroke-width="4"/><rect x="676" y="250" width="88" height="30" rx="8" fill="#fff" stroke="#ef6c00" stroke-width="4"/><path d="M690 162V250" stroke="#8d6e63" stroke-width="3.5"/><path d="M710 162V250" stroke="#8d6e63" stroke-width="3.5"/><path d="M730 162V250" stroke="#8d6e63" stroke-width="3.5"/><path d="M750 162V250" stroke="#8d6e63" stroke-width="3.5"/><path d="M750 162V150H782V280" stroke="#8d6e63" stroke-width="3.5" fill="none"/><path d="M720 280V300" stroke="#546e7a" stroke-width="4"/><rect x="704" y="300" width="32" height="30" fill="#c62828"/><path d="M782.0 230.0L782.0 277.0" stroke="#ef6c00" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M782.0 290.0L774.9 277.0L789.1 277.0z" fill="#ef6c00"/>
+<text x="790" y="226" font-size="13" font-weight="800" fill="#ef6c00" text-anchor="start">Effort</text>
+<text x="720" y="392" font-size="14" font-weight="700" fill="#455a64" text-anchor="middle">4 ropes share the load</text>
+<text x="720" y="416" font-size="13" font-weight="800" fill="#ef6c00" text-anchor="middle">Effort = 25 N, pulled four times as far</text>
+</svg>

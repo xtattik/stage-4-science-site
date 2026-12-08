@@ -34,7 +34,7 @@
 | Measured in **kilograms (kg)** | A force, measured in **newtons (N)** |
 | **Stays the same** everywhere | **Changes** depending on where you are |
 
-The Moon has much less mass than Earth, so its gravity is weaker. It is about **one-sixth** of Earth's. A person who weighs 600 N on Earth would weigh only about \(600\ \text{N} \div 6 = 100\ \text{N}\) on the Moon, but their **mass** would be exactly the same. That is why astronauts could bounce around so easily on the Moon!
+The Moon has much less mass than Earth, so its gravity is weaker. It is about **one-sixth** of Earth's. A person who weighs 600 N on Earth would weigh only about \(600\ \text{N} \div 6 = 100\ \text{N}\) on the Moon, but their **mass** would be exactly the same. That is why astronauts could bounce around so easily on the Moon! (To calculate weight from mass, see [F = mg in Forces](../physics/forces.md#gravity).)
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Mass and weight are the same thing.

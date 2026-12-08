@@ -153,7 +153,8 @@
           points: [
             "Describe a force as a push, pull or twist, and explain what balanced and unbalanced forces do to an object's motion.",
             "Draw forces as arrows and measure them in newtons.",
-            "Sort forces into contact forces (friction, air resistance, tension, spring force, buoyancy, normal force) and non-contact forces (gravity, magnetic and electrostatic forces), with examples."
+            "Sort forces into contact forces (friction, air resistance, tension, spring force, buoyancy, normal force) and non-contact forces (gravity, magnetic and electrostatic forces), with examples.",
+            "Calculate weight using F = mg, and describe how to make an electromagnet stronger."
           ]
         },
         {
@@ -165,6 +166,17 @@
             "Explain conduction, convection and radiation as ways heat is transferred.",
             "State the law of conservation of energy, explain where 'lost' energy goes, and tell an open system from a closed system.",
             "Explain how a force that moves an object transfers energy."
+          ]
+        },
+        {
+          code: "physics/simple-machines",
+          name: "Simple machines",
+          branch: "Physics",
+          points: [
+            "Explain how a simple machine makes a job easier by changing the size or direction of a force, and why it trades force for distance.",
+            "Name the six simple machines and the three classes of lever, with everyday examples.",
+            "Describe how fixed pulleys, movable pulleys and ramps change the effort needed.",
+            "Give examples of First Nations Australians' tools that use levers or wedges."
           ]
         },
         {
