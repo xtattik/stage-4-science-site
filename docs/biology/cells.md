@@ -32,6 +32,10 @@ Cells are like tiny, busy **factories**. But unlike factories that might seem ch
   <figcaption>Inside an animal cell. Can you find each organelle from the list above?<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg">LadyofHats (Mariana Ruiz)</a>, public domain, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8IlzKri08kk?end=495&amp;rel=0" title="Introduction to Cells: The Grand Cell Tour (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Introduction to Cells: The Grand Cell Tour</strong> (Amoeba Sisters, 0:00 to 8:15; about 8 min)</p>
+
 ## Animal cells
 
 Animal cells are the building blocks of animals, just like bricks are to a house. They come in a variety of shapes and sizes, and can do specialised jobs depending on the tissue they are found in. However, most animal cells have some standard features in common: a **cell membrane** and the **organelles** you met above (such as a nucleus, mitochondria and ribosomes).
@@ -62,6 +66,10 @@ Cilia are tiny hair-like structures on the surface of the cell.
   ![Coloured electron microscope image of a red blood cell, a platelet and a white blood cell](../images/biology/cells/red-white-blood-cells.jpg)
   <figcaption>From left: a red blood cell, a platelet and a white blood cell. Red blood cells are dimpled discs with no nucleus, leaving more room to carry oxygen.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg">National Cancer Institute Electron Microscopy Facility</a>, public domain, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wNe6RuK0FfA?rel=0" title="Specialized Cells: Significance and Examples (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Specialized Cells: Significance and Examples</strong> (Amoeba Sisters; 9:11)</p>
 
 ## Plant cells
 
@@ -132,6 +140,10 @@ So, next time you hear about bacteria, remember they're more than just simple bl
   <figcaption>Bacteria come in three main shapes. Scientists use shape as one clue to identify them.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Pxujitlv8wc?rel=0" title="Prokaryotic vs. Eukaryotic Cells (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Prokaryotic vs. Eukaryotic Cells</strong> (Amoeba Sisters; 5:28)</p>
+
 ## How cells reproduce: mitosis
 
 Imagine you have a super cool toy building set with all the instructions needed to build amazing things. What if you wanted to share the fun and build two of the same creation? That's kind of what happens in cells with **mitosis**!
@@ -150,6 +162,10 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
   ![The stages of mitosis in order: interphase, prophase, metaphase, anaphase, telophase, then two identical daughter cells](../images/biology/cells/mitosis-stages.svg)
   <figcaption>The stages of mitosis. The numbers match the steps above.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ShEzlXZPpPM?rel=0" title="Mitosis (Updated 2026) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Mitosis (Updated 2026)</strong> (Amoeba Sisters; 8:41)</p>
 
 <figure markdown="span">
   ![Stained onion root tip cells under a microscope, with several cells at different stages of mitosis](../images/biology/cells/onion-root-tip-mitosis.jpg){ width="480" }

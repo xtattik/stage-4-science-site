@@ -64,7 +64,7 @@ When we classify complex groups we can use **keys** to speed things up. See the 
 
 ### What are the five kingdoms?
 
-The five kingdoms is a common way to separate all living things into similar groups, based on their physical features and behaviour. It is an older method, but it is still widely used in schools. More recent systems have extra kingdoms (up to 8 in some versions). A common newer system has 6, which splits Monera into Bacteria and Archaea. But we can work with 5, and we are mostly only going to focus on 2 of them anyway.
+The five kingdoms is a common way to separate all living things into similar groups, based on their physical features and behaviour. It is an **older system** (from 1969), and scientists no longer think it shows how life is really related. We use it here because it is **simple** and it is a good way to learn how classification works. We are mostly only going to focus on 2 of the kingdoms anyway.
 
 The five groups are **Animals**, **Plants**, **Fungi**, **Protists** and **Monera**. More details on each of them are below.
 
@@ -76,6 +76,21 @@ The five groups are **Animals**, **Plants**, **Fungi**, **Protists** and **Moner
 ### Stretch: domains
 
 There is also a level above kingdom called a **domain**. There are three domains, and they contain even more organisms than a kingdom does. We won't focus on them, but they exist. They are **Archaea**, **Bacteria** and **Eukaryota** (which includes the animals, plants and so on at the kingdom level). Domains are based on the *types of cells* in the organisms. You can read more about cells on the Cells page.
+
+### Why scientists don't all agree
+
+Classification is a **model**: a tool scientists made to organise what they know. Like all models in science, it changes when we learn more. When scientists started comparing the **DNA** of living things (not just how they look), they found surprises:
+
+- **Monera was really two very different groups.** Bacteria and Archaea look alike under a microscope, but their DNA and chemistry are as different from each other as either is from us. So many systems split Monera into two kingdoms, giving **6 kingdoms**.
+- **Protists are a "leftover" group.** Protists are everything with a nucleus that isn't an animal, plant or fungus. Some protists are more closely related to animals or plants than they are to other protists, so some systems split them into several kingdoms (up to **7 or 8** in total).
+- **There are levels above kingdom.** Most scientists now add **domains** (see the stretch section above), and some systems add even more in-between levels, such as *superkingdoms*, *subphyla* and *superfamilies*. The real tree of life has many more branches than seven neat layers can show.
+
+Right now there is **no single system that every scientist agrees on**. Different textbooks and websites may show 5, 6, 7 or more kingdoms, and none of them are "wrong": they are different models. The video below uses domains and a different set of kingdoms from this page, so watch out for that.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Classification is a fixed set of facts that never changes.
+
+    **Actually:** Classification is a model that scientists keep improving as they find new evidence, especially from DNA. Organisms are sometimes moved to a different group when we learn more about them.
 
 ### The levels of classification
 
@@ -89,6 +104,10 @@ One way to remember this is with a **mnemonic** (a memory trick), like the one s
   ![The seven levels of classification from Kingdom to Species, the mnemonic King Philip Came Over For Good Soup, and the levels for humans](../images/biology/classification/levels-of-classification.svg)
   <figcaption>The seven levels, a mnemonic to remember them, and where humans fit.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DVouQRAKxYo?rel=0" title="Classification (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Classification</strong> (Amoeba Sisters; 7:42)</p>
 
 Each layer of classification is more specific about the features and contains fewer kinds of organisms. Some layers are so large or complex that they have extra layers between them. These are often called sub-layers, such as subfamily and subspecies. Not every classification path has sub-layers though.
 
@@ -201,6 +220,10 @@ Here's how it works:
 *Think of it like this:* 📖 A dichotomous key is like a choose-your-own-adventure story, but instead of fantastical choices, you're using real-life details to identify something awesome! Dichotomous keys are step-by-step guides that scientists and explorers use all the time to classify all sorts of things, from plants and animals to rocks and minerals.
 
 They can be used for things outside of science too, but they are a primary tool for biologists in identifying and classifying things.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wpKulkADzBk?rel=0" title="Dichotomous Keys: Identification Achievement Unlocked (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Dichotomous Keys: Identification Achievement Unlocked</strong> (Amoeba Sisters; 6:38)</p>
 
 ### Types of keys
 

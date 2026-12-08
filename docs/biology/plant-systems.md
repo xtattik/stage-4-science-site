@@ -27,6 +27,10 @@ Just like your body, a plant has **organs** that each do a special job. A flower
   <figcaption>The four main organs of a flowering plant, and its two systems.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/A_DF246uVlU?rel=0" title="Plants: Diversity, Structure, & Adaptations (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Plants: Diversity, Structure, & Adaptations</strong> (Amoeba Sisters; 9:28)</p>
+
 **Two systems**
 
 - The **root system** is everything below the ground.
@@ -185,6 +189,10 @@ A big tree can move **hundreds of litres** of water a day this way. Transpiratio
   <figcaption>Water and food on the move (animated). Water (blue) only goes up, in the xylem. Food (orange) goes wherever it's needed, in the phloem.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Kv_0udatlh8?rel=0" title="Xylem and Phloem: Transpiration (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Xylem and Phloem: Transpiration</strong> (FuseSchool; 3:55)</p>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Plants have a heart that pumps water up.
 
@@ -309,6 +317,10 @@ As a chemical equation, it looks like this:
   ![Animated diagram of a leaf: light, carbon dioxide and water go in; oxygen and glucose come out](../images/biology/plant-systems/photosynthesis-animated.svg)
   <figcaption>Photosynthesis in one picture (animated): what goes in, and what comes out.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/CMiPYHNNg28?rel=0" title="Photosynthesis (Updated) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Photosynthesis (Updated)</strong> (Amoeba Sisters; 7:59)</p>
 
 *Think of it like this:* 🎂 **Baking a cake.** Photosynthesis is like a recipe:
 

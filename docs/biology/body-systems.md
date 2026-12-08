@@ -29,6 +29,10 @@ Your body is organised in **levels**, from the smallest to the biggest:
   <figcaption>The levels of organisation, from a single cell to a whole organism.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/EtWknf1gzKo?end=171&amp;rel=0" title="Biological Levels in Biology: The World Tour (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Biological Levels in Biology: The World Tour</strong> (Amoeba Sisters, 0:00 to 2:51; about 3 min)</p>
+
 *Think of it like this:*
 
 - 📖 **Building a book.** Letters (cells) make words (tissues). Words make sentences (organs). Sentences make chapters (systems). Chapters make the whole book (the organism).
@@ -75,6 +79,10 @@ It has three main parts: the **heart**, the **blood vessels** and the **blood**.
   ![Animated loop: blood goes from the right side of the heart to the lungs, back to the left side of the heart, out to the body and back again](../images/biology/body-systems/double-circulation-animated.svg)
   <figcaption>Blood makes two loops (animated). The right side of the heart sends blood to the lungs; the left side sends it to the rest of the body.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_vZ0lefPg_0?end=330&amp;rel=0" title="Circulatory System and Pathway of Blood Through the Heart (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Circulatory System and Pathway of Blood Through the Heart</strong> (Amoeba Sisters, 0:00 to 5:30; about 6 min)</p>
 
 ### The heart
 
@@ -156,6 +164,10 @@ The **respiratory system** (also called the **pulmonary** system, because *pulmo
   ![Labelled diagram of the respiratory system showing the nasal cavity, mouth, trachea, bronchi, bronchioles, lungs and diaphragm, with a close-up of alveoli](../images/biology/body-systems/respiratory-system.png){ width="560" }
   <figcaption>The respiratory system. Follow the path air takes: nose and mouth, trachea, bronchi, bronchioles, then the alveoli (in the close-up).<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_en.svg">LadyofHats, Jmarchn</a>, public domain, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/v_j-LD2YEqg?end=229&amp;rel=0" title="Respiratory System (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Respiratory System</strong> (Amoeba Sisters, 0:00 to 3:49; about 4 min)</p>
 
 *Think of it like this:* 🌳 Your airways are like an **upside-down tree**. The trachea is the trunk, the bronchi are the big branches, the bronchioles are the twigs, and the alveoli are like bunches of tiny leaves (or grapes) at the ends.
 
@@ -244,6 +256,10 @@ The food you eat is made of big pieces (and big molecules) that are far too larg
   ![Labelled diagram of the digestive system from mouth to anus, including the liver, gall bladder and pancreas](../images/biology/body-systems/digestive-system.png){ width="520" }
   <figcaption>The digestive system. Find each organ from the table above, plus the helpers: the liver, gall bladder and pancreas.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg">Mariana Ruiz, Jmarchn</a>, public domain, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1UvuBYUbFk0?end=463&amp;rel=0" title="Digestive System (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Digestive System</strong> (Amoeba Sisters, 0:00 to 7:43; about 8 min)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Most digestion happens in the stomach.
@@ -385,6 +401,10 @@ The **nervous system** is your body's **control and communication** system. It d
   <figcaption>The nervous system. The brain and spinal cord (yellow) are the CNS; the blue nerves branching everywhere make up the peripheral nervous system.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Nervous_system_diagram-en.svg">Medium69, Jmarchn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RNLceVI8jcc?end=185&amp;rel=0" title="Nervous System (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Nervous System</strong> (Amoeba Sisters, 0:00 to 3:05; about 3 min)</p>
+
 *Think of it like this:* 📱 The brain is the **head office**, the spinal cord is the **main cable** running down from it, and the nerves are the **phone lines** connecting head office to every room in the building.
 
 **Neurons**
@@ -510,11 +530,19 @@ When you're sick, the lymph nodes in your neck, armpits or groin can become swol
   <figcaption>The lymphatic system. The green vessels run all through the body; the lymph nodes cluster in the neck, armpits and groin.<br><span class="credit">Diagram: <a href="https://commons.wikimedia.org/wiki/File:Blausen_0623_LymphaticSystem_Female.png">Blausen Medical (BruceBlaus)</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/C_Bii6TfwuY?end=305&amp;rel=0" title="Lymphatic System (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Lymphatic System</strong> (Amoeba Sisters, 0:00 to 5:05; about 5 min)</p>
+
 ## Working together
 
 ### A team effort
 
 No body system works alone. They're like players in a **sports team**. Each has a position, but they only win if they work together.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0JDCViWGn-0?rel=0" title="Human Body Systems Overview (Updated 2024) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Human Body Systems Overview (Updated 2024)</strong> (Amoeba Sisters; 9:47)</p>
 
 **Example: running a race**
 

@@ -127,6 +127,11 @@
   width: 100%;
   margin: 1em 0;
 }
+.md-typeset .video-caption {
+  margin-top: -0.4em;
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
 .md-typeset .video iframe {
   position: absolute;
   inset: 0;

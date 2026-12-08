@@ -27,6 +27,10 @@ Trees are living things but rocks are not. What about a piece of bark that has f
   <figcaption>MRS GREN: the seven characteristics of living things.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cQPVXrV0GNA?rel=0" title="Characteristics of Life (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Characteristics of Life</strong> (Amoeba Sisters; 7:57)</p>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Respiration means breathing.
 

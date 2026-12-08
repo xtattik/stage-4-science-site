@@ -1,5 +1,8 @@
 # Microbes and disease
 
+!!! abstract "Extension page"
+    This page goes **beyond Stage 4**. Microbes and disease are part of the Stage 5 syllabus (Year 9 and 10). It follows on from learning that cells are the building blocks of life and that some living things are just one cell. Explore it if you want a challenge or you're curious, but you won't be assessed on it in Year 7 or 8.
+
 **Microbes are tiny living things (and viruses) that are too small to see. Most are harmless or helpful.** The ones that make us sick are called **pathogens**, and each type causes disease in its own way, so each needs a different kind of treatment.
 
 !!! info "Before you start"
@@ -119,6 +122,10 @@ That's why leaving food out on a warm day is risky. A few bacteria can quickly b
   <figcaption>Binary fission: the number of bacteria doubles every 20 minutes.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ORB866QSGv8?rel=0" title="Bacteria (Updated) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Bacteria (Updated)</strong> (Amoeba Sisters; 7:30)</p>
+
 ### How bacteria make us sick
 
 - They **multiply** very quickly inside the body, crowding out healthy cells.
@@ -182,6 +189,10 @@ That's it! No cytoplasm, no nucleus, no cell membrane. On its own, a virus **can
   <figcaption>The outside of the virus that causes COVID-19<br><span class="credit">Illustration: <a href="https://commons.wikimedia.org/wiki/File:SARS-CoV-2_without_background.png">Alissa Eckert and Dan Higgins, CDC</a>, public domain, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8FqlTslU22s?end=150&amp;rel=0" title="Viruses (Updated) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Viruses (Updated)</strong> (Amoeba Sisters, 0:00 to 2:30; about 2 min)</p>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Viruses are tiny bacteria.
 
@@ -230,6 +241,10 @@ Viruses **destroy the cells** they use to make copies of themselves. The more ce
 - For most viral illnesses, your **immune system** does the work. Rest, fluids and medicines to ease the symptoms help you feel better while it fights.
 - Some serious viruses can be treated with special **antiviral** medicines.
 - The best protection against many viruses is a **vaccine** (see the defence and prevention section below).
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/uVUf_pt7Sh0?rel=0" title="Antibiotics, Antivirals, and Vaccines (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Antibiotics, Antivirals, and Vaccines</strong> (Amoeba Sisters; 9:29)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** I've got a cold, so I need antibiotics.
@@ -432,6 +447,10 @@ If pathogens get past the walls, **white blood cells** rush in to attack. Some w
 
 Other white blood cells make **antibodies**, which are special proteins that lock onto one particular pathogen and mark it for destruction. Once your body has beaten a pathogen, it **remembers** it. If the same pathogen comes back, your body can fight it so quickly that you usually don't get sick. This is called being **immune**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fSEFXl2XQpc?end=220&amp;rel=0" title="Immune System (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Immune System</strong> (Amoeba Sisters, 0:00 to 3:40; about 4 min)</p>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Once you've had a cold, you can never get another one.
 
@@ -446,6 +465,10 @@ A **vaccine** trains your immune system to recognise a pathogen **before** you e
 - If the real pathogen ever turns up, your body is ready to fight it straight away.
 
 *Think of it like this:* 📋 A vaccine is like giving the castle guards a **"Wanted" poster**. They've never met the criminal, but they know exactly what to look for, so if the criminal turns up, they're caught straight away.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rb7TVW77ZCs?rel=0" title="How do vaccines work? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How do vaccines work?</strong> (TED-Ed; 4:35)</p>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Vaccines cure diseases.
