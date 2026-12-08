@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Three ways heat is transferred</title>
+  <desc id="d">Three panels. Conduction: a metal rod heated at one end, with particles vibrating and passing energy along to the cooler end. Convection: a beaker of water heated from below, where warm water rises in the middle and cool water sinks at the sides in a loop. Radiation: the Sun sends wavy energy rays across empty space to a person.</desc>
+  <rect width="860" height="430" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Conduction, convection and radiation</text>
+<rect x="40" y="56" width="250" height="360" rx="14" fill="#fff" stroke="#d32f2f" stroke-width="3"/>
+<text x="165" y="90" font-size="20" font-weight="800" fill="#d32f2f" text-anchor="middle">Conduction</text>
+<text x="165" y="320" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Particles bump into</text>
+<text x="165" y="340" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">their neighbours and pass</text>
+<text x="165" y="360" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">the energy along.</text>
+<text x="165" y="392" font-size="13" font-weight="700" fill="#d32f2f" text-anchor="middle">Best in: Mostly solids</text>
+<rect x="320" y="56" width="250" height="360" rx="14" fill="#fff" stroke="#1565c0" stroke-width="3"/>
+<text x="445" y="90" font-size="20" font-weight="800" fill="#1565c0" text-anchor="middle">Convection</text>
+<text x="445" y="320" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Warm liquid or gas rises,</text>
+<text x="445" y="340" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">cool sinks, making a</text>
+<text x="445" y="360" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">loop called a current.</text>
+<text x="445" y="392" font-size="13" font-weight="700" fill="#1565c0" text-anchor="middle">Best in: Liquids and gases</text>
+<rect x="600" y="56" width="250" height="360" rx="14" fill="#fff" stroke="#f9a825" stroke-width="3"/>
+<text x="725" y="90" font-size="20" font-weight="800" fill="#e65100" text-anchor="middle">Radiation</text>
+<text x="725" y="320" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Energy travels as waves</text>
+<text x="725" y="340" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">(infrared). It needs no</text>
+<text x="725" y="360" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">particles, so it crosses space.</text>
+<text x="725" y="392" font-size="13" font-weight="700" fill="#e65100" text-anchor="middle">Best in: Anything, even space</text>
+<defs><linearGradient id="rod" x1="0" x2="1"><stop offset="0" stop-color="#ef5350"/><stop offset="1" stop-color="#90caf9"/></linearGradient></defs>
+<rect x="65" y="150" width="200" height="50" rx="8" fill="url(#rod)" stroke="#78909c" stroke-width="2"/>
+<circle cx="81" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="77.5;84.5;77.5" dur="0.50s" repeatCount="indefinite"/></circle>
+<circle cx="105" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="101.9;108.1;101.9" dur="0.58s" repeatCount="indefinite"/></circle>
+<circle cx="129" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="126.2;131.8;126.2" dur="0.66s" repeatCount="indefinite"/></circle>
+<circle cx="153" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="150.6;155.4;150.6" dur="0.74s" repeatCount="indefinite"/></circle>
+<circle cx="177" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="175.0;179.0;175.0" dur="0.82s" repeatCount="indefinite"/></circle>
+<circle cx="201" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="199.4;202.6;199.4" dur="0.90s" repeatCount="indefinite"/></circle>
+<circle cx="225" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="223.8;226.2;223.8" dur="0.98s" repeatCount="indefinite"/></circle>
+<circle cx="249" cy="163" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="248.1;249.9;248.1" dur="1.06s" repeatCount="indefinite"/></circle>
+<circle cx="81" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="77.5;84.5;77.5" dur="0.50s" repeatCount="indefinite"/></circle>
+<circle cx="105" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="101.9;108.1;101.9" dur="0.58s" repeatCount="indefinite"/></circle>
+<circle cx="129" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="126.2;131.8;126.2" dur="0.66s" repeatCount="indefinite"/></circle>
+<circle cx="153" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="150.6;155.4;150.6" dur="0.74s" repeatCount="indefinite"/></circle>
+<circle cx="177" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="175.0;179.0;175.0" dur="0.82s" repeatCount="indefinite"/></circle>
+<circle cx="201" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="199.4;202.6;199.4" dur="0.90s" repeatCount="indefinite"/></circle>
+<circle cx="225" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="223.8;226.2;223.8" dur="0.98s" repeatCount="indefinite"/></circle>
+<circle cx="249" cy="187" r="7" fill="#fff" fill-opacity="0.85" stroke="#455a64" stroke-width="1.5"><animate attributeName="cx" values="248.1;249.9;248.1" dur="1.06s" repeatCount="indefinite"/></circle>
+<path d="M54 232C44 214 56 206 52 190C64 204 70 214 54 232z" fill="#ff7043"/>
+<path d="M54 232C50 222 56 216 54 208C60 216 62 222 54 232z" fill="#ffd54f"/>
+<path d="M85.0 262.0L234.0 262.0" stroke="#d32f2f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M245.0 262.0L234.0 268.1L234.0 255.9z" fill="#d32f2f"/>
+<text x="165" y="284" font-size="12" font-weight="700" fill="#d32f2f" text-anchor="middle">heat flows from hot to cold</text>
+<path d="M375 120V235H515V120" fill="#bbdefb" stroke="#78909c" stroke-width="3"/><rect x="375" y="120" width="140" height="115" fill="#bbdefb"/>
+<path d="M375 120V235H515V120" fill="none" stroke="#78909c" stroke-width="3"/>
+<path d="M445 262C432 252 446 246 442 238C458 248 460 256 445 262z" fill="#ff7043"/>
+<path d="M445.0 222.0L445.0 150.0" stroke="#d32f2f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M445.0 138.0L451.6 150.0L438.4 150.0z" fill="#d32f2f"/>
+<path d="M445.0 134.0L412.0 134.0" stroke="#ef6c00" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M402.0 134.0L412.0 128.5L412.0 139.5z" fill="#ef6c00"/>
+<path d="M445.0 134.0L478.0 134.0" stroke="#ef6c00" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M488.0 134.0L478.0 139.5L478.0 128.5z" fill="#ef6c00"/>
+<path d="M400.0 142.0L400.0 202.0" stroke="#1565c0" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M400.0 214.0L393.4 202.0L406.6 202.0z" fill="#1565c0"/>
+<path d="M490.0 142.0L490.0 202.0" stroke="#1565c0" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M490.0 214.0L483.4 202.0L496.6 202.0z" fill="#1565c0"/>
+<path d="M400.0 226.0L428.0 226.0" stroke="#1565c0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M438.0 226.0L428.0 231.5L428.0 220.5z" fill="#1565c0"/>
+<path d="M490.0 226.0L462.0 226.0" stroke="#1565c0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M452.0 226.0L462.0 220.5L462.0 231.5z" fill="#1565c0"/>
+<text x="445" y="112" font-size="12" font-weight="700" fill="#d32f2f" text-anchor="middle">warm water rises</text>
+<text x="445" y="284" font-size="12" font-weight="700" fill="#1565c0" text-anchor="middle">cool water sinks</text>
+<circle cx="645" cy="175" r="26" fill="#f9a825"/><path d="M677.0 175.0L687.0 175.0" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M667.6 197.6L674.7 204.7" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M645.0 207.0L645.0 217.0" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M622.4 197.6L615.3 204.7" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M613.0 175.0L603.0 175.0" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M622.4 152.4L615.3 145.3" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M645.0 143.0L645.0 133.0" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/><path d="M667.6 152.4L674.7 145.3" stroke="#f9a825" stroke-width="4" stroke-linecap="round"/>
+<path d="M692 153.0L696 155.8L700 157.9L704 158.9L708 158.7L712 157.1L716 154.7L720 151.9L724 149.3L728 147.5L732 147.0L736 147.8L740 149.8L744 152.4L748 155.2L752 157.5L756 158.8L760 158.8L764 157.5L768 155.2L772 152.4L776 149.7L780 147.8L784 147.0L788 147.6L792 149.3L796 151.9L800 154.7L804 157.2" stroke="#ef6c00" stroke-width="3" fill="none"/>
+<path d="M692 175.0L696 177.8L700 179.9L704 180.9L708 180.7L712 179.1L716 176.7L720 173.9L724 171.3L728 169.5L732 169.0L736 169.8L740 171.8L744 174.4L748 177.2L752 179.5L756 180.8L760 180.8L764 179.5L768 177.2L772 174.4L776 171.7L780 169.8L784 169.0L788 169.6L792 171.3L796 173.9L800 176.7L804 179.2" stroke="#ef6c00" stroke-width="3" fill="none"/>
+<path d="M692 197.0L696 199.8L700 201.9L704 202.9L708 202.7L712 201.1L716 198.7L720 195.9L724 193.3L728 191.5L732 191.0L736 191.8L740 193.8L744 196.4L748 199.2L752 201.5L756 202.8L760 202.8L764 201.5L768 199.2L772 196.4L776 193.7L780 191.8L784 191.0L788 191.6L792 193.3L796 195.9L800 198.7L804 201.2" stroke="#ef6c00" stroke-width="3" fill="none"/>
+<circle cx="822" cy="152" r="11" fill="#ffcc80" stroke="#8d6e63" stroke-width="2"/><path d="M822 163V205M822 175L805 195M822 175L838 195M822 205L810 235M822 205L834 235" stroke="#8d6e63" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="725" y="262" font-size="12" font-weight="700" fill="#e65100" text-anchor="middle">no particles in between</text>
+<path d="M682 250H798" stroke="#e65100" stroke-width="2" stroke-dasharray="3 5"/>
+</svg>

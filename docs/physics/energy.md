@@ -1,0 +1,312 @@
+# Energy
+
+**Energy is what makes things happen: it moves things, heats them, lights them up and changes them. Energy is never made or destroyed. It only moves from place to place or changes from one form to another.** That one rule, called the law of conservation of energy, helps explain everything from roller coasters to the Sun.
+
+!!! info "Before you start"
+    - A **force** is a push, a pull or a twist (see [Forces](forces.md)).
+    - Everything is made of tiny **particles** that are always moving. Hotter things have faster-moving particles (see [States of matter](../chemistry/states-of-matter.md)).
+    - Energy comes in different forms, such as light, heat, sound and movement. You may have met this in [Electrical circuits](electrical-circuits.md).
+
+## What is energy?
+
+**Energy** is the ability to make something change. A rolling ball can knock over a bottle. A hot stove can boil water. The food you eat lets you run, think and grow. In every case, energy is involved.
+
+Scientists measure energy in **joules (J)**. One joule is a very small amount, about the energy needed to lift a small apple up by one metre. Large amounts are measured in **kilojoules (kJ)**, where 1 kJ = 1000 J. You have seen kilojoules on food labels: they tell you how much energy the food stores.
+
+Energy comes in many forms. Here are the main ones you will meet in Stage 4.
+
+<figure markdown="span">
+  ![Nine cards showing forms of energy: kinetic, gravitational, elastic, chemical, thermal, light, sound, electrical and nuclear, each with an icon and an example](../images/physics/energy/forms-of-energy.svg)
+  <figcaption>Nine forms of energy.</figcaption>
+</figure>
+
+*Think of it like this:* 💰 Energy is like money. It can be saved up, spent, moved from one account to another or changed into a different kind of currency, but the total never just vanishes.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Q0LBegPWzrg?rel=0" title="Energy (The Dr. Binocs Show)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Energy</strong> (The Dr. Binocs Show, Peekaboo Kidz; 4:14)</p>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Force and energy are the same thing.
+
+    **Actually:** A **force** is a push or pull, measured in newtons (N). **Energy** is the ability to make a change, measured in joules (J). They are linked (a force that moves something transfers energy, see below), but they are different ideas.
+
+## Stored energy and moving energy
+
+Many energy problems come down to two big ideas: energy that is **stored**, and energy that is **moving**.
+
+### Kinetic energy: energy of movement
+
+**Kinetic energy (KE)** is the energy something has because it is **moving**. A car, a flying ball, a swimmer and a falling raindrop all have kinetic energy.
+
+- The **faster** something moves, the more kinetic energy it has.
+- The **heavier** it is (more mass), the more kinetic energy it has.
+
+A truck and a bike moving at the same speed? The truck has far more kinetic energy, which is why it takes much longer to stop.
+
+### Potential energy: stored energy
+
+**Potential energy (PE)** is energy that is **stored**, ready to be used. It is not doing anything yet, but it could. The word "potential" means "possible". There are three kinds you need to know.
+
+| Kind of stored energy | What stores it | Example |
+| --- | --- | --- |
+| **Gravitational** potential energy | Being high up. The higher and heavier the object, the more it has. | A book on a shelf, a skydiver in a plane, water behind a dam |
+| **Elastic** potential energy | Being stretched, squashed or twisted. | A stretched rubber band, a squashed spring, a drawn bow |
+| **Chemical** energy | The way atoms are joined in a substance. It is released in chemical reactions. | Food, petrol, wood, a battery |
+
+Other stores include **thermal** energy (the movement of particles in a hot object) and **nuclear** energy (stored in the centre of atoms).
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A book sitting still on a shelf has no energy.
+
+    **Actually:** It has **stored (gravitational potential) energy** because of its height. If it falls, that stored energy turns into movement energy.
+
+### Swapping between stored and moving
+
+Often, energy swings back and forth between stored and moving. On a roller coaster, the cart is pulled to the top of the first hill. At the top it has lots of **stored** energy and is moving slowly. As it rolls down, the stored energy turns into **movement** energy, so it speeds up. At the bottom it is moving fastest. Going up the next hill, movement turns back into stored.
+
+<figure markdown="span">
+  ![A roller coaster track with three points A, B and C, and bar charts showing stored energy is highest at the top, movement energy is highest at the bottom, and they share the total at C](../images/physics/energy/potential-kinetic-roller-coaster.svg)
+  <figcaption>The same total energy, shared out differently at each point (animated).</figcaption>
+</figure>
+
+*Think of it like this:* 🧒 A swing works the same way. At the top of each swing you stop for a moment (all stored energy). At the bottom you are moving fastest (all movement energy).
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/zCKeniklH_c?rel=0" title="Our World: Potential and Kinetic Energy (Adventure Academy)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Potential and Kinetic Energy</strong> (Adventure Academy; 3:05)</p>
+
+??? extension "Extension: calculating kinetic and gravitational potential energy"
+
+    You can work out these energies with two formulas. Mass \(m\) is in kilograms (kg), speed \(v\) in metres per second (m/s) and height \(h\) in metres (m). The number \(g\) is the pull of gravity on Earth: about \(9.8\ \text{N/kg}\).
+
+    - Kinetic energy: \(\text{KE} = \tfrac{1}{2} m v^2\)
+    - Gravitational potential energy: \(\text{PE} = m g h\)
+
+    **Worked example 1**
+
+    A 2 kg ball is held 5 m above the ground. How much gravitational potential energy does it have?
+
+    - Write down what you know: \(m = 2\ \text{kg}\), \(g = 9.8\ \text{N/kg}\), \(h = 5\ \text{m}\)
+    - Choose the rule: \(\text{PE} = m g h\)
+    - Put the numbers in: \(\text{PE} = 2 \times 9.8 \times 5 = 98\)
+    - Give the answer with its unit: **\(98\ \text{J}\)**
+
+    **Worked example 2**
+
+    A 1000 kg car travels at 10 m/s. What is its kinetic energy?
+
+    - Write down what you know: \(m = 1000\ \text{kg}\), \(v = 10\ \text{m/s}\)
+    - Choose the rule: \(\text{KE} = \tfrac{1}{2} m v^2\)
+    - Put the numbers in: \(\text{KE} = \tfrac{1}{2} \times 1000 \times 10^2 = 50\,000\)
+    - Give the answer with its unit: **\(50\,000\ \text{J}\)** (that is 50 kJ)
+
+    Notice that speed is **squared**. Double the speed and the kinetic energy goes up by four times. That is why high-speed crashes are so much more dangerous.
+
+## Energy transformations
+
+An **energy transformation** is when energy **changes from one form to another**. It happens all around you.
+
+| Device or event | Energy in | Energy out (useful) |
+| --- | --- | --- |
+| Torch | Chemical (battery) → electrical | Light |
+| Toaster | Electrical | Heat |
+| Speaker | Electrical | Sound |
+| Falling apple | Gravitational potential | Kinetic |
+| Plant in sunlight | Light | Chemical (in sugar) |
+| You running | Chemical (from food) | Kinetic |
+
+Most transformations happen in **chains**. A torch turns chemical energy into electrical energy, then into light. When you eat a banana, the chemical energy in it came from light energy from the Sun, which a plant turned into chemical energy.
+
+You will also hear the word **energy transfer**. A transfer is when energy **moves** from one place or object to another, such as heat moving from a hot cup into your hands. In practice the two ideas go together, and people often say "transfer" for both.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PKm4ZVNmJyQ?rel=0" title="Energy Transformations (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Energy Transformations</strong> (Next Generation Science; 4:11)</p>
+
+### The Sun powers almost everything
+
+Nearly all the energy we use began as **light energy from the Sun**. Plants turn it into chemical energy (photosynthesis, see [Plant systems](../biology/plant-systems.md)). Animals eat the plants (or other animals that ate plants) and release that energy by respiration. Sunlight also heats the oceans, which drives the water cycle and the wind. Coal, oil and gas are the stored energy of ancient plants and animals, so they are really ancient sunlight.
+
+<figure markdown="span">
+  ![A chain from the Sun to a plant to your body to your muscles, with arrows labelled photosynthesis, eating and respiration, and red arrows showing a little heat given off at every step](../images/physics/energy/sun-to-you-energy-chain.svg)
+  <figcaption>Sunlight to movement: a chain of energy transformations.</figcaption>
+</figure>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Energy gets used up.
+
+    **Actually:** Energy is **never used up**. When your phone battery goes flat, the energy has not disappeared. It has been changed into other forms, mostly heat, that spread out into the surroundings and can't easily be used again.
+
+## Heat: how thermal energy moves
+
+**Thermal energy** (often called **heat**) is the energy of the moving particles in a substance. Hot things have fast-moving particles. When two things at different temperatures touch, or are near each other, thermal energy always flows from the **hotter** one to the **cooler** one, until they are the same temperature.
+
+There are three ways thermal energy can be transferred: **conduction, convection and radiation**.
+
+<figure markdown="span">
+  ![Three panels. Conduction: a rod heated at one end with vibrating particles passing energy along. Convection: a beaker of water heated from below, with warm water rising in the middle and cool water sinking at the sides. Radiation: the Sun sending waves across empty space to a person](../images/physics/energy/heat-transfer-three-ways.svg)
+  <figcaption>Three ways heat moves.</figcaption>
+</figure>
+
+### Conduction
+
+**Conduction** is the transfer of heat **through direct contact**. The particles at the hot end vibrate faster. They bump into their neighbours and make them vibrate faster too, and so the energy passes along, particle by particle. The particles themselves do not travel.
+
+Conduction works best in **solids**, especially **metals**. Metals are good **conductors** of heat. Materials that conduct heat poorly are called **insulators**, such as wood, plastic, wool and air.
+
+*Think of it like this:* 🪣 Imagine a line of people passing buckets of water along. The buckets (energy) move down the line, but the people (particles) stay where they are.
+
+- A metal spoon left in hot soup gets hot at the handle.
+- Pot handles are made of plastic or wood so they don't burn you.
+- A wool jumper traps air, which is a poor conductor, so it keeps your body heat in.
+
+### Convection
+
+**Convection** is the transfer of heat by the **movement of a liquid or gas** (together called **fluids**). When part of a fluid is heated, its particles spread out, so that part becomes **less dense** (see [Density](../chemistry/density.md)). The warm, less dense fluid **rises**. Cooler, denser fluid **sinks** to take its place. The warm fluid cools as it rises and sinks again, so a loop forms, called a **convection current**.
+
+- Water in a pot on the stove: the hot water at the bottom rises and the cool water from the top sinks.
+- Hot air rising above a heater, which is how a room warms up.
+- Sea breezes: air above warm land rises and cooler air from the sea moves in.
+- Hot air balloons rise because the hot air inside is less dense than the cool air outside.
+
+Convection can't happen in solids, because the particles can't flow.
+
+### Radiation
+
+**Radiation** is the transfer of energy as **waves**, such as infrared rays, light and other parts of the electromagnetic spectrum (see [Stars and exploration](../earth-and-space/stars-and-exploration.md)). Radiation needs **no particles** to travel through. That is why the Sun's energy can cross 150 million kilometres of empty space and warm your face.
+
+- Warmth from a campfire, a toaster grill or the Sun.
+- Dark, dull surfaces **absorb** more radiation and also give off more. Light, shiny surfaces **reflect** it. That is why dark clothes feel hotter in sunshine, and why emergency blankets are shiny.
+
+| | Conduction | Convection | Radiation |
+| --- | --- | --- | --- |
+| How it moves | Particles pass energy to neighbours | Warm fluid rises and cool fluid sinks | Energy travels as waves |
+| Where it works | Mostly solids | Liquids and gases | Anywhere, even empty space |
+| Needs particles? | Yes | Yes (that can move) | No |
+| Example | Spoon in hot soup | Hot air above a heater | Sunshine |
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Me60Ti0E_rY?rel=0" title="Heat Transfer: Conduction, Convection and Radiation (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Heat Transfer: Conduction, Convection and Radiation</strong> (Next Generation Science; 3:15)</p>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Cold flows into things, and "heat rises".
+
+    **Actually:** There is no "cold energy". Heat always flows **out of** hotter things into cooler things. A cold drink warms up because heat flows **into** it. And it is not heat that rises: it is **warm fluid** that rises (convection). Heat can move sideways or downwards by conduction and radiation.
+
+## Energy is conserved
+
+### The law of conservation of energy
+
+The **law of conservation of energy** says: **energy cannot be created or destroyed. It can only be transformed from one form to another, or transferred from one place to another.** The total amount of energy always stays the same.
+
+So where does the energy go when a ball bounces lower each time? It is not lost. Some of the ball's movement energy is turned into **heat** and **sound** each time it hits the ground, and a little heats the air as it flies. If you could add up **all** the energy (ball, ground, air and sound), the total would be exactly what you started with.
+
+Often, only some of the energy ends up in the form we want. The rest ends up as heat. For a lamp, light is the useful energy, and heat is the "wasted" energy that isn't useful (but is still not destroyed).
+
+<figure markdown="span">
+  ![Two flow diagrams. A filament lamp turns 100 joules of electrical energy into about 10 joules of light and 90 joules of heat. An LED lamp turns 100 joules into about 30 joules of light and 70 joules of heat](../images/physics/energy/lamp-energy-sankey.svg)
+  <figcaption>Energy in equals energy out, but a lot of it ends up as heat. (The numbers are rounded examples.)</figcaption>
+</figure>
+
+An LED lamp turns more of the electrical energy into light and less into heat, so it is more **efficient** and uses less electricity to give the same light. This is why LEDs have replaced old filament bulbs.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Um04eHOqGlM?rel=0" title="Conservation of Energy (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Conservation of Energy</strong> (FuseSchool; 3:33)</p>
+
+??? extension "Extension: efficiency"
+
+    **Efficiency** tells you how much of the energy put in comes out as the useful form. It is usually written as a percentage.
+
+    \(\text{efficiency} = \dfrac{\text{useful energy out}}{\text{total energy in}} \times 100\%\)
+
+    **Worked example**
+
+    A filament lamp uses 100 J of electrical energy and gives out 10 J of light. What is its efficiency?
+
+    - Write down what you know: useful energy out = 10 J, total energy in = 100 J
+    - Put the numbers in: \(\dfrac{10}{100} \times 100\% = 10\%\)
+    - Give the answer: **10%**. The other 90 J is given out as heat.
+
+    No machine can be 100% efficient, because some energy always escapes as heat (and sound) through friction.
+
+### Open and closed systems
+
+Scientists often study energy by picking a **system**: the thing or group of things they want to look at, such as a cup of tea, a roller coaster, a room, or the whole Earth. Everything outside it is the **surroundings**. The edge between them is the **boundary**.
+
+- In an **open system**, energy **can cross the boundary**, going in or out. A cup of hot tea is open: heat flows out into the room. The Earth is open too: it receives energy from the Sun and gives off heat into space.
+- In a **closed system**, energy **cannot cross the boundary**. Everything stays inside, so the total energy of the system never changes. A perfect closed system doesn't really exist on Earth, but a sealed, well-insulated vacuum flask is close: it keeps a drink hot for hours because hardly any heat escapes. The whole Universe is a closed system.
+
+Inside a system, energy keeps **cycling**: changing form again and again. In the Earth system, light from the Sun becomes chemical energy in plants, then heat, then movement in animals and so on. If it were perfectly closed and had no friction, a swinging pendulum would swap stored and moving energy forever. Real pendulums slow down only because some energy leaves as heat and sound, which makes them open.
+
+<figure markdown="span">
+  ![Two panels. Open system: Earth inside a dashed boundary receives sunlight arrows and gives out heat arrows. Closed system: a vacuum flask of hot drink inside a dashed boundary with blocked arrows, so almost no energy gets in or out](../images/physics/energy/open-and-closed-systems.svg)
+  <figcaption>Open and closed systems.</figcaption>
+</figure>
+
+## Energy and forces
+
+Energy and forces are linked. When a force **moves an object through a distance**, energy is **transferred** to the object. Pushing a box across the floor moves your chemical energy to the box as kinetic energy. But there is also friction, a force that resists the movement. Friction turns some of that movement energy into **heat** (and sometimes sound), which is why rubbing your hands together warms them.
+
+<figure markdown="span">
+  ![A person pushes a box along the floor with a push arrow to the right and a friction arrow to the left. Below, boxes show chemical energy from the person becoming kinetic energy of the box and heat and sound from friction](../images/physics/energy/force-moves-object-transfers-energy.svg)
+  <figcaption>A force moving something through a distance transfers energy.</figcaption>
+</figure>
+
+- When you **lift** a book, you push against gravity. Your chemical energy becomes gravitational potential energy in the book.
+- When you **stretch** a spring, your force transfers energy to the spring as elastic potential energy.
+- When a **brake** presses on a wheel, friction turns the car's kinetic energy into heat.
+- When a force makes something **speed up**, the object gains kinetic energy. When a force makes it **slow down**, it loses kinetic energy.
+
+??? extension "Extension: work done by a force"
+
+    The energy transferred when a force moves an object is called **work done**. If the force is in the same direction as the movement:
+
+    \(\text{work done} = \text{force} \times \text{distance moved}\)
+
+    or \(W = F \times d\), where force \(F\) is in newtons (N), distance \(d\) is in metres (m) and work \(W\) is in joules (J). One joule is the work done when a force of one newton moves an object one metre.
+
+    **Worked example**
+
+    You push a box with a force of 20 N for 3 m. How much energy do you transfer to the box?
+
+    - Write down what you know: \(F = 20\ \text{N}\), \(d = 3\ \text{m}\)
+    - Choose the rule: \(W = F \times d\)
+    - Put the numbers in: \(W = 20 \times 3 = 60\)
+    - Give the answer with its unit: **\(60\ \text{J}\)**
+
+## Energy chains in action
+
+A **chain reaction machine** (sometimes called a Rube Goldberg machine) is a long chain of energy transfers: a ball rolls and knocks a domino, the dominoes topple a lever, the lever drops a weight, and so on, until something simple happens at the end, such as ringing a bell. In each step, stored energy becomes movement, which is transferred to the next part. Along the way, some becomes heat and sound at every collision. Next time you see one, try to name the energy forms at each step.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Energy | The ability to make something change. It is measured in joules. |
+| Joule (J) | The unit of energy. One kilojoule (kJ) is 1000 joules. |
+| Kinetic energy | The energy an object has because it is moving. |
+| Potential energy | Stored energy that can be turned into other forms. |
+| Gravitational potential energy | Energy stored in an object because of its height. |
+| Elastic potential energy | Energy stored in something stretched, squashed or twisted. |
+| Chemical energy | Energy stored in substances such as food, fuel and batteries. |
+| Thermal energy | The energy of the moving particles in a substance. Often called heat. |
+| Energy transformation | When energy changes from one form to another. |
+| Energy transfer | When energy moves from one place or object to another. |
+| Conduction | Heat transfer through direct contact, as particles pass on energy. |
+| Convection | Heat transfer by the movement of a liquid or gas. |
+| Convection current | The loop formed when warm fluid rises and cool fluid sinks. |
+| Radiation | Energy that travels as waves. It needs no particles. |
+| Insulator | A material that does not let heat (or electricity) pass through easily. |
+| Law of conservation of energy | Energy cannot be created or destroyed, only transformed or transferred. |
+| System | The object or group of objects being studied. |
+| Open system | A system where energy can cross the boundary. |
+| Closed system | A system where energy cannot cross the boundary. |
+| Efficiency | How much of the energy put in comes out as useful energy. |
+
+## Explore more
+
+- 🖥️ PhET: [Energy Forms and Changes](https://phet.colorado.edu/en/simulations/energy-forms-and-changes). Heat things up, cool them down and watch energy move between objects.
+- 🖥️ PhET: [Energy Skate Park: Basics](https://phet.colorado.edu/en/simulations/energy-skate-park-basics). Watch stored and moving energy swap as a skater rolls around a track.

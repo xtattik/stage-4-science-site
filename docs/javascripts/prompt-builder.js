@@ -157,6 +157,17 @@
           ]
         },
         {
+          code: "physics/energy",
+          name: "Energy",
+          branch: "Physics",
+          points: [
+            "Describe kinetic energy and the stored forms of energy (gravitational potential, elastic and chemical), and say how energy changes form in everyday examples.",
+            "Explain conduction, convection and radiation as ways heat is transferred.",
+            "State the law of conservation of energy, explain where 'lost' energy goes, and tell an open system from a closed system.",
+            "Explain how a force that moves an object transfers energy."
+          ]
+        },
+        {
           code: "physics/electrical-circuits",
           name: "Electrical circuits",
           branch: "Physics",

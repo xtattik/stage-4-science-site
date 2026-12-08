@@ -71,7 +71,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | FOR-02 | Investigate the effects of direct and indirect forces | practical |  | Practical. |
 | FOR-03 | Use force diagrams to model balanced and unbalanced forces | covered | physics/forces#drawing-forces |  |
 | FOR-04 | Analyse force diagrams to make predictions | thin | physics/forces#unbalanced-forces | Diagrams are drawn and read, but there is no practice predicting motion from a force diagram. |
-| FOR-05 | Examine the relationship between force and energy | missing |  | Falls under the missing Energy topic (see Change). |
+| FOR-05 | Examine the relationship between force and energy | covered | physics/energy#energy-and-forces |  |
 | FOR-06 | Describe the electrostatic and gravitational forces between objects | covered | physics/forces#gravity |  |
 | FOR-07 | Use forces to describe the motion of objects in orbit | covered | earth-and-space/space#gravity-and-orbits |  |
 | FOR-08 | Define weight force as mass times the acceleration due to gravity (F = mg) | thin | earth-and-space/space#mass-and-weight | Mass and weight are covered. The equation F = mg and g are not. |
@@ -155,13 +155,13 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | PT-14 | Model the atomic structure of the first 18 elements | covered | chemistry/atoms-and-elements#what-does-an-atom-look-like | Electron shells are in the Filling the shells extension box. |
 | PT-15 | Describe how the periodic table developed historically | covered | chemistry/atoms-and-elements#putting-the-elements-in-order |  |
 | PT-16 | Investigate how properties and availability of materials influence their uses | thin | chemistry/mixtures#solids-in-solids | Alloys are covered. Availability is not. |
-| CH-01 | Identify conduction, convection and radiation as ways energy is transferred | missing |  | No Energy page exists. |
-| CH-02 | Describe stored energy (thermal, elastic, chemical, gravitational) using potential and kinetic energy | missing |  |  |
-| CH-03 | Identify examples of energy changing from one form to another | thin | physics/electrical-circuits#energy-in-a-circuit | Only inside circuits. |
+| CH-01 | Identify conduction, convection and radiation as ways energy is transferred | covered | physics/energy#conduction | New Energy page, 2026-12-08. |
+| CH-02 | Describe stored energy (thermal, elastic, chemical, gravitational) using potential and kinetic energy | covered | physics/energy#potential-energy-stored-energy |  |
+| CH-03 | Identify examples of energy changing from one form to another | covered | physics/energy#energy-transformations |  |
 | CH-04 | Use practical investigations to show energy transformations | practical |  | Practical. |
-| CH-05 | Define open and closed systems for energy transfer | missing |  |  |
-| CH-06 | Apply the law of conservation of energy to familiar examples | missing |  |  |
-| CH-07 | Illustrate energy transformations, including radiant energy from the Sun | thin | biology/plant-systems#how-plants-make-food | Sunlight to chemical energy in plants only. |
+| CH-05 | Define open and closed systems for energy transfer | covered | physics/energy#open-and-closed-systems |  |
+| CH-06 | Apply the law of conservation of energy to familiar examples | covered | physics/energy#the-law-of-conservation-of-energy |  |
+| CH-07 | Illustrate energy transformations, including radiant energy from the Sun | covered | physics/energy#the-sun-powers-almost-everything |  |
 | CH-08 | Identify indicators of physical and chemical changes | covered | chemistry/chemical-reactions#signs-of-a-reaction |  |
 | CH-09 | Describe changes in a chemical reaction and write a word equation | covered | chemistry/atoms-and-elements#word-equations |  |
 | CH-10 | Investigate energy changes in different chemical reactions | covered | chemistry/chemical-reactions#the-clues | Exothermic and endothermic are in the clues. |
@@ -175,7 +175,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | CH-18 | Model fossil formation and explain how fossils show past organisms | covered | earth-and-space/rock-cycle#fossils |  |
 | CH-19 | Recognise that the law of superposition gives the relative age of rock strata | missing |  | Fossils mentions deeper layers being older. The law is not named. |
 | CH-20 | Describe the elemental composition of Earth and one other planet | thin | earth-and-space/rock-cycle#earths-layers | Earth's core and crust are described. Composition of another planet is not. |
-| CH-21 | Observe or design a chain reaction machine to represent energy stores and transfers | practical |  | Practical. Depends on the missing Energy topic. |
+| CH-21 | Observe or design a chain reaction machine to represent energy stores and transfers | practical |  | Practical. The Energy page has a short section on chain reaction machines. |
 | DS-01 | Examine a range of data sources and their applications | missing |  | Data science focus area is not covered on the site. |
 | DS-02 | Examine the digital footprint of online activities and safe engagement with digital systems | missing |  |  |
 | DS-03 | Recognise data science as an interdisciplinary field using statistics, scientific methods and algorithms | missing |  |  |
@@ -191,4 +191,4 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | DS-13 | Analyse student datasets for patterns and test consistency with a prediction | covered | skills/processing#describing-a-trend |  |
 | DS-14 | Create a model that explains an observable phenomenon | practical |  | Practical. |
 
-**Totals:** covered 87, thin 32, missing 37, practical 21 (177 content points).
+**Totals:** covered 94, thin 30, missing 32, practical 21 (177 content points).

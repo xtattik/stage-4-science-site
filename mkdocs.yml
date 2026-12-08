@@ -91,6 +91,7 @@ nav:
   - Physics:
       - physics/index.md
       - Forces: physics/forces.md
+      - Energy: physics/energy.md
       - Electrical circuits: physics/electrical-circuits.md
   - Earth and Space:
       - earth-and-space/index.md

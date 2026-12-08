@@ -189,6 +189,8 @@ A circuit is really an **energy transfer** system. A battery stores **chemical e
 - A motor turns it into **movement** (kinetic energy).
 - A heater turns it into **heat** (thermal energy).
 
+See [Energy](energy.md) for more on how energy changes form.
+
 <figure markdown="span">
   ![Chemical energy in a battery becomes electrical energy in the wires, then light, sound, movement or heat in a lamp, speaker, motor or heater](../images/physics/electricity/energy-transfer-circuit.svg)
   <figcaption>Where the energy goes.</figcaption>

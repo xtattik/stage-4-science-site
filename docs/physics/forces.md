@@ -108,6 +108,8 @@ All forces are measured in **newtons**, named after the English scientist Sir Is
   <figcaption>A spring balance (newton meter). The heavier the pull, the further the spring stretches.</figcaption>
 </figure>
 
+Forces and energy are closely linked: a force that moves an object transfers energy to it. See the [Energy](energy.md) page.
+
 ## Contact forces
 
 **Contact forces** need two surfaces to be touching for the force to act. There are several types, and each one is explained below.

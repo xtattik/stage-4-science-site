@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 530" width="860" height="530" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Energy on a roller coaster</title>
+  <desc id="d">A roller coaster track with three points. At A, the top of the hill, a bar chart shows all the energy is stored (gravitational potential). At B, the bottom, it is all movement (kinetic). At C, partway up the next hill, it is shared between both. The total is the same at every point if friction is ignored.</desc>
+  <rect width="860" height="530" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Stored and moving energy on a roller coaster</text>
+<rect x="20" y="320" width="820" height="12" fill="#cfd8dc"/>
+<path d="M40 100L40 320" stroke="#b0bec5" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M600 170L600 320" stroke="#b0bec5" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M40 100C150 100 190 290 330 290C470 290 480 170 600 170C690 170 700 230 820 230" stroke="#546e7a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="40" cy="100" r="13" fill="#fff" stroke="#37474f" stroke-width="3"/><text x="40" y="105" font-size="14" font-weight="800" fill="#37474f" text-anchor="middle">A</text>
+<circle cx="330" cy="290" r="13" fill="#fff" stroke="#37474f" stroke-width="3"/><text x="330" y="295" font-size="14" font-weight="800" fill="#37474f" text-anchor="middle">B</text>
+<circle cx="600" cy="170" r="13" fill="#fff" stroke="#37474f" stroke-width="3"/><text x="600" y="175" font-size="14" font-weight="800" fill="#37474f" text-anchor="middle">C</text>
+<circle cx="0" cy="0" r="9" fill="#1565c0" stroke="#fff" stroke-width="3" opacity="0"><animate attributeName="opacity" from="1" to="1" dur="7s" repeatCount="indefinite"/><animateMotion dur="7s" repeatCount="indefinite" path="M40 100C150 100 190 290 330 290C470 290 480 170 600 170C690 170 700 230 820 230" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle>
+<text x="430" y="66" font-size="14" font-weight="400" fill="#455a64" text-anchor="middle">The blue cart rolls from A, through B, up to C</text>
+<rect x="30" y="352" width="230" height="140" rx="12" fill="#fff" stroke="#b0bec5" stroke-width="2"/>
+<text x="145" y="376" font-size="15" font-weight="700" fill="#37474f" text-anchor="middle">A: top of the hill</text>
+<path d="M50 462H240" stroke="#90a4ae" stroke-width="2"/>
+<rect x="68" y="382" width="60" height="80" fill="#7b1fa2"/><text x="98" y="478" font-size="12" font-weight="700" fill="#7b1fa2" text-anchor="middle">Stored</text>
+<text x="192" y="478" font-size="12" font-weight="700" fill="#ef6c00" text-anchor="middle">Movement</text>
+<rect x="315" y="352" width="230" height="140" rx="12" fill="#fff" stroke="#b0bec5" stroke-width="2"/>
+<text x="430" y="376" font-size="15" font-weight="700" fill="#37474f" text-anchor="middle">B: bottom</text>
+<path d="M335 462H525" stroke="#90a4ae" stroke-width="2"/>
+<rect x="447" y="382" width="60" height="80" fill="#ef6c00"/><text x="383" y="478" font-size="12" font-weight="700" fill="#7b1fa2" text-anchor="middle">Stored</text>
+<text x="477" y="478" font-size="12" font-weight="700" fill="#ef6c00" text-anchor="middle">Movement</text>
+<rect x="600" y="352" width="230" height="140" rx="12" fill="#fff" stroke="#b0bec5" stroke-width="2"/>
+<text x="715" y="376" font-size="15" font-weight="700" fill="#37474f" text-anchor="middle">C: partway up</text>
+<path d="M620 462H810" stroke="#90a4ae" stroke-width="2"/>
+<rect x="638" y="412" width="60" height="50" fill="#7b1fa2"/><rect x="732" y="432" width="60" height="30" fill="#ef6c00"/><text x="668" y="478" font-size="12" font-weight="700" fill="#7b1fa2" text-anchor="middle">Stored</text>
+<text x="762" y="478" font-size="12" font-weight="700" fill="#ef6c00" text-anchor="middle">Movement</text>
+<text x="430" y="512" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Ignoring friction, stored plus movement energy is the same at A, B and C. On a real coaster some turns into heat and sound.</text>
+</svg>

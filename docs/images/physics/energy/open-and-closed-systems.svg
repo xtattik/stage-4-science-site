@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Open and closed systems</title>
+  <desc id="d">Left: an open system. The Earth inside a dashed boundary receives yellow sunlight arrows and gives out red heat arrows, so energy crosses the boundary. Right: a closed system. A vacuum flask of hot drink inside a dashed boundary, with grey arrows blocked by red crosses, so almost no energy gets in or out.</desc>
+  <rect width="860" height="430" rx="16" fill="#fafafa"/>
+  <text x="430.0" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Open systems and closed systems</text>
+<rect x="30" y="56" width="395" height="320" rx="14" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<rect x="435" y="56" width="395" height="320" rx="14" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="227" y="90" font-size="20" font-weight="800" fill="#2e7d32" text-anchor="middle">Open system</text>
+<text x="632" y="90" font-size="20" font-weight="800" fill="#c62828" text-anchor="middle">Closed system (nearly)</text>
+<circle cx="227" cy="215" r="90" fill="none" stroke="#2e7d32" stroke-width="3" stroke-dasharray="9 7"/>
+<circle cx="227" cy="215" r="48" fill="#42a5f5"/><path d="M200 195C215 185 225 195 235 188C248 200 240 212 228 214C215 210 205 215 200 195zM214 235C226 228 240 232 246 244C236 254 222 252 214 235z" fill="#66bb6a"/>
+<path d="M52.0 150.0L136.9 182.9" stroke="#f9a825" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M150.0 188.0L134.2 190.1L139.7 175.8z" fill="#f9a825"/>
+<path d="M52.0 215.0L116.0 215.0" stroke="#f9a825" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M130.0 215.0L116.0 222.7L116.0 207.3z" fill="#f9a825"/>
+<path d="M52.0 280.0L136.9 248.8" stroke="#f9a825" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M150.0 244.0L139.5 256.1L134.2 241.6z" fill="#f9a825"/>
+<path d="M305.0 190.0L388.9 154.7" stroke="#d32f2f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M400.0 150.0L391.5 160.7L386.4 148.6z" fill="#d32f2f"/>
+<path d="M325.0 215.0L388.0 215.0" stroke="#d32f2f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M400.0 215.0L388.0 221.6L388.0 208.4z" fill="#d32f2f"/>
+<path d="M305.0 240.0L388.9 275.3" stroke="#d32f2f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M400.0 280.0L386.4 281.4L391.5 269.3z" fill="#d32f2f"/>
+<text x="100" y="130" font-size="13" font-weight="800" fill="#e65100" text-anchor="middle">Sunlight in</text>
+<text x="362" y="130" font-size="13" font-weight="800" fill="#c62828" text-anchor="middle">Heat out</text>
+<text x="227" y="328" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Energy can cross the boundary,</text>
+<text x="227" y="346" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">for example Earth, a cup of tea or you.</text>
+<circle cx="632" cy="215" r="90" fill="none" stroke="#c62828" stroke-width="3" stroke-dasharray="9 7"/>
+<rect x="602" y="158" width="60" height="102" rx="8" fill="#e0f2f1" stroke="#455a64" stroke-width="3"/><rect x="610" y="166" width="44" height="86" rx="5" fill="#ffccbc"/><rect x="605" y="146" width="54" height="14" rx="4" fill="#546e7a"/>
+<text x="632" y="214" font-size="13" font-weight="800" fill="#bf360c" text-anchor="middle">hot</text>
+<text x="632" y="230" font-size="13" font-weight="800" fill="#bf360c" text-anchor="middle">drink</text>
+<path d="M470.0 160.0L530.0 160.0" stroke="#9e9e9e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M540.0 160.0L530.0 165.5L530.0 154.5z" fill="#9e9e9e"/>
+<path d="M550 150L566 170M566 150L550 170" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<path d="M470.0 215.0L530.0 215.0" stroke="#9e9e9e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M540.0 215.0L530.0 220.5L530.0 209.5z" fill="#9e9e9e"/>
+<path d="M550 205L566 225M566 205L550 225" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<path d="M470.0 270.0L530.0 270.0" stroke="#9e9e9e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M540.0 270.0L530.0 275.5L530.0 264.5z" fill="#9e9e9e"/>
+<path d="M550 260L566 280M566 260L550 280" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="632" y="328" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">Almost no energy gets in or out,</text>
+<text x="632" y="346" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">so the drink stays hot for hours.</text>
+<text x="430" y="410" font-size="13" font-weight="400" fill="#455a64" text-anchor="middle">The dashed circle is the system boundary. A perfect closed system does not exist on Earth, only very good ones.</text>
+</svg>
