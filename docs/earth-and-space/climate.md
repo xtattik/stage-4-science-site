@@ -29,6 +29,10 @@
 
     **Actually:** One cold day is **weather**. Climate is about the **long-term average** over decades.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YbAWny7FV3w?rel=0" title="Weather vs. Climate (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Weather vs. Climate</strong> (Crash Course Kids; 4:33)</p>
+
 ### Measuring the weather
 
 | What is measured | Instrument | Unit |
@@ -103,6 +107,10 @@ Australia is a big continent with many different climate zones:
   <figcaption>Australia's main climate zones (simplified).</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/uSVef2Esn9k?rel=0" title="Why do we have different climates across Australia? (Bureau of Meteorology)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Why do we have different climates across Australia?</strong> (Bureau of Meteorology; 3:16)</p>
+
 ### Climate drivers: El Niño and La Niña
 
 Changes in the temperature of the **Pacific Ocean** have a huge effect on Australia's rainfall:
@@ -123,6 +131,10 @@ These switch back and forth every few years. This is a big reason Australia's ra
     **Wrong idea:** El Niño means more rain for Australia.
 
     **Actually:** It is the opposite. El Niño usually means **drier** conditions in eastern Australia, and La Niña usually means **wetter**.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dzat16LMtQk?rel=0" title="Understanding ENSO (Bureau of Meteorology)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Understanding ENSO</strong> (Bureau of Meteorology; 4:14)</p>
 
 ## The greenhouse effect
 
@@ -145,6 +157,10 @@ These switch back and forth every few years. This is a big reason Australia's ra
 **The natural greenhouse effect is a GOOD thing!**
 
 Without it, Earth's average temperature would be about **−18°C**, frozen solid. Thanks to the greenhouse effect, it is about **15°C**, which is just right for life.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SN5-DnOHQmE?rel=0" title="What Is the Greenhouse Effect? (NASA Space Place)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is the Greenhouse Effect?</strong> (NASA Space Place; 2:30)</p>
 
 ### Greenhouse gases
 
@@ -214,6 +230,10 @@ Carbon moves naturally between the air, plants, animals, oceans and rocks. Plant
     **Wrong idea:** Climate has always changed, so this is natural.
 
     **Actually:** Climate has changed naturally before, but usually over thousands of years. Today's warming is happening over decades, and the evidence shows it is mainly caused by human greenhouse gas emissions.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/QjJl0GFzRBs?rel=0" title="Evidence of Climate Change (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Evidence of Climate Change</strong> (Next Generation Science; 2:50)</p>
 
 ### Effects on Australia
 

@@ -77,6 +77,10 @@ Water is not made or used up. It just keeps moving around. The water in your dri
 
     **Actually:** Only the **water** evaporates. The salt is left behind in the sea. That is why rain is fresh water. (It is the same idea as evaporating salt water on the [Mixtures](../chemistry/mixtures.md) page.)
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ncORPosDrjI?rel=0" title="The Water Cycle (The Dr. Binocs Show)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Water Cycle</strong> (The Dr. Binocs Show; 3:09)</p>
+
 ### What drives the water cycle?
 
 - The **Sun's energy** heats water so it evaporates and rises.
@@ -172,6 +176,10 @@ Then it is pumped through pipes to your home!
 
     **Actually:** Harmful microbes are too small to see. Clear water from a creek can still make you very sick.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cGi4PugN4qY?rel=0" title="How Does Water Get to Your House? (SciShow Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How Does Water Get to Your House?</strong> (SciShow Kids; 3:36)</p>
+
 ### Wastewater
 
 Water that goes down drains and toilets (**sewage**) is cleaned at a **sewage treatment plant** before being released or recycled. But water that runs into **stormwater drains** in the street usually goes **straight** into creeks, rivers and the ocean, without being cleaned!
@@ -180,6 +188,10 @@ Water that goes down drains and toilets (**sewage**) is cleaned at a **sewage tr
     **Wrong idea:** Stormwater drains go to the sewage treatment plant.
 
     **Actually:** In most places, stormwater flows **straight** into creeks and the ocean, carrying any litter or chemicals with it.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wAcZrC1wnss?rel=0" title="Where does the water go? Sewerage treatment (South East Water)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Where does the water go? Sewerage treatment</strong> (South East Water; 6:48)</p>
 
 ### Human impact and saving water
 

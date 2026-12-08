@@ -68,6 +68,10 @@ Forces can change an object's shape too. Balanced forces can do this as well. Fo
   <figcaption>Balanced forces (left) cancel out. Unbalanced forces (right) change the motion (animated).</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YyJSlcIbd-s?rel=0" title="Balanced and Unbalanced Forces (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Balanced and Unbalanced Forces</strong> (FuseSchool; 2:35)</p>
+
 ## Drawing and measuring forces
 
 ### Drawing forces
@@ -138,6 +142,10 @@ We reduce friction with **lubricants**, such as grease and oil (in engines and m
 
 People have done lots of research over the years into increasing and reducing friction in many different places.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/IkmAnLmXENo?rel=0" title="Introduction to Friction (FreeSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Introduction to Friction</strong> (FreeSchool; 3:58)</p>
+
 ### Air resistance (drag)
 
 Imagine you are trying to run really fast. As you speed up, you feel the air pushing against you, making it harder to go faster. That's **air resistance**. It's like a sticky, invisible hand trying to slow you down.
@@ -171,6 +179,10 @@ Imagine you are trying to run really fast. As you speed up, you feel the air pus
 So air resistance is like a double-edged sword. It can be helpful, like with a parachute, or it can be a pain, like when you are riding a bike into a strong wind!
 
 The same idea applies to anything moving through a **fluid**. A fluid is a liquid or a gas, so anything that can flow. The force that slows down something moving through a fluid is called **drag**. Air resistance is drag in air. In a liquid, like water, we usually just call it drag.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ElpqPZd1RJU?rel=0" title="Terminal Velocity and Air Resistance (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Terminal Velocity and Air Resistance</strong> (Next Generation Science; 2:29)</p>
 
 ### Tension
 
@@ -233,6 +245,10 @@ The size of the upward push depends on how much water the object pushes out of t
 </figure>
 
 We mostly think of buoyancy in water, but it works in any fluid, or mix of fluids. Air is a fluid too. That is why helium balloons float. Air pushes up on the balloon with a buoyancy force, and when the balloon is filled with helium, that force is enough to beat the weight of the balloon.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nMlXU97E-uQ?rel=0" title="Buoyancy: What Makes Something Float or Sink? (Kids Want to Know)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Buoyancy: What Makes Something Float or Sink?</strong> (Kids Want to Know; 3:29)</p>
 
 ### Normal force
 
@@ -303,6 +319,10 @@ Of all the planets in the solar system, Jupiter has the strongest gravity (about
 
     **Actually:** **Mass** is how much matter is in an object, and it never changes. **Weight** is the force of gravity pulling on that mass, so it changes from place to place. You weigh much less on the Moon, but your mass is exactly the same.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/L1Xw9QMxaiQ?rel=0" title="Introduction to Gravity: Gravity, Weight and Mass (FreeSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Introduction to Gravity: Gravity, Weight and Mass</strong> (FreeSchool; 4:41)</p>
+
 ### Electromagnetic force
 
 Imagine two kinds of invisible "magnetic glue" that can pull things together or push them apart. That is the **electromagnetic force**.
@@ -354,6 +374,10 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
   ![Iron filings scattered around a bar magnet, lining up in curved lines between its poles](../images/physics/forces/iron-filings-bar-magnet.jpg){ width="560" }
   <figcaption>Iron filings line up along a magnet's field lines, so you can see them.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg">MikeRun, Vera Wurmsdobler</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7HHs98PBgk0?rel=0" title="Magnets for Kids (Learn Bright)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Magnets for Kids</strong> (Learn Bright; 5:45)</p>
 
 ??? extension "Extension: the strong nuclear force"
 

@@ -25,6 +25,10 @@ There are 4 broad categories of variables.
   <figcaption>The variables in the tomato experiment.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/iaewZmc4TYQ?rel=0" title="What Are Independent, Dependent and Controlled Variables? (HighSchoolScience101)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Are Independent, Dependent and Controlled Variables?</strong> (HighSchoolScience101; 3:16)</p>
+
 ### More about uncontrolled variables
 
 Say we plant our tomatoes outside. We can't control the weather, the temperature or the amount of sunlight, and those things could all affect the results.

@@ -41,6 +41,10 @@ The Moon has much less mass than Earth, so its gravity is weaker. It is about **
 
     **Actually:** Your **mass** stays the same everywhere. Your **weight** changes depending on the gravity where you are.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HG_Z1bKs6ow?rel=0" title="Difference between Mass and Weight (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Difference between Mass and Weight</strong> (MooMooMath and Science; 3:20)</p>
+
 ### Gravity and orbits
 
 An **orbit** is the curved path an object takes around another object. Gravity keeps:
@@ -75,6 +79,10 @@ Astronauts on the International Space Station float around, but gravity up there
     **Wrong idea:** There is no gravity in space.
 
     **Actually:** Gravity is everywhere. It just gets weaker with distance. Astronauts float because they are falling around the Earth, not because there is no gravity.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/aGVXyCrpUn8?rel=0" title="Orbits are Odd (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Orbits are Odd</strong> (Crash Course Kids; 4:31)</p>
 
 ## Days, years and seasons
 
@@ -112,6 +120,10 @@ That is why Christmas is in summer in Australia, but in winter in places like En
 
     **Actually:** Seasons are caused by Earth's **tilt**, not its distance from the Sun. In fact, Earth is closest to the Sun in early January, which is winter for the Northern Hemisphere!
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WgHmqv_-UbQ?rel=0" title="Why Do We Have Different Seasons? (California Academy of Sciences)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Why Do We Have Different Seasons?</strong> (California Academy of Sciences; 3:17)</p>
+
 ## Phases of the Moon
 
 The Moon does not make its own light. It **reflects sunlight**. Half of the Moon is always lit by the Sun. As the Moon orbits Earth, we see different amounts of that lit half. These changing shapes are called the **phases** of the Moon.
@@ -147,6 +159,10 @@ The Moon also always shows us the **same face**, because it spins exactly once e
 
     **Actually:** The **far side** (the side we never see) gets just as much sunlight as the near side. It is only "dark" because it is unknown to us.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3lrnNUqTmGU?rel=0" title="Moon Phases Explained (timeanddate)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Moon Phases Explained</strong> (timeanddate; 4:08)</p>
+
 ## Tides
 
 A **tide** is the regular rise and fall of the sea. Tides are caused mainly by the **Moon's gravity** pulling on Earth's oceans.
@@ -177,6 +193,10 @@ A **tide** is the regular rise and fall of the sea. Tides are caused mainly by t
 
 </div>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8bSXuxjIACU?rel=0" title="How does the Moon control Earth&#x27;s tides? (ABC Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How does the Moon control Earth&#x27;s tides?</strong> (ABC Science; 2:29)</p>
+
 ### Spring and neap tides
 
 The **Sun's** gravity also affects tides (less than the Moon, because it is so far away).
@@ -193,6 +213,10 @@ The **Sun's** gravity also affects tides (less than the Moon, because it is so f
     **Wrong idea:** Spring tides only happen in spring.
 
     **Actually:** Spring tides happen twice every month, at new and full Moon. "Spring" here means the water "springs up".
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/M3hAhNsyf7k?rel=0" title="Tides Explained: Spring and Neap Tides (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Tides Explained: Spring and Neap Tides</strong> (MooMooMath and Science; 2:29)</p>
 
 ## Eclipses
 
@@ -237,6 +261,10 @@ The Moon's orbit is **tilted** a little (about 5°) compared with Earth's orbit.
 **Mark your calendar!**
 
 On **22 July 2028**, a **total solar eclipse** will pass right over **Sydney**. It will be the first total eclipse visible from Sydney in well over a century!
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/L9oP7fqc0s0?rel=0" title="What is an Eclipse? (Smithsonian National Air and Space Museum)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What is an Eclipse?</strong> (Smithsonian National Air and Space Museum; 2:38)</p>
 
 ## Key words
 

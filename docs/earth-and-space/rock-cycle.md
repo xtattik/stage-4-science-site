@@ -32,6 +32,10 @@
 
     **Actually:** The mantle is mostly **solid** rock that flows extremely slowly. Only small pockets melt into magma.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eXiVGEEPQ6c?rel=0" title="Structure of the Earth (The Dr. Binocs Show)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Structure of the Earth</strong> (The Dr. Binocs Show; 3:13)</p>
+
 ### Magma and lava
 
 - **Magma** is melted rock **underground**.
@@ -46,6 +50,10 @@
     **Wrong idea:** Magma and lava are the same thing.
 
     **Actually:** Same material, different place. **Magma** is underground, and **lava** is on the surface.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/K7Oq9_DU1Mc?rel=0" title="All About Volcanoes (SciShow Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>All About Volcanoes</strong> (SciShow Kids; 3:05)</p>
 
 ### Tectonic plates
 
@@ -78,7 +86,15 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 
     **Actually:** They are moving right now, just very slowly. Over millions of years, that adds up to thousands of kilometres.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kwfNGatxUJI?rel=0" title="Plate Tectonics Explained (MinuteEarth)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Plate Tectonics Explained</strong> (MinuteEarth; 2:37)</p>
+
 ## Weathering and erosion
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/R-Iak3Wvh9c?rel=0" title="Weathering and Erosion (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Weathering and Erosion</strong> (Crash Course Kids; 4:06)</p>
 
 ### Weathering
 
@@ -320,6 +336,10 @@ The rock cycle is **very slow**. Most changes take thousands to millions of year
 
     **Actually:** Apart from volcanic eruptions, most changes take thousands to millions of years.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vp_S3BDiR-I?rel=0" title="The Rock Cycle (Learning Made Fun)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Rock Cycle</strong> (Learning Made Fun; 6:40)</p>
+
 ### The chocolate rock cycle
 
 🍫 Here is a tasty way to remember the rock cycle:
@@ -355,6 +375,10 @@ It can take hundreds of years to form just a few centimetres of soil. Because Au
 
     **Actually:** Soil is a living mixture full of organisms and nutrients that plants need. "Dirt" is soil where it is not wanted (like on your shoes)!
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5b9o7yM7YGE?rel=0" title="Where Does Soil Come From? (SciShow Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Where Does Soil Come From?</strong> (SciShow Kids; 5:29)</p>
+
 ### Fossils
 
 A **fossil** is the preserved remains or trace of an ancient living thing, found in rock.
@@ -382,6 +406,10 @@ Fossils help scientists work out how life on Earth has changed over time. Deeper
   ![Rounded dark mounds of living stromatolites in shallow water at Shark Bay](../images/earth-and-space/rock-cycle/stromatolites-shark-bay.jpg){ width="520" }
   <figcaption>Living stromatolites at Hamelin Pool, Shark Bay, WA.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Stromatolites_Hamlin_Pool%2C_Shark_Bay.jpg">Philarazzi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ID7qhn1ipmw?rel=0" title="How Do Fossils Form? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How Do Fossils Form?</strong> (FuseSchool; 2:49)</p>
 
 ### Mining and using rocks
 

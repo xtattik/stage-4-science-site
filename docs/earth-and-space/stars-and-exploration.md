@@ -46,6 +46,10 @@ A **star** is a giant ball of hot gas that makes its own light and heat. Deep in
 
 Stars are born, live for millions or billions of years, and die. How a star lives and dies depends on its **mass**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BG-ukUB_sQU?rel=0" title="Lifecycle of a Star (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Lifecycle of a Star</strong> (FuseSchool; 4:42)</p>
+
 ### 1. Birth: nebulae
 
 A **nebula** is a giant cloud of gas and dust in space. Gravity pulls clumps of it together until they get so hot and squashed that fusion starts, and a **star is born**. Nebulae are called "star nurseries". You can see the **Orion Nebula** and the **Carina Nebula** from Australia with binoculars.
@@ -104,6 +108,10 @@ A **black hole** forms when a huge amount of mass is crushed into a tiny space. 
 
     **Actually:** A black hole's gravity is only overwhelming when you get very close. If the Sun were replaced by a black hole of the same mass, Earth would keep orbiting just the same (though it would get very cold!).
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kOEDG3j1bjs?rel=0" title="Black Holes 101 (National Geographic)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Black Holes 101</strong> (National Geographic; 3:11)</p>
+
 ## Galaxies and light-years
 
 A **galaxy** is a huge collection of stars, gas, dust and dark matter, held together by gravity. There are probably **hundreds of billions** of galaxies in the universe.
@@ -144,6 +152,10 @@ Our Sun is one of **100 to 400 billion** stars in the **Milky Way**, a spiral ga
 
 From the Southern Hemisphere we can also see two small irregular galaxies with the naked eye: the **Large and Small Magellanic Clouds**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RubnGwhcT6E?rel=0" title="The Milky Way for Children (FreeSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Milky Way for Children</strong> (FreeSchool; 5:08)</p>
+
 ### The Emu in the Sky
 
 Aboriginal and Torres Strait Islander peoples have been observing the night sky for tens of thousands of years, and are often described as the world's first astronomers. Many Aboriginal communities see the **Emu in the Sky** in the dark dust lanes of the Milky Way, with its head near the Southern Cross. The Emu's position in the evening sky changes through the year, and for many communities it signals seasonal events, such as when emus lay their eggs.
@@ -152,6 +164,10 @@ Aboriginal and Torres Strait Islander peoples have been observing the night sky 
   ![Dark dust lanes in the Milky Way near the Southern Cross that form the head and neck of the Emu in the Sky](../images/earth-and-space/stars/emu-in-the-sky.jpg){ width="420" }
   <figcaption>The Emu's head: the dark Coalsack beside the Southern Cross.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Emus_Head_in_Aboriginal_Astronomy_Coalsack_Context.jpg">Dylan O'Donnell</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mcqVvqr9hk4?rel=0" title="Ancient astronomy and modern technology combine to tell stories of the night sky (ABC Australia)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Ancient astronomy and modern technology combine to tell stories of the night sky</strong> (ABC Australia; 3:19)</p>
 
 ### Light-years
 
@@ -171,6 +187,10 @@ That is about 9.5 trillion km. Here are some distances in light-years:
     **Wrong idea:** A light-year is a measure of time.
 
     **Actually:** It is a **distance**: how far light travels in a year.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Op3AYaJc0Xw?rel=0" title="Light seconds, light years, light centuries (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Light seconds, light years, light centuries</strong> (TED-Ed; 5:29)</p>
 
 ## Telescopes
 
@@ -252,6 +272,10 @@ A **radio telescope** uses a big curved **dish** to collect radio waves from spa
 
 Australia is co-hosting the **Square Kilometre Array (SKA)**, which will be one of the biggest radio telescopes ever built. Part of it, made of over 100,000 antennas, is being built in remote **Western Australia**, where there is very little radio interference from phones and TV.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/aWNj_PQvS54?rel=0" title="Virtual tour of the Parkes Observatory Radio Telescope (ABC Australia)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Virtual tour of the Parkes Observatory Radio Telescope</strong> (ABC Australia; 4:38)</p>
+
 ### Space telescopes: Hubble and James Webb
 
 **Why put a telescope in space?**
@@ -294,6 +318,10 @@ Light from the most distant galaxies has been stretched on its long journey acro
     **Wrong idea:** Space telescopes are in space so they can get closer to the stars.
 
     **Actually:** Hubble is only about 500 km up, which is a tiny step compared with the distance to the stars. The point is to get **above the atmosphere**.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XB0Er2eZn54?rel=0" title="Telescopes in Space! (SciShow Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Telescopes in Space!</strong> (SciShow Kids; 7:36)</p>
 
 ## Probes and rovers
 
@@ -373,6 +401,10 @@ Radio signals take between about 3 and 22 minutes to travel between Earth and Ma
     **Wrong idea:** Mars rovers are driven live with a remote control.
 
     **Actually:** Signals take minutes to reach Mars, so rovers get instructions in advance and partly drive themselves.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ujh-dtEvyIw?rel=0" title="Meet the Mars Rovers! (SciShow Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Meet the Mars Rovers!</strong> (SciShow Kids; 6:48)</p>
 
 ### Australia in space
 

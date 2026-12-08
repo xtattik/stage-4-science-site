@@ -78,6 +78,10 @@ Memory trick: **"Opposites attract, likes repel."** It works just like the ends 
 
 </div>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yc2-363MIQs?rel=0" title="The science of static electricity (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The science of static electricity</strong> (TED-Ed; 3:39)</p>
+
 ### Discharge and lightning
 
 When enough charge builds up, it can suddenly jump to another object to balance out. This is called a **discharge**. You might see a tiny **spark** or hear a crackle.
@@ -104,6 +108,10 @@ When enough charge builds up, it can suddenly jump to another object to balance 
 - In a storm, go indoors or into a car. Stay away from tall trees, open fields and water.
 - **Lightning rods** on tall buildings give lightning a safe path to the ground.
 - Fuel trucks are **earthed** (connected to the ground by a wire) so a static spark doesn't set off the fuel.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqXnN_FQfrc?rel=0" title="What Causes Lightning? (NOAA SciJinks)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Causes Lightning?</strong> (NOAA SciJinks; 2:46)</p>
 
 ## Making charge flow
 
@@ -144,6 +152,10 @@ A path that electricity can flow around is called a **circuit** (like a racing c
 
 A **switch** simply opens or closes a gap in the circuit.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HOFp8bHTN30?rel=0" title="The Power of Circuits! (SciShow Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Power of Circuits!</strong> (SciShow Kids; 4:42)</p>
+
 ### Conductors and insulators
 
 | Conductors | Insulators |
@@ -163,6 +175,10 @@ A power cord uses **both**: a copper conductor inside to carry the current, and 
     **Wrong idea:** Water is always a good conductor.
 
     **Actually:** Pure water is a poor conductor, but tap water, sea water and sweat have dissolved salts that make them conduct. Treat all water near electricity as dangerous.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qZjDMQbn3a0?rel=0" title="Electrical Conductors and Insulators (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Electrical Conductors and Insulators</strong> (Next Generation Science; 2:32)</p>
 
 ### Energy in a circuit
 
@@ -313,6 +329,10 @@ In a **parallel circuit**, the components are on **separate branches**. There is
 
 **Trade-off:** parallel circuits keep lamps bright, but they use up the battery **faster**, because more current is flowing overall.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Z0jhQeYDUE?rel=0" title="Series and Parallel Circuits (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
+
 ## Current, voltage and resistance
 
 ### The big three
@@ -324,6 +344,10 @@ In a **parallel circuit**, the components are on **separate branches**. There is
 | **Resistance** (\(R\)) | How much a component **slows down** (opposes) the current | ohms (**Ω**) | Ohmmeter or multimeter |
 
 Circuits are hard to picture because you can't see electrons. Analogies help! Here are three.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cYifAaTFe8A?rel=0" title="Current and Potential Difference (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Current and Potential Difference</strong> (FuseSchool; 3:22)</p>
 
 ### Analogy 1: water pipes
 

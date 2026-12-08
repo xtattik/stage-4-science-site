@@ -585,3 +585,9 @@ Update the `project-stage4-science-site` memory with the live URL and status.
 7. **Final whole-branch review** with the deferred minors list in the git-ignored ledger `.superpowers/sdd/2026-12-06-stage-4-science-site/progress.md` (all Minor findings from Tasks 1-13 are recorded there). Highlights: the Cells ciliated-cell "intestines" error (airways), Skills "Stage 4 and 5 (Years 7-10)" wording, Ohm's law core-or-extension call, the accuracy/reliability/validity six-column table (trim), the prompt-builder footer line inside pasted text, and optimiser JPEG idempotence.
 
 **Small fixes queued (not yet done):** `check_image_map` should not fail on a missing staged file once its placeholder is already resolved (matters once `Canvas Imports/` is cleaned up); warn on dead map keys; README should say to `pip install -r requirements-dev.txt`.
+
+---
+
+## Status update (2026-12-08, session 2)
+
+Nathan filled every image/diagram placeholder himself (Wikimedia/CC/public-domain photos with credit lines, original SVGs and GIFs), added report downloads, the NESA periodic table and curated Biology and Chemistry videos. `images-pending` is obsolete and deleted. **Task 16 done** (commit d579d43): `extension` admonition style, 19 `### Stretch:` sections converted to `??? extension "Extension: ..."` boxes, template updated. **Next:** videos for Physics, Earth and Space and (maybe) Skills; Task 14 syllabus audit; Task 15 launch tidy-up; final review.

@@ -36,6 +36,10 @@ Depending on what your teacher has set, you may not need **all** of those sectio
 
 A written report is usually a Word document. Start with a title, then the sections below will likely need to appear somewhere.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Yqioa8Njhhk?rel=0" title="How To Write A Scientific Report (HighSchoolScience101)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How To Write A Scientific Report</strong> (HighSchoolScience101; 6:16)</p>
+
 ### Title: something descriptive and helpful
 
 Give your report a title that tells the reader what the investigation is about.

@@ -11,6 +11,10 @@
 
 ## What is a biome?
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_vAOarzqZhg?rel=0" title="Biomes of the World (Learning Junction)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Biomes of the World</strong> (Learning Junction; 3:41)</p>
+
 ### Biomes, ecosystems and habitats
 
 | Term | What it means | Example |
@@ -232,6 +236,10 @@ An **adaptation** is a feature that helps a living thing **survive and reproduce
 
     **Actually:** If you can **see** the animal doing it (licking, burrowing, migrating), it is **behavioural**. If it happens **inside** the body (making concentrated urine, producing venom), it is **physiological**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/n3OWsRFtTeI?rel=0" title="How Adaptation in Animals Works (The Dr. Binocs Show)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How Adaptation in Animals Works</strong> (The Dr. Binocs Show; 6:54)</p>
+
 ### Adaptations by biome
 
 | Biome | Challenge | Adaptations |
@@ -294,6 +302,10 @@ In real life, most animals eat (and are eaten by) more than one thing, so food c
     **Wrong idea:** Removing a predator only affects its prey.
 
     **Actually:** It can affect the whole web. With fewer predators, herbivore numbers can boom and overeat the plants.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vtb3I8Vzlfg?rel=0" title="Food Webs (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Food Webs</strong> (Crash Course Kids; 3:52)</p>
 
 ### Humans and biomes
 

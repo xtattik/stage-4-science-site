@@ -41,6 +41,10 @@ Here are step-by-step guides for different measuring tools.
 - **Read the markings.** Find the etched markings on the side of the cylinder. Choose the line closest to the bottom of the meniscus, and ignore any droplets clinging to the wall.
 - **Record the volume.** Note the value for the line you chose. Watch the units (for example millilitres or litres).
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HqXCu271b-c?rel=0" title="Reading a meniscus (UNBSJ CHEM Labs)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Reading a meniscus</strong> (UNBSJ CHEM Labs; 2:05)</p>
+
 ### 2. Beaker
 
 <figure markdown="span">
@@ -271,6 +275,10 @@ If the Bunsen fails to light, or you accidentally blow it out when you blow out 
 </figure>
 
 While you are using the Bunsen, if you need to move it, grab the **base**, because the top will be hot. After use, leave the Bunsen for a few minutes to cool before you put it back in the cupboard. For packing up in a hurry, see [Putting away a Bunsen burner](lab-safety.md#putting-away-a-bunsen-burner).
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VLpClJHT9bQ?rel=0" title="How to use a Bunsen burner safely (Stile Education)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How to use a Bunsen burner safely</strong> (Stile Education; 2:32)</p>
 
 ### Hot plates
 

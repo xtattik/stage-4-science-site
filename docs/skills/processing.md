@@ -120,6 +120,10 @@ Some things to think about working out for your data:
 
 A good graph turns a table full of numbers into a picture. It lets you **see** patterns and trends in seconds that might take ages to spot in a table.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/u88QFAzdyxk?rel=0" title="How to Create a Line Graph (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How to Create a Line Graph</strong> (MooMooMath and Science; 5:10)</p>
+
 ### Choosing the right graph
 
 | Graph type | Use it when your independent variable is... | Example |

@@ -34,6 +34,10 @@ The **Solar System** is the **Sun** and everything that orbits it: **eight plane
 
 Memory trick: "**M**y **V**ery **E**xcellent **M**other **J**ust **S**erved **U**s **N**achos."
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/libKVRa01L8?rel=0" title="Solar System 101 (National Geographic)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Solar System 101</strong> (National Geographic; 4:11)</p>
+
 ### How big is it?
 
 *Think of it like this:* 🏀 If the Sun were the size of a **basketball**, the Earth would be a tiny bead about 2 millimetres across, **26 metres** away. Neptune would be a small marble almost **800 metres** away. Space is mostly... space!
@@ -186,6 +190,10 @@ Beyond Neptune is the **Kuiper Belt** (say "KY-per"). It is a huge ring of **icy
 
 Even further out, scientists think there is a giant shell of icy objects surrounding the whole Solar System, called the **Oort Cloud**. It is so far away that no one has seen it directly, but it is thought to be where many comets come from.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fBkOVqr-4-U?rel=0" title="What is the Asteroid Belt and the Kuiper Belt? (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What is the Asteroid Belt and the Kuiper Belt?</strong> (MooMooMath and Science; 2:34)</p>
+
 ### Comets
 
 A **comet** is a "dirty snowball" of **ice, dust and rock**, usually a few kilometres across. Comets have long, stretched-out orbits.
@@ -245,6 +253,10 @@ Memory trick: a meteor**ite** made it all the way to the ground. "It hit!"
   ![A dark grey lump of the Murchison meteorite held in gloved hands](../images/earth-and-space/solar-system/murchison-meteorite.jpg){ width="400" }
   <figcaption>A piece of the Murchison meteorite.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Murchison-meteorite-ANL.jpg">U.S. Department of Energy</a>, public domain, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dvd47rMYia0?rel=0" title="What&#x27;s the Difference Between Comets, Asteroids, Meteoroids, Meteors and Meteorites? (Astronimate)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What&#x27;s the Difference Between Comets, Asteroids, Meteoroids, Meteors and Meteorites?</strong> (Astronimate; 3:44)</p>
 
 ## Key words
 
