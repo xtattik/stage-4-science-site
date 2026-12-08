@@ -20,6 +20,26 @@ venv\Scripts\python.exe -m mkdocs serve          # live preview at http://127.0.
 venv\Scripts\python.exe -m mkdocs build --strict # must exit 0 with no warnings
 ```
 
+## Deployment
+
+The live site is https://stage-4-science-help.xtattik.workers.dev/ (set as `site_url` in `mkdocs.yml`, which gives correct canonical links and a sitemap).
+
+It is a Cloudflare Workers project, `stage-4-science-help`, connected to this GitHub repo. Every push to `main` rebuilds and redeploys it automatically, usually within a couple of minutes:
+
+- Build command: `pip install -r requirements.txt && mkdocs build`
+- `wrangler.jsonc` serves the built `site/` folder as static assets.
+- Python version: 3.13 (from `.python-version`).
+
+Before pushing, run the strict build and the tests so a broken page never goes live:
+
+```powershell
+venv\Scripts\python.exe -m mkdocs build --strict
+venv\Scripts\python.exe -m pytest -q
+node --test tests/prompt-builder.test.mjs
+```
+
+If you add a custom domain in Cloudflare, update `site_url` to match.
+
 ## Layout
 
 | Path | Purpose |

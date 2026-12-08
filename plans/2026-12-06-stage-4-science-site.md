@@ -602,3 +602,7 @@ Nathan filled every image/diagram placeholder himself (Wikimedia/CC/public-domai
 3. **Final whole-branch review** (Opus only if Nathan asks; deferred minors are in the git-ignored ledger).
 4. Chemistry pracs and virtual labs are Senior-site topics, not part of this site.
 5. Unverified-from-memory facts to check: rabbit figures (600M to 100M after myxomatosis), bramble cay melomys, thylacine, koala listing.
+
+## Status update (2026-12-09)
+
+**Task 15 done, except retiring `Canvas Imports/`.** Final checks pass: 205 pytest, 16 prompt-builder node tests, `mkdocs build --strict`, and `resolve --strict` (all image and file TODOs resolved). `site_url` is set to https://stage-4-science-help.xtattik.workers.dev/ (sitemap and canonical links now use it), and the README has a Deployment section. Retire `Canvas Imports/` (1.7 MB, tracked) only when Nathan says.
