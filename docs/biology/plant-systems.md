@@ -109,9 +109,9 @@ Near the tips of roots are thousands of tiny **root hairs**. Each one is a long,
 
 Plants need **minerals** from the soil to grow healthy leaves, strong roots and flowers. The three most important are **nitrogen (N)**, **phosphorus (P)** and **potassium (K)**. That's why fertiliser bags often show three numbers labelled N-P-K.
 
-### Stretch: how does water get in?
+??? extension "Extension: how does water get in?"
 
-Water moves into root hair cells by a process called **osmosis**. Water naturally moves from where there's lots of it (the wet soil) into the root cells, where there's less. From there, it moves inwards until it reaches the **xylem** (see the next section).
+    Water moves into root hair cells by a process called **osmosis**. Water naturally moves from where there's lots of it (the wet soil) into the root cells, where there's less. From there, it moves inwards until it reaches the **xylem** (see the next section).
 
 ## Stems and transport
 

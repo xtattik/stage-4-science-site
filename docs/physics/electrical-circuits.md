@@ -382,182 +382,182 @@ Circuits are hard to picture because you can't see electrons. Analogies help! He
 
     **Actually:** Resistance is useful! It makes heaters and toasters get hot, and resistors protect delicate components.
 
-*Everything from here to the Key words is optional Stretch content. You don't need it for Stage 4 science, but it is here for anyone who wants to go further, especially if you like robotics, Arduino, coding or electronics. (An Arduino is a small, cheap computer board that people use to build robots and gadgets.)*
+*Everything from here to the Key words is optional extension content, in the collapsible boxes below. You don't need it for Stage 4 science, but it is here for anyone who wants to go further, especially if you like robotics, Arduino, coding or electronics. (An Arduino is a small, cheap computer board that people use to build robots and gadgets.)*
 
-### Stretch: Ohm's law
+??? extension "Extension: Ohm's law"
 
-Current, voltage and resistance are linked by a simple rule called **Ohm's law**:
+    Current, voltage and resistance are linked by a simple rule called **Ohm's law**:
 
-\[ V = I \times R \]
+    \[ V = I \times R \]
 
-In words: **voltage equals current times resistance**. Voltage is measured in volts (V), current in amps (A) and resistance in ohms (Ω).
+    In words: **voltage equals current times resistance**. Voltage is measured in volts (V), current in amps (A) and resistance in ohms (Ω).
 
-You can rearrange the rule to find the other quantities:
+    You can rearrange the rule to find the other quantities:
 
-- To find **current**: \(I = \dfrac{V}{R}\)
-- To find **resistance**: \(R = \dfrac{V}{I}\)
+    - To find **current**: \(I = \dfrac{V}{R}\)
+    - To find **resistance**: \(R = \dfrac{V}{I}\)
 
-*Tip:* you can use a triangle with \(V\) on top and \(I\) and \(R\) side by side along the bottom, just like the density triangle (see the [Density](../chemistry/density.md) page). Cover up the letter you want to find, and what is left tells you what to do.
+    *Tip:* you can use a triangle with \(V\) on top and \(I\) and \(R\) side by side along the bottom, just like the density triangle (see the [Density](../chemistry/density.md) page). Cover up the letter you want to find, and what is left tells you what to do.
 
-<figure markdown="span">
-  ![The Ohm's law triangle: V on top, I and R side by side underneath, with the three rearranged formulas](../images/physics/electricity/ohms-law-triangle.svg){ width="520" }
-  <figcaption>Cover the letter you want to find.</figcaption>
-</figure>
+    <figure markdown="span">
+      ![The Ohm's law triangle: V on top, I and R side by side underneath, with the three rearranged formulas](../images/physics/electricity/ohms-law-triangle.svg){ width="520" }
+      <figcaption>Cover the letter you want to find.</figcaption>
+    </figure>
 
-**Worked example**
+    **Worked example**
 
-A 6 V battery is connected to a 3 Ω resistor. What current flows?
+    A 6 V battery is connected to a 3 Ω resistor. What current flows?
 
-- Write down what you know: \(V = 6\ \text{V}\) and \(R = 3\ \Omega\)
-- Choose the rule: \(I = \dfrac{V}{R}\)
-- Put the numbers in: \(I = \dfrac{6}{3} = 2\)
-- Give the answer with its unit: **\(2\ \text{A}\)**
+    - Write down what you know: \(V = 6\ \text{V}\) and \(R = 3\ \Omega\)
+    - Choose the rule: \(I = \dfrac{V}{R}\)
+    - Put the numbers in: \(I = \dfrac{6}{3} = 2\)
+    - Give the answer with its unit: **\(2\ \text{A}\)**
 
-This shows that **more voltage means more current**, and **more resistance means less current**.
+    This shows that **more voltage means more current**, and **more resistance means less current**.
 
-### Stretch: electrical power
+??? extension "Extension: electrical power"
 
-**Power** is how fast energy is used. It is measured in **watts (W)**.
+    **Power** is how fast energy is used. It is measured in **watts (W)**.
 
-\[ P = V \times I \]
+    \[ P = V \times I \]
 
-In words: **power equals voltage times current**.
+    In words: **power equals voltage times current**.
 
-**Worked example**
+    **Worked example**
 
-A motor runs on 6 V and draws a current of 2 A. How much power does it use?
+    A motor runs on 6 V and draws a current of 2 A. How much power does it use?
 
-- Write down what you know: \(V = 6\ \text{V}\) and \(I = 2\ \text{A}\)
-- Put the numbers in: \(P = 6 \times 2 = 12\)
-- Give the answer with its unit: **\(12\ \text{W}\)**
+    - Write down what you know: \(V = 6\ \text{V}\) and \(I = 2\ \text{A}\)
+    - Put the numbers in: \(P = 6 \times 2 = 12\)
+    - Give the answer with its unit: **\(12\ \text{W}\)**
 
-Robotics builders use this to check that their batteries can supply enough power.
+    Robotics builders use this to check that their batteries can supply enough power.
 
-### Stretch: resistors in detail
+??? extension "Extension: resistors in detail"
 
-**Fixed resistors and colour codes**
+    **Fixed resistors and colour codes**
 
-Real resistors are tiny, so their value (in ohms) is shown by **coloured bands**. Each colour stands for a number:
+    Real resistors are tiny, so their value (in ohms) is shown by **coloured bands**. Each colour stands for a number:
 
-| Black | Brown | Red | Orange | Yellow | Green | Blue | Violet | Grey | White |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+    | Black | Brown | Red | Orange | Yellow | Green | Blue | Violet | Grey | White |
+    | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+    | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
-On a 4-band resistor, **band 1** is the first digit, **band 2** is the second digit, **band 3** is how many zeros to add, and **band 4** (gold or silver) is how accurate it is.
+    On a 4-band resistor, **band 1** is the first digit, **band 2** is the second digit, **band 3** is how many zeros to add, and **band 4** (gold or silver) is how accurate it is.
 
-**Example 1:** brown, black, red, gold
+    **Example 1:** brown, black, red, gold
 
-- Brown is 1 and black is 0, so the digits are 1 and 0.
-- Red is 2, so add two zeros: 1000.
-- The resistor is **\(1000\ \Omega\)** (also written \(1\ \text{k}\Omega\), where "k" means 1000).
+    - Brown is 1 and black is 0, so the digits are 1 and 0.
+    - Red is 2, so add two zeros: 1000.
+    - The resistor is **\(1000\ \Omega\)** (also written \(1\ \text{k}\Omega\), where "k" means 1000).
 
-**Example 2:** red, red, brown
+    **Example 2:** red, red, brown
 
-- Red is 2 and red is 2, so the digits are 2 and 2.
-- Brown is 1, so add one zero: 220.
-- The resistor is **\(220\ \Omega\)**. This is a very common value for protecting LEDs.
+    - Red is 2 and red is 2, so the digits are 2 and 2.
+    - Brown is 1, so add one zero: 220.
+    - The resistor is **\(220\ \Omega\)**. This is a very common value for protecting LEDs.
 
-**Variable resistors**
+    **Variable resistors**
 
-| Symbol | Component | What it does |
-| --- | --- | --- |
-| ![Variable resistor symbol](../images/physics/electrical-circuits/variable-resistor-symbol.svg){ .circuit-symbol } | **Variable resistor** | A resistor whose resistance can be **changed**, for example a dimmer switch. |
-| ![Potentiometer symbol](../images/physics/electrical-circuits/potentiometer-symbol.svg){ .circuit-symbol } | **Potentiometer** ("pot") | A variable resistor with a sliding contact (the arrow). Turning the knob changes the output. Used for **volume knobs**, joysticks, and as an input to Arduino projects. |
+    | Symbol | Component | What it does |
+    | --- | --- | --- |
+    | ![Variable resistor symbol](../images/physics/electrical-circuits/variable-resistor-symbol.svg){ .circuit-symbol } | **Variable resistor** | A resistor whose resistance can be **changed**, for example a dimmer switch. |
+    | ![Potentiometer symbol](../images/physics/electrical-circuits/potentiometer-symbol.svg){ .circuit-symbol } | **Potentiometer** ("pot") | A variable resistor with a sliding contact (the arrow). Turning the knob changes the output. Used for **volume knobs**, joysticks, and as an input to Arduino projects. |
 
-**Sensor resistors**
+    **Sensor resistors**
 
-An **LDR** (light-dependent resistor) has **less** resistance in **bright light**. It is used in automatic night lights. A **thermistor**'s resistance changes with **temperature**. It is used in digital thermometers. Robots use both as sensors!
+    An **LDR** (light-dependent resistor) has **less** resistance in **bright light**. It is used in automatic night lights. A **thermistor**'s resistance changes with **temperature**. It is used in digital thermometers. Robots use both as sensors!
 
-### Stretch: diodes and LEDs
+??? extension "Extension: diodes and LEDs"
 
-| Symbol | Component | What it does |
-| --- | --- | --- |
-| ![Diode symbol](../images/physics/electrical-circuits/diode-symbol.svg){ .circuit-symbol } | **Diode** | Lets current flow in **one direction only**: the direction the triangle points. It blocks current the other way. |
-| ![LED (light-emitting diode) symbol](../images/physics/electrical-circuits/led-light-emitting-diode-symbol.svg){ .circuit-symbol } | **LED** (light-emitting diode) | A diode that **gives off light** when current flows through it the right way. The arrows show light coming out. |
+    | Symbol | Component | What it does |
+    | --- | --- | --- |
+    | ![Diode symbol](../images/physics/electrical-circuits/diode-symbol.svg){ .circuit-symbol } | **Diode** | Lets current flow in **one direction only**: the direction the triangle points. It blocks current the other way. |
+    | ![LED (light-emitting diode) symbol](../images/physics/electrical-circuits/led-light-emitting-diode-symbol.svg){ .circuit-symbol } | **LED** (light-emitting diode) | A diode that **gives off light** when current flows through it the right way. The arrows show light coming out. |
 
-*Think of it like this:* 🚪 A diode is like a **one-way turnstile** at a train station. You can push through one way, but it locks if you try to come back.
+    *Think of it like this:* 🚪 A diode is like a **one-way turnstile** at a train station. You can push through one way, but it locks if you try to come back.
 
-**LED tips for robotics**
+    **LED tips for robotics**
 
-- LEDs have a **long leg (+, the anode)** and a **short leg (−, the cathode)**. Put it in backwards and it won't light.
-- **Always use a resistor** in series with an LED (often \(220\ \Omega\) to \(330\ \Omega\) for a 5 V Arduino pin). Without one, too much current flows and the LED burns out.
-- LEDs use much less energy than old-style globes and last far longer. That's why most lights today are LEDs.
+    - LEDs have a **long leg (+, the anode)** and a **short leg (−, the cathode)**. Put it in backwards and it won't light.
+    - **Always use a resistor** in series with an LED (often \(220\ \Omega\) to \(330\ \Omega\) for a 5 V Arduino pin). Without one, too much current flows and the LED burns out.
+    - LEDs use much less energy than old-style globes and last far longer. That's why most lights today are LEDs.
 
-!!! misconception "Common mix-up"
-    **Wrong idea:** I can plug an LED straight into a battery or Arduino pin.
+    !!! misconception "Common mix-up"
+        **Wrong idea:** I can plug an LED straight into a battery or Arduino pin.
 
-    **Actually:** Without a resistor, too much current flows and the LED (or even the pin) can be damaged. Always add a resistor in series.
+        **Actually:** Without a resistor, too much current flows and the LED (or even the pin) can be damaged. Always add a resistor in series.
 
-**Other uses of diodes**
+    **Other uses of diodes**
 
-Diodes protect circuits if a battery is put in the wrong way around. They are also used in chargers to turn the back-and-forth **AC** from the wall into one-direction **DC** for your devices (see AC and DC below).
+    Diodes protect circuits if a battery is put in the wrong way around. They are also used in chargers to turn the back-and-forth **AC** from the wall into one-direction **DC** for your devices (see AC and DC below).
 
-### Stretch: capacitors
+??? extension "Extension: capacitors"
 
-| Symbol | Component | What it does |
-| --- | --- | --- |
-| ![Capacitor symbol](../images/physics/electrical-circuits/capacitor-symbol.svg){ .circuit-symbol } | **Capacitor** | **Stores** electric charge for a short time and can **release it very quickly**. |
+    | Symbol | Component | What it does |
+    | --- | --- | --- |
+    | ![Capacitor symbol](../images/physics/electrical-circuits/capacitor-symbol.svg){ .circuit-symbol } | **Capacitor** | **Stores** electric charge for a short time and can **release it very quickly**. |
 
-A capacitor is made of two metal plates separated by an insulator. When it is connected to a battery, charge builds up on the plates (a bit like static electricity, but controlled). Disconnect the battery and the charge stays, until it is given a path to flow.
+    A capacitor is made of two metal plates separated by an insulator. When it is connected to a battery, charge builds up on the plates (a bit like static electricity, but controlled). Disconnect the battery and the charge stays, until it is given a path to flow.
 
-**Capacitance**
+    **Capacitance**
 
-**Capacitance** is how much charge a capacitor can store. It is measured in **farads (F)**. One farad is huge, so most capacitors are measured in microfarads (µF, millionths of a farad).
+    **Capacitance** is how much charge a capacitor can store. It is measured in **farads (F)**. One farad is huge, so most capacitors are measured in microfarads (µF, millionths of a farad).
 
-*Think of it like this:* 🪣 A capacitor is like a **water tower** or a bucket. It fills up when there's plenty of supply, and it can dump its water quickly when it's needed. Capacitance is how big the bucket is.
+    *Think of it like this:* 🪣 A capacitor is like a **water tower** or a bucket. It fills up when there's plenty of supply, and it can dump its water quickly when it's needed. Capacitance is how big the bucket is.
 
-**Capacitor versus battery**
+    **Capacitor versus battery**
 
-- A **battery** stores lots of energy (chemically) and releases it **slowly**.
-- A **capacitor** stores a little energy and releases it **very fast**.
+    - A **battery** stores lots of energy (chemically) and releases it **slowly**.
+    - A **capacitor** stores a little energy and releases it **very fast**.
 
-!!! misconception "Common mix-up"
-    **Wrong idea:** A capacitor is just a tiny battery.
+    !!! misconception "Common mix-up"
+        **Wrong idea:** A capacitor is just a tiny battery.
 
-    **Actually:** It stores charge, not chemical energy. It holds much less energy than a battery but can release it far faster.
+        **Actually:** It stores charge, not chemical energy. It holds much less energy than a battery but can release it far faster.
 
-**Where capacitors are used**
+    **Where capacitors are used**
 
-- 📸 **Camera flashes:** they slowly charge up, then release a burst of energy in a flash.
-- 🤖 **Smoothing power in robotics:** motors can cause sudden dips in voltage. A capacitor near the power supply fills in the dips so your microcontroller (the small computer chip that controls the robot) doesn't reset.
-- ⏱️ **Timers:** how long a capacitor takes to fill can be used to time things, like how long an LED stays on.
+    - 📸 **Camera flashes:** they slowly charge up, then release a burst of energy in a flash.
+    - 🤖 **Smoothing power in robotics:** motors can cause sudden dips in voltage. A capacitor near the power supply fills in the dips so your microcontroller (the small computer chip that controls the robot) doesn't reset.
+    - ⏱️ **Timers:** how long a capacitor takes to fill can be used to time things, like how long an LED stays on.
 
-**Safety:** large capacitors (like inside old TVs or microwaves) can hold a dangerous charge even when unplugged. Never open these devices.
+    **Safety:** large capacitors (like inside old TVs or microwaves) can hold a dangerous charge even when unplugged. Never open these devices.
 
-### Stretch: transistors
+??? extension "Extension: transistors"
 
-| Symbol | Component | What it does |
-| --- | --- | --- |
-| ![NPN transistor symbol](../images/physics/electrical-circuits/npn-transistor-symbol.svg){ .circuit-symbol } | **Transistor** (NPN type) | An electronic **switch** (or amplifier). A **small** current into the **base (B)** turns on a much **bigger** current flowing from the **collector (C)** to the **emitter (E)**. |
+    | Symbol | Component | What it does |
+    | --- | --- | --- |
+    | ![NPN transistor symbol](../images/physics/electrical-circuits/npn-transistor-symbol.svg){ .circuit-symbol } | **Transistor** (NPN type) | An electronic **switch** (or amplifier). A **small** current into the **base (B)** turns on a much **bigger** current flowing from the **collector (C)** to the **emitter (E)**. |
 
-*Think of it like this:* 🚰 A transistor is like a **tap on a huge water pipe**. You only need a tiny effort to turn the tap handle (the small base current), but it controls a massive flow of water (the big collector-to-emitter current).
+    *Think of it like this:* 🚰 A transistor is like a **tap on a huge water pipe**. You only need a tiny effort to turn the tap handle (the small base current), but it controls a massive flow of water (the big collector-to-emitter current).
 
-**Why transistors matter**
+    **Why transistors matter**
 
-- 🤖 **Robotics:** an Arduino pin can only supply a tiny current, which is not enough to run a motor. A transistor (or a "motor driver" chip, which is full of transistors) lets the small signal from the Arduino switch a big motor current on and off.
-- 💻 **Computers:** transistors switch on and off to represent 1s and 0s. A modern computer chip has **billions** of microscopic transistors.
-- 🔊 **Amplifiers:** a transistor can turn a weak signal (like from a microphone) into a strong one that can drive a speaker.
+    - 🤖 **Robotics:** an Arduino pin can only supply a tiny current, which is not enough to run a motor. A transistor (or a "motor driver" chip, which is full of transistors) lets the small signal from the Arduino switch a big motor current on and off.
+    - 💻 **Computers:** transistors switch on and off to represent 1s and 0s. A modern computer chip has **billions** of microscopic transistors.
+    - 🔊 **Amplifiers:** a transistor can turn a weak signal (like from a microphone) into a strong one that can drive a speaker.
 
-### Stretch: AC, DC and impedance
+??? extension "Extension: AC, DC and impedance"
 
-**AC and DC**
+    **AC and DC**
 
-- **DC (direct current)** flows in **one direction** only. Batteries give DC. Most electronics and robots run on DC.
-- **AC (alternating current)** switches direction back and forth. In Australia it completes **50 back-and-forth cycles every second**. Power points supply AC.
+    - **DC (direct current)** flows in **one direction** only. Batteries give DC. Most electronics and robots run on DC.
+    - **AC (alternating current)** switches direction back and forth. In Australia it completes **50 back-and-forth cycles every second**. Power points supply AC.
 
-**Impedance**
+    **Impedance**
 
-**Impedance** is the total opposition to current in an **AC** circuit. It's like resistance, and it's also measured in **ohms (Ω)**. But it includes extra effects from components like capacitors and coils, which behave differently depending on how fast the current switches direction.
+    **Impedance** is the total opposition to current in an **AC** circuit. It's like resistance, and it's also measured in **ohms (Ω)**. But it includes extra effects from components like capacitors and coils, which behave differently depending on how fast the current switches direction.
 
-- A **capacitor** lets fast-changing current through more easily than slow-changing current.
-- A **coil** of wire (an inductor) does the opposite. It resists fast changes.
+    - A **capacitor** lets fast-changing current through more easily than slow-changing current.
+    - A **coil** of wire (an inductor) does the opposite. It resists fast changes.
 
-**Where you'll see it:** speakers and headphones are labelled with their impedance, for example "8 Ω" or "32 Ω". Matching the impedance of a speaker to its amplifier gives the best sound.
+    **Where you'll see it:** speakers and headphones are labelled with their impedance, for example "8 Ω" or "32 Ω". Matching the impedance of a speaker to its amplifier gives the best sound.
 
-!!! misconception "Common mix-up"
-    **Wrong idea:** Impedance and resistance are exactly the same.
+    !!! misconception "Common mix-up"
+        **Wrong idea:** Impedance and resistance are exactly the same.
 
-    **Actually:** They're measured in the same unit, but impedance also includes the effects of capacitors and coils in AC circuits.
+        **Actually:** They're measured in the same unit, but impedance also includes the effects of capacitors and coils in AC circuits.
 
 ## Key words
 

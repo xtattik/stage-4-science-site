@@ -121,15 +121,15 @@ The **mass number** is the number of protons + neutrons added together (the heav
 
     **Actually:** Protons and electrons match the atomic number. To find neutrons, you need to do \(\text{mass number} - \text{atomic number}\).
 
-### Stretch: filling the shells
+??? extension "Extension: filling the shells"
 
-Electrons fill up the shells from the inside out. For the first 20 elements:
+    Electrons fill up the shells from the inside out. For the first 20 elements:
 
-- 1st shell holds up to **2** electrons
-- 2nd shell holds up to **8** electrons
-- 3rd shell holds up to **8** electrons
+    - 1st shell holds up to **2** electrons
+    - 2nd shell holds up to **8** electrons
+    - 3rd shell holds up to **8** electrons
 
-So sodium (11 electrons) is written as **2, 8, 1**. Think of it like filling the seats on a bus: the front row fills first before anyone sits further back.
+    So sodium (11 electrons) is written as **2, 8, 1**. Think of it like filling the seats on a bus: the front row fills first before anyone sits further back.
 
 ## Elements
 
@@ -286,34 +286,34 @@ There's a **staircase line** on the right side of the periodic table. Elements t
 
 **Fun fact: where do the names come from?** Elements are named after all sorts of things: **planets** (uranium, neptunium, plutonium), **places** (americium, francium after France, germanium after Germany), **scientists** (einsteinium, curium) and **myths** (titanium, after the Titans).
 
-### Stretch: isotopes
+??? extension "Extension: isotopes"
 
-We know the number of **protons** decides which element an atom is. But the number of **neutrons** can change! Atoms of the same element with **different numbers of neutrons** are called **isotopes**.
+    We know the number of **protons** decides which element an atom is. But the number of **neutrons** can change! Atoms of the same element with **different numbers of neutrons** are called **isotopes**.
 
-- **Carbon-12:** 6 protons + 6 neutrons (the most common kind)
-- **Carbon-13:** 6 protons + 7 neutrons
-- **Carbon-14:** 6 protons + 8 neutrons
+    - **Carbon-12:** 6 protons + 6 neutrons (the most common kind)
+    - **Carbon-13:** 6 protons + 7 neutrons
+    - **Carbon-14:** 6 protons + 8 neutrons
 
-They are **all carbon** (6 protons), just with different weights. The number after the name is the **mass number** (protons + neutrons).
+    They are **all carbon** (6 protons), just with different weights. The number after the name is the **mass number** (protons + neutrons).
 
-<figure markdown="span">
-  ![Three carbon nuclei: carbon-12 with 6 protons and 6 neutrons, carbon-13 with 7 neutrons, carbon-14 with 8 neutrons](../images/chemistry/atoms-and-elements/isotopes-carbon.svg)
-  <figcaption>Three isotopes of carbon. All have 6 protons; only the number of neutrons changes.</figcaption>
-</figure>
+    <figure markdown="span">
+      ![Three carbon nuclei: carbon-12 with 6 protons and 6 neutrons, carbon-13 with 7 neutrons, carbon-14 with 8 neutrons](../images/chemistry/atoms-and-elements/isotopes-carbon.svg)
+      <figcaption>Three isotopes of carbon. All have 6 protons; only the number of neutrons changes.</figcaption>
+    </figure>
 
-*Think of it like this:* 🎒 **Same student, different backpack.** You are still *you* whether your backpack is empty or full of textbooks. You just weigh more with the full one. Isotopes are the same atom carrying a few extra neutrons.
+    *Think of it like this:* 🎒 **Same student, different backpack.** You are still *you* whether your backpack is empty or full of textbooks. You just weigh more with the full one. Isotopes are the same atom carrying a few extra neutrons.
 
-**Why does the periodic table have decimals?**
+    **Why does the periodic table have decimals?**
 
-Chlorine's atomic mass is about **35.5**. You can't have half a neutron! The number is an **average**, because some chlorine atoms are chlorine-35 and some are chlorine-37.
+    Chlorine's atomic mass is about **35.5**. You can't have half a neutron! The number is an **average**, because some chlorine atoms are chlorine-35 and some are chlorine-37.
 
-**Isotopes in real life**
+    **Isotopes in real life**
 
-- **Carbon dating:** carbon-14 slowly breaks down over thousands of years. Scientists measure how much is left in old bones, wood or cloth to work out how old they are.
-- **Medicine:** some isotopes give off radiation that doctors can track, to take pictures inside the body or to treat cancer.
-- **Smoke detectors:** many contain a tiny amount of an isotope called americium-241.
+    - **Carbon dating:** carbon-14 slowly breaks down over thousands of years. Scientists measure how much is left in old bones, wood or cloth to work out how old they are.
+    - **Medicine:** some isotopes give off radiation that doctors can track, to take pictures inside the body or to treat cancer.
+    - **Smoke detectors:** many contain a tiny amount of an isotope called americium-241.
 
-Australia makes medical isotopes at the **OPAL reactor** at Lucas Heights, in Sydney's south.
+    Australia makes medical isotopes at the **OPAL reactor** at Lucas Heights, in Sydney's south.
 
 ## Compounds
 

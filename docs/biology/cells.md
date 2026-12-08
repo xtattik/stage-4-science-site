@@ -92,9 +92,9 @@ Plant cells share many of the same features as animal cells, but they have a few
 
 The cell wall and chloroplasts are the main features that set plant cells apart from animal cells. They let plants capture energy from sunlight and make their own food, which is a fundamental difference from how animals get their nutrients.
 
-### Stretch: plastids
+??? extension "Extension: plastids"
 
-Chloroplasts belong to a group of organelles called **plastids**. Plant cells also have other types of plastids, such as chromoplasts (which store pigments, the colours in flowers and fruit) and amyloplasts (which store starch). Animal cells don't have plastids.
+    Chloroplasts belong to a group of organelles called **plastids**. Plant cells also have other types of plastids, such as chromoplasts (which store pigments, the colours in flowers and fruit) and amyloplasts (which store starch). Animal cells don't have plastids.
 
 ## Plant cells and animal cells compared
 
@@ -172,9 +172,9 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
   <figcaption>Real cells dividing: onion root tip cells, stained so the chromosomes show up dark. Can you spot cells at different stages?<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Onion_root_mitosis.jpg">staticd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
-### Stretch: more stages of mitosis
+??? extension "Extension: more stages of mitosis"
 
-Some models of mitosis show extra stages. One is **prometaphase**, which fits in between prophase and metaphase. In the last step, the part where the cell pinches in two is called **cytokinesis**. You don't need these for Stage 4, but you may want to add them to your learning.
+    Some models of mitosis show extra stages. One is **prometaphase**, which fits in between prophase and metaphase. In the last step, the part where the cell pinches in two is called **cytokinesis**. You don't need these for Stage 4, but you may want to add them to your learning.
 
 ## Key words
 

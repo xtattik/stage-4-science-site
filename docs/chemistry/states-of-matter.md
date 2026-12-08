@@ -247,65 +247,65 @@ When particles spread out from where there are lots of them to where there are f
 
     **Actually:** They're bubbles of **water vapour** (water as a gas) forming inside the liquid.
 
-### Stretch: more than three states
+??? extension "Extension: more than three states"
 
-Solid, liquid and gas are the three states we meet every day. But what happens if you heat something *way* past a gas? Or cool it down colder than anything on Earth? Or mix things that can't decide what they are?
+    Solid, liquid and gas are the three states we meet every day. But what happens if you heat something *way* past a gas? Or cool it down colder than anything on Earth? Or mix things that can't decide what they are?
 
-**⚡ Plasma: the fourth state of matter**
+    **⚡ Plasma: the fourth state of matter**
 
-If you heat a gas to **extremely** high temperatures (or zap it with lots of electricity), the particles get so much energy that they start to break apart. This makes **plasma**, a glowing, electrically charged gas.
+    If you heat a gas to **extremely** high temperatures (or zap it with lots of electricity), the particles get so much energy that they start to break apart. This makes **plasma**, a glowing, electrically charged gas.
 
-- **Where can you find it?** Lightning, the Sun and other stars, neon signs, and the auroras (Southern Lights).
-- **Fun fact:** Plasma is actually the **most common** state of matter in the universe, because stars are made of it!
+    - **Where can you find it?** Lightning, the Sun and other stars, neon signs, and the auroras (Southern Lights).
+    - **Fun fact:** Plasma is actually the **most common** state of matter in the universe, because stars are made of it!
 
-<div class="figure-row" markdown>
+    <div class="figure-row" markdown>
 
-<figure markdown="span">
-  ![Several bright lightning bolts against a dark night sky](../images/chemistry/states-of-matter/lightning.jpg)
-  <figcaption>Lightning is plasma<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg">C. Clark, NOAA</a>, public domain, via Wikimedia Commons</span></figcaption>
-</figure>
+    <figure markdown="span">
+      ![Several bright lightning bolts against a dark night sky](../images/chemistry/states-of-matter/lightning.jpg)
+      <figcaption>Lightning is plasma<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg">C. Clark, NOAA</a>, public domain, via Wikimedia Commons</span></figcaption>
+    </figure>
 
-<figure markdown="span">
-  ![A person silhouetted against a green and purple aurora glowing above the horizon in Tasmania](../images/chemistry/states-of-matter/aurora-australis-tasmania.jpg)
-  <figcaption>The aurora australis (Southern Lights) in Tasmania<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aurora_Australis_Over_the_Tasman_Sea_from_SouthWest_National_Park.jpg">Jamen Percy</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
-</figure>
+    <figure markdown="span">
+      ![A person silhouetted against a green and purple aurora glowing above the horizon in Tasmania](../images/chemistry/states-of-matter/aurora-australis-tasmania.jpg)
+      <figcaption>The aurora australis (Southern Lights) in Tasmania<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aurora_Australis_Over_the_Tasman_Sea_from_SouthWest_National_Park.jpg">Jamen Percy</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+    </figure>
 
-</div>
+    </div>
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/tJplytSR-ww?rel=0" title="Solid, liquid, gas and... plasma? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/tJplytSR-ww?rel=0" title="Solid, liquid, gas and... plasma? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 
-<p class="video-caption">🎥 <strong>Solid, liquid, gas and... plasma?</strong> (TED-Ed; 3:52)</p>
+    <p class="video-caption">🎥 <strong>Solid, liquid, gas and... plasma?</strong> (TED-Ed; 3:52)</p>
 
-*Think of it like this:* If a gas is students running around the oval, plasma is like the students running so wildly that their backpacks fly off!
+    *Think of it like this:* If a gas is students running around the oval, plasma is like the students running so wildly that their backpacks fly off!
 
-!!! misconception "Common mix-up"
-    **Wrong idea:** Plasma is the stuff in your blood.
+    !!! misconception "Common mix-up"
+        **Wrong idea:** Plasma is the stuff in your blood.
 
-    **Actually:** Same word, different meaning! **Blood plasma** is the yellowish liquid part of your blood. The **plasma state of matter** is a super-hot glowing gas, like lightning.
+        **Actually:** Same word, different meaning! **Blood plasma** is the yellowish liquid part of your blood. The **plasma state of matter** is a super-hot glowing gas, like lightning.
 
-**❄️ Bose-Einstein condensate: super, super cold**
+    **❄️ Bose-Einstein condensate: super, super cold**
 
-If you cool some special atoms down to **almost the coldest temperature possible** (about −273°C, called *absolute zero*), the particles almost stop moving. They start to act together like one giant "super particle". This is called a **Bose-Einstein condensate (BEC)**.
+    If you cool some special atoms down to **almost the coldest temperature possible** (about −273°C, called *absolute zero*), the particles almost stop moving. They start to act together like one giant "super particle". This is called a **Bose-Einstein condensate (BEC)**.
 
-- It can only be made in special science labs.
-- It was first made in 1995.
+    - It can only be made in special science labs.
+    - It was first made in 1995.
 
-*Think of it like this:* Instead of a class of students all doing their own thing, everyone starts moving in perfect sync, like one big dance routine.
+    *Think of it like this:* Instead of a class of students all doing their own thing, everyone starts moving in perfect sync, like one big dance routine.
 
-**🤔 In-between stuff**
+    **🤔 In-between stuff**
 
-Some materials are hard to sort into just one state:
+    Some materials are hard to sort into just one state:
 
-- **Oobleck** (about 2 cups of cornflour mixed with 1 cup of water): runs like a liquid when you pour it slowly, but feels like a solid if you punch it or squeeze it quickly!
-- **Toothpaste and tomato sauce:** they sit still like a solid until you squeeze or shake them, then they flow like a liquid.
-- **Liquid crystals:** flow like a liquid, but their particles line up a bit like a solid. They're used in the screens of phones, TVs and calculators (that's what "LCD" stands for: *Liquid Crystal Display*).
+    - **Oobleck** (about 2 cups of cornflour mixed with 1 cup of water): runs like a liquid when you pour it slowly, but feels like a solid if you punch it or squeeze it quickly!
+    - **Toothpaste and tomato sauce:** they sit still like a solid until you squeeze or shake them, then they flow like a liquid.
+    - **Liquid crystals:** flow like a liquid, but their particles line up a bit like a solid. They're used in the screens of phones, TVs and calculators (that's what "LCD" stands for: *Liquid Crystal Display*).
 
-**Big idea:** Solid, liquid and gas is a really useful model, but nature is messy! Scientists keep discovering things that don't fit neatly into boxes.
+    **Big idea:** Solid, liquid and gas is a really useful model, but nature is messy! Scientists keep discovering things that don't fit neatly into boxes.
 
-!!! misconception "Common mix-up"
-    **Wrong idea:** There are only three states of matter.
+    !!! misconception "Common mix-up"
+        **Wrong idea:** There are only three states of matter.
 
-    **Actually:** Solid, liquid and gas are the three we meet every day, but there are more. Plasma is actually the most common one in the universe.
+        **Actually:** Solid, liquid and gas are the three we meet every day, but there are more. Plasma is actually the most common one in the universe.
 
 ## Key words
 

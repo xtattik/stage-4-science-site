@@ -23,8 +23,9 @@ admonition, directly under the lead. Keep each bullet short. -->
 <!-- 3. EXPLANATION: headed ## sections, ordered so each one builds on the one before.
 Use ### for sub-sections. Do not go deeper than ###: for a labelled step or example,
 use a bold lead-in line instead (for example **Worked example 1**).
-Extension ideas live inside the section they extend, as a ### sub-section whose
-title starts with "Stretch:". They are not a separate tier or a separate page. -->
+Extension ideas live inside the section they extend, as a collapsible box (see the
+example below) whose title starts with "Extension:". Everything inside is indented four
+spaces. They are not a separate tier or a separate page. -->
 
 ## First big idea
 
@@ -67,9 +68,10 @@ A question with numbers in it.
 - Show each step of the working.
 - Give the answer with its unit: **\(3\ \text{g/cm}^3\)**
 
-### Stretch: a harder idea
+??? extension "Extension: a harder idea"
 
-Clearly labelled so students know it is optional. Explain it inside the section it extends.
+    Collapsed by default, so students know it is optional. Explain it inside the section
+    it extends. Indent everything in the box, including images, tables and equations.
 
 <!-- DIAGRAM TODO: when a diagram or photo is needed and no image exists yet, leave an
 HTML comment like this where the image belongs, describing exactly what it should show.

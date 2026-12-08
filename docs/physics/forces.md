@@ -355,28 +355,28 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
   <figcaption>Iron filings line up along a magnet's field lines, so you can see them.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg">MikeRun, Vera Wurmsdobler</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
-### Stretch: the strong nuclear force
+??? extension "Extension: the strong nuclear force"
 
-You are made of atoms, and so is everything else. (Check out [Atoms and elements](../chemistry/atoms-and-elements.md) if you need a reminder.) Atoms have two main regions. The **nucleus** contains protons and neutrons, which are together called **nucleons**. Electrons move around the outside in clouds.
+    You are made of atoms, and so is everything else. (Check out [Atoms and elements](../chemistry/atoms-and-elements.md) if you need a reminder.) Atoms have two main regions. The **nucleus** contains protons and neutrons, which are together called **nucleons**. Electrons move around the outside in clouds.
 
-Protons are positive, and we saw in the electrostatic section that two positive charges repel each other. So how does a nucleus stay together?
+    Protons are positive, and we saw in the electrostatic section that two positive charges repel each other. So how does a nucleus stay together?
 
-<figure markdown="span">
-  ![A nucleus: protons push away from each other, but the strong nuclear force links all the protons and neutrons together](../images/physics/forces/strong-nuclear-force.svg)
-  <figcaption>Protons repel each other, but the strong nuclear force is stronger up close.</figcaption>
-</figure>
+    <figure markdown="span">
+      ![A nucleus: protons push away from each other, but the strong nuclear force links all the protons and neutrons together](../images/physics/forces/strong-nuclear-force.svg)
+      <figcaption>Protons repel each other, but the strong nuclear force is stronger up close.</figcaption>
+    </figure>
 
-The answer is the **strong nuclear force**. It is a very powerful attractive force that only works over very short distances. It holds the nucleus together, and it also holds the protons and neutrons themselves together! Nucleons are made of even smaller particles called **quarks**. The strong nuclear force keeps the quarks stuck together to form each nucleon, and then glues the nucleons together.
+    The answer is the **strong nuclear force**. It is a very powerful attractive force that only works over very short distances. It holds the nucleus together, and it also holds the protons and neutrons themselves together! Nucleons are made of even smaller particles called **quarks**. The strong nuclear force keeps the quarks stuck together to form each nucleon, and then glues the nucleons together.
 
-You don't need to know much about nuclear forces in Years 7 and 8, but some of you might be interested, so we included it here.
+    You don't need to know much about nuclear forces in Years 7 and 8, but some of you might be interested, so we included it here.
 
-### Stretch: the weak nuclear force
+??? extension "Extension: the weak nuclear force"
 
-If the strong nuclear force holds everything together like glue, the **weak nuclear force** is a bit like a crowbar that tries to prise things apart!
+    If the strong nuclear force holds everything together like glue, the **weak nuclear force** is a bit like a crowbar that tries to prise things apart!
 
-It is involved in **radioactive decay**. This is when a nucleus changes into a different nucleus, sometimes giving off particles as it does.
+    It is involved in **radioactive decay**. This is when a nucleus changes into a different nucleus, sometimes giving off particles as it does.
 
-Again, you won't meet this force much in Stage 4 or 5 science, but it's here for those of you who are interested.
+    Again, you won't meet this force much in Stage 4 or 5 science, but it's here for those of you who are interested.
 
 ## Key words
 

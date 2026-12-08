@@ -152,36 +152,36 @@ Density units are always a **mass unit "per" a volume unit**. The slash ( / ) me
 
 *Wood densities change depending on the type of tree, so these are "about" values.*
 
-### Stretch: finding mass or volume
+??? extension "Extension: finding mass or volume"
 
-Sometimes you know the density and need to find the **mass** or the **volume**. You can rearrange the formula to do this. The **density triangle** is a handy way to remember how.
+    Sometimes you know the density and need to find the **mass** or the **volume**. You can rearrange the formula to do this. The **density triangle** is a handy way to remember how.
 
-Picture a triangle with **M** at the top, and **D** and **V** side by side along the bottom.
+    Picture a triangle with **M** at the top, and **D** and **V** side by side along the bottom.
 
-<figure markdown="span">
-  ![The density triangle: M on top, D and V side by side underneath, with the three rearranged formulas](../images/chemistry/density/density-triangle.svg){ width="520" }
-  <figcaption>Cover the letter you want to find.</figcaption>
-</figure>
+    <figure markdown="span">
+      ![The density triangle: M on top, D and V side by side underneath, with the three rearranged formulas](../images/chemistry/density/density-triangle.svg){ width="520" }
+      <figcaption>Cover the letter you want to find.</figcaption>
+    </figure>
 
-**How to use it:** cover up the letter you want to find with your finger. What's left tells you what to do.
+    **How to use it:** cover up the letter you want to find with your finger. What's left tells you what to do.
 
-- Cover **D**: you see M over V, so \(D = M \div V\)
-- Cover **M**: you see D next to V, so \(M = D \times V\)
-- Cover **V**: you see M over D, so \(V = M \div D\)
+    - Cover **D**: you see M over V, so \(D = M \div V\)
+    - Cover **M**: you see D next to V, so \(M = D \times V\)
+    - Cover **V**: you see M over D, so \(V = M \div D\)
 
-**Worked example 3: finding mass**
+    **Worked example 3: finding mass**
 
-Aluminium has a density of **\(2.7\ \text{g/cm}^3\)**. What is the mass of a **\(10\ \text{cm}^3\)** piece?
+    Aluminium has a density of **\(2.7\ \text{g/cm}^3\)**. What is the mass of a **\(10\ \text{cm}^3\)** piece?
 
-- \(M = D \times V = 2.7 \times 10 = 27\)
-- Mass = **\(27\ \text{g}\)**
+    - \(M = D \times V = 2.7 \times 10 = 27\)
+    - Mass = **\(27\ \text{g}\)**
 
-**Worked example 4: finding volume**
+    **Worked example 4: finding volume**
 
-Gold has a density of **\(19.3\ \text{g/cm}^3\)**. What is the volume of a **193 g** gold nugget?
+    Gold has a density of **\(19.3\ \text{g/cm}^3\)**. What is the volume of a **193 g** gold nugget?
 
-- \(V = M \div D = 193 \div 19.3 = 10\)
-- Volume = **\(10\ \text{cm}^3\)**
+    - \(V = M \div D = 193 \div 19.3 = 10\)
+    - Volume = **\(10\ \text{cm}^3\)**
 
 ## Measuring density
 

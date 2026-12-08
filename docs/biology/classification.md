@@ -73,9 +73,9 @@ The five groups are **Animals**, **Plants**, **Fungi**, **Protists** and **Moner
   <figcaption>The five kingdoms at a glance.</figcaption>
 </figure>
 
-### Stretch: domains
+??? extension "Extension: domains"
 
-There is also a level above kingdom called a **domain**. There are three domains, and they contain even more organisms than a kingdom does. We won't focus on them, but they exist. They are **Archaea**, **Bacteria** and **Eukaryota** (which includes the animals, plants and so on at the kingdom level). Domains are based on the *types of cells* in the organisms. You can read more about cells on the Cells page.
+    There is also a level above kingdom called a **domain**. There are three domains, and they contain even more organisms than a kingdom does. We won't focus on them, but they exist. They are **Archaea**, **Bacteria** and **Eukaryota** (which includes the animals, plants and so on at the kingdom level). Domains are based on the *types of cells* in the organisms. You can read more about cells on the Cells page.
 
 ### Why scientists don't all agree
 
@@ -279,13 +279,13 @@ How you set out your key depends on the type of key you are creating, but they n
   <figcaption>Good questions split the group roughly in half.</figcaption>
 </figure>
 
-### Stretch: make a digital key
+??? extension "Extension: make a digital key"
 
-For an added challenge you could create a digital, interactive key. Check out the video below on how to make one in PowerPoint (or Google Slides).
+    For an added challenge you could create a digital, interactive key. Check out the video below on how to make one in PowerPoint (or Google Slides).
 
-<div class="video"><iframe src="https://www.youtube.com/embed/T91MS_2fhQ8?si=xcbsConjULv2u9aT" title="Interactive Dichotomy Keys: how to make an interactive key in PowerPoint or Slides" loading="lazy" allowfullscreen></iframe></div>
+    <div class="video"><iframe src="https://www.youtube.com/embed/T91MS_2fhQ8?si=xcbsConjULv2u9aT" title="Interactive Dichotomy Keys: how to make an interactive key in PowerPoint or Slides" loading="lazy" allowfullscreen></iframe></div>
 
-You can play with the finished product here: [Interactive Mr Men Key](../files/interactive-key-mr-men.ppsx){ download } (a PowerPoint show: open it and click your way through the key).
+    You can play with the finished product here: [Interactive Mr Men Key](../files/interactive-key-mr-men.ppsx){ download } (a PowerPoint show: open it and click your way through the key).
 
 ## Key words
 

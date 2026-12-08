@@ -1,4 +1,5 @@
 :root {
+  --md-admonition-icon--extension: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a1 1 0 0 1 1 1v2.05a5.5 5.5 0 0 1 3.5 2.02l1.8-1.03a1 1 0 1 1 1 1.73l-1.8 1.04a5.47 5.47 0 0 1 0 4.38l1.8 1.04a1 1 0 1 1-1 1.73l-1.8-1.03A5.5 5.5 0 0 1 13 17.95V20a1 1 0 1 1-2 0v-2.05a5.5 5.5 0 0 1-3.5-2.02l-1.8 1.03a1 1 0 1 1-1-1.73l1.8-1.04a5.47 5.47 0 0 1 0-4.38l-1.8-1.04a1 1 0 0 1 1-1.73l1.8 1.03A5.5 5.5 0 0 1 11 5.05V3a1 1 0 0 1 1-1z"/></svg>');
   --md-admonition-icon--misconception: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 18h2v-2h-2zm1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8s8 3.59 8 8s-3.59 8-8 8m0-14a4 4 0 0 0-4 4h2a2 2 0 0 1 2-2a2 2 0 0 1 2 2c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5a4 4 0 0 0-4-4"/></svg>');
 }
 
@@ -19,6 +20,24 @@
   background-color: #d81b60;
   -webkit-mask-image: var(--md-admonition-icon--misconception);
   mask-image: var(--md-admonition-icon--misconception);
+}
+
+/* Extension box: `??? extension "Extension: topic"`. Collapsed by default. Optional
+   material that goes beyond Stage 4. Purple, as on the senior site. */
+.md-typeset .admonition.extension,
+.md-typeset details.extension {
+  border-color: #ab47bc;
+}
+.md-typeset .extension > .admonition-title,
+.md-typeset .extension > summary {
+  background-color: rgba(171, 71, 188, 0.1);
+  border-color: #ab47bc;
+}
+.md-typeset .extension > .admonition-title::before,
+.md-typeset .extension > summary::before {
+  background-color: #ab47bc;
+  -webkit-mask-image: var(--md-admonition-icon--extension);
+  mask-image: var(--md-admonition-icon--extension);
 }
 
 /* Circuit symbol table icons — fixed height so every symbol reads at a
