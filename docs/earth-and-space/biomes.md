@@ -323,7 +323,7 @@ To learn more about introduced species, falling populations and extinction, see 
 - **National parks** and marine parks protect habitats.
 - **Controlling feral animals** and weeds, and creating predator-proof sanctuaries.
 - **Restoring habitats** by replanting native vegetation and wildlife corridors.
-- **Caring for Country:** Aboriginal ranger programs combine traditional knowledge (like cool-season "cultural burning") with modern science to look after land and sea.
+- **Caring for Country:** Aboriginal and Torres Strait Islander ranger programs combine traditional knowledge (like cool-season "cultural burning") with modern science to look after land and sea.
 
 ## Key words
 

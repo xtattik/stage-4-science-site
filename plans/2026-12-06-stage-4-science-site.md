@@ -597,12 +597,14 @@ Nathan filled every image/diagram placeholder himself (Wikimedia/CC/public-domai
 **Videos done** for Physics, Earth and Space and Skills (picked by search, not watched; skim them). **Task 14 done: syllabus audit and gap-filling.** `audit/syllabus-gaps.md` now reads 149 covered / 2 thin / 5 missing / 21 practical (Canvas) against the 156 Stage 4 content points in Science 7-10 (2023). Pages added to close gaps: Physics Energy and Simple machines; Biology Ecosystems; Skills How science works and Data science and models (new "Thinking like a scientist" nav group). Many existing pages were extended (forces F = mg and electromagnets, classification, cells, body systems, rock cycle, solar system, states of matter, density, mixtures, atoms and elements, and four Skills pages). About 60 original SVGs were added; generator scripts live only in the session scratchpad. The prompt builder has an area per page (34 pages).
 
 **Still open:**
-1. **First Nations content points** (OTU-16/17/18, CC-07, SM-17, CH-15, FOR-17 thin): need Nathan or community sourcing. Do not invent content.
+1. **Aboriginal and Torres Strait Islander content points** (OTU-16/17/18, CC-07, SM-17, CH-15, FOR-17 thin): need Nathan or community sourcing. Do not invent content.
 2. **Task 15:** set `site_url: https://stage-4-science-help.xtattik.workers.dev/`, README Deployment section, final checks; retire `Canvas Imports/` only when Nathan says.
 3. **Final whole-branch review** (Opus only if Nathan asks; deferred minors are in the git-ignored ledger).
 4. Chemistry pracs and virtual labs are Senior-site topics, not part of this site.
-5. Unverified-from-memory facts to check: rabbit figures (600M to 100M after myxomatosis), bramble cay melomys, thylacine, koala listing.
+5. ~~Unverified-from-memory facts~~: checked 2026-12-09 (see below).
 
 ## Status update (2026-12-09)
 
 **Task 15 done, except retiring `Canvas Imports/`.** Final checks pass: 205 pytest, 16 prompt-builder node tests, `mkdocs build --strict`, and `resolve --strict` (all image and file TODOs resolved). `site_url` is set to https://stage-4-science-help.xtattik.workers.dev/ (sitemap and canonical links now use it), and the README has a Deployment section. Retire `Canvas Imports/` (1.7 MB, tracked) only when Nathan says.
+
+**Language and fact-check (2026-12-09).** "First Nations" replaced with NESA's wording, "Aboriginal and Torres Strait Islander Peoples" (capital P), on all pages, the prompt builder and the audit/plan/spec files. The NESA syllabus never uses "First Nations". The four from-memory facts were checked: thylacine and koala correct (koala listing dated 2022). The rabbit drop is now "killed about 500 million" (NMA), because "to about 100 million" was unsourced. Bramble Cay melomys: reported extinct 2016, officially listed 2019. A chytrid fungus example was added for disease.

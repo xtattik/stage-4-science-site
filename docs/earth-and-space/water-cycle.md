@@ -145,9 +145,9 @@ A **catchment** (or **basin**) is an area of land where all the rain drains into
 
     **Actually:** It is useful, especially in droughts, but it uses a lot of energy and is expensive, so it works best alongside saving water.
 
-### First Nations water knowledge
+### Aboriginal and Torres Strait Islander water knowledge
 
-For tens of thousands of years, Aboriginal and Torres Strait Islander peoples have survived in even the driest parts of Australia by knowing exactly where to find water: rock holes, soaks, springs and plants that store water. This knowledge was passed down through stories, songlines and Country.
+For tens of thousands of years, Aboriginal and Torres Strait Islander Peoples have survived in even the driest parts of Australia by knowing exactly where to find water: rock holes, soaks, springs and plants that store water. This knowledge was passed down through stories, songlines and Country.
 
 ## Using and caring for water
 

@@ -138,18 +138,18 @@ Today, machines are in every part of life:
 - **At work:** cranes, wheelbarrows and shovels.
 - **On the move:** bicycles, gears, ramps for wheelchairs and prams.
 
-### First Nations Australians and simple machines
+### Aboriginal and Torres Strait Islander Peoples and simple machines
 
-First Nations Australians have used forces and simple machines for tens of thousands of years, long before the words we use today.
+Aboriginal and Torres Strait Islander Peoples have used forces and simple machines for tens of thousands of years, long before the words we use today.
 
 - A **woomera** (spear thrower) is a lever. It makes the thrower's arm longer, so the spear is flung faster and further than with the arm alone. Different Nations have different names and designs for spear throwers.
 - A **digging stick** is a lever. It is pushed into the ground and levered to prise out roots and tubers.
 - A **stone axe** with a handle is a wedge on a lever: the sharp stone edge splits wood, and the long handle adds extra force and speed to the swing.
 
-- A **boomerang** is not a simple machine, but it shows First Nations knowledge about forces. It is shaped like a spinning wing, so air pushes unevenly on it and the forces curve its flight. Not all boomerangs return. Many were made for hunting and are built to fly straight.
+- A **boomerang** is not a simple machine, but it shows Aboriginal knowledge about forces. It is shaped like a spinning wing, so air pushes unevenly on it and the forces curve its flight. Not all boomerangs return. Many were made for hunting and are built to fly straight.
 
 !!! info "Check with local knowledge"
-    These are examples to start a conversation. Names, designs and uses are different between Nations. Where you can, ask a local Elder or Aboriginal Education Officer or read a source from the local community to learn how your own Country's tools were made and used.
+    These are examples to start a conversation. Names, designs and uses are different between Nations. Where you can, ask a local Elder or Aboriginal Education Officer or read a source from the local community to learn how tools were made and used on the Country where your school stands.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_jrJ8c8xx_0?rel=0" title="First Weapons: The Boomerang (ABC Indigenous)" loading="lazy" allowfullscreen></iframe></div>
 

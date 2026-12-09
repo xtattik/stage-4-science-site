@@ -57,9 +57,9 @@ Source: NESA Science 7-10 Syllabus (2023), Stage 4 content, https://curriculum.n
 - **OTU-13** Compare historical and current models of the solar system and how new evidence changed them
 - **OTU-14** Explain that Earth phenomena are caused by the relative positions of the Sun, Earth and Moon
 - **OTU-15** Use physical models or simulations to explain lunar phases and eclipses
-- **OTU-16** Compare First Nations accounts of Moon phases and tides with mainstream science
-- **OTU-17** Explain how First Nations Peoples use stars to identify weather phenomena
-- **OTU-18** Describe how First Nations Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides
+- **OTU-16** Compare Aboriginal and Torres Strait Islander accounts of Moon phases and tides with mainstream science
+- **OTU-17** Explain how Aboriginal and Torres Strait Islander Peoples use stars to identify weather phenomena
+- **OTU-18** Describe how Aboriginal and Torres Strait Islander Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides
 - **OTU-19** Investigate how a recent advance in science has increased knowledge of the Universe
 
 ## Forces
@@ -80,7 +80,7 @@ Source: NESA Science 7-10 Syllabus (2023), Stage 4 content, https://curriculum.n
 - **FOR-14** Explore the role of simple machines, past and present, in everyday life
 - **FOR-15** Investigate the action of forces using simple machines
 - **FOR-16** Investigate how levers and pulleys change the force needed for a task
-- **FOR-17** Identify examples of First Nations application of knowledge about forces
+- **FOR-17** Identify examples of Aboriginal and Torres Strait Islander application of knowledge about forces
 - **FOR-18** Investigate how simple machines solve everyday problems
 - **FOR-19** Investigate forces and magnetism in familiar contexts
 
@@ -92,7 +92,7 @@ Source: NESA Science 7-10 Syllabus (2023), Stage 4 content, https://curriculum.n
 - **CC-04** Investigate structural similarities and differences within and between groups of organisms
 - **CC-05** Investigate how organisms in an Australian habitat are adapted and write a report
 - **CC-06** Interpret dichotomous keys to identify organisms
-- **CC-07** Explain how First Nations Cultures classify plants and animals by use, form and function
+- **CC-07** Explain how Aboriginal and Torres Strait Islander Cultures classify plants and animals by use, form and function
 - **CC-08** Outline cell theory
 - **CC-09** Identify structures and organelles common to plant and animal cells
 - **CC-10** Describe the functions of membrane, cytoplasm, nucleus with DNA, mitochondria and chloroplasts
@@ -124,7 +124,7 @@ Source: NESA Science 7-10 Syllabus (2023), Stage 4 content, https://curriculum.n
 - **SM-14** Classify matter as pure substances (elements, compounds) or mixtures
 - **SM-15** Explain how physical properties are used to separate mixtures
 - **SM-16** Explore common techniques for separating mixtures
-- **SM-17** Investigate techniques First Nations Peoples use to separate mixtures
+- **SM-17** Investigate techniques Aboriginal and Torres Strait Islander Peoples use to separate mixtures
 - **SM-18** Investigate an industrial separation technique
 - **SM-19** Model how water becomes polluted and investigate removing the pollutants
 
@@ -181,7 +181,7 @@ Source: NESA Science 7-10 Syllabus (2023), Stage 4 content, https://curriculum.n
 - **CH-12** Describe the processes associated with tectonic plate movement
 - **CH-13** Identify the evidence used to develop the theory of plate tectonics
 - **CH-14** Identify earthquakes and volcanoes as evidence of change in Earth's crust
-- **CH-15** Describe how First Nations accounts record earthquakes and volcanoes on Country or under the sea
+- **CH-15** Describe how Aboriginal and Torres Strait Islander accounts record earthquakes and volcanoes on Country or under the sea
 - **CH-16** Compare the properties of minerals and rocks
 - **CH-17** Use the rock cycle to explain how rocks form and transform
 - **CH-18** Model fossil formation and explain how fossils show past organisms

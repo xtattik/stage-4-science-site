@@ -110,7 +110,7 @@ A population grows when more individuals are **born** or **arrive** (immigration
 | **Weather and climate** | Floods, droughts and fires can wipe out part of a population. | A bushfire reduces koala numbers. |
 | **Humans** | People clear land, hunt, pollute and introduce new species. | Land clearing removes habitat. |
 
-**Analysing secondary data:** Rabbits were released in Australia in 1859. By 1950 there were an estimated 600 million of them. In 1950, scientists released a rabbit virus (myxomatosis) to control them, and the numbers dropped to about 100 million. Later, the numbers rose again. When you look at data like this, ask:
+**Analysing secondary data:** Rabbits were released in Australia in 1859. By 1950 there were an estimated 600 million of them. In 1950, scientists released a rabbit virus (myxomatosis) to control them, and it killed about 500 million rabbits. Later, the numbers rose again. When you look at data like this, ask:
 
 - What is the trend (going up, going down or steady)?
 - What happened at the time of any big change?
@@ -149,10 +149,10 @@ Australia has one of the worst records in the world for losing species, especial
 - **Many species live nowhere else.** Australia was isolated for millions of years, so most of its mammals, reptiles and plants are found only here. (A species found in only one place is called **endemic**.) If they die out here, they are gone for good.
 - **Introduced predators.** Foxes and cats arrived with Europeans in the last 250 years. Native animals had not evolved to cope with them.
 - **Habitat loss.** Forests and grasslands have been cleared for farms, mines and towns.
-- **Changed fire patterns.** Large, hot fires have replaced the smaller, cooler fires that Aboriginal people lit across the landscape.
-- **Climate change and disease.** The bramble cay melomys, a small rodent from the Great Barrier Reef, lost its island home to rising seas and storms, and was declared extinct in 2016.
+- **Changed fire patterns.** Large, hot fires have replaced the smaller, cooler fires that Aboriginal Peoples lit across the landscape.
+- **Climate change and disease.** The Bramble Cay melomys was a small rodent that lived only on Bramble Cay, a tiny island in the Torres Strait at the top of the Great Barrier Reef. Rising seas and storm surges washed over the island and destroyed its food plants. Scientists reported it extinct in 2016, and it was officially listed as extinct in 2019: the first mammal known to have been wiped out by climate change. Disease is a threat too: chytrid fungus has wiped out several Australian frog species.
 
-The **thylacine** (Tasmanian tiger) is probably the most famous example. The last known one died in a zoo in Hobart in 1936. The **koala** is now listed as endangered in New South Wales, Queensland and the ACT.
+The **thylacine** (Tasmanian tiger) is probably the most famous example. The last known one died in a zoo in Hobart in 1936. The **koala** has been listed as endangered in New South Wales, Queensland and the ACT since 2022.
 
 ### Saving species
 

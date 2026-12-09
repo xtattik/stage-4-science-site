@@ -158,7 +158,7 @@ From the Southern Hemisphere we can also see two small irregular galaxies with t
 
 ### The Emu in the Sky
 
-Aboriginal and Torres Strait Islander peoples have been observing the night sky for tens of thousands of years, and are often described as the world's first astronomers. Many Aboriginal communities see the **Emu in the Sky** in the dark dust lanes of the Milky Way, with its head near the Southern Cross. The Emu's position in the evening sky changes through the year, and for many communities it signals seasonal events, such as when emus lay their eggs.
+Aboriginal and Torres Strait Islander Peoples have been observing the night sky for tens of thousands of years, and are often described as the world's first astronomers. Many Aboriginal communities see the **Emu in the Sky** in the dark dust lanes of the Milky Way, with its head near the Southern Cross. The Emu's position in the evening sky changes through the year, and for many communities it signals seasonal events, such as when emus lay their eggs.
 
 <figure markdown="span">
   ![Dark dust lanes in the Milky Way near the Southern Cross that form the head and neck of the Emu in the Sky](../images/earth-and-space/stars/emu-in-the-sky.jpg){ width="420" }

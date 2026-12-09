@@ -149,4 +149,4 @@ Phases 3 and 4 overlap, because images arrive as pages are done.
 - Whether the Skills page (the largest, 146KB) splits into several pages.
 - Pinned Python version for Cloudflare.
 
-- **Scope update (2026-12-08):** the syllabus audit led to new pages beyond the original page list: Physics Energy and Simple machines, Biology Ecosystems, and two Skills pages (How science works; Data science and models) in a "Thinking like a scientist" group. Pracs, questions, slide decks and syllabus-mapping boxes remain excluded (Canvas handles them). First Nations content needs Nathan or community sourcing rather than drafting.
+- **Scope update (2026-12-08):** the syllabus audit led to new pages beyond the original page list: Physics Energy and Simple machines, Biology Ecosystems, and two Skills pages (How science works; Data science and models) in a "Thinking like a scientist" group. Pracs, questions, slide decks and syllabus-mapping boxes remain excluded (Canvas handles them). Aboriginal and Torres Strait Islander content needs Nathan or community sourcing rather than drafting.

@@ -63,9 +63,9 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | OTU-13 | Compare historical and current models of the solar system and how new evidence changed them | covered | earth-and-space/solar-system#how-our-model-of-the-solar-system-changed |  |
 | OTU-14 | Explain that Earth phenomena are caused by the relative positions of the Sun, Earth and Moon | covered | earth-and-space/space#days-years-and-seasons |  |
 | OTU-15 | Use physical models or simulations to explain lunar phases and eclipses | covered | earth-and-space/space#phases-of-the-moon | Eclipses are in the Eclipses section. |
-| OTU-16 | Compare First Nations accounts of Moon phases and tides with mainstream science | missing |  | First Nations content is needed here. Nathan to decide how and with whom to source it. |
-| OTU-17 | Explain how First Nations Peoples use stars to identify weather phenomena | missing |  | As above. |
-| OTU-18 | Describe how First Nations Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides | thin | earth-and-space/stars-and-exploration#the-emu-in-the-sky | The Emu in the Sky is covered. Moon, tides and plant cycles are not. |
+| OTU-16 | Compare Aboriginal and Torres Strait Islander accounts of Moon phases and tides with mainstream science | missing |  | Aboriginal and Torres Strait Islander content is needed here. Nathan to decide how and with whom to source it. |
+| OTU-17 | Explain how Aboriginal and Torres Strait Islander Peoples use stars to identify weather phenomena | missing |  | As above. |
+| OTU-18 | Describe how Aboriginal and Torres Strait Islander Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides | thin | earth-and-space/stars-and-exploration#the-emu-in-the-sky | The Emu in the Sky is covered. Moon, tides and plant cycles are not. |
 | OTU-19 | Investigate how a recent advance in science has increased knowledge of the Universe | covered | earth-and-space/stars-and-exploration#space-telescopes-hubble-and-james-webb |  |
 | FOR-01 | Explain forces as direct (contact) or indirect (non-contact) | covered | physics/forces#what-is-a-force |  |
 | FOR-02 | Investigate the effects of direct and indirect forces | practical |  | Practical. |
@@ -83,7 +83,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | FOR-14 | Explore the role of simple machines, past and present, in everyday life | covered | physics/simple-machines#simple-machines-past-and-present |  |
 | FOR-15 | Investigate the action of forces using simple machines | practical |  | Practical. |
 | FOR-16 | Investigate how levers and pulleys change the force needed for a task | covered | physics/simple-machines#levers | Levers and pulleys are explained. The investigation itself is a practical. |
-| FOR-17 | Identify examples of First Nations application of knowledge about forces | thin | physics/simple-machines#first-nations-australians-and-simple-machines | Woomera, digging stick, stone axe and boomerang are included as starting examples. Needs checking against community sources before it is relied on. |
+| FOR-17 | Identify examples of Aboriginal and Torres Strait Islander application of knowledge about forces | thin | physics/simple-machines#aboriginal-and-torres-strait-islander-peoples-and-simple-machines | Woomera, digging stick, stone axe and boomerang are included as starting examples. Needs checking against community sources before it is relied on. |
 | FOR-18 | Investigate how simple machines solve everyday problems | covered | physics/simple-machines#what-is-a-simple-machine |  |
 | FOR-19 | Investigate forces and magnetism in familiar contexts | covered | physics/forces#contact-forces |  |
 | CC-01 | Describe the characteristics of living things | covered | biology/living-things#is-it-alive |  |
@@ -92,7 +92,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | CC-04 | Investigate structural similarities and differences within and between groups of organisms | practical |  | Practical. |
 | CC-05 | Investigate how organisms in an Australian habitat are adapted and write a report | practical |  | Practical. Adaptations are covered in Earth and Space (Biomes). |
 | CC-06 | Interpret dichotomous keys to identify organisms | covered | biology/classification#dichotomous-keys |  |
-| CC-07 | Explain how First Nations Cultures classify plants and animals by use, form and function | missing |  | First Nations content needed. |
+| CC-07 | Explain how Aboriginal and Torres Strait Islander Cultures classify plants and animals by use, form and function | missing |  | Aboriginal and Torres Strait Islander content needed. |
 | CC-08 | Outline cell theory | covered | biology/cells#what-is-a-cell |  |
 | CC-09 | Identify structures and organelles common to plant and animal cells | covered | biology/cells#inside-a-cell-organelles |  |
 | CC-10 | Describe the functions of membrane, cytoplasm, nucleus with DNA, mitochondria and chloroplasts | covered | biology/cells#inside-a-cell-organelles |  |
@@ -121,7 +121,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | SM-14 | Classify matter as pure substances (elements, compounds) or mixtures | covered | chemistry/mixtures#pure-substances-and-mixtures |  |
 | SM-15 | Explain how physical properties are used to separate mixtures | covered | chemistry/mixtures#properties-used-to-separate-mixtures |  |
 | SM-16 | Explore common techniques for separating mixtures | practical |  | Practical. The techniques are explained in Separation techniques. |
-| SM-17 | Investigate techniques First Nations Peoples use to separate mixtures | missing |  | First Nations content needed. |
+| SM-17 | Investigate techniques Aboriginal and Torres Strait Islander Peoples use to separate mixtures | missing |  | Aboriginal and Torres Strait Islander content needed. |
 | SM-18 | Investigate an industrial separation technique | covered | chemistry/mixtures#separation-in-industry |  |
 | SM-19 | Model how water becomes polluted and investigate removing the pollutants | practical |  | Practical. Pollution and cleaning water are touched on in the Water cycle page. |
 | LS-01 | Explain the interrelationship of cells, tissues and organs | covered | biology/body-systems#from-cells-to-systems |  |
@@ -169,7 +169,7 @@ Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) sy
 | CH-12 | Describe the processes associated with tectonic plate movement | covered | earth-and-space/rock-cycle#tectonic-plates |  |
 | CH-13 | Identify the evidence used to develop the theory of plate tectonics | covered | earth-and-space/rock-cycle#the-evidence-for-plate-tectonics |  |
 | CH-14 | Identify earthquakes and volcanoes as evidence of change in Earth's crust | covered | earth-and-space/rock-cycle#tectonic-plates |  |
-| CH-15 | Describe how First Nations accounts record earthquakes and volcanoes on Country or under the sea | missing |  | First Nations content needed. |
+| CH-15 | Describe how Aboriginal and Torres Strait Islander accounts record earthquakes and volcanoes on Country or under the sea | missing |  | Aboriginal and Torres Strait Islander content needed. |
 | CH-16 | Compare the properties of minerals and rocks | covered | earth-and-space/rock-cycle#minerals-and-rocks |  |
 | CH-17 | Use the rock cycle to explain how rocks form and transform | covered | earth-and-space/rock-cycle#how-rocks-change |  |
 | CH-18 | Model fossil formation and explain how fossils show past organisms | covered | earth-and-space/rock-cycle#fossils |  |

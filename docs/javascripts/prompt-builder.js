@@ -193,7 +193,7 @@
             "Explain how a simple machine makes a job easier by changing the size or direction of a force, and why it trades force for distance.",
             "Name the six simple machines and the three classes of lever, with everyday examples.",
             "Describe how fixed pulleys, movable pulleys and ramps change the effort needed.",
-            "Give examples of First Nations Australians' tools that use levers or wedges."
+            "Give examples of tools used by Aboriginal and Torres Strait Islander Peoples that use levers or wedges."
           ]
         },
         {
