@@ -46,33 +46,37 @@ If you add a custom domain in Cloudflare, update `site_url` to match.
 |---|---|
 | `docs/` | The published site (pages at `docs/<branch>/<slug>.md`) |
 | `docs/stylesheets/`, `docs/javascripts/` | Site CSS and MathJax config |
-| `Canvas Imports/` | Canvas exports and Nathan's staging folders for images and downloads |
 | `specs/`, `plans/` | Design spec and implementation plan |
-| `tools/`, `tests/` | Canvas-to-Markdown converter and its tests (added later) |
-| `audit/`, `drafts/` | Image manifest and converter drafts (not published) |
+| `tools/`, `tests/` | Image optimiser, the original Canvas-to-Markdown converter, and tests |
+| `audit/`, `drafts/` | Syllabus audit, video reviews, image manifest and converter drafts (not published) |
 | `mkdocs.yml` | Site configuration and nav |
 
-## Adding images and downloads
+## Adding images, downloads and videos
 
-Canvas pictures are login-gated, so each one is a placeholder comment (`<!-- IMAGE TODO ... -->`) in its page until a copy is supplied. Put the files in `Canvas Imports/images/` (downloads in `Canvas Imports/resources/`). They can sit in any subfolder (`bio/cells/`, `Skills/`, ...). Match a file to its placeholder in either way:
+The pages were first converted from Canvas exports (the `Canvas Imports/` folder, retired on 2026-12-09; it is still in the git history if ever needed). Images and downloads now live only in `docs/`.
 
-- start the file name with the Canvas file ID listed in `audit/image-manifest.md` (`8256453.png`, `8256453 animal cell.png`), or
-- add an entry to `Canvas Imports/images/image-map.json`, which maps the placeholder stem to the file's path inside `Canvas Imports/images/`, using forward slashes:
+**Images.** Put the file in `docs/images/<branch>/<page>/` and use only images you are allowed to publish: your own, public domain or Creative Commons (Wikimedia Commons is the usual source). Add a credit line to every photo that isn't original:
 
-```json
-{
-  "images/biology/cells/8256453": "bio/cells/animal-cell-example-1.png"
-}
+```html
+<figure markdown="span">
+  ![Alt text describing the picture](../images/biology/cells/onion-cells.jpg)
+  <figcaption>Caption.<br><span class="credit">Photo: <a href="COMMONS PAGE URL">Author</a>, <a href="LICENCE URL">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 ```
 
-A map entry wins over an ID match. Then run:
+Wrap several figures in `<div class="figure-row" markdown>` ... `</div>` to show them side by side. Original diagrams are SVG (animated ones use CSS keyframes and respect reduced motion). In dark mode, SVG, PNG and GIF images under `images/biology/` and `images/skills/` get a white card behind them, and images under `images/physics/electrical-circuits/` are colour-inverted, so put coloured physics diagrams in `images/physics/electricity/` instead.
 
-```powershell
-venv\Scripts\python.exe -m tools.canvas2md resolve            # copy files into docs/ and rewrite the placeholders
-venv\Scripts\python.exe -m tools.canvas2md resolve --strict   # also exit 1 if any placeholder is left
+**Downloads.** Put the file in `docs/files/` and link it with `[Name](../files/name.pdf){ download }`.
+
+**Videos.** Use the privacy-enhanced embed and trim to the relevant part with `start`/`end` (seconds):
+
+```html
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID?start=0&amp;end=180&amp;rel=0" title="Title (Channel)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Title</strong> (Channel, 0:00 to 3:00; about 3 min)</p>
 ```
 
-The resolver copies each file to `docs/images/<branch>/<page>/<Canvas ID>.<ext>`, keeps the placeholder's alt text (edit it in the page afterwards if it is empty or poor), never overwrites a file already in `docs/`, and can be re-run safely. A map entry whose file is missing, or a map file that is not valid JSON, is reported as a problem (exit 1 or 2); two placeholders mapped to one file only warns. `docs/` never refers back to `Canvas Imports/`.
+Record each pick, its syllabus outcome and any watch-outs in `audit/video-review-<branch>.md`.
 
 ## Keeping images a sensible size
 
