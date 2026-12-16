@@ -84,6 +84,9 @@ Astronauts on the International Space Station float around, but gravity up there
 
 <p class="video-caption">🎥 <strong>Orbits are Odd</strong> (Crash Course Kids; 4:31)</p>
 
+!!! tip "Try it: Gravity Wars"
+    Play **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}** with a partner. Choose an angle and a launch speed, then watch the planets' gravity bend your shot. Too slow and it falls in; just right and it can loop around a planet in an orbit.
+
 ## Days, years and seasons
 
 | What | Caused by | Takes |

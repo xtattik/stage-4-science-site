@@ -223,6 +223,9 @@ The same idea applies to anything moving through a **fluid**. A fluid is a liqui
 
 So tension can be really helpful, but it's important to be careful not to create too much of it.
 
+!!! tip "Try it: Bridge Builder"
+    Open **[Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}** and build a bridge from beams and road, then send a train across. Watch which parts are being **stretched** (tension) and which are being **squashed** (compression), and find out which ones snap first. The **[Material Tester](https://bridge-builder-web.xtattik.workers.dev/Material%20Tester.html){target="_blank" rel="noopener"}** lets you test how much force each material can take.
+
 ### Spring force
 
 A **spring** is a coil of springy metal. When you stretch or squash a spring, it pushes or pulls back so that it can return to its normal length. That push or pull is called **spring force**.
@@ -376,6 +379,9 @@ When a scientist says "weight", they mean this force in newtons. In everyday lif
 
 <p class="video-caption">🎥 <strong>Introduction to Gravity: Gravity, Weight and Mass</strong> (FreeSchool; 4:41)</p>
 
+!!! tip "Try it: Gravity Wars"
+    Use **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}** as a gravity explorer. Choose a launch angle and speed, and watch how the pull of each planet bends the shot's path. Which planets pull hardest? What happens when the shot passes close to a planet?
+
 ### Electromagnetic force
 
 Imagine two kinds of invisible "magnetic glue" that can pull things together or push them apart. That is the **electromagnetic force**.
@@ -460,6 +466,11 @@ Electromagnets are used in scrapyard cranes that lift cars, electric doorbells a
 
 <p class="video-caption">🎥 <strong>How does an Electromagnet Work?</strong> (Science Buddies; 2:56)</p>
 
+??? extension "Extension: magnets that make electricity"
+    An electromagnet uses an electric current to make a magnet. It also works the other way: spin a coil of wire near a magnet and you get an electric current. That is how a **generator** works, and it is how most of our electricity is made. (You will learn more about this in Stage 5.)
+
+    Open **[Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"}** to spin a 3D generator. Change the number of magnets, the turns in the coil and the speed, and see what makes the most electricity.
+
 ### The forces inside atoms
 
 The forces so far all act on things you can see. Two more forces act deep inside atoms.
@@ -533,3 +544,6 @@ The forces so far all act on things you can see. Two more forces act deep inside
 - 🖥️ PhET: [Friction](https://phet.colorado.edu/en/simulations/friction). Rub surfaces together and watch the particles heat up.
 - 🖥️ PhET: [Gravity Force Lab: Basics](https://phet.colorado.edu/en/simulations/gravity-force-lab-basics). Change the masses and distance to see how the gravitational force changes.
 - 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.
+- 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
+- 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
+- 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}. Launch shots between planets and watch gravity pull them off course.
