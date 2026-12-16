@@ -47,6 +47,9 @@ Memory trick: "**M**y **V**ery **E**xcellent **M**other **J**ust **S**erved **U*
   <figcaption>The Solar System. Planet sizes are roughly right compared with each other, but the distances are far too short!</figcaption>
 </figure>
 
+!!! tip "Try it: The Scale of the Universe"
+    Open **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}** and zoom out from Earth. How many Earths fit across Jupiter? Across the Sun? Keep going to see where the Solar System sits among the stars.
+
 ## The rocky planets
 
 The four **inner** planets are small and made of **rock and metal**, with solid surfaces you could stand on. They are called **terrestrial planets**. *Terra* means "Earth", so these planets are Earth-like.
