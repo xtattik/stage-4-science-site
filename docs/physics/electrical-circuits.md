@@ -335,11 +335,6 @@ In a **parallel circuit**, the components are on **separate branches**. There is
 
 <p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
 
-??? extension "Extension: switches that make decisions"
-    Put **two switches in series** with a lamp. The lamp only lights if switch A **and** switch B are both closed. Put the **two switches in parallel** instead, and the lamp lights if switch A **or** switch B is closed. Computers are built from billions of tiny circuits like these, called **logic gates** (AND, OR and NOT).
-
-    Try **[Circuit Scramble](https://circuit-scramble.xtattik.workers.dev/){target="_blank" rel="noopener"}**: flip the switches to get power all the way to the end. The puzzles start easy and get much harder.
-
 ## Current, voltage and resistance
 
 ### The big three

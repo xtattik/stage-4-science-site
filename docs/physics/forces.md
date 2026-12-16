@@ -379,6 +379,9 @@ When a scientist says "weight", they mean this force in newtons. In everyday lif
 
 <p class="video-caption">🎥 <strong>Introduction to Gravity: Gravity, Weight and Mass</strong> (FreeSchool; 4:41)</p>
 
+!!! tip "Try it: Gravity Wars"
+    Use **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}** as a gravity explorer. Choose a launch angle and speed, and watch how the pull of each planet bends the shot's path. Which planets pull hardest? What happens when the shot passes close to a planet?
+
 ### Electromagnetic force
 
 Imagine two kinds of invisible "magnetic glue" that can pull things together or push them apart. That is the **electromagnetic force**.
@@ -543,3 +546,4 @@ The forces so far all act on things you can see. Two more forces act deep inside
 - 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.
 - 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
+- 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}. Launch shots between planets and watch gravity pull them off course.
