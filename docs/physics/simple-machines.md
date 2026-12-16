@@ -71,6 +71,9 @@ Not every lever makes the force smaller. A third class lever, like tweezers, mak
 
 <p class="video-caption">🎥 <strong>Difference between 1st, 2nd, and 3rd class levers</strong> (MooMooMath and Science; 1:52)</p>
 
+!!! tip "Try it: Simple Machines Lab (levers)"
+    Open the **[levers in the Simple Machines Lab](https://pulley-simulation.xtattik.workers.dev/#levers){target="_blank" rel="noopener"}**. Choose a first, second or third class lever and move the fulcrum, load or effort. Watch how the effort force and the distance your end moves change, and check that work in (F × s) equals work out (W × h).
+
 ## Pulleys
 
 A **pulley** is a wheel with a groove that a rope runs around. There are three common set-ups.
@@ -111,6 +114,9 @@ Wheelchair ramps, slides, loading ramps and mountain roads that wind back and fo
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-p_x2YmKHs8?rel=0" title="Simple Machines – Inclined Planes (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Simple Machines – Inclined Planes</strong> (Next Generation Science; 1:31)</p>
+
+!!! tip "Try it: Simple Machines Lab (ramps and wedges)"
+    Open the **[ramps and wedges in the Simple Machines Lab](https://pulley-simulation.xtattik.workers.dev/#ramps){target="_blank" rel="noopener"}**. Push a load up ramps of different lengths and compare the force with the distance pushed. Switch to the wedge to split a log.
 
 ### Wedge
 
@@ -180,4 +186,4 @@ Aboriginal and Torres Strait Islander Peoples have used forces and simple machin
 - 🖥️ PhET: [Balancing Act](https://phet.colorado.edu/en/simulations/balancing-act). Balance a seesaw with different masses and positions.
 - 🖥️ PhET: [The Ramp](https://phet.colorado.edu/en/simulations/the-ramp). Push objects up a ramp and see how the angle changes the force.
 - 🎥 [Simple Machines: Levers](https://www.youtube.com/watch?v=fzljPiPy9nw) (MooMooMath and Science; 2:44).
-- 🖥️ Interactive: [Simple Machines Lab: pulleys](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}. Add pulleys, see the force drop and the rope pulled grow, while work stays the same.
+- 🖥️ Interactive: [Simple Machines Lab](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}. Pulleys, levers, ramps and wedges, and gears. See the force drop as the distance grows, while work stays the same.
