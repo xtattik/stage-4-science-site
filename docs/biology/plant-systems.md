@@ -386,6 +386,9 @@ Notice how they're the **reverse** of each other! In the daytime, plants photosy
 - Enough **water**
 - A warm (but not too hot) **temperature**
 
+!!! tip "Try it: Plant Needs Explorer"
+    Open the **[Plant Needs Explorer](https://classroom-sims.xtattik.workers.dev/plant-life/){target="_blank" rel="noopener"}**. Choose a plant, such as a Waratah or a sunflower, and a soil, then change the **light**, **water** and **temperature** and watch it grow (or wilt). Grow plants side by side to compare them.
+
 ## Key words
 
 | Term | Meaning |

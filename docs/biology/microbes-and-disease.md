@@ -401,6 +401,9 @@ A **vector** is a living thing that **carries a pathogen** from one host to anot
 
     **Actually:** Mosquitoes are **vectors**: they carry the pathogen. The pathogen (a virus or protist) causes the disease.
 
+!!! tip "Try it: Disease Spread Simulator"
+    Open the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**. Pick a disease, such as measles or COVID-19, and watch it spread through a town. Then turn on masks, distancing or vaccination and see how much they slow it down.
+
 ### Disease and body systems
 
 Different pathogens attack different parts of the body. The **symptoms** (signs you're sick) depend on which body system is affected.

@@ -12,6 +12,19 @@ None of them need an account. Open a game, play a round, then answer the questio
 !!! tip "Teachers"
     These games were sorted by their descriptions only. Try one before you set it for a class. SciChamp and The Scale of the Universe show ads, and SciChamp's grade levels are US grades (Grade 7–8 is about Year 7–8 here).
 
+## Interactives made for this site
+
+These were made for NSW Science classes. They are all free, with no ads and no accounts. You can find every one on **[Learning Simulations and Entertainment](https://sim-lab.xtattik.workers.dev/){target="_blank" rel="noopener"}**, and each one also has a "Try it" box on its topic page.
+
+- ⭐ **[Atomic Odyssey](https://atomic-odyssey.xtattik.workers.dev/){target="_blank" rel="noopener"}**: travel from Democritus to Mendeleev, with a hands-on mini lab at every stop. Topic: [Atoms and elements](../chemistry/atoms-and-elements.md).
+- ⭐ **[Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}**: build a bridge, send a train over it and see which parts are in tension or compression. Topic: [Forces](../physics/forces.md).
+- ⭐ **[Pulley Simulator](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}**: add ropes to a pulley and see the effort drop. Still being finished. Topic: [Simple machines](../physics/simple-machines.md).
+- ⭐ **[Circuit Scramble](https://circuit-scramble.xtattik.workers.dev/){target="_blank" rel="noopener"}**: logic gate puzzles where you flip switches to get power to the end. **Extension**. Topic: [Electrical circuits](../physics/electrical-circuits.md).
+- ⭐ **[Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"}**: spin a 3D generator and see what makes the most electricity. **Extension** (Stage 5 content). Topic: [Forces](../physics/forces.md) (electromagnets).
+- ⭐ **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}**: two players launch shots between planets and watch gravity curve them. Topic: [Gravity, Earth, Moon and Sun](../earth-and-space/space.md).
+- ⭐ **[Plant Needs Explorer](https://classroom-sims.xtattik.workers.dev/plant-life/){target="_blank" rel="noopener"}**: change light, water, temperature and soil and watch a plant grow, including a fair test mode. Topics: [Plant systems](../biology/plant-systems.md) and [Planning a fair test](../skills/planning.md).
+- ⭐ **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**: watch a disease spread through a town, then test masks, distancing and vaccines. Topic: [Microbes and disease](../biology/microbes-and-disease.md).
+
 ## Chemistry
 
 ### [States of matter](../chemistry/states-of-matter.md)

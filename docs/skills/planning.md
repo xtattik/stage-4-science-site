@@ -37,6 +37,9 @@ We could reduce the problem by making sure the changes were the same for all pla
 
 People are another example of uncontrolled variables. It is very hard to do a completely controlled test on people because we are all unique. To deal with this, scientists try to test as many people as possible (like a few thousand) so they have lots of data to look at. But that's hard at high school level.
 
+!!! tip "Try it: a fair test with plants"
+    The **[Plant Needs Explorer](https://classroom-sims.xtattik.workers.dev/plant-life/){target="_blank" rel="noopener"}** has a **Fair test** mode. Pick one variable to change (such as light), keep everything else the same, and grow the plants side by side. You can download your results as a table to graph.
+
 ## Writing a method
 
 A **method** is the list of steps you follow in your experiment. A good scientific method should:

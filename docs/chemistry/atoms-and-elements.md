@@ -210,6 +210,9 @@ Elements **can't be broken down** into simpler substances by normal chemical rea
 
 Remember **pure substances**? Elements are one kind of pure substance. Compounds are the other kind (see [Compounds](#compounds) below).
 
+!!! tip "Try it: Atomic Odyssey"
+    Play **[Atomic Odyssey](https://atomic-odyssey.xtattik.workers.dev/){target="_blank" rel="noopener"}** to travel through this timeline yourself, from Democritus and Dalton to Thomson, Rutherford, Chadwick and Mendeleev. Each stop has a hands-on mini lab, such as firing charged particles through a field or shooting at gold foil. Win particles in the challenges to unlock the next scientist.
+
 ## The periodic table
 
 ### Putting the elements in order
@@ -562,3 +565,4 @@ The arrow means **"makes"** or **"turns into"**.
 - 🖥️ Interactive: [Interactive periodic table (ptable.com)](https://ptable.com). Explore every element.
 - 🖥️ Interactive: [The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}. Zoom in to atoms, protons and quarks, or out to galaxies.
 - 📄 Printable: [NESA periodic table (PDF)](../files/nesa-periodic-table.pdf). The one used in NSW senior Chemistry exams.
+- 🖥️ Interactive: [Atomic Odyssey](https://atomic-odyssey.xtattik.workers.dev/){target="_blank" rel="noopener"}. Travel through the history of the atom, from Democritus to Mendeleev, with a mini lab at every stop.
