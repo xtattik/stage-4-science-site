@@ -90,8 +90,8 @@ Cranes, window blinds, sailing boats and flagpoles all use pulleys. (The numbers
 
 <p class="video-caption">🎥 <strong>Simple Machines – Pulleys</strong> (Next Generation Science; 2:27)</p>
 
-!!! tip "Try it: Pulley Simulator"
-    Open the **[Pulley Simulator](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}** and change the number of ropes holding up the load. Watch the effort force go down while the length of rope you pull goes up. This simulator is still being finished, so some parts may change.
+!!! tip "Try it: Simple Machines Lab (pulleys)"
+    Open the **[Simple Machines Lab](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}** and try 1 to 4 pulleys, fixed or block and tackle. Count the strands holding up the load, then pull the rope. Watch the force you need go down while the rope you pull goes up, and check that work in (F × s) equals work out (W × h). Record your trials in the results table.
 
 ## Inclined planes, wedges and screws
 
@@ -180,4 +180,4 @@ Aboriginal and Torres Strait Islander Peoples have used forces and simple machin
 - 🖥️ PhET: [Balancing Act](https://phet.colorado.edu/en/simulations/balancing-act). Balance a seesaw with different masses and positions.
 - 🖥️ PhET: [The Ramp](https://phet.colorado.edu/en/simulations/the-ramp). Push objects up a ramp and see how the angle changes the force.
 - 🎥 [Simple Machines: Levers](https://www.youtube.com/watch?v=fzljPiPy9nw) (MooMooMath and Science; 2:44).
-- 🖥️ Interactive: [Pulley Simulator](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}. Add ropes and see the effort drop (still being finished).
+- 🖥️ Interactive: [Simple Machines Lab: pulleys](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}. Add pulleys, see the force drop and the rope pulled grow, while work stays the same.
