@@ -32,6 +32,9 @@ Atoms are **far** too small to see, even with the microscopes we use at school.
 
 <p class="video-caption">🎥 <strong>Just How Small is an Atom?</strong> (TED-Ed; 5:28)</p>
 
+!!! tip "Try it: The Scale of the Universe"
+    Open **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}** and zoom in from a grain of sand to a cell, a molecule, an atom and then a proton. Then zoom all the way out to see how far the scale goes the other way.
+
 ## Inside an atom
 
 Democritus thought atoms couldn't be cut. Around 2000 years later, scientists found out that atoms are actually made of **even smaller particles**. There are **three** of them:
@@ -557,4 +560,5 @@ The arrow means **"makes"** or **"turns into"**.
 
 - 🖥️ PhET: [Build an Atom](https://phet.colorado.edu/en/simulations/build-an-atom). Drag protons, neutrons and electrons in to build your own atoms. Watch the name of the element change every time you add a proton!
 - 🖥️ Interactive: [Interactive periodic table (ptable.com)](https://ptable.com). Explore every element.
+- 🖥️ Interactive: [The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}. Zoom in to atoms, protons and quarks, or out to galaxies.
 - 📄 Printable: [NESA periodic table (PDF)](../files/nesa-periodic-table.pdf). The one used in NSW senior Chemistry exams.

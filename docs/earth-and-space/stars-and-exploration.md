@@ -181,6 +181,9 @@ That is about 9.5 trillion km. Here are some distances in light-years:
 - The Milky Way is about **100,000 light-years** across.
 - The nearest big galaxy, **Andromeda**, is about **2.5 million light-years** away.
 
+!!! tip "Try it: The Scale of the Universe"
+    Open **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}** and zoom out past the Sun to the nearest stars, the Milky Way and the whole observable universe. Notice how fast the sizes grow once you leave the Solar System.
+
 **Looking back in time:** because light takes time to travel, we see objects as they **were** when the light left them. When you look at Andromeda, you are seeing light that left it 2.5 million years ago!
 
 !!! misconception "Common mix-up"

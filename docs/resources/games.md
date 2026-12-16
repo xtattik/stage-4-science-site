@@ -5,10 +5,12 @@ Free online games and simulations that match Stage 4 topics. They come from two 
 - **[SciChamp](https://scichamp.com/)**: short quiz-and-platform games, most with a "Notes and Q & A" page to check your answers. Many use the arrow keys, so they work best on a laptop.
 - **[Interactive Chemistry](https://interactivechemistry.org/)**: particle-model simulation games made by a US chemistry teacher with high school students.
 
+There is also one stand-alone interactive, **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}**, for exploring sizes from the tiniest particles to the whole universe.
+
 None of them need an account. Open a game, play a round, then answer the questions on the topic page to see what stuck.
 
 !!! tip "Teachers"
-    These games were sorted by their descriptions only. Try one before you set it for a class. SciChamp shows ads, and its grade levels are US grades (Grade 7–8 is about Year 7–8 here).
+    These games were sorted by their descriptions only. Try one before you set it for a class. SciChamp and The Scale of the Universe show ads, and SciChamp's grade levels are US grades (Grade 7–8 is about Year 7–8 here).
 
 ## Chemistry
 
@@ -28,6 +30,7 @@ None of them need an account. Open a game, play a round, then answer the questio
 - 🎮 **[Atomic structure: atoms and subatomic particles](https://scichamp.com/atomic-structure-game/)** (SciChamp): ride electron shells and collect stars while learning protons, neutrons, electrons and the first 20 elements.
 - 🎮 **[Metals and non-metals](https://scichamp.com/metals-and-non-metals-game/)** (SciChamp): a miner game about the properties and uses of metals, metalloids and non-metals.
 - 🎮 **[Periodic table sort](https://scichamp.com/periodic-table-sort-game/)** (SciChamp): sort elements into their periodic table groups, like a ball-sort puzzle.
+- 🔭 **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}** (Cary Huang): zoom in past cells and molecules to atoms, protons and quarks, and see just how small an atom is.
 
 ### [Density](../chemistry/density.md)
 
@@ -49,6 +52,12 @@ None of them need an account. Open a game, play a round, then answer the questio
 ### [Electrical circuits](../physics/electrical-circuits.md)
 
 - 🎮 **[Basic electrical circuits](https://scichamp.com/basic-electrical-circuits-game/)** (SciChamp): build series and parallel circuits, plus a solar electricity game.
+
+## Earth and space
+
+### [The Solar System](../earth-and-space/solar-system.md) and [Stars and exploring space](../earth-and-space/stars-and-exploration.md)
+
+- 🔭 **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}** (Cary Huang): drag the scroll bar to zoom out from people to planets, stars, galaxies and the whole observable universe. Click any object to read about it.
 
 ## Biology
 
