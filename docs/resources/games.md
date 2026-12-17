@@ -24,6 +24,7 @@ These were made for NSW Science classes. They are all free, with no ads and no a
 - ⭐ **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}**: two players launch shots between planets and watch gravity curve them. You practise judging angles and launch speed. Topics: [Forces](../physics/forces.md) (gravity) and [Gravity, Earth, Moon and Sun](../earth-and-space/space.md).
 - ⭐ **[Plant Needs Explorer](https://classroom-sims.xtattik.workers.dev/plant-life/){target="_blank" rel="noopener"}**: change light, water, temperature and soil and watch a plant grow, including a fair test mode. Topics: [Plant systems](../biology/plant-systems.md) and [Planning a fair test](../skills/planning.md).
 - ⭐ **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**: watch a disease spread through a town, then test masks, distancing and vaccines. Topic: [Microbes and disease](../biology/microbes-and-disease.md).
+- ⭐ **[Climate Lab](https://classroom-sims.xtattik.workers.dev/climate-lab/#how){target="_blank" rel="noopener"}**: change how much carbon dioxide is in the air and watch the greenhouse effect warm or cool the Earth. Part 2, the emissions planner, is Stage 5. Topic: [Climate](../earth-and-space/climate.md).
 
 ## Chemistry
 

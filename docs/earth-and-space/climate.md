@@ -184,6 +184,9 @@ Since the Industrial Revolution (more than 200 years ago), humans have been addi
 
 More greenhouse gas means a **thicker blanket**, trapping more heat. This extra warming is called the **enhanced greenhouse effect**.
 
+!!! tip "Try it: Climate Lab"
+    In **[Climate Lab](https://classroom-sims.xtattik.workers.dev/climate-lab/#how){target="_blank" rel="noopener"}**, drag the carbon dioxide slider to make the "blanket" thicker or thinner and watch Earth's temperature change. Tick **take away all greenhouse gases** to see the frozen −18 °C Earth.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** The greenhouse effect is bad.
 
