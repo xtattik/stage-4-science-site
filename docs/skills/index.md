@@ -72,3 +72,4 @@ Good scientists also work safely and use their equipment properly. These two pag
 
 - [Lab safety](lab-safety.md): handling hot equipment, putting away Bunsen burners, cleaning up spills and smelling chemicals safely.
 - [Using equipment](using-equipment.md): how to measure liquid volume, mass and length, how to use power packs and meters, and how to use heating equipment.
+    - Practise: **[Reading Scales Lab](https://classroom-sims.xtattik.workers.dev/reading-scales/){target="_blank" rel="noopener"}**, meter and scale reading practice from simple digital displays to multi-range meters.
