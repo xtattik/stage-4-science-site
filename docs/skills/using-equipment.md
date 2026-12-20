@@ -6,6 +6,9 @@
     - You know the basic safety rules in [Lab safety](lab-safety.md), including when to wear PPE.
     - For power packs and meters, you have met circuits, and you know what **series** and **parallel** mean (see [Electrical circuits](../physics/electrical-circuits.md)).
 
+!!! tip "Try it: Reading Scales Lab"
+    Practise reading the equipment on this page in **[Reading Scales Lab](https://classroom-sims.xtattik.workers.dev/reading-scales/){target="_blank" rel="noopener"}**. You read measuring cylinders, thermometers, rulers, tape measures, spring balances, dials and meters from close-up pictures. There are four levels, from simple digital displays up to meters with several scales.
+
 ## Measuring liquid volume
 
 Accurately measuring liquids in science often relies on reading the **meniscus**, the curved surface a liquid makes against the container wall. Lining up your reading with the bottom of this curve is the key to precise results.
@@ -90,6 +93,9 @@ Here are step-by-step guides for different measuring tools.
 - **Avoid parallax error.** Keep your eye directly in line with the meniscus and the markings, so your viewing angle doesn't change the reading. (**Parallax error** is a wrong reading caused by looking from an angle.)
 - **Estimate between lines.** If the meniscus falls between two markings, estimate the fraction of the distance and add it to the lower value.
 - **Practice makes perfect.** The more you practise reading the meniscus, the more accurate your measurements will become.
+
+!!! tip "Try it: read a measuring cylinder"
+    Read the bottom of the meniscus on a **[100 mL cylinder](https://classroom-sims.xtattik.workers.dev/reading-scales/?tool=cyl100){target="_blank" rel="noopener"}**, then try a **[10 mL cylinder](https://classroom-sims.xtattik.workers.dev/reading-scales/?tool=cyl10){target="_blank" rel="noopener"}**, where each small mark is only 0.2 mL.
 
 ## Measuring mass
 
@@ -252,6 +258,9 @@ Meters measure electrical quantities in a circuit:
 - Look at the needle **straight on**, not from the side (parallax error again!). Some meters have a mirror strip behind the needle. Line the needle up with its reflection so you see only one needle.
 - If the needle moves **backwards** (below zero), the leads are the wrong way around. Turn off and swap them.
 - If the needle slams to the end of the scale, turn off straight away and use a higher range.
+
+!!! tip "Try it: meters with several scales"
+    In **[Reading Scales Lab, level 4](https://classroom-sims.xtattik.workers.dev/reading-scales/?tool=multirange){target="_blank" rel="noopener"}**, the red lead is plugged into one of three sockets (for example 0.2 V, 2 V or 20 V). Use the socket to work out which row of numbers to read.
 
 ### Digital meters and multimeters
 
