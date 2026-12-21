@@ -120,6 +120,9 @@ Some things to think about working out for your data:
 
 A good graph turns a table full of numbers into a picture. It lets you **see** patterns and trends in seconds that might take ages to spot in a table.
 
+!!! tip "Try it: Graphing Lab"
+    The **[Graphing Lab](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=why){target="_blank" rel="noopener"}** shows why scientists graph their results. Then explore the **[four graph types](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=types){target="_blank" rel="noopener"}** and practise choosing the right one in Levels 1 to 3.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/u88QFAzdyxk?rel=0" title="How to Create a Line Graph (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How to Create a Line Graph</strong> (MooMooMath and Science; 5:10)</p>
@@ -159,6 +162,9 @@ A good science graph has:
   ![A labelled column graph of average tomato mass for four fertiliser types, and a scatter graph with a line of best fit, with numbered ticks for each checklist item](../images/skills/processing/graph-checklist.svg)
   <figcaption>Two graphs that tick every box on the checklist.</figcaption>
 </figure>
+
+!!! tip "Try it: build a graph"
+    In the Graphing Lab's **[build a graph](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=build&task=1){target="_blank" rel="noopener"}** challenges, you choose the axes, labels, scales and title, plot the points, and then check your graph against this checklist.
 
 ### Lines of best fit
 
