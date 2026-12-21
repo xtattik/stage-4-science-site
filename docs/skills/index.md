@@ -27,6 +27,8 @@ Now you turn what you noticed into a good question. You work out an explanation 
 
 Here you decide what you will change, what you will measure and what you will keep the same. You write a clear method and draw a diagram of your equipment, and you plan how to stay safe.
 
+Practise: **[Fair Test Lab](https://classroom-sims.xtattik.workers.dev/fair-test/){target="_blank" rel="noopener"}**, sorting variables, spotting flawed plans and running your own fair test.
+
 [Go to Planning](planning.md)
 
 ## Performing: carry out the experiment
