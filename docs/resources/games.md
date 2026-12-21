@@ -27,6 +27,7 @@ These were made for NSW Science classes. They are all free, with no ads and no a
 - ⭐ **[Climate Lab](https://classroom-sims.xtattik.workers.dev/climate-lab/#how){target="_blank" rel="noopener"}**: change how much carbon dioxide is in the air and watch the greenhouse effect warm or cool the Earth. Part 2, the emissions planner, is Stage 5. Topic: [Climate](../earth-and-space/climate.md).
 - ⭐ **[Reading Scales Lab](https://classroom-sims.xtattik.workers.dev/reading-scales/){target="_blank" rel="noopener"}**: read measuring cylinders, thermometers, rulers, dials and meters from close-up pictures, from digital displays up to multi-range meters. Topic: [Using equipment](../skills/using-equipment.md).
 - ⭐ **[Circulation Lab](https://classroom-sims.xtattik.workers.dev/circulation-lab/){target="_blank" rel="noopener"}**: travel as a red blood cell through the heart, lungs and body, swapping oxygen and carbon dioxide, then see what clogged arteries, a weak heart and blood pressure problems do to the journey. Topic: [Body systems](../biology/body-systems.md).
+- ⭐ **[Breathing Lab](https://classroom-sims.xtattik.workers.dev/breathing-lab/){target="_blank" rel="noopener"}**: travel as an oxygen molecule from the nose to the alveoli (and a carbon dioxide molecule back out), learning what the epiglottis, cilia and mucus do, then see how asthma, emphysema and bronchitis change breathing. Topic: [Body systems](../biology/body-systems.md).
 
 ## Chemistry
 
