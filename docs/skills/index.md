@@ -41,6 +41,8 @@ This is the hands-on part. You get ready, follow your method, repeat your trials
 
 Now you work out what your results mean. You tidy your data, calculate averages, draw graphs, write your discussion and conclusion, and ask whether your results can be trusted.
 
+Practise: **[Graphing Lab](https://classroom-sims.xtattik.workers.dev/graphing-lab/){target="_blank" rel="noopener"}**, why we graph, choosing the right graph and building your own.
+
 [Go to Processing](processing.md)
 
 ## Problem solving: work out what to do
