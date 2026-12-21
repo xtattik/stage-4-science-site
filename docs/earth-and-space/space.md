@@ -127,6 +127,9 @@ That is why Christmas is in summer in Australia, but in winter in places like En
 
 <p class="video-caption">🎥 <strong>Why Do We Have Different Seasons?</strong> (California Academy of Sciences; 3:17)</p>
 
+!!! tip "Try it: Sun, Earth and Moon Lab (day, night and seasons)"
+    In the **[day, night and seasons challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=seasons){target="_blank" rel="noopener"}**, predict first, then watch: why the Sun rises in the east, where Earth is in December, whether being closer to the Sun makes summer, how high the noon Sun gets in June, and how long a winter day is. Or **[watch Sydney's day and night change through the year](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=explore&view=globe){target="_blank" rel="noopener"}**.
+
 ## Phases of the Moon
 
 The Moon does not make its own light. It **reflects sunlight**. Half of the Moon is always lit by the Sun. As the Moon orbits Earth, we see different amounts of that lit half. These changing shapes are called the **phases** of the Moon.
@@ -165,6 +168,9 @@ The Moon also always shows us the **same face**, because it spins exactly once e
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3lrnNUqTmGU?rel=0" title="Moon Phases Explained (timeanddate)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Moon Phases Explained</strong> (timeanddate; 4:08)</p>
+
+!!! tip "Try it: Sun, Earth and Moon Lab (Moon phases)"
+    In the **[Moon phase challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=phases){target="_blank" rel="noopener"}**, you look up at the Moon from Sydney, predict where the Sun, Earth and Moon must be, then zoom out into space to check. Or **[explore tonight's real Moon](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=explore&view=sky){target="_blank" rel="noopener"}**: drag the time of day to see when it rises and sets.
 
 ## Tides
 
@@ -221,6 +227,9 @@ The **Sun's** gravity also affects tides (less than the Moon, because it is so f
 
 <p class="video-caption">🎥 <strong>Tides Explained: Spring and Neap Tides</strong> (MooMooMath and Science; 2:29)</p>
 
+!!! tip "Try it: Sun, Earth and Moon Lab (tides)"
+    In the **[tide challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=tides){target="_blank" rel="noopener"}**, watch the water rise and fall at a Sydney beach, then zoom out to see the bulges. Predict how many high tides there are each day, when spring tides happen, and why the tide is later each day.
+
 ## Eclipses
 
 An **eclipse** happens when one object moves into the **shadow** of another.
@@ -268,6 +277,9 @@ On **22 July 2028**, a **total solar eclipse** will pass right over **Sydney**. 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/L9oP7fqc0s0?rel=0" title="What is an Eclipse? (Smithsonian National Air and Space Museum)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>What is an Eclipse?</strong> (Smithsonian National Air and Space Museum; 2:38)</p>
+
+!!! tip "Try it: Sun, Earth and Moon Lab (eclipses)"
+    In the **[eclipse challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=eclipses){target="_blank" rel="noopener"}**, see the 2028 total eclipse in Sydney's sky and a red "blood moon", work out what is lined up, and find out why we do not get an eclipse every month.
 
 ## Key words
 
