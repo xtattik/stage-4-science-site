@@ -58,6 +58,9 @@ In our tomato example, this is why we'd grow **several plants** with each fertil
 
     **Actually:** One result could be a fluke. Repeating the trial lets you check that you get similar results each time.
 
+!!! tip "Try it: run your own test"
+    In the **[Fair Test Lab](https://classroom-sims.xtattik.workers.dev/fair-test/?mode=investigate&exp=dissolve){target="_blank" rel="noopener"}**, find out what makes a sugar cube dissolve faster. You choose the settings, repeat your trials and decide what your results really show.
+
 ## Recording your results
 
 Record your results in a way that suits the test you are doing. A lot of the time that will be a table, but it could also be pictures, videos, descriptions or sketches.
