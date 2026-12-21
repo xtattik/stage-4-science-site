@@ -146,6 +146,9 @@ If all your blood vessels were laid end to end, they'd stretch about **100,000 k
 
 Every time your heart beats, it pushes a surge of blood through your arteries. You can feel this as your **pulse** in your wrist or neck. A resting heart rate for most teenagers is around **60 to 100 beats per minute**. It goes up when you exercise, because your muscles need more oxygen.
 
+!!! tip "Try it: Circulation Lab"
+    Open the **[Circulation Lab](https://classroom-sims.xtattik.workers.dev/circulation-lab/?mode=journey){target="_blank" rel="noopener"}**. You are a red blood cell: steer yourself through the heart, lungs and body, and decide where to pick up and drop off oxygen and carbon dioxide. Then try the **Body explorer** to see what happens to your heart rate when you run.
+
 ## The respiratory system
 
 ### The airways and lungs
