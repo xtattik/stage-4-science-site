@@ -231,6 +231,9 @@ Your lungs have no muscles of their own. Breathing is done by the **diaphragm** 
 
 Smoking and vaping damage the airways and alveoli, making it harder to get oxygen into the blood. Regular exercise helps keep your lungs and breathing muscles strong.
 
+!!! tip "Try it: Breathing Lab"
+    Open the **[Breathing Lab](https://classroom-sims.xtattik.workers.dev/breathing-lab/?mode=journey){target="_blank" rel="noopener"}**. You are an oxygen molecule: travel in through the nose, past the epiglottis, down the trachea and bronchioles to an alveolus, and find out what each part does on the way. Then follow a carbon dioxide molecule back out, and see what asthma and smoking do to the airways.
+
 ## The digestive system
 
 ### Breaking food down
