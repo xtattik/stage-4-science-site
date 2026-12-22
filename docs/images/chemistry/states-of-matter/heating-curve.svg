@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Heating ice until it boils</title>
+  <desc id="d">A graph of temperature against time as ice is heated. It is flat at 0 degrees while the ice melts and flat at 100 degrees while the water boils</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="520" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Heating ice until it boils</text>
+  <text x="110" y="436" font-size="17" fill="#1A1A1A" text-anchor="end"></text>
+  <text x="110" y="433.643" font-size="17" fill="#1A1A1A" text-anchor="end"></text>
+  <line x1="120" y1="430" x2="934" y2="430" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="120" y1="430" x2="120" y2="86" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="520" y="460" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Time heating (minutes)</text>
+  <text x="58" y="265.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 58 265.0)">Temperature (°C)</text>
+  <line x1="120" y1="430" x2="920" y2="430" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="436" font-size="17" fill="#1A1A1A" text-anchor="end">−20</text>
+  <line x1="120" y1="382.857" x2="920" y2="382.857" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="388.857" font-size="17" fill="#1A1A1A" text-anchor="end">0</text>
+  <line x1="120" y1="335.714" x2="920" y2="335.714" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="341.714" font-size="17" fill="#1A1A1A" text-anchor="end">20</text>
+  <line x1="120" y1="288.571" x2="920" y2="288.571" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="294.571" font-size="17" fill="#1A1A1A" text-anchor="end">40</text>
+  <line x1="120" y1="241.429" x2="920" y2="241.429" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="247.429" font-size="17" fill="#1A1A1A" text-anchor="end">60</text>
+  <line x1="120" y1="194.286" x2="920" y2="194.286" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="200.286" font-size="17" fill="#1A1A1A" text-anchor="end">80</text>
+  <line x1="120" y1="147.143" x2="920" y2="147.143" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="153.143" font-size="17" fill="#1A1A1A" text-anchor="end">100</text>
+  <line x1="120" y1="100" x2="920" y2="100" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="106" font-size="17" fill="#1A1A1A" text-anchor="end">120</text>
+  <path d="M120 430 L200 383 L360 383 L560 147 L840 147 L920 100" fill="none" stroke="#c62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="185" y="426" font-size="17" fill="#1A1A1A" text-anchor="start">ice warms</text>
+  <rect x="205" y="322.857" width="130" height="44" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="270" y="350.807" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">ICE MELTS</text>
+  <text x="290" y="406.857" font-size="17" fill="#1A1A1A" text-anchor="middle">flat at 0 °C</text>
+  <text x="590" y="275.714" font-size="17" fill="#1A1A1A" text-anchor="start">water warms up</text>
+  <rect x="610" y="87.1429" width="180" height="44" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+  <text x="700" y="115.093" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">WATER BOILS</text>
+  <text x="690" y="173.143" font-size="17" fill="#1A1A1A" text-anchor="middle">flat at 100 °C</text>
+  <text x="905" y="159.571" font-size="17" fill="#1A1A1A" text-anchor="middle">steam</text>
+</svg>

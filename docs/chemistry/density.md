@@ -10,6 +10,11 @@
     - You can divide one number by another (for example, \(60 \div 20 = 3\)). A calculator is fine!
     - You can read a ruler in centimetres.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: States of matter and water"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/states-of-matter.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What is density?
 
 **Density** is how much **mass** is packed into a certain **volume**. In other words, it is **how heavy something is for its size**.
@@ -80,26 +85,46 @@ Here \(\rho\) (the Greek letter "rho", said "row") is the density, \(m\) is the 
 3. **Put the numbers in** and work it out.
 4. **Add the units** to your answer (for example, \(\text{g/cm}^3\)).
 
-**Worked example 1**
+???+ example "Worked examples: finding density"
 
-A block has a mass of **60 g** and a volume of **20 \(\text{cm}^3\)**. What is its density?
+    === "1. Follow: a block"
 
-- \(M = 60\ \text{g}\) and \(V = 20\ \text{cm}^3\)
-- \(D = M \div V\)
-- \(D = 60 \div 20 = 3\)
-- Density = **\(3\ \text{g/cm}^3\)**
+        **Question:** A block has a mass of 60 g and a volume of 20 \(\text{cm}^3\). What is its density?
 
-This means every \(1\ \text{cm}^3\) of the block has a mass of \(3\ \text{g}\).
+        1. **Write what you know:** \(M = 60\ \text{g}\) and \(V = 20\ \text{cm}^3\)
+        2. **Write the formula:** \(D = M \div V\)
+        3. **Put the numbers in:** \(D = 60 \div 20 = 3\)
+        4. **Add the units.** Grams divided by \(\text{cm}^3\) gives \(\text{g/cm}^3\).
 
-**Worked example 2**
+        **Answer:** \(3\ \text{g/cm}^3\). Every \(1\ \text{cm}^3\) of the block has a mass of 3 g.
 
-A bottle holds **500 mL** of cooking oil with a mass of **460 g**. What is the density of the oil?
+    === "2. Less help: cooking oil"
 
-- \(M = 460\ \text{g}\) and \(V = 500\ \text{mL}\)
-- \(D = 460 \div 500 = 0.92\)
-- Density = **\(0.92\ \text{g/mL}\)**
+        **Question:** 500 mL of cooking oil has a mass of 460 g. What is its density?
 
-That's less than water (\(1\ \text{g/mL}\)), which is why oil floats on water!
+        - \(M = 460\ \text{g}\) and \(V = 500\ \text{mL}\)
+        - \(D = 460 \div 500 = 0.92\)
+
+        **Answer:** \(0.92\ \text{g/mL}\). That's less than water (\(1\ \text{g/mL}\)), which is why oil floats on water!
+
+    === "3. Your turn: a candle"
+
+        **Question:** A candle has a mass of 45 g and a volume of 50 \(\text{cm}^3\). What is its density? Will it float?
+
+        **Step 1.** What do you know?
+
+        ??? success "Check step 1"
+            \(M = 45\ \text{g}\) and \(V = 50\ \text{cm}^3\)
+
+        **Step 2.** Put the numbers in the formula.
+
+        ??? success "Check step 2"
+            \(D = M \div V = 45 \div 50 = 0.9\ \text{g/cm}^3\)
+
+        **Step 3.** Compare it with water.
+
+        ??? success "Check step 3"
+            0.9 is **less** than 1, so the candle **floats**.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Dividing the wrong way round: "Density = Volume ÷ Mass."
@@ -169,14 +194,14 @@ Density units are always a **mass unit "per" a volume unit**. The slash ( / ) me
     - Cover **M**: you see D next to V, so \(M = D \times V\)
     - Cover **V**: you see M over D, so \(V = M \div D\)
 
-    **Worked example 3: finding mass**
+    **Worked example: finding mass**
 
     Aluminium has a density of **\(2.7\ \text{g/cm}^3\)**. What is the mass of a **\(10\ \text{cm}^3\)** piece?
 
     - \(M = D \times V = 2.7 \times 10 = 27\)
     - Mass = **\(27\ \text{g}\)**
 
-    **Worked example 4: finding volume**
+    **Worked example: finding volume**
 
     Gold has a density of **\(19.3\ \text{g/cm}^3\)**. What is the volume of a **193 g** gold nugget?
 
@@ -304,13 +329,44 @@ A displacement can is a can with a spout sticking out of the side.
 
 <p class="video-caption">🎥 <strong>How taking a bath led to Archimedes' principle</strong> (TED-Ed; 3:01)</p>
 
-**Worked example**
+???+ example "Worked examples: a lumpy object"
 
-A rock has a mass of **45 g**. When it is placed in a measuring cylinder, the water rises from **50 mL** to **65 mL**.
+    === "1. Follow: a rock"
 
-- \(V = 65 - 50 = 15\ \text{cm}^3\)
-- \(D = 45 \div 15 = 3\)
-- Density = **\(3\ \text{g/cm}^3\)**
+        **Question:** A rock has a mass of 45 g. When you put it in a measuring cylinder, the water rises from 50 mL to 65 mL. What is its density?
+
+        1. **Find the volume.** Take the starting volume away from the new volume: \(65 - 50 = 15\ \text{mL}\), which is \(15\ \text{cm}^3\).
+        2. **Use the formula:** \(D = M \div V = 45 \div 15 = 3\)
+
+        **Answer:** \(3\ \text{g/cm}^3\)
+
+    === "2. Less help: a key"
+
+        **Question:** A key has a mass of 34 g. The water rises from 20 mL to 24 mL. What is its density? What could it be made of?
+
+        - \(V = 24 - 20 = 4\ \text{cm}^3\)
+        - \(D = 34 \div 4 = 8.5\ \text{g/cm}^3\)
+
+        **Answer:** \(8.5\ \text{g/cm}^3\). It's between iron (7.9) and copper (9.0). It's probably brass, which is a mixture of copper and zinc.
+
+    === "3. Your turn: a ring"
+
+        **Question:** A "gold" ring has a mass of 18 g. The water rises from 30 mL to 32 mL. Is it pure gold?
+
+        **Step 1.** What is the volume of the ring?
+
+        ??? success "Check step 1"
+            \(32 - 30 = 2\ \text{cm}^3\)
+
+        **Step 2.** What is its density?
+
+        ??? success "Check step 2"
+            \(18 \div 2 = 9\ \text{g/cm}^3\)
+
+        **Step 3.** Compare it with gold in the table above.
+
+        ??? success "Check step 3"
+            Pure gold is \(19.3\ \text{g/cm}^3\). The ring is only 9, so it is **not pure gold**. It's close to copper.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** The final water level is the volume of the rock.
@@ -446,6 +502,35 @@ Surface tension, density and buoyancy are three different **physical properties 
     **Wrong idea:** Ice is a solid, so it should be denser than water and sink.
 
     **Actually:** For most substances that's true, but water is a special case. Ice is **less dense** than liquid water, so it floats.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Which of these will float in water: a cork, an iron nail, an ice cube, a gold ring?
+
+    ??? success "Answer 1"
+        The **cork** and the **ice cube**.
+
+2. **Developing.** A block has a mass of 80 g and a volume of 40 \(\text{cm}^3\). Calculate its density.
+
+    ??? success "Answer 2"
+        \(D = M \div V = 80 \div 40 = 2\ \text{g/cm}^3\)
+
+3. **Competent.** Describe how you would find the density of a small, lumpy stone.
+
+    ??? success "Answer 3"
+        Measure its **mass** on a balance. Put some water in a measuring cylinder and read the volume. Lower the stone in and read it again. **Subtract** to find the volume of the stone. Then divide mass by volume.
+
+4. **Proficient.** A solid plastic toy has a density of \(1.01\ \text{g/cm}^3\). It sinks in a pool, but floats in the sea. Explain why.
+
+    ??? success "Answer 4"
+        Pool water has a density of about \(1.00\). The toy is **more** dense, so it sinks. Sea water has salt in it, so its density is about \(1.03\). The toy is **less** dense than this, so it floats.
+
+5. **Mastery.** Water is unusual, because ice floats. Imagine that ice sank. Predict what would happen to the fish in a very cold lake, and explain why.
+
+    ??? success "Answer 5"
+        Ice would sink to the bottom and pile up. The lake could **freeze solid from the bottom up**, and the fish would die. In real life, floating ice makes a **lid**. It keeps the cold air away from the water below, so the fish survive.
 
 ## Key words
 

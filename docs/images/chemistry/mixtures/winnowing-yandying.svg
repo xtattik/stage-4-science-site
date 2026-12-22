@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Winnowing and yandying</title>
+  <desc id="d">Winnowing: a mixture is tossed in a coolamon and the wind blows light husks away. Yandying: a dish is shaken and dense sand sinks below the seeds</desc>
+  <defs>
+    <marker id="arrow-applied" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0072B2"/></marker>
+    <marker id="arrow-weight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker>
+  </defs>
+  <rect width="1000" height="470" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Two ways to clean seeds without any filter paper</text>
+  <text x="250" y="85" font-size="22" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Winnowing</text>
+  <text x="750" y="85" font-size="22" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Yandying</text>
+  <path d="M100.0 330 Q230 400 360.0 330 Q230 352 100.0 330 Z" fill="#a1887f" stroke="#5d4037" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="190" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="220" cy="230" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="250" cy="175" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="270" cy="250" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="205" cy="280" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="240" cy="300" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="225" cy="325" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="255" cy="328" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="200" cy="330" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <path d="M320 170 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <path d="M355 200 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <path d="M390 160 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <path d="M410 215 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <path d="M435 180 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <path d="M340 240 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <path d="M375 250 q10 -9 20 0 q-10 4 -20 0" fill="#ffe082" stroke="#f9a825"/>
+  <line x1="60" y1="150" x2="140" y2="150" stroke="#0072B2" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-applied)"/>
+  <line x1="60" y1="210" x2="140" y2="210" stroke="#0072B2" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-applied)"/>
+  <line x1="60" y1="270" x2="140" y2="270" stroke="#0072B2" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-applied)"/>
+  <text x="100" y="130" font-size="18" font-weight="bold" fill="#0072B2" text-anchor="middle">wind</text>
+  <text x="240" y="415" font-size="18" fill="#1A1A1A" text-anchor="middle">Heavier seeds fall back. Light husks blow away.</text>
+  <path d="M590.0 300 Q750 370 910.0 300 Q750 322 590.0 300 Z" fill="#a1887f" stroke="#5d4037" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="700.2" cy="324.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="725.3" cy="327.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="773.9" cy="323.1" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="657.5" cy="322.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="704.3" cy="322.3" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="844.2" cy="319.3" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="813.9" cy="322.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="776.4" cy="323.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="775.6" cy="329.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="754.4" cy="330.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="782.6" cy="322.3" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="799.1" cy="324.8" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="712.2" cy="321.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="819.5" cy="321.8" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="791.6" cy="327.9" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="790.7" cy="328.3" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="730.0" cy="329.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="739.5" cy="331.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="822.0" cy="318.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="680.8" cy="319.8" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="838.4" cy="319.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="774.1" cy="325.0" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="751.4" cy="327.9" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="721.7" cy="326.8" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="766.0" cy="330.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="784.6" cy="329.0" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="817.7" cy="326.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="782.5" cy="323.1" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="818.5" cy="325.9" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="826.9" cy="321.9" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="790.6" cy="322.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="813.0" cy="323.3" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="709.1" cy="321.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="817.2" cy="326.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="671.8" cy="323.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="733.0" cy="324.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="710.8" cy="327.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="820.8" cy="318.3" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="771.8" cy="323.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="791.5" cy="323.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="822.4" cy="325.6" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="751.0" cy="332.9" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="713.8" cy="322.0" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="769.0" cy="323.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="692.5" cy="322.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="771.0" cy="324.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="663.1" cy="323.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="714.6" cy="329.1" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="825.4" cy="320.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="742.5" cy="328.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="777.3" cy="327.0" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="761.3" cy="328.8" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="833.7" cy="320.7" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="736.9" cy="329.5" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="700.2" cy="322.4" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="840.8" cy="320.1" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="759.2" cy="324.2" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="733.9" cy="328.0" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="658.8" cy="320.8" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <circle cx="775.1" cy="323.0" r="3" fill="#ffb74d" stroke="#ef6c00" stroke-width="0.6"/>
+  <ellipse cx="640" cy="300" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="654" cy="307" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="669" cy="302" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="684" cy="309" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="698" cy="303" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="712" cy="310" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="727" cy="305" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="742" cy="312" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="756" cy="306" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="770" cy="311" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="785" cy="304" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="800" cy="310" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="814" cy="303" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="828" cy="308" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="843" cy="301" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <ellipse cx="858" cy="307" rx="9" ry="7" fill="#6d4c41" stroke="#3e2723"/>
+  <line x1="560" y1="250" x2="640" y2="250" stroke="#D55E00" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-weight)" marker-start="url(#arrow-weight)"/>
+  <line x1="860" y1="250" x2="940" y2="250" stroke="#D55E00" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-weight)" marker-start="url(#arrow-weight)"/>
+  <text x="750" y="245" font-size="18" font-weight="bold" fill="#A84A00" text-anchor="middle">shake and tilt</text>
+  <text x="750" y="415" font-size="18" fill="#1A1A1A" text-anchor="middle">Small, dense sand sinks. The seeds stay on top.</text>
+</svg>

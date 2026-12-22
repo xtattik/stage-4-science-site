@@ -111,6 +111,7 @@ nav:
   - Resources:
       - resources/index.md
       - AI study prompt builder: resources/ai-study-prompt-builder/index.md
+      - Workbooks: resources/workbooks.md
       - Rubrics: resources/rubrics.md
       - Science games: resources/games.md
       - Recommended channels and websites: resources/recommended.md
