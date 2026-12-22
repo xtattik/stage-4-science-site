@@ -266,6 +266,9 @@ That's close to iron (\(7.9\ \text{g/cm}^3\)), so it's probably a steel block!
   <figcaption>5 × 3 × 2 = 30 cubes, so the volume is 30 cm³.</figcaption>
 </figure>
 
+!!! tip "Try it: measure a block"
+    In the **[Density Lab](https://classroom-sims.xtattik.workers.dev/density-lab/?mode=blocks){target="_blank" rel="noopener"}**, weigh a block, read its sides with a ruler and calculate its density. What is it made of?
+
 ### Volume of liquids
 
 Use a **measuring cylinder**. It is more accurate than a beaker.
@@ -328,6 +331,9 @@ A displacement can is a can with a spout sticking out of the side.
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ijj58xD5fDI?rel=0" title="How taking a bath led to Archimedes' principle (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How taking a bath led to Archimedes' principle</strong> (TED-Ed; 3:01)</p>
+
+!!! tip "Try it: odd shapes"
+    **[Density Lab: odd shapes](https://classroom-sims.xtattik.workers.dev/density-lab/?mode=odd){target="_blank" rel="noopener"}**: choose a measuring cylinder or a displacement can to find the volume. Is that golden lump really gold?
 
 ???+ example "Worked examples: a lumpy object"
 
@@ -404,6 +410,9 @@ So for water: **less than \(1\ \text{g/cm}^3\) floats, and more than \(1\ \text{
   <figcaption>Compare each object's density with water's.</figcaption>
 </figure>
 
+!!! tip "Try it: Float or Sink Lab"
+    In the **[Float or Sink Lab](https://classroom-sims.xtattik.workers.dev/float-sink/?mode=water){target="_blank" rel="noopener"}**, predict whether each object will float or sink in water, then drop it in. Do all the big things sink?
+
 ### Liquids can float on liquids too
 
 If you carefully pour liquids that don't mix into a tall glass, they stack up in layers, with the **most dense at the bottom** and the **least dense at the top**. This is called a **density column** (or density tower). Honey sinks to the bottom, then water, then oil floats on top.
@@ -416,6 +425,9 @@ If you carefully pour liquids that don't mix into a tall glass, they stack up in
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pWccFmzRdno?rel=0" title="Liquid Density (Mini Max) (Science Max)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Liquid Density (Mini Max)</strong> (Science Max; 3:06)</p>
+
+!!! tip "Try it: order by density"
+    **[Put them in order](https://classroom-sims.xtattik.workers.dev/float-sink/?mode=order){target="_blank" rel="noopener"}**: pour liquids and drop objects in a tank to work out which is densest. There are no numbers, only evidence.
 
 ### Gases float too!
 
@@ -442,6 +454,9 @@ The secret is the **shape**. A ship is hollow. It is mostly **air** inside. When
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Z3vgsp4vKQs?rel=0" title="Why do big ships float? (Casual Navigation)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Why do big ships float?</strong> (Casual Navigation; 4:20)</p>
+
+!!! tip "Try it: build a boat"
+    **[Density Lab: boats and cargo](https://classroom-sims.xtattik.workers.dev/density-lab/?mode=boats){target="_blank" rel="noopener"}**: shape a fixed amount of metal or clay, load it until it sinks, then graph cargo against volume.
 
 **What happens if a ship springs a leak?** Water fills up the spaces where the air used to be. The ship's average density goes up, and once it is more than the water's, the ship sinks.
 
