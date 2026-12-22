@@ -1,5 +1,8 @@
 # Electrical circuits
 
+!!! abstract "Extension page"
+    This page goes **beyond Stage 4**. Circuits are part of the Stage 5 syllabus (Years 9 and 10). Explore it if you want a challenge or you're curious, but you don't need it for Year 7 or 8 Science.
+
 **In a wire, electricity is the movement of tiny charged particles called electrons.** For them to flow, you need an **energy source** to push them and a **complete loop** (a circuit) for them to travel around.
 
 !!! info "Before you start"
@@ -7,6 +10,11 @@
     - Atoms contain **protons** (positive +), **neutrons** (no charge) and **electrons** (negative −). See [Atoms and elements](../chemistry/atoms-and-elements.md).
     - Electrons are on the **outside** of the atom, zooming around the nucleus.
     - Energy comes in different forms, such as chemical, light, heat, sound and movement (kinetic) energy.
+
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Extension workbook: Electrical circuits"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/electrical-circuits.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
 
 ## Static electricity
 
@@ -448,7 +456,7 @@ Circuits are hard to picture because you can't see electrons. Analogies help! He
 
     **Actually:** Resistance is useful! It makes heaters and toasters get hot, and resistors protect delicate components.
 
-*The collapsible boxes below are optional extension content. You don't need it for Stage 4 science, but it is here for anyone who wants to go further, especially if you like robotics, Arduino, coding or electronics. (An Arduino is a small, cheap computer board that people use to build robots and gadgets.)*
+*The collapsible boxes below go further again. You will meet Ohm's law in Stage 5. The rest is here for anyone who wants to know more, especially if you like robotics, Arduino, coding or electronics. (An Arduino is a small, cheap computer board that people use to build robots and gadgets.)*
 
 ??? extension "Extension: Ohm's law"
 

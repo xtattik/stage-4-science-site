@@ -1,5 +1,8 @@
 # The water cycle
 
+!!! abstract "Mostly an extension page"
+    For Year 7 and 8 Science, you need to know the three **states of matter** and how they show up as **water moves around the Earth**. That's in [The stages](#the-stages). The rest of this page is extra. It will help you in Stage 5 (Years 9 and 10), when you learn how climate change affects the water cycle.
+
 **Earth has the same water today as it had millions of years ago. It is constantly recycled.** It evaporates, forms clouds, falls as rain and flows back to the sea. The Sun's energy powers this cycle, and **gravity** pulls the water back down.
 
 !!! info "Before you start"
@@ -9,6 +12,11 @@
     - Gravity pulls everything downwards.
     - Separation techniques like filtration and sedimentation (see the [Mixtures](../chemistry/mixtures.md) page).
     - Some microbes in water can cause disease (see the [Microbes and disease](../biology/microbes-and-disease.md) page).
+
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Extension workbook: The water cycle"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/water-cycle.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
 
 ## Earth's water
 
