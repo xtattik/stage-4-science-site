@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Where the energy goes in a hair dryer</title>
+  <desc id="d">100 J of electrical energy in. 60 J heat, 30 J kinetic energy of air are useful. 10 J sound is wasted</desc>
+  <rect width="1000" height="360" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Where the energy goes in a hair dryer</text>
+  <rect x="60" y="110" width="240" height="170" rx="0" fill="#ffe082" stroke="#f9a825" stroke-width="2"/>
+  <text x="180" y="188" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="middle">100 J</text>
+  <text x="180" y="216" font-size="18" fill="#1A1A1A" text-anchor="middle">electrical energy</text>
+  <path d="M300 110 C420 110 420 76 540 76 L540 178.0 C420 178.0 420 212.0 300 212.0 Z" fill="#ef9a9a" stroke="#ef9a9a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M540 68 L580 127.0 L540 186.0 Z" fill="#ef9a9a" stroke="#ef9a9a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="595" y="134" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">60 J heat (useful)</text>
+  <path d="M300 212.0 C420 212.0 420 212.0 540 212.0 L540 263.0 C420 263.0 420 263.0 300 263.0 Z" fill="#90caf9" stroke="#90caf9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M540 204.0 L580 237.5 L540 271.0 Z" fill="#90caf9" stroke="#90caf9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="595" y="244.5" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">30 J moving air (useful)</text>
+  <path d="M300 263.0 C420 263.0 420 297.0 540 297.0 L540 314.0 C420 314.0 420 280.0 300 280.0 Z" fill="#cfd8dc" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M540 289.0 L580 305.5 L540 322.0 Z" fill="#cfd8dc" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="595" y="312.5" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">10 J sound (wasted)</text>
+</svg>

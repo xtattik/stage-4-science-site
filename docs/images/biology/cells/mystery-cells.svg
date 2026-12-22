@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Four mystery cells</title>
+  <desc id="d">Four unlabelled cells, W, X, Y and Z, seen under a microscope</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Mystery cells</text>
+  <path d="M55 210 Q50 120 130 115 Q215 120 212 200 Q215 290 130 290 Q60 290 55 210 Z" fill="#f8bbd0" stroke="#ad1457" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="130.0" cy="205.0" r="22" fill="#9575cd" stroke="#4527a0" stroke-width="2"/>
+  <ellipse cx="90" cy="165" rx="16" ry="8" fill="#ef6c00" stroke="#bf360c"/>
+  <ellipse cx="170" cy="165" rx="16" ry="8" fill="#ef6c00" stroke="#bf360c"/>
+  <ellipse cx="95" cy="250" rx="16" ry="8" fill="#ef6c00" stroke="#bf360c"/>
+  <ellipse cx="168" cy="250" rx="16" ry="8" fill="#ef6c00" stroke="#bf360c"/>
+  <rect x="285" y="110" width="180" height="185" rx="6" fill="#a5d6a7" stroke="#1b5e20" stroke-width="8"/>
+  <rect x="325" y="150" width="100" height="105" rx="20" fill="#b3e5fc" stroke="#0277bd" stroke-width="2"/>
+  <circle cx="305.0" cy="205.0" r="14" fill="#9575cd" stroke="#4527a0" stroke-width="2"/>
+  <ellipse cx="310" cy="135" rx="16" ry="9" fill="#2e7d32"/>
+  <ellipse cx="365" cy="130" rx="16" ry="9" fill="#2e7d32"/>
+  <ellipse cx="425" cy="130" rx="16" ry="9" fill="#2e7d32"/>
+  <ellipse cx="445" cy="190" rx="16" ry="9" fill="#2e7d32"/>
+  <ellipse cx="445" cy="260" rx="16" ry="9" fill="#2e7d32"/>
+  <ellipse cx="385" cy="276" rx="16" ry="9" fill="#2e7d32"/>
+  <ellipse cx="320" cy="276" rx="16" ry="9" fill="#2e7d32"/>
+  <rect x="535" y="160" width="180" height="90" rx="45" fill="#ffe0b2" stroke="#e65100" stroke-width="6"/>
+  <path d="M590 205 q14 -28 30 0 t30 0 q-14 26 -30 6 t-30 -6" fill="none" stroke="#4527a0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M715 205 q20 -26 36 0 t26 0" fill="none" stroke="#e65100" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="870.0" cy="215.0" r="72" fill="#fff3c4" stroke="#8d6e63" stroke-width="7"/>
+  <circle cx="850.0" cy="205.0" r="18" fill="#9575cd" stroke="#4527a0" stroke-width="2"/>
+  <circle cx="895.0" cy="235.0" r="24" fill="#b3e5fc" stroke="#0277bd" stroke-width="2"/>
+  <circle cx="930.0" cy="150.0" r="30" fill="#fff3c4" stroke="#8d6e63" stroke-width="6"/>
+  <text x="132" y="350" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">W</text>
+  <text x="375" y="350" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">X</text>
+  <text x="630" y="350" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Y</text>
+  <text x="875" y="350" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Z</text>
+</svg>

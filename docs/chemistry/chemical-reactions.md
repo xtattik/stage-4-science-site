@@ -9,6 +9,11 @@
     - Every substance has its own **properties** (colour, smell, hardness, state and so on).
     - You've seen things burn, rust and cook. These are the kind of changes this page is about!
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Physical and chemical change"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/physical-and-chemical-change.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Physical changes
 
 ### Same stuff, new look
@@ -92,6 +97,46 @@ For example: *wood + oxygen → ash + smoke + carbon dioxide + water vapour*
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/JCyjLPYXl1I?rel=0" title="What Is the Law of Conservation of Mass? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>What Is the Law of Conservation of Mass?</strong> (FuseSchool; 3:47)</p>
+
+???+ example "Worked examples: writing word equations"
+
+    === "1. Follow: burning magnesium"
+
+        **Question:** Magnesium burns in oxygen. It makes a white powder called magnesium oxide. Write a word equation.
+
+        1. **What do we start with?** Magnesium and oxygen. These are the **reactants**. They go on the left.
+        2. **What is made?** Magnesium oxide. This is the **product**. It goes on the right.
+        3. **Join them with an arrow.** Use + between two substances on the same side.
+
+        **Answer:** magnesium + oxygen → magnesium oxide
+
+    === "2. Less help: bicarb and vinegar"
+
+        **Question:** Vinegar and bicarb soda react to make sodium acetate, water and carbon dioxide. Write a word equation.
+
+        - Reactants: vinegar, bicarb soda
+        - Products: sodium acetate, water, carbon dioxide
+
+        **Answer:** vinegar + bicarb soda → sodium acetate + water + carbon dioxide
+
+    === "3. Your turn: a gas stove"
+
+        **Question:** A stove burns methane gas. The methane joins with oxygen from the air. Carbon dioxide and water are made. Write a word equation.
+
+        **Step 1.** What are the reactants?
+
+        ??? success "Check step 1"
+            **Methane** and **oxygen**
+
+        **Step 2.** What are the products?
+
+        ??? success "Check step 2"
+            **Carbon dioxide** and **water**
+
+        **Step 3.** Write it all on one line.
+
+        ??? success "Check step 3"
+            **methane + oxygen → carbon dioxide + water**
 
 !!! misconception "Common mix-up"
     **Wrong idea:** In a reaction, the stuff just disappears.
@@ -191,6 +236,48 @@ Every chemical reaction involves **energy**. Scientists sort reactions by which 
 | **Examples** | Burning wood or gas, fireworks, rusting (hand warmers use rusting iron powder) | Bicarb soda and vinegar (it gets slightly colder), cooking an egg, baking a cake |
 
 **Memory trick:** **EX**othermic: heat **EX**its. **EN**dothermic: heat **EN**ters.
+
+!!! tip "Picture it: your bank account"
+    Think of heat as money. An **exothermic** reaction **spends** heat. It goes out to everything around it, so the surroundings get warmer. An **endothermic** reaction **takes heat in**, like someone who borrows your money. The surroundings are left with less, so they get colder.
+
+???+ example "Worked examples: exothermic or endothermic?"
+
+    === "1. Follow: a hand warmer"
+
+        **Question:** A hand warmer goes from 20°C to 45°C. Is the reaction exothermic or endothermic?
+
+        1. **Find the change:** 45 − 20 = 25. The temperature went **up** by 25°C.
+        2. **Which way did the heat go?** The surroundings got warmer, so heat came **out** of the reaction.
+
+        **Answer:** Exothermic
+
+    === "2. Less help: citric acid and bicarb"
+
+        **Question:** Citric acid and bicarb soda are mixed in water. The temperature goes from 21°C to 14°C.
+
+        - Change: 21 − 14 = 7, so it went **down** by 7°C.
+        - Heat went **into** the reaction.
+
+        **Answer:** Endothermic
+
+    === "3. Your turn: steel wool in vinegar"
+
+        **Question:** Steel wool is dipped in vinegar and put around a thermometer. After 5 minutes, it goes from 22°C to 26°C. Which kind of reaction is it?
+
+        **Step 1.** Did the temperature go up or down, and by how much?
+
+        ??? success "Check step 1"
+            **Up** by 26 − 22 = **4°C**
+
+        **Step 2.** Did heat go in or out?
+
+        ??? success "Check step 2"
+            **Out** of the reaction
+
+        **Step 3.** Which word do we use?
+
+        ??? success "Check step 3"
+            **Exothermic**. The steel wool is rusting.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Reactions always get hot.
@@ -295,6 +382,69 @@ A candle does **both**! The wax near the flame **melts** (a physical change: it'
 
 Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice is just frozen carbon dioxide turning straight into a gas (sublimation). It's still carbon dioxide, so it's a **physical** change. The fog you can see is tiny water droplets condensing from the air around the cold dry ice. The dry ice itself becomes invisible carbon dioxide gas.
 
+## Reactions that keep you alive
+
+Two chemical reactions keep nearly every living thing on Earth alive.
+
+**Photosynthesis** happens in plants. They use energy from **light** to make their own food, a sugar called **glucose**.
+
+- carbon dioxide + water → glucose + oxygen
+
+**Respiration** happens in the cells of **all** living things, all the time. It lets the energy out of the food.
+
+- glucose + oxygen → carbon dioxide + water
+
+<figure markdown="span">
+  ![Photosynthesis uses carbon dioxide and water and makes glucose and oxygen. Respiration uses glucose and oxygen and makes carbon dioxide and water](../images/chemistry/chemical-reactions/photosynthesis-respiration.svg)
+  <figcaption>The products of one reaction are the reactants of the other.</figcaption>
+</figure>
+
+| | Photosynthesis | Respiration |
+| --- | --- | --- |
+| **Where?** | In the green parts of plants | In the cells of all living things |
+| **When?** | Only in the light | All day and all night |
+| **Energy** | Takes energy **in** (from light) | Gives energy **out** (from food) |
+| **Exothermic or endothermic?** | Endothermic | Exothermic |
+
+!!! tip "Picture it: charging a battery"
+    Photosynthesis is like **charging** a battery. Energy from the Sun is stored in glucose. Respiration is like **using** the battery. The energy comes out when your cells need it.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Plants do photosynthesis and animals do respiration.
+
+    **Actually:** Plants do **both**. They need the energy from respiration too, day and night.
+
+You can read more about how plants do this on the [Plant systems](../biology/plant-systems.md) page.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name three signs that a chemical change might have happened.
+
+    ??? success "Answer 1"
+        Any three of: a **new colour**, **bubbles**, **heat or cold**, **light**, a **new smell**, or a **solid forming**.
+
+2. **Developing.** Is each change physical or chemical? (a) melting chocolate (b) burning wood (c) tearing paper (d) a nail going rusty
+
+    ??? success "Answer 2"
+        (a) **Physical** (b) **Chemical** (c) **Physical** (d) **Chemical**
+
+3. **Competent.** Iron reacts with oxygen to make iron oxide (rust). Write the word equation. Then name the reactants and the product.
+
+    ??? success "Answer 3"
+        **iron + oxygen → iron oxide**. The reactants are iron and oxygen. The product is iron oxide.
+
+4. **Proficient.** Explain how photosynthesis and respiration are linked.
+
+    ??? success "Answer 4"
+        The **products** of photosynthesis (glucose and oxygen) are the **reactants** of respiration. The products of respiration (carbon dioxide and water) are the reactants of photosynthesis. One takes energy in and the other gives it out.
+
+5. **Mastery.** You drop blue copper sulfate crystals into water. The water turns blue. Your friend says, "The colour changed, so it's a chemical change." Is your friend right? How could you test it?
+
+    ??? success "Answer 5"
+        A colour change is only a **clue**. Here the blue crystals have just **dissolved** and spread out, so it's physical. To test it, let the water **evaporate**. If you get the same blue crystals back, no new substance was made.
+
 ## Key words
 
 | Term | Meaning |
@@ -316,4 +466,6 @@ Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice i
 | Energy | Can be given off as heat, light or sound in a reaction. |
 | Exothermic | A reaction that gives out heat, so the surroundings get warmer. |
 | Endothermic | A reaction that takes in heat, so the surroundings get colder. |
+| Photosynthesis | The reaction that plants use to make glucose, with energy from light. |
+| Respiration | The reaction in cells that gets energy out of glucose. |
 | Precipitate | A solid that forms when two liquids are mixed. |

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Rabbits and foxes</title>
+  <desc id="d">Line graph over 12 years. Rabbit numbers rise first and fall; fox numbers follow about a year or two later</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="470" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Rabbits and foxes in one valley (practice data)</text>
+  <line x1="130" y1="385" x2="130" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="130" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">0</text>
+  <line x1="195" y1="385" x2="195" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="195" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">1</text>
+  <line x1="260" y1="385" x2="260" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="260" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">2</text>
+  <line x1="325" y1="385" x2="325" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="325" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">3</text>
+  <line x1="390" y1="385" x2="390" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="390" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">4</text>
+  <line x1="455" y1="385" x2="455" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="455" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">5</text>
+  <line x1="520" y1="385" x2="520" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="520" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">6</text>
+  <line x1="585" y1="385" x2="585" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="585" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">7</text>
+  <line x1="650" y1="385" x2="650" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="650" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">8</text>
+  <line x1="715" y1="385" x2="715" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="715" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">9</text>
+  <line x1="780" y1="385" x2="780" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="780" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">10</text>
+  <line x1="845" y1="385" x2="845" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="845" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">11</text>
+  <line x1="910" y1="385" x2="910" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="910" y="409" font-size="17" fill="#1A1A1A" text-anchor="middle">12</text>
+  <line x1="130" y1="385" x2="910" y2="385" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="120" y="391" font-size="17" fill="#1A1A1A" text-anchor="end">0</text>
+  <line x1="130" y1="327" x2="910" y2="327" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="120" y="333" font-size="17" fill="#1A1A1A" text-anchor="end">20</text>
+  <line x1="130" y1="269" x2="910" y2="269" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="120" y="275" font-size="17" fill="#1A1A1A" text-anchor="end">40</text>
+  <line x1="130" y1="211" x2="910" y2="211" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="120" y="217" font-size="17" fill="#1A1A1A" text-anchor="end">60</text>
+  <line x1="130" y1="153" x2="910" y2="153" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="120" y="159" font-size="17" fill="#1A1A1A" text-anchor="end">80</text>
+  <line x1="130" y1="95" x2="910" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="120" y="101" font-size="17" fill="#1A1A1A" text-anchor="end">100</text>
+  <line x1="130" y1="385" x2="924" y2="385" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="130" y1="385" x2="130" y2="81" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="520" y="437" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Year</text>
+  <text x="68" y="240.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 68 240.0)">Number of animals</text>
+  <path d="M130.0 269.0 C140.8 259.3 173.3 231.3 195.0 211.0 C216.7 190.7 238.3 161.7 260.0 147.2 C281.7 132.7 303.3 118.2 325.0 124.0 C346.7 129.8 368.3 158.8 390.0 182.0 C411.7 205.2 433.3 242.9 455.0 263.2 C476.7 283.5 498.3 299.0 520.0 303.8 C541.7 308.6 563.3 303.8 585.0 292.2 C606.7 280.6 628.3 256.4 650.0 234.2 C671.7 212.0 693.3 176.2 715.0 158.8 C736.7 141.4 758.3 126.9 780.0 129.8 C801.7 132.7 823.3 155.4 845.0 176.2 C866.7 197.0 899.2 241.4 910.0 254.5" fill="none" stroke="#1565c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130.0 356.0 C140.8 355.0 173.3 354.1 195.0 350.2 C216.7 346.3 238.3 340.5 260.0 332.8 C281.7 325.1 303.3 313.5 325.0 303.8 C346.7 294.1 368.3 280.6 390.0 274.8 C411.7 269.0 433.3 265.1 455.0 269.0 C476.7 272.9 498.3 287.4 520.0 298.0 C541.7 308.6 563.3 324.1 585.0 332.8 C606.7 341.5 628.3 349.2 650.0 350.2 C671.7 351.2 693.3 345.4 715.0 338.6 C736.7 331.8 758.3 320.2 780.0 309.6 C801.7 299.0 823.3 281.6 845.0 274.8 C866.7 268.0 899.2 270.0 910.0 269.0" fill="none" stroke="#D55E00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 6"/>
+  <text x="351" y="118.2" font-size="19" font-weight="bold" fill="#1565c0" text-anchor="start">rabbits</text>
+  <text x="455" y="251.6" font-size="19" font-weight="bold" fill="#A84A00" text-anchor="start">foxes</text>
+</svg>

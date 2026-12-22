@@ -7,6 +7,14 @@
     - **Mass** is how much matter (stuff) is in an object. We measure it in **kilograms (kg)**.
     - Everything is made of **atoms**. Atoms contain **protons** (positive), **neutrons** (no charge) and **electrons** (negative). See [Atoms and elements](../chemistry/atoms-and-elements.md).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbooks: Forces, gravity and weight and Magnets and electromagnets"
+    Make your own notes as you read. Each printable workbook has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+
+    - [Forces, gravity and weight (PDF)](../files/workbooks/forces.pdf)
+    - [Magnets and electromagnets (PDF)](../files/workbooks/magnets.pdf)
+<!-- /workbook-link -->
+
 ## What is a force?
 
 A force can change the **motion** of an object. A change in motion includes:
@@ -86,6 +94,49 @@ If the net force is **zero**, the forces are balanced. An object that is still s
   ![Three cars with force arrows: 600 N forward and 600 N friction gives a net force of 0 N and steady speed; 800 N forward and 500 N friction gives 300 N forward and speeding up; 200 N forward and 700 N friction gives 500 N backwards and slowing down](../images/physics/forces/predict-motion-net-force.svg)
   <figcaption>Add up the forces, find the difference, and predict the motion.</figcaption>
 </figure>
+
+???+ example "Worked examples: net force"
+
+    === "1. Follow: pushing a trolley"
+
+        **Question:** Two friends push a trolley to the right, with 40 N and 30 N. Friction pushes back to the left with 20 N. What is the net force?
+
+        1. **Add the forces to the right:** 40 + 30 = 70 N
+        2. **Add the forces to the left:** 20 N
+        3. **Subtract the small total from the big one:** 70 − 20 = 50 N
+        4. **Which side was bigger?** The right.
+
+        **Answer:** 50 N to the right. The trolley speeds up.
+
+    === "2. Less help: tug of war"
+
+        **Question:** Team A pulls left with 900 N. Team B pulls right with 900 N. What is the net force?
+
+        - 900 − 900 = 0 N
+
+        **Answer:** 0 N. The forces are **balanced**, so the rope stays still.
+
+    === "3. Your turn: a cyclist"
+
+        **Question:** A cyclist pushes forwards with 60 N. Air resistance is 45 N and friction is 25 N. What happens to the cyclist?
+
+        **Step 1.** Add the forces that push backwards.
+
+        ??? success "Check step 1"
+            45 + 25 = **70 N**
+
+        **Step 2.** Find the net force.
+
+        ??? success "Check step 2"
+            70 − 60 = **10 N backwards**
+
+        **Step 3.** What happens?
+
+        ??? success "Check step 3"
+            The net force points against the motion, so the cyclist **slows down**.
+
+!!! tip "Picture it: a tug of war with numbers"
+    Imagine that every newton is one person pulling on a rope. Count the people on each side. Take away the pairs that cancel out. The people who are left over are the **net force**, and the rope moves their way.
 
 ## Drawing and measuring forces
 
@@ -353,13 +404,46 @@ On Earth's surface, \(g\) is about **9.8 N/kg**. Every kilogram of mass is pulle
 | Mars | 3.7 |
 | Jupiter | 24.8 |
 
-**Worked example 1:** What is the weight of a 5 kg bag of rice on Earth?
+???+ example "Worked examples: weight"
 
-\( F_g = m \times g = 5 \times 9.8 = 49 \) N
+    === "1. Follow: a bag of rice"
 
-**Worked example 2:** What is the weight of the same bag of rice on the Moon?
+        **Question:** What is the weight of a 5 kg bag of rice on Earth? Use \(g = 9.8\ \text{N/kg}\).
 
-\( F_g = 5 \times 1.6 = 8 \) N
+        1. **Write what you know:** \(m = 5\ \text{kg}\) and \(g = 9.8\ \text{N/kg}\)
+        2. **Write the formula:** \(F_g = m \times g\)
+        3. **Put the numbers in:** \(F_g = 5 \times 9.8 = 49\)
+        4. **Add the unit.** Weight is a force, so it's in newtons.
+
+        **Answer:** 49 N
+
+    === "2. Less help: rice on the Moon"
+
+        **Question:** What is the weight of the same bag on the Moon?
+
+        - \(m = 5\ \text{kg}\) and \(g = 1.6\ \text{N/kg}\)
+        - \(F_g = 5 \times 1.6 = 8\)
+
+        **Answer:** 8 N
+
+    === "3. Your turn: a rover on Mars"
+
+        **Question:** A small rover weighs 74 N on Mars. What is its mass? What would it weigh on Earth?
+
+        **Step 1.** What is *g* on Mars?
+
+        ??? success "Check step 1"
+            **3.7 N/kg** (from the table)
+
+        **Step 2.** We know the weight and need the mass. Divide the weight by *g*.
+
+        ??? success "Check step 2"
+            \(m = F_g \div g = 74 \div 3.7 = 20\ \text{kg}\)
+
+        **Step 3.** Its mass is the same on Earth. Find its weight there.
+
+        ??? success "Check step 3"
+            \(20 \times 9.8 = 196\ \text{N}\)
 
 The bag has the same **mass** (5 kg) in both places, but its **weight** changes because gravity is different.
 
@@ -381,6 +465,32 @@ When a scientist says "weight", they mean this force in newtons. In everyday lif
 
 !!! tip "Try it: Gravity Wars"
     Use **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}** as a gravity explorer. Choose a launch angle and speed, and watch how the pull of each planet bends the shot's path. Which planets pull hardest? What happens when the shot passes close to a planet?
+
+#### Gravity in orbit
+
+If gravity pulls everything down, why doesn't the Moon crash into us?
+
+Imagine throwing a ball sideways from a very tall tower. It curves down and lands. Throw it harder, and it lands further away. Now imagine you could throw it **incredibly** fast. The ball falls, but the round Earth curves away under it just as quickly. It keeps falling and never lands. It is **in orbit**!
+
+<figure markdown="span">
+  ![A ball thrown sideways from a tall tower. Slow lands close, faster lands further, fast enough keeps falling around Earth](../images/physics/forces/orbit.svg)
+  <figcaption>The Moon and satellites are always falling towards Earth, but they move sideways so fast that they always miss.</figcaption>
+</figure>
+
+So two things keep the Moon in orbit:
+
+- Its **sideways motion** would carry it off into space.
+- **Gravity** keeps bending its path towards Earth.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Astronauts float because there is no gravity in space.
+
+    **Actually:** At the International Space Station, gravity is about **90%** as strong as on the ground. The station and the astronauts are all **falling around Earth together**, so they float inside it.
+
+#### What makes gravity stronger or weaker?
+
+- **More mass** makes it stronger. Earth pulls on you much harder than a mountain does.
+- **More distance** makes it weaker. Far from Earth, the pull is smaller.
 
 ### Electromagnetic force
 
@@ -410,6 +520,14 @@ The **electrostatic force** is the part of the electromagnetic force that deals 
 - **Static electricity:** When you rub a balloon on your hair, electrons move from your hair to the balloon. Your hair becomes positively charged and the balloon becomes negatively charged. They attract each other. That's why the balloon sticks to your hair, and why your hair might stand up.
 - **Electric shocks:** You might get a tiny shock when you touch a metal doorknob after walking on carpet. That's static electricity building up and then discharging.
 
+**What makes it stronger or weaker?** More **charge** makes the force stronger. More **distance** makes it weaker. Hold a rubbed balloon near small bits of paper. They jump up when it's close, but nothing happens when it's far away.
+
+| | Gravity | Electrostatic force |
+| --- | --- | --- |
+| **Acts between** | Things with mass | Things with charge |
+| **Pulls or pushes?** | Only pulls | Pulls or pushes |
+| **Gets weaker with distance?** | Yes | Yes |
+
 **Why it matters:** The electrostatic force is the basis of many technologies we use daily. Photocopiers, printers and some special air filters all use it.
 
 In a nutshell, the electrostatic force is the force between charged objects. Like charges repel, and opposite charges attract.
@@ -438,6 +556,20 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
 
 <p class="video-caption">🎥 <strong>Magnets for Kids</strong> (Learn Bright; 5:45)</p>
 
+**The further away, the weaker the pull.** You can test this by putting sheets of card between a magnet and some paper clips.
+
+<figure markdown="span">
+  ![Graph of paper clips held against distance: 12, 7, 4, 2, 1, 0 clips at 0 to 5 mm of card](../images/physics/forces/magnet-distance.svg)
+  <figcaption>A small gap makes a big difference to a magnet.</figcaption>
+</figure>
+
+**Earth is a magnet too.** Deep inside Earth, hot liquid iron moves around. This makes a huge magnetic field. A compass needle is a tiny magnet that can spin freely, so it lines up with Earth's field. That's why one end always points **north**.
+
+<figure markdown="span">
+  ![Earth with magnetic field lines. The compass needle lines up with the field and points north](../images/physics/forces/earth-magnet.svg)
+  <figcaption>A compass shows the direction of a magnetic field.</figcaption>
+</figure>
+
 #### Electromagnets
 
 A magnet does not have to be made of a magnetic material. An **electromagnet** is a magnet that works only when an electric current flows. It is made by wrapping a coil of wire around an iron core, such as a nail, and connecting the wire to a battery or power supply.
@@ -449,6 +581,17 @@ You can make an electromagnet **stronger** by:
 - adding more turns of wire to the coil
 - increasing the current (for example, using more cells)
 - putting an iron core inside the coil
+
+**Magnet or electromagnet?** Which one is best for the job?
+
+| | Permanent magnet | Electromagnet |
+| --- | --- | --- |
+| **Can you turn it off?** | No | Yes |
+| **Can you change its strength?** | No | Yes |
+| **Does it need electricity?** | No | Yes, the whole time |
+| **Good for** | Fridge doors, compasses | Scrapyard cranes, doorbells |
+
+A scrapyard crane must be able to **let go** of the car. That's why it uses an electromagnet.
 
 <figure markdown="span">
   ![An iron nail wrapped in a coil of wire connected to a battery, with paperclips hanging from the nail and three boxes: more turns, more current and an iron core each make the electromagnet stronger](../images/physics/forces/electromagnet.svg)
@@ -497,6 +640,35 @@ The forces so far all act on things you can see. Two more forces act deep inside
     It is involved in **radioactive decay**. This is when a nucleus changes into a different nucleus, sometimes giving off particles as it does.
 
     Again, you won't meet this force much in Stage 4 or 5 science, but it's here for those of you who are interested.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name one contact force and one non-contact force.
+
+    ??? success "Answer 1"
+        **Contact:** for example friction, tension or air resistance. **Non-contact:** for example gravity, magnetic force or electrostatic force.
+
+2. **Developing.** A book is sitting on a table. Name the two forces on it. Are they balanced?
+
+    ??? success "Answer 2"
+        **Weight** (gravity) pulls it down. The **normal force** from the table pushes it up. They are **balanced**, because the book isn't moving.
+
+3. **Competent.** A dog has a mass of 20 kg. What is its weight on Earth? Use *g* = 9.8 N/kg.
+
+    ??? success "Answer 3"
+        \(F_g = m \times g = 20 \times 9.8 = 196\ \text{N}\)
+
+4. **Proficient.** Explain why a scrapyard uses an electromagnet and not an ordinary magnet to move cars.
+
+    ??? success "Answer 4"
+        An electromagnet can be **turned off**, so it drops the car where you want it. It can also be made very strong with more current and more turns of wire. An ordinary magnet would never let go.
+
+5. **Mastery.** A skydiver jumps, falls faster and faster, and then falls at a steady speed. Explain what the forces are doing at each stage.
+
+    ??? success "Answer 5"
+        **At first**, weight is much bigger than air resistance, so the skydiver speeds up. **As they go faster**, they hit more air each second, so air resistance grows. The net force gets smaller. **In the end**, air resistance equals weight. The forces are balanced, so the speed stays the same.
 
 ## Key words
 

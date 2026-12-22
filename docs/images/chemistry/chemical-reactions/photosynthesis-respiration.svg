@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Photosynthesis and respiration</title>
+  <desc id="d">Photosynthesis uses carbon dioxide and water and makes glucose and oxygen. Respiration uses glucose and oxygen and makes carbon dioxide and water</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Two reactions that feed each other</text>
+  <rect x="60" y="130" width="270" height="140" rx="10" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="195" y="181.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Photosynthesis</text>
+  <text x="195" y="206.65" font-size="19" fill="#1A1A1A" text-anchor="middle">in plants, in light</text>
+  <text x="195" y="231.35" font-size="19" fill="#1A1A1A" text-anchor="middle">takes energy IN</text>
+  <rect x="670" y="130" width="270" height="140" rx="10" fill="#ffccbc" stroke="#d84315" stroke-width="2"/>
+  <text x="805" y="181.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Respiration</text>
+  <text x="805" y="206.65" font-size="19" fill="#1A1A1A" text-anchor="middle">in all living cells</text>
+  <text x="805" y="231.35" font-size="19" fill="#1A1A1A" text-anchor="middle">gives energy OUT</text>
+  <path d="M335 160 Q500 80 662 160" fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+  <path d="M665 245 Q500 325 338 245" fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+  <text x="500" y="98" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">glucose + oxygen</text>
+  <text x="500" y="320" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">carbon dioxide + water</text>
+  <text x="195" y="310" font-size="17" fill="#1A1A1A" text-anchor="middle">light energy from the Sun ↑</text>
+  <text x="805" y="310" font-size="17" fill="#1A1A1A" text-anchor="middle">energy for moving and growing</text>
+</svg>

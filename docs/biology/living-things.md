@@ -6,6 +6,11 @@
     - You know many examples of living things, such as animals, plants and mushrooms, and many things that are not alive, such as rocks and water.
     - A **microscope** lets us see things that are too small to see with our eyes.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Classifying living things"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/classification.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Is it alive?
 
 ### Alive or not alive?
@@ -207,6 +212,74 @@ The two questions also help us tell the difference between **dead** and **non-li
 | 🧫 Virus | ❌ No | ⚠️ Only inside a host cell | **Not living** (by this definition) |
 
 By the two-question test, viruses are **not living things**, because they aren't made of cells. That's why most biologists put viruses in a group of their own, outside the living world.
+
+???+ example "Worked examples: is it alive?"
+
+    === "1. Follow: a mushroom"
+
+        **Question:** Is a mushroom in the garden living, dead or non-living?
+
+        1. **Is it made of cells?** Yes. You could see them under a microscope.
+        2. **Can its kind make more of its own kind?** Yes, by releasing spores.
+        3. **Are its cells still working?** Yes, it's growing in the soil.
+
+        **Answer:** It's **living**. (It doesn't matter that it can't walk around.)
+
+    === "2. Less help: a woollen jumper"
+
+        **Question:** Is a woollen jumper living, dead or non-living?
+
+        - Made of cells? Yes, wool is hair, which grew from a sheep. Its cells have stopped working.
+
+        **Answer:** The wool is **dead**. It came from a living thing.
+
+    === "3. Your turn: a self-driving car"
+
+        **Question:** A self-driving car moves, uses fuel, gives out waste and senses the road. Is it alive?
+
+        **Step 1.** Is it made of cells?
+
+        ??? success "Check step 1"
+            **No.** It's made of metal, plastic and glass.
+
+        **Step 2.** Can it make more cars by itself?
+
+        ??? success "Check step 2"
+            **No.** People build cars in factories.
+
+        **Step 3.** Living, dead or non-living? Give a reason.
+
+        ??? success "Check step 3"
+            **Non-living.** It passes some of the MRS GREN tests, but it isn't made of cells, can't reproduce and was never alive.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Sort these into living, dead and non-living: a gum tree, a glass bottle, a dry leaf on the ground.
+
+    ??? success "Answer 1"
+        **Living:** the gum tree. **Dead:** the dry leaf. **Non-living:** the glass bottle.
+
+2. **Developing.** Write what each letter in MRS GREN stands for.
+
+    ??? success "Answer 2"
+        **M**ovement, **R**espiration, **S**ensitivity, **G**rowth, **R**eproduction, **E**xcretion, **N**utrition
+
+3. **Competent.** Fire moves, grows and uses fuel. Explain why it isn't a living thing.
+
+    ??? success "Answer 3"
+        Fire isn't made of **cells**. It spreads, but it doesn't **reproduce** like a living thing. So it fails the two-question test.
+
+4. **Proficient.** A seed has been in a packet for two years. It hasn't grown or moved. Your friend says it's dead. How could you find out who is right?
+
+    ??? success "Answer 4"
+        Plant it and give it water, warmth and air. If it sprouts, it was **living** but **dormant** (on pause). Test lots of seeds, because one seed might have died.
+
+5. **Mastery.** Scientists don't all agree about viruses. Give one reason to call them living and one reason to call them non-living. Which do you think is stronger?
+
+    ??? success "Answer 5"
+        **Living:** they make copies of themselves and carry genetic instructions. **Non-living:** they aren't made of cells, and can't do anything without a host cell. Most scientists choose non-living, because the cell test works for all other life.
 
 ## Key words
 

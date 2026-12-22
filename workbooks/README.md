@@ -1,0 +1,68 @@
+# Printable workbooks
+
+One workbook for each topic rubric: note scaffolds, key words, a summary, an investigation, practice questions at every rubric level, a self-check and answers. Students print them or write on the PDF.
+
+```powershell
+venv\Scripts\python.exe workbooks/build.py                 # every workbook
+venv\Scripts\python.exe workbooks/build.py cells   # just one
+```
+
+`build.py` reads `workbooks/content/<name>.md` and prints `docs/files/workbooks/<name>.pdf` with Chrome or Edge. It also updates the workbook box on each site page and the list in `docs/resources/workbooks.md`, so don't edit those by hand.
+
+The builder adds these parts itself:
+
+- key words tables, from the `## Key words` table on each site page
+- a word bank above each notes section that has three or more short gaps
+- the self-check, from `docs/resources/rubrics.md`
+- the answers at the back.
+
+Rebuild after you change a workbook, a page's key words or a rubric, and commit the PDFs.
+
+## Writing a workbook
+
+```markdown
+---
+title: Cells
+outcome: SC4-CLS-01
+rubric: Cells
+pages:
+  - biology/cells.md
+words: Cell, Nucleus, Cell wall
+---
+# Notes: biology/cells.md
+
+## A heading from the page
+
+The [[nucleus]] holds the cell's DNA.
+
+# Investigation: Title
+
+Method, sample data and analysis questions.
+
+A: Answers to the analysis questions.
+
+# Practice
+
+## Emerging
+
+1. A question.
+{2}
+A: Its answer.
+```
+
+- `rubric` is the exact title in `docs/resources/rubrics.md`, without the outcome code.
+- `words` (optional) lists the key words to include. Pages here have long key words tables, so keep it to about 10 to 16.
+- Write for Years 7 and 8: short sentences, plain words, one idea at a time.
+- `# Practice` needs all five levels, Emerging to Mastery, in order. Number the questions straight through.
+- Each practice answer goes on one line that starts with `A: `.
+
+| Write this | To get this |
+| --- | --- |
+| `[[answer]]` | A numbered gap, with its answer at the back |
+| `[[ ]]` | A gap with no answer |
+| `{3}` | Three ruled lines (`{0}` for none) |
+| `{box 60: caption}` | A drawing box, 60 mm high |
+| `{grid 70: caption}` | Graph paper, 70 mm high |
+| `![Alt text](images/...)` | A picture from `docs/images/` |
+
+A `{...}` line stands alone. A practice question with none gets ruled lines automatically.

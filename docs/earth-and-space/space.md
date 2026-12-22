@@ -8,6 +8,11 @@
     - When you drop something, it falls to the ground.
     - The Sun is a **star**, so it gives off its own light. The Moon does not.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: The Sun, Earth and Moon"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sun-earth-moon.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Gravity
 
 ### What is gravity?
@@ -130,6 +135,50 @@ That is why Christmas is in summer in Australia, but in winter in places like En
 !!! tip "Try it: Sun, Earth and Moon Lab (day, night and seasons)"
     In the **[day, night and seasons challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=seasons){target="_blank" rel="noopener"}**, predict first, then watch: why the Sun rises in the east, where Earth is in December, whether being closer to the Sun makes summer, how high the noon Sun gets in June, and how long a winter day is. Or **[watch Sydney's day and night change through the year](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=explore&view=globe){target="_blank" rel="noopener"}**.
 
+<figure markdown="span">
+  ![Graph of daylight hours by month in Sydney: about 14 in December, 10 in June, 12 in March and September](../images/earth-and-space/space/daylight-hours.svg)
+  <figcaption>In June, Sydney gets more than four hours less daylight each day than in December.</figcaption>
+</figure>
+
+???+ example "Worked examples: days, years and seasons"
+
+    === "1. Follow: June in Sydney"
+
+        **Question:** Why is June cold in Sydney?
+
+        1. **Which hemisphere is Sydney in?** The Southern Hemisphere.
+        2. **Which way does it tilt in June?** **Away** from the Sun.
+        3. **What does this do to the sunlight?** It arrives at a low angle and spreads out, and the days are short.
+
+        **Answer:** Sydney tilts away from the Sun in June, so it gets less heat.
+
+    === "2. Less help: New Year in London"
+
+        **Question:** Is it summer or winter in London on 1 January?
+
+        - London is in the Northern Hemisphere. In January, this half tilts **away** from the Sun.
+
+        **Answer:** Winter
+
+    === "3. Your turn: a planet with no tilt"
+
+        **Question:** Imagine a planet just like Earth, but with no tilt. Would it have day and night? Would it have seasons?
+
+        **Step 1.** What causes day and night?
+
+        ??? success "Check step 1"
+            The planet **spins**. So it would still have day and night.
+
+        **Step 2.** What causes seasons?
+
+        ??? success "Check step 2"
+            The **tilt**.
+
+        **Step 3.** What would it be like?
+
+        ??? success "Check step 3"
+            There would be **no seasons**. Every day would have about 12 hours of light, everywhere on the planet.
+
 ## Phases of the Moon
 
 The Moon does not make its own light. It **reflects sunlight**. Half of the Moon is always lit by the Sun. As the Moon orbits Earth, we see different amounts of that lit half. These changing shapes are called the **phases** of the Moon.
@@ -171,6 +220,49 @@ The Moon also always shows us the **same face**, because it spins exactly once e
 
 !!! tip "Try it: Sun, Earth and Moon Lab (Moon phases)"
     In the **[Moon phase challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=phases){target="_blank" rel="noopener"}**, you look up at the Moon from Sydney, predict where the Sun, Earth and Moon must be, then zoom out into space to check. Or **[explore tonight's real Moon](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=explore&view=sky){target="_blank" rel="noopener"}**: drag the time of day to see when it rises and sets.
+
+???+ example "Worked examples: Moon phases"
+
+    === "1. Follow: full Moon"
+
+        **Question:** Where are the Sun, Earth and Moon when we see a full Moon?
+
+        1. **What do we see?** The whole lit side of the Moon.
+        2. **Where does the light come from?** The Sun, so the lit side always faces the Sun.
+        3. **Where must we be?** Between them, with the Sun behind us.
+
+        **Answer:** In the order Sun, **Earth**, Moon.
+
+    === "2. Less help: counting days"
+
+        **Question:** There is a new Moon on 3 May. When is the next full Moon?
+
+        - A full cycle takes about 29.5 days. Full Moon is halfway: about 15 days.
+        - 3 + 15 = 18
+
+        **Answer:** About 18 May
+
+    === "3. Your turn: a half Moon"
+
+        **Question:** You see a half-lit Moon. Last week there was a new Moon. Which phase is it? What will you see in one week?
+
+        **Step 1.** Is the lit part growing or shrinking after a new Moon?
+
+        ??? success "Check step 1"
+            **Growing** (waxing)
+
+        **Step 2.** Name the phase.
+
+        ??? success "Check step 2"
+            **First quarter.** The Moon is a quarter of the way around Earth.
+
+        **Step 3.** What will you see in one more week?
+
+        ??? success "Check step 3"
+            A **full Moon**
+
+!!! tip "Picture it: walking around a lamp"
+    Stand in a dark room with one lamp on. Hold a ball at arm's length and turn slowly on the spot. Half of the ball is always lit. But as you turn, you see all of the lit half, then a slice of it, and then none. The lamp is the Sun, the ball is the Moon and your head is Earth.
 
 ## Tides
 
@@ -230,6 +322,13 @@ The **Sun's** gravity also affects tides (less than the Moon, because it is so f
 !!! tip "Try it: Sun, Earth and Moon Lab (tides)"
     In the **[tide challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=tides){target="_blank" rel="noopener"}**, watch the water rise and fall at a Sydney beach, then zoom out to see the bulges. Predict how many high tides there are each day, when spring tides happen, and why the tide is later each day.
 
+You can see this pattern in real tide tables. Look at this one, and find the spring tides and the neap tides.
+
+<figure markdown="span">
+  ![Bar graph of high tide height by day: highest at new Moon day 1, full Moon day 15 and day 29, lowest near day 8 and 22](../images/earth-and-space/space/tides-month.svg)
+  <figcaption>The highest tides come at new Moon and full Moon. (Practice data)</figcaption>
+</figure>
+
 ## Eclipses
 
 An **eclipse** happens when one object moves into the **shadow** of another.
@@ -280,6 +379,54 @@ On **22 July 2028**, a **total solar eclipse** will pass right over **Sydney**. 
 
 !!! tip "Try it: Sun, Earth and Moon Lab (eclipses)"
     In the **[eclipse challenges](https://classroom-sims.xtattik.workers.dev/sun-earth-moon/?mode=eclipses){target="_blank" rel="noopener"}**, see the 2028 total eclipse in Sydney's sky and a red "blood moon", work out what is lined up, and find out why we do not get an eclipse every month.
+
+## Reading the sky: Aboriginal and Torres Strait Islander astronomy
+
+Aboriginal and Torres Strait Islander Peoples have watched the sky for tens of thousands of years. They use the Sun, Moon and stars to find their way, to know when the seasons change, and to know when to gather food. This knowledge is passed on in stories, songs, dance and art.
+
+- **Moon and tides.** The Yolŋu People of Arnhem Land noticed long ago that the highest tides come at new Moon and full Moon. They explain that the Moon **fills up and empties** as it passes through the sea at the horizon. This links the Moon to the tides, using careful observations.
+- **Stars and animals.** In the Torres Strait, the stars of **Baidam**, the shark, tell people that the mating season of sharks is starting. It's also the time to plant banana, sugar cane and sweet potato. (European astronomers call some of these stars the Big Dipper.)
+- **Solar eclipses.** The Yolŋu, Euahlayi and Warlpiri Peoples knew that a solar eclipse happens when the Sun and the Moon come **together** in the sky.
+
+| Question | Yolŋu knowledge | Western science |
+| --- | --- | --- |
+| **When are the highest tides?** | At new Moon and full Moon | At new Moon and full Moon |
+| **What causes them?** | The Moon, as water fills it and leaves it | The Moon, as its gravity pulls the sea |
+
+Both ways of knowing used careful observations over a long time, and both link the tides to the Moon.
+
+You can also read about the [Emu in the Sky](stars-and-exploration.md#the-emu-in-the-sky).
+
+*Sources: [Hamacher and Norris, Aboriginal astronomy overview](https://ar5iv.arxiv.org/html/1306.0971){ target="_blank" rel="noopener" } and [A shark in the stars](https://arxiv.org/pdf/1412.1785){ target="_blank" rel="noopener" }*
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** What orbits the Earth? What does the Earth orbit?
+
+    ??? success "Answer 1"
+        The **Moon** orbits the Earth. The Earth orbits the **Sun**.
+
+2. **Developing.** Describe the difference between a solar eclipse and a lunar eclipse.
+
+    ??? success "Answer 2"
+        **Solar:** the Moon is between the Sun and Earth, and blocks the Sun. **Lunar:** Earth is between the Sun and the Moon, and its shadow falls on the Moon.
+
+3. **Competent.** Explain why it's summer in Australia in December.
+
+    ??? success "Answer 3"
+        The Southern Hemisphere **tilts towards the Sun** in December. The sunlight is more direct and the days are longer, so we get more heat.
+
+4. **Proficient.** The Moon goes around Earth every month. Explain why we don't get an eclipse every month.
+
+    ??? success "Answer 4"
+        The Moon's orbit is **tilted** by about 5°. Most months, the Moon passes a little above or below the line between the Sun and Earth, so no shadow lands on Earth or the Moon.
+
+5. **Mastery.** Your class makes a model of the Sun, Earth and Moon with a lamp, a tennis ball and a marble on a desk. What does it show well? What does it get wrong?
+
+    ??? success "Answer 5"
+        **Well:** it can show day and night, Moon phases and how eclipses happen. **Wrong:** the sizes and distances. If Earth were a tennis ball, the Moon would be about 2 metres away and the Sun would be almost 800 metres away! The lamp is also far too small.
 
 ## Key words
 

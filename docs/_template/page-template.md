@@ -6,7 +6,10 @@ Shape settled by the pilot page, docs/chemistry/density.md.
 
 Writing for Years 7-8 (ages about 12-14): short sentences, plain friendly words, define a
 word the first time it is used, keep the good teaching analogies ("Think of it like this...").
-No practice questions, "Check yourself" blocks, tiers or syllabus-mapping boxes.
+Hard ideas get a `!!! tip "Picture it: ..."` analogy that a NSW student would know, and each skill
+gets worked examples in threes (see below). Just before Key words, `## Test yourself` has five
+questions, one for each level of the topic rubric. More practice belongs in the workbook
+(workbooks/README.md). No tiers or syllabus-mapping boxes.
 -->
 
 # Page title
@@ -60,7 +63,25 @@ section just before Key words.) -->
   - Temperatures use plain-text degrees Celsius, for example 100°C (not LaTeX).
   - Do not write equations as plain text such as "D = M ÷ V". -->
 
-**Worked example 1**
+<!-- WORKED EXAMPLES come in threes, in tabs: fully explained, less help, then the student's turn
+with a check for each step. Tab labels must be unique on the page (add the skill's name), because
+tabs with the same label switch together. -->
+???+ example "Worked examples: finding density"
+    === "1. Follow: density"
+        The full example, with a reason for every step.
+
+    === "2. Less help: density"
+        A similar question with shorter working.
+
+    === "3. Your turn: density"
+        A similar question. Try each step before you open the check.
+
+        **Step 1.** What do you know?
+
+        ??? success "Check step 1"
+            The answer to step 1.
+
+**A single worked example**
 
 A question with numbers in it.
 

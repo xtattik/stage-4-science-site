@@ -9,6 +9,11 @@
     - About 70% of Earth's surface is covered by water. Sea water is salty, and most rivers and lakes are fresh water (see the [Water cycle](water-cycle.md) page).
     - Decomposers (bacteria and fungi) break down dead things (see the [Microbes and disease](../biology/microbes-and-disease.md) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Ecosystems"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/ecosystems.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What is a biome?
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_vAOarzqZhg?rel=0" title="Biomes of the World (Learning Junction)" loading="lazy" allowfullscreen></iframe></div>
@@ -250,6 +255,44 @@ An **adaptation** is a feature that helps a living thing **survive and reproduce
 | **Savanna** | Long dry season; fires | Grasses that regrow quickly after fire; eucalypts that resprout from buds under their bark |
 | **Marine** | Living in salt water; finding food | Gills; streamlined bodies; mangroves that get rid of salt through their leaves |
 
+???+ example "Worked examples: explaining adaptations"
+
+    === "1. Follow: the bilby"
+
+        **Question:** Explain how a bilby's big ears help it to live in the desert.
+
+        1. **Name the feature:** big, thin ears with lots of blood vessels
+        2. **Name the problem:** the desert is very hot
+        3. **Join them with "so":** heat leaves the blood through the thin skin of the ears, **so** the bilby stays cool
+
+        **Answer:** Its big ears give off heat, so it doesn't get too hot.
+
+    === "2. Less help: gum leaves"
+
+        **Question:** Many gum leaves hang straight down. How does this help?
+
+        - Problem: hot sun at midday dries the leaves out
+        - The thin edge faces the sun, **so** the leaf heats up less and loses less water
+
+    === "3. Your turn: the echidna"
+
+        **Question:** An echidna has spines, strong claws and a long sticky tongue. Explain how each one helps it to survive.
+
+        **Step 1.** Spines
+
+        ??? success "Check step 1"
+            They make it hard for predators to bite, **so** the echidna is safer.
+
+        **Step 2.** Strong claws
+
+        ??? success "Check step 2"
+            They dig quickly, **so** it can open ant nests and hide in the ground.
+
+        **Step 3.** Long sticky tongue
+
+        ??? success "Check step 3"
+            It reaches into thin tunnels, **so** the echidna can eat ants and termites.
+
 ### Fire-adapted Australia
 
 Many Australian plants are adapted to **bushfire**. Some banksias need the heat of a fire to open their seed pods, and many eucalypts sprout new shoots straight from their burnt trunks within weeks of a fire.
@@ -324,6 +367,35 @@ To learn more about introduced species, falling populations and extinction, see 
 - **Controlling feral animals** and weeds, and creating predator-proof sanctuaries.
 - **Restoring habitats** by replanting native vegetation and wildlife corridors.
 - **Caring for Country:** Aboriginal and Torres Strait Islander ranger programs combine traditional knowledge (like cool-season "cultural burning") with modern science to look after land and sea.
+
+## Test yourself
+
+The questions get harder as you go. Try each one before you open its answer.
+
+1. **Emerging.** What two things about the climate decide which biome a place has?
+
+    ??? success "Answer 1"
+        **Temperature** and **rainfall**
+
+2. **Developing.** Is each one structural, behavioural or physiological? (a) a cactus has spines (b) a lizard hides at midday (c) a hopping mouse makes very little urine
+
+    ??? success "Answer 2"
+        (a) **Structural** (b) **Behavioural** (c) **Physiological**
+
+3. **Competent.** Explain why Antarctica is called a desert.
+
+    ??? success "Answer 3"
+        A desert is a place with **very little rain or snow**. Antarctica gets less than 250 mm a year in most places, so it's a **cold desert**.
+
+4. **Proficient.** A place is hot all year. It has a wet season and a long dry season. Predict its biome, plants and animals.
+
+    ??? success "Answer 4"
+        **Savanna.** It would have grasses with scattered trees that can live through fire and drought. There would be grazing animals, such as wallabies, and lots of termites.
+
+5. **Mastery.** An unknown animal has thick white fur, small ears and wide flat feet. Predict where it lives. Justify each feature.
+
+    ??? success "Answer 5"
+        It probably lives in the **tundra** or another snowy place. Thick fur traps heat. White fur hides it in the snow. Small ears lose less heat. Wide feet spread its weight, so it doesn't sink into the snow.
 
 ## Key words
 

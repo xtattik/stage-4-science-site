@@ -10,6 +10,15 @@
     - Things **melt** and **boil** at certain temperatures (water boils at 100°C).
     - You've mixed things before: cordial and water, milk and Milo, cake ingredients.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbooks: Properties and uses of elements and compounds and Mixtures and separating them and Solutions"
+    Make your own notes as you read. Each printable workbook has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+
+    - [Properties and uses of elements and compounds (PDF)](../files/workbooks/elements-and-compounds.pdf)
+    - [Mixtures and separating them (PDF)](../files/workbooks/separating-mixtures.pdf)
+    - [Solutions (PDF)](../files/workbooks/solutions.pdf)
+<!-- /workbook-link -->
+
 ## What is a mixture?
 
 ### Pure substances and mixtures
@@ -143,6 +152,64 @@ A **solution** forms when one substance **dissolves** in another. It looks the s
   ![A line graph: the mass of sugar that dissolves in 100 grams of water rises from about 180 grams at 0 degrees to about 490 grams at 100 degrees, while salt stays at about 36 to 39 grams](../images/chemistry/mixtures/solubility-temperature.svg)
   <figcaption>Sugar is much more soluble in hot water. Salt is almost the same at every temperature.</figcaption>
 </figure>
+
+???+ example "Worked examples: reading a solubility table"
+
+    === "1. Follow: sugar"
+
+        This table shows how much of each solid dissolves in 100 g of water.
+
+        | Temperature | Sugar | Salt |
+        | --- | --- | --- |
+        | 20°C | 200 g | 36 g |
+        | 40°C | 235 g | 36 g |
+        | 60°C | 289 g | 37 g |
+
+        **Question:** How much **more** sugar dissolves at 60°C than at 20°C?
+
+        1. **Find the row for 60°C** and read across to sugar: 289 g.
+        2. **Find the row for 20°C:** 200 g.
+        3. **Subtract:** 289 − 200 = 89 g.
+
+        **Answer:** 89 g more
+
+    === "2. Less help: salt"
+
+        **Question:** You stir 50 g of salt into 100 g of water at 20°C. How much is left on the bottom?
+
+        - Only 36 g can dissolve.
+        - 50 − 36 = 14 g
+
+        **Answer:** 14 g is left. The solution is **saturated**.
+
+    === "3. Your turn: cooling sugar"
+
+        **Question:** You dissolve 289 g of sugar in 100 g of water at 60°C. Then it cools to 20°C. How much sugar should come out as crystals?
+
+        **Step 1.** How much sugar is dissolved at the start?
+
+        ??? success "Check step 1"
+            **289 g**. The solution is saturated.
+
+        **Step 2.** How much can stay dissolved at 20°C?
+
+        ??? success "Check step 2"
+            **200 g**
+
+        **Step 3.** Subtract.
+
+        ??? success "Check step 3"
+            289 − 200 = **89 g** of crystals.
+
+        **Step 4.** What if no crystals form?
+
+        ??? success "Check step 4"
+            Then it is holding more than it should. It is **supersaturated**.
+
+!!! tip "Picture it: seats on a bus"
+    Water at one temperature is like a bus with a set number of seats. A **dilute** solution has a few people on it. A **concentrated** one is nearly full. **Saturated** means every seat is taken, so anyone else has to wait on the footpath (the solid on the bottom).
+
+    Warm water is like a bigger bus. It has more seats.
 
 **Gases in liquids:** it is the other way round. **Less gas dissolves in warm water.** A warm soft drink loses its fizz quickly, because the carbon dioxide escapes. It is also why fish can struggle to get enough oxygen in water that is too warm.
 
@@ -520,6 +587,78 @@ The pure liquid you collect is called the **distillate**.
 
     **Actually:** Use **pencil**. Pen ink would run up the paper and mix with your results!
 
+### Separating a mixture with three parts
+
+Real mixtures often have more than two parts. Take them out **one at a time**. Each time, look for a property that only **one** part has.
+
+<figure markdown="span">
+  ![Flow chart: use a magnet to remove iron, add water and filter to remove sand, then evaporate to get the salt](../images/chemistry/mixtures/separate-three.svg)
+  <figcaption>Iron, sand and salt: three steps, and a different property each time.</figcaption>
+</figure>
+
+???+ example "Worked examples: planning a separation"
+
+    === "1. Follow: iron, sand and salt"
+
+        **Question:** How can you separate iron filings, sand and salt?
+
+        1. **List how they are different.** Iron is **magnetic**. Salt **dissolves**. Sand does neither.
+        2. **Take out the easy one first.** Use a **magnet** to pull out the iron.
+        3. **Add water and stir.** The salt dissolves and the sand doesn't. **Filter** it. The sand stays in the paper.
+        4. **Get the salt back.** **Evaporate** the water.
+
+        **Answer:** Magnet, then dissolve and filter, then evaporate.
+
+    === "2. Less help: rice, flour and paper clips"
+
+        **Question:** How can you separate rice, flour and steel paper clips?
+
+        - Steel is magnetic: use a **magnet**.
+        - Rice grains are much bigger than flour: use a **sieve**.
+
+        **Answer:** Magnet, then sieve. You don't need water.
+
+    === "3. Your turn: oil, water and gravel"
+
+        **Question:** How can you separate a mixture of oil, water and gravel?
+
+        **Step 1.** Which part is a solid in big pieces?
+
+        ??? success "Check step 1"
+            The **gravel**. Pour the mixture through a **sieve** to catch it.
+
+        **Step 2.** How are oil and water different?
+
+        ??? success "Check step 2"
+            They don't mix, and oil is **less dense**, so it floats on top.
+
+        **Step 3.** Which tool separates two liquids in layers?
+
+        ??? success "Check step 3"
+            A **separating funnel**. Let the water out of the bottom, then close the tap.
+
+### How Aboriginal and Torres Strait Islander Peoples separate mixtures
+
+Aboriginal and Torres Strait Islander Peoples have separated mixtures for thousands of years, to get food, clean water and medicine. These methods use the **same physical properties** as the ones in a lab.
+
+<figure markdown="span">
+  ![Winnowing: a mixture is tossed in a coolamon and the wind blows light husks away. Yandying: a dish is shaken and dense sand sinks below the seeds](../images/chemistry/mixtures/winnowing-yandying.svg)
+  <figcaption>Winnowing and yandying. A coolamon is a shallow wooden dish.</figcaption>
+</figure>
+
+| Method | How it works | Property used |
+| --- | --- | --- |
+| **Hand-picking** | Ripe desert raisins are picked out from stalks and bad fruit. | Size, shape and colour |
+| **Winnowing** | Seeds and husks are tossed in a coolamon. The wind blows the light husks away. The Alyawarre People of the Northern Territory clean many kinds of seed in this way. | Density |
+| **Yandying** | A long, shallow dish is shaken and tilted. Sand and dirt sink, and the seeds stay on top. The word comes from the Yindjibarni People of the Pilbara, in Western Australia. | Density and size |
+| **Filtering** | Muddy water is sucked or poured through a banksia cone. The Gunditjmara People of south-west Victoria use this method. | Particle size |
+| **Leaching** | Some cycad seeds are poisonous. They are cut open and left in running water. The poison **dissolves** and is washed away. Then the seeds can be ground into flour. | Solubility |
+
+These methods take great skill. In yandying, the person has to shake, tilt and turn the dish in just the right way.
+
+!!! warning "Safety"
+    Never try to eat wild seeds or plants. Some are deadly, and preparing them safely takes expert knowledge.
+
 ### Separation in industry
 
 The same ideas that you use in a classroom are used on a giant scale in industry. In each case the method matches a **physical property** that is different in each part of the mixture.
@@ -533,6 +672,15 @@ The same ideas that you use in a classroom are used on a giant scale in industry
 | **Sugar mill** | Sugar cane juice | **Evaporation** and crystallisation | Solubility and boiling point |
 | **Recycling centre** | Mixed rubbish | Magnets for steel cans, and floating or sinking for plastics | Magnetism, density |
 
+**Cleaning our drinking water.** Rivers and dams can be **polluted** by soil, rubbish, farm chemicals and germs. Before water reaches your tap, a treatment plant cleans it in steps.
+
+<figure markdown="span">
+  ![Five steps of water treatment: screen, clump and settle, filter, chlorine, tap](../images/chemistry/mixtures/water-treatment.svg)
+  <figcaption>How a treatment plant cleans water.</figcaption>
+</figure>
+
+Filtered water can **look** clean and still make you sick. Germs are small enough to get through some filters, and dissolved chemicals always go through. That's why the water is also treated with chlorine and tested.
+
 **Fractional distillation of crude oil.** Crude oil is a mixture of thousands of substances. At the refinery it is heated until it is mostly a hot vapour, and pumped into a tall tower. The tower is **hotter at the bottom and cooler at the top**. As the vapour rises, each part cools and **condenses** back to a liquid at the height where it is cooler than its boiling point. Substances with **low boiling points** (such as petrol) rise a long way up the tower. Substances with **high boiling points** (such as bitumen for roads) condense low down. Each part is called a **fraction**.
 
 <figure markdown="span">
@@ -543,6 +691,35 @@ The same ideas that you use in a classroom are used on a giant scale in industry
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PYMWUz7TC3A?rel=0" title="Fractional Distillation (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Fractional Distillation</strong> (FuseSchool; 4:05)</p>
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the solute and the solvent when you make cordial.
+
+    ??? success "Answer 1"
+        The **solute** is the cordial syrup. The **solvent** is the water.
+
+2. **Developing.** Which technique would you use for each job? (a) sand from water (b) salt from salty water (c) the colours in black ink
+
+    ??? success "Answer 2"
+        (a) **Filtration** (b) **Evaporation** (or crystallisation) (c) **Chromatography**
+
+3. **Competent.** Explain why filter paper can't take the salt out of salt water.
+
+    ??? success "Answer 3"
+        The salt is **dissolved**. Its particles are far too small, so they go through the holes in the paper with the water. You need to **evaporate** or **distil** it.
+
+4. **Proficient.** Winnowing cleans seeds without any filter or magnet. Which property does it use? Explain how it works.
+
+    ??? success "Answer 4"
+        It uses **density** (how heavy something is for its size). The light husks are carried away by the wind. The denser seeds fall back into the dish.
+
+5. **Mastery.** You are camping and have only muddy creek water. You pour it through a clean T-shirt and it looks clear. Is it safe to drink? Explain, and say what you would do next.
+
+    ??? success "Answer 5"
+        **No.** The cloth catches the mud, but **germs** and **dissolved chemicals** go straight through. Boil the water to kill the germs. Boiling won't remove dissolved chemicals, so choose a creek that is away from farms and mines, or carry clean water.
 
 ## Key words
 
@@ -586,5 +763,9 @@ The same ideas that you use in a classroom are used on a giant scale in industry
 | Condenser | The cold tube in distillation that turns gas back into liquid. |
 | Distillate | The pure liquid collected by distillation. |
 | Chromatography | Separating dyes by how far they travel up paper. |
+| Winnowing | Tossing a mixture so that the wind blows the light parts away. |
+| Yandying | Shaking a mixture in a shallow dish so that the denser parts sink. |
+| Leaching | Washing a substance out of something by dissolving it. |
+| Pollution | Harmful things that people add to air, water or land. |
 | Immiscible *(word for later)* | Liquids that don't mix and form layers, like oil and water. |
 | Volatile *(word for later)* | Evaporates easily because it has a low boiling point. |

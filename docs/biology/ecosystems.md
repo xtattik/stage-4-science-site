@@ -7,6 +7,26 @@
     - Plants make food by **photosynthesis**, and living things release energy from food by **respiration** (see [Plant systems](plant-systems.md) and [Cells](cells.md)).
     - **Energy** is never made or destroyed. It moves and changes form (see [Energy](../physics/energy.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Ecosystems"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/ecosystems.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
+## What is in an ecosystem?
+
+Think of a pond in a park. It has fish, ducks, reeds and insects. It also has water, mud, sunlight and air. All of these make up the **ecosystem**.
+
+- **Biotic** factors are the **living** parts, such as fish, reeds and bacteria.
+- **Abiotic** factors are the **non-living** parts, such as sunlight, water, temperature and soil.
+
+They affect each other all the time. If the pond gets warmer (abiotic), the water holds less oxygen, so some fish (biotic) die. If trees grow over the pond (biotic), less light (abiotic) reaches the water plants.
+
+| Group | What it does | Example |
+| --- | --- | --- |
+| **Producers** | Make their own food from sunlight | Reeds, grass, gum trees |
+| **Consumers** | Eat other living things | Ducks, kangaroos, you |
+| **Decomposers** | Break down dead things and waste | Fungi, bacteria |
+
 ## Energy flows through an ecosystem
 
 ### Trophic levels
@@ -39,11 +59,48 @@ When one organism is eaten by another, only about **10%** of its energy ends up 
 - **lost as heat** to the surroundings
 - left in the parts that the animal **did not eat or could not digest**, such as bones, roots or fur
 
-**Worked example:** The grass in a paddock stores 20 000 kJ of energy. How much reaches the third trophic level?
+???+ example "Worked examples: the 10% rule"
 
-- Grass (1st level): 20 000 kJ
-- Primary consumer (2nd level): 10% of 20 000 = 2000 kJ
-- Secondary consumer (3rd level): 10% of 2000 = **200 kJ**
+    === "1. Follow: a paddock"
+
+        **Question:** The grass in a paddock stores 20 000 kJ of energy. How much reaches the third trophic level?
+
+        1. **First level:** the grass has 20 000 kJ.
+        2. **Second level:** find 10% of this. To find 10%, divide by 10. 20 000 ÷ 10 = 2000 kJ
+        3. **Third level:** divide by 10 again. 2000 ÷ 10 = 200 kJ
+
+        **Answer:** 200 kJ
+
+    === "2. Less help: in the ocean"
+
+        **Question:** Phytoplankton store 50 000 kJ. Krill eat the phytoplankton, and a whale eats the krill. How much energy does the whale get?
+
+        - Krill: 50 000 ÷ 10 = 5000 kJ
+        - Whale: 5000 ÷ 10 = 500 kJ
+
+        **Answer:** 500 kJ
+
+    === "3. Your turn: working backwards"
+
+        **Question:** A wedge-tailed eagle is at the fourth level. It gets 6 kJ. How much energy did the producers store?
+
+        **Step 1.** Going up, we divide by 10. What do we do going down?
+
+        ??? success "Check step 1"
+            **Multiply by 10**
+
+        **Step 2.** Find the third and second levels.
+
+        ??? success "Check step 2"
+            Third: 6 × 10 = **60 kJ**. Second: 60 × 10 = **600 kJ**.
+
+        **Step 3.** Find the first level.
+
+        ??? success "Check step 3"
+            600 × 10 = **6000 kJ**
+
+!!! tip "Picture it: passing water in your hands"
+    Ten people stand in a line. The first one scoops up water and tips it into the next person's hands, and so on. Most of it spills each time. Only a tiny bit gets to the end. Energy "spills" out of a food chain in the same way, as heat at every step.
 
 This explains why food chains are short, usually with only four or five levels. By the top there is not enough energy left to support another level. It also explains why there are many more grasshoppers than kookaburras in an ecosystem.
 
@@ -65,6 +122,9 @@ This explains why food chains are short, usually with only four or five levels. 
 ## Matter is cycled
 
 Unlike energy, matter does not leave the ecosystem. The atoms in a living thing were once part of other living things, and the air, water and soil. When an organism dies, **decomposers** break its body down and return nutrients to the soil, where plants can take them up again.
+
+!!! tip "Picture it: a LEGO set"
+    You have one box of LEGO. You build a car, then you pull it apart and build a house. The bricks are used again and again. **Decomposers** are the ones who pull things apart. Without them, dead leaves and animals would pile up, and plants would run out of "bricks" (nutrients).
 
 | | Energy | Matter (for example carbon) |
 | --- | --- | --- |
@@ -110,6 +170,63 @@ A population grows when more individuals are **born** or **arrive** (immigration
 | **Weather and climate** | Floods, droughts and fires can wipe out part of a population. | A bushfire reduces koala numbers. |
 | **Humans** | People clear land, hunt, pollute and introduce new species. | Land clearing removes habitat. |
 
+**Predators and prey go up and down together.** This graph shows rabbits and foxes in one valley.
+
+<figure markdown="span">
+  ![Line graph over 12 years. Rabbit numbers rise first and fall; fox numbers follow about a year or two later](../images/biology/ecosystems/rabbits-foxes.svg)
+  <figcaption>The foxes always follow the rabbits, one or two years later. (Practice data)</figcaption>
+</figure>
+
+1. There are lots of rabbits, so the foxes have plenty of food. **Fox numbers go up.**
+2. More foxes eat more rabbits. **Rabbit numbers go down.**
+3. Now the foxes are hungry. **Fox numbers go down.**
+4. With fewer foxes, more rabbits survive. **Rabbit numbers go up** again.
+
+### What if one species disappears?
+
+In a food web, a change to one species spreads to many others. Follow the arrows, one step at a time. At each step, ask: "Does it have more or less **food**? Are there more or fewer things that **eat** it?"
+
+<figure markdown="span">
+  ![Snakes go down, so mice go up, so grass goes down, so grasshoppers go down. Eagles go down.](../images/biology/ecosystems/snakes-removed.svg)
+  <figcaption>Grass, mice, insects, snakes and eagles share this food web.</figcaption>
+</figure>
+
+???+ example "Worked examples: predicting changes in a food web"
+
+    === "1. Follow: fewer dingoes"
+
+        **Question:** A food chain is grass → kangaroo → dingo. All the dingoes are removed. What happens?
+
+        1. **What eats the kangaroos now?** Nothing. Kangaroo numbers go **up**.
+        2. **What do more kangaroos do?** They eat more grass. Grass goes **down**.
+        3. **What happens later?** There isn't enough grass, so many kangaroos starve.
+
+    === "2. Less help: a disease in the rabbits"
+
+        **Question:** Foxes eat rabbits and bilbies. A disease kills most of the rabbits. What might happen to the bilbies?
+
+        - The foxes have fewer rabbits, so they hunt more bilbies. Bilbies may go **down** at first.
+        - Later, the foxes run short of food and go down too. The bilbies also have more plants to eat. Bilbies may go **up** again.
+
+    === "3. Your turn: no more mosquitoes"
+
+        **Question:** A council wants to spray a wetland to kill all the mosquitoes. Small fish eat the young mosquitoes, and herons eat the fish. Predict what will happen.
+
+        **Step 1.** What happens to the small fish?
+
+        ??? success "Check step 1"
+            They have **less food**, so their numbers go down.
+
+        **Step 2.** What happens to the herons?
+
+        ??? success "Check step 2"
+            They have fewer fish to eat, so they go **down** or fly away.
+
+        **Step 3.** Would the change be the same if the fish ate many other things too?
+
+        ??? success "Check step 3"
+            **No.** They could eat something else, so the change would be **smaller**. Big food webs cope better with change.
+
 **Analysing secondary data:** Rabbits were released in Australia in 1859. By 1950 there were an estimated 600 million of them. In 1950, scientists released a rabbit virus (myxomatosis) to control them, and it killed about 500 million rabbits. Later, the numbers rose again. When you look at data like this, ask:
 
 - What is the trend (going up, going down or steady)?
@@ -154,6 +271,19 @@ Australia has one of the worst records in the world for losing species, especial
 
 The **thylacine** (Tasmanian tiger) is probably the most famous example. The last known one died in a zoo in Hobart in 1936. The **koala** has been listed as endangered in New South Wales, Queensland and the ACT since 2022.
 
+### Using data to find the threat
+
+Scientists surveyed a small marsupial in two places. In one place they built a fence to keep out foxes and cats. (This is practice data.)
+
+| Year | 2018 | 2019 | 2020 | 2021 | 2022 |
+| --- | --- | --- | --- | --- | --- |
+| **Inside the fence** | 40 | 62 | 95 | 140 | 185 |
+| **Outside the fence** | 40 | 33 | 25 | 14 | 9 |
+
+- **What is the trend?** Inside, the numbers went up a lot. Outside, they went down.
+- **What was different?** The fence. The weather and plants were about the same in both places.
+- **What can we say?** Foxes and cats are probably the main threat to this animal.
+
 ### Saving species
 
 - Protecting habitat in **national parks** and reserves.
@@ -166,11 +296,42 @@ The **thylacine** (Tasmanian tiger) is probably the most famous example. The las
 
 <p class="video-caption">🎥 <strong>Extinction Report</strong> (Behind the News; 4:21)</p>
 
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Sort these into biotic and abiotic: sunlight, a frog, water, a gum tree, the wind.
+
+    ??? success "Answer 1"
+        **Biotic:** frog, gum tree. **Abiotic:** sunlight, water, wind.
+
+2. **Developing.** Name the producer, the consumers and the direction of energy in this food chain: grass → grasshopper → frog → snake
+
+    ??? success "Answer 2"
+        **Producer:** grass. **Consumers:** grasshopper, frog and snake. Energy moves the way the arrows point, from the food **to** the eater.
+
+3. **Competent.** Explain why Australia has lost so many mammal species.
+
+    ??? success "Answer 3"
+        Foxes and cats were **introduced**, and native mammals had no defence against them. **Habitat** was cleared for farms and towns, and fire patterns changed. Many species live only in Australia, so when they die out here, they are **gone forever**.
+
+4. **Proficient.** The producers in a lake store 80 000 kJ. How much energy reaches the fourth trophic level? Why are there so few top predators?
+
+    ??? success "Answer 4"
+        80 000 → 8000 → 800 → **80 kJ**. Only about 10% is passed on each time, and the rest is used or lost as heat. There is so little left at the top that it can feed only a few animals.
+
+5. **Mastery.** Cats kill many native animals on an island. Some people want to remove every cat. Evaluate this plan.
+
+    ??? success "Answer 5"
+        **For:** native animals would have fewer predators, so their numbers could grow. **Against:** the cats may also eat rats and rabbits. If the cats go, these could boom and eat the plants or birds' eggs. It also costs a lot. A good plan removes **all** the introduced animals together, and keeps counting the native species to check that it works.
+
 ## Key words
 
 | Term | Meaning |
 | --- | --- |
 | Ecosystem | Living things and their non-living surroundings in an area, interacting. |
+| Biotic factor | A living part of an ecosystem. |
+| Abiotic factor | A non-living part of an ecosystem. |
 | Trophic level | A step in a food chain, such as producer or primary consumer. |
 | Producer | An organism that makes its own food from sunlight. |
 | Primary consumer | An organism that eats producers (a herbivore). |

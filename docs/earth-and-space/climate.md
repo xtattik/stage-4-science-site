@@ -111,6 +111,52 @@ Australia is a big continent with many different climate zones:
 
 <p class="video-caption">🎥 <strong>Why do we have different climates across Australia?</strong> (Bureau of Meteorology; 3:16)</p>
 
+### Reading a climate graph
+
+A **climate graph** shows two things at once. The **bars** show rainfall. The **line** shows temperature. Each one has its own scale.
+
+<figure markdown="span">
+  ![Bars of rainfall and a line of maximum temperature. Rain is heavy from December to March and almost none from June to August. Temperature stays near 32 degrees](../images/earth-and-space/climate/darwin-climate-graph.svg)
+  <figcaption>Use the scale on the left for the bars and the scale on the right for the line.</figcaption>
+</figure>
+
+???+ example "Worked examples: climate graphs"
+
+    === "1. Follow: rain in January"
+
+        **Question:** How much rain does Darwin get in January?
+
+        1. **Find January.** It's the first J.
+        2. **Rain is a bar, so use the left scale.** Go across from the top of the bar.
+
+        **Answer:** About 430 mm
+
+    === "2. Less help: the wet season"
+
+        **Question:** When is Darwin's wet season? When is it dry?
+
+        - The tall bars are from **November to April**. That's the wet season.
+        - There is almost no rain from **May to September**. That's the dry season.
+
+    === "3. Your turn: which climate zone?"
+
+        **Question:** Use the graph to work out which climate zone Darwin is in. Give evidence.
+
+        **Step 1.** What does the temperature do through the year?
+
+        ??? success "Check step 1"
+            It stays at **31 to 33 °C** all year.
+
+        **Step 2.** What does the rain do?
+
+        ??? success "Check step 2"
+            There is a very **wet** season and a very **dry** season.
+
+        **Step 3.** Which climate zone is it?
+
+        ??? success "Check step 3"
+            The **tropical north**
+
 ### Climate drivers: El Niño and La Niña
 
 Changes in the temperature of the **Pacific Ocean** have a huge effect on Australia's rainfall:
@@ -286,6 +332,35 @@ Australia has more **rooftop solar** per person than almost any other country in
 - Reduce, reuse and recycle, and avoid wasting food.
 - Get involved in tree planting or school sustainability projects.
 
+## Test yourself
+
+The questions get harder as you go. Try each one before you open its answer.
+
+1. **Emerging.** Is it weather or climate? (a) It will rain this afternoon. (b) Hobart has cool winters.
+
+    ??? success "Answer 1"
+        (a) **Weather** (b) **Climate**
+
+2. **Developing.** Which instrument measures each one? (a) rainfall (b) wind speed (c) air pressure
+
+    ??? success "Answer 2"
+        (a) **Rain gauge** (b) **Anemometer** (c) **Barometer**
+
+3. **Competent.** Explain how the greenhouse effect keeps Earth warm.
+
+    ??? success "Answer 3"
+        **Sunlight** warms the ground. The ground gives off **heat**. **Greenhouse gases** in the air trap some of this heat, like a blanket, so it doesn't all escape into space.
+
+4. **Proficient.** Sydney and Bourke are about as far from the equator as each other, give or take a few degrees. Sydney is on the coast and Bourke is far inland. Predict which one has hotter summers and colder winter nights. Explain.
+
+    ??? success "Answer 4"
+        **Bourke.** The sea heats up and cools down slowly, so it keeps Sydney mild. Land heats and cools quickly, so Bourke has more extreme temperatures.
+
+5. **Mastery.** Someone says, "It snowed last week, so climate change isn't real." Evaluate this claim.
+
+    ??? success "Answer 5"
+        It's a **weak** claim. One week of snow is **weather**. Climate is the average over 30 years or more. The evidence for climate change is long-term: rising average temperatures, rising seas and melting ice. Cold days still happen, but there are fewer of them.
+
 ## Key words
 
 | Term | Meaning |
@@ -302,6 +377,7 @@ Australia has more **rooftop solar** per person than almost any other country in
 | Prevailing wind | The direction the wind usually blows from in a place. |
 | Ocean current | A large, steady flow of water in the ocean. |
 | Arid | Very dry. |
+| Climate graph | A graph that shows the rainfall (bars) and temperature (line) for each month. |
 | El Niño / La Niña | Pacific Ocean patterns that make eastern Australia drier / wetter. |
 | Greenhouse effect | Gases in the atmosphere trapping heat and keeping Earth warm. |
 | Greenhouse gas | A gas that traps heat (for example carbon dioxide and methane). |

@@ -7,6 +7,11 @@
     - Earth takes one year to orbit the Sun.
     - Objects that are less dense than water float (see the [Density](../chemistry/density.md) page). It will be useful for one planet!
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: The Sun, Earth and Moon"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sun-earth-moon.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Our Solar System
 
 The **Solar System** is the **Sun** and everything that orbits it: **eight planets**, their moons, dwarf planets, asteroids, comets and dust. It formed about **4.6 billion years ago** from a giant spinning cloud of gas and dust.
@@ -291,6 +296,60 @@ The telescope then gave the evidence that people needed:
   <figcaption>The geocentric and heliocentric models.</figcaption>
 </figure>
 
+### Why did scientists change their minds?
+
+A good model must explain **what we see**. Compare how well the two models did.
+
+| What people saw | Earth in the centre | Sun in the centre |
+| --- | --- | --- |
+| The Sun moves across the sky | Yes, the Sun goes around Earth | Yes, Earth spins |
+| Some planets seem to go backwards for a while | Only with extra circles added | Yes, Earth overtakes them |
+| Moons go around Jupiter | No, everything should circle Earth | Yes |
+| Venus has a full set of phases, like the Moon | No | Yes |
+
+The Sun-centred model explains more, and it's **simpler**. That's why it won.
+
+!!! tip "Picture it: overtaking on the highway"
+    You are in a car, and you overtake a truck. For a moment the truck seems to move **backwards**. It isn't really going backwards. You are just going faster. When Earth overtakes Mars, Mars seems to move backwards in the same way.
+
+???+ example "Worked examples: scaling the Solar System"
+
+    === "1. Follow: Earth on a small scale"
+
+        **Question:** Earth is about 13 000 km wide. In a model, 1 mm stands for 1000 km. How wide is Earth in the model?
+
+        1. **Write the scale:** 1000 km becomes 1 mm.
+        2. **How many lots of 1000 km are there?** 13 000 ÷ 1000 = 13
+
+        **Answer:** 13 mm, about as wide as a marble.
+
+    === "2. Less help: Jupiter"
+
+        **Question:** Jupiter is about 140 000 km wide. How wide is it in this model?
+
+        - 140 000 ÷ 1000 = 140 mm
+
+        **Answer:** 140 mm (14 cm), about as big as a small melon.
+
+    === "3. Your turn: the distance to the Moon"
+
+        **Question:** The Moon is about 384 000 km away from Earth. How far away is it in this model?
+
+        **Step 1.** How many lots of 1000 km are there?
+
+        ??? success "Check step 1"
+            384 000 ÷ 1000 = **384**
+
+        **Step 2.** What is the distance in millimetres and in centimetres?
+
+        ??? success "Check step 2"
+            **384 mm**, or about **38 cm**
+
+        **Step 3.** How many Earths fit in this gap?
+
+        ??? success "Check step 3"
+            384 ÷ 13 is about **30**. Most drawings show the Moon far too close!
+
 ### New discoveries
 
 | Year | What happened |
@@ -307,6 +366,35 @@ The model is still changing today. For example, scientists are looking for a pos
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/khIzr6610cQ?rel=0" title="How We Figured Out That Earth Goes Around the Sun (SciShow Space)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How We Figured Out That Earth Goes Around the Sun</strong> (SciShow Space; 4:40)</p>
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the eight planets in order, starting from the Sun.
+
+    ??? success "Answer 1"
+        **Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune**
+
+2. **Developing.** Describe the difference between the geocentric model and the heliocentric model.
+
+    ??? success "Answer 2"
+        **Geocentric:** Earth is at the centre. **Heliocentric:** the Sun is at the centre.
+
+3. **Competent.** Explain how Galileo's telescope helped to change the model of the Solar System.
+
+    ??? success "Answer 3"
+        He saw **moons that orbit Jupiter**, so not everything goes around Earth. He also saw the **phases of Venus**, which show that Venus goes around the Sun. The Earth-centred model couldn't explain these.
+
+4. **Proficient.** Venus is further from the Sun than Mercury, but it's hotter. Explain why.
+
+    ??? success "Answer 4"
+        Venus has a **thick atmosphere of carbon dioxide** that traps heat. Mercury has almost no atmosphere, so its heat escapes into space at night.
+
+5. **Mastery.** In 2006, Pluto stopped being called a planet. Some people were upset. Was this a good decision? Use evidence.
+
+    ??? success "Answer 5"
+        **For:** many objects like Pluto were found, and Eris is about the same size. If Pluto is a planet, we might need dozens of planets. A clear rule treats them all the same. **Against:** Pluto is round and orbits the Sun, like the planets. It didn't change, only our words did. This shows that science updates its groups when new evidence arrives.
 
 ## Key words
 

@@ -46,10 +46,22 @@ If you add a custom domain in Cloudflare, update `site_url` to match.
 |---|---|
 | `docs/` | The published site (pages at `docs/<branch>/<slug>.md`) |
 | `docs/stylesheets/`, `docs/javascripts/` | Site CSS and MathJax config |
+| `workbooks/` | Source and builder for the printable workbooks (see `workbooks/README.md`) |
 | `specs/`, `plans/` | Design spec and implementation plan |
 | `tools/`, `tests/` | Image optimiser, the original Canvas-to-Markdown converter, and tests |
 | `audit/`, `drafts/` | Syllabus audit, video reviews, image manifest and converter drafts (not published) |
 | `mkdocs.yml` | Site configuration and nav |
+
+## Printable workbooks
+
+There is one workbook for each topic rubric. After you change a workbook, a page's key words or a rubric, rebuild:
+
+```powershell
+venv\Scripts\python.exe workbooks/build.py          # every workbook
+venv\Scripts\python.exe workbooks/build.py cells    # just one
+```
+
+It needs Chrome or Edge. Commit the PDFs in `docs/files/workbooks/`, because Cloudflare doesn't build them. The format is in `workbooks/README.md`.
 
 ## Adding images, downloads and videos
 

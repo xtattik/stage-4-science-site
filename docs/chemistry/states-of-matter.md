@@ -10,6 +10,11 @@
     - Air is all around us, even though we can't see it. You can feel it when the wind blows!
     - You have seen ice melt, water boil in a kettle and a cold drink get "sweaty" on the outside.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: States of matter and water"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/states-of-matter.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Solids
 
 ### What makes a solid?
@@ -245,6 +250,63 @@ The stronger the attraction between the particles, the more energy it takes to p
   <figcaption>Condensation: water vapour from the air turns back into liquid drops on a cold surface.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Condensation_droplets_on_glass_surface.jpg">Dreamora96x</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+### Heating curves: why does the graph go flat?
+
+Heat some ice slowly and write down the temperature every minute. You might expect the temperature to go up the whole time. It doesn't!
+
+<figure markdown="span">
+  ![A graph of temperature against time as ice is heated. It is flat at 0 degrees while the ice melts and flat at 100 degrees while the water boils](../images/chemistry/states-of-matter/heating-curve.svg)
+  <figcaption>A heating curve for water. The flat parts are the changes of state.</figcaption>
+</figure>
+
+- On the **sloping** parts, the heat makes the particles move **faster**, so the temperature goes **up**.
+- On the **flat** parts, the substance is **changing state**. The heat is used to **pull the particles away from each other**. It doesn't make them move faster, so the temperature **stays the same**.
+
+!!! tip "Picture it: packing up camp"
+    Your family wants to drive home from a camping trip. First, everyone has to pull the tents apart. You all work hard, but the car hasn't moved yet. When the last tent is down, you can drive off.
+
+    Melting is the same. The heat has to finish pulling the particles out of their places before the temperature can move again.
+
+???+ example "Worked examples: reading a heating curve"
+
+    === "1. Follow: water"
+
+        **Question:** Use the graph above. What is happening at the first flat part?
+
+        1. **Read the temperature.** The line is flat at **0°C**.
+        2. **Think: which change of state happens to water at 0°C?** Melting.
+        3. **Say which states are there.** The ice is turning into water, so there is **solid and liquid** together.
+
+        **Answer:** The ice is melting at 0°C. Ice and water are both there.
+
+    === "2. Less help: a mystery solid"
+
+        **Question:** A solid is heated. Its graph is flat at 44°C and again at 280°C. What are its melting point and boiling point?
+
+        - The **first** flat part is melting: **44°C**.
+        - The **second** flat part is boiling: **280°C**.
+
+        **Answer:** It melts at 44°C and boils at 280°C.
+
+    === "3. Your turn: candle wax"
+
+        **Question:** Melted wax cools down. Its graph slopes down from 90°C, goes flat at 60°C for a while, then slopes down again. Explain what happens.
+
+        **Step 1.** What is happening on the first slope?
+
+        ??? success "Check step 1"
+            The wax is a **liquid**. Its particles are slowing down, so it is getting cooler.
+
+        **Step 2.** What is happening on the flat part at 60°C?
+
+        ??? success "Check step 2"
+            The wax is **freezing** (turning solid). The particles are settling into fixed places.
+
+        **Step 3.** What is happening on the last slope?
+
+        ??? success "Check step 3"
+            All the wax is now **solid**. Its particles vibrate less and less as it cools.
+
 ### Evaporation or boiling?
 
 - **Evaporation** happens slowly, only at the **surface** of a liquid, at any temperature (like washing drying on the line).
@@ -263,6 +325,24 @@ The stronger the attraction between the particles, the more energy it takes to p
     **Wrong idea:** The bubbles in boiling water are air.
 
     **Actually:** They're bubbles of **water vapour** (water as a gas) forming inside the liquid.
+
+### How good is the particle model?
+
+A **model** is a simple way of showing something real. We draw particles as little balls. This model is very useful, but it isn't perfect.
+
+| What the model shows well | What the model leaves out |
+| --- | --- |
+| Why solids keep their shape and liquids flow | Real particles aren't smooth, coloured balls |
+| Why gases can be squashed | It doesn't show how tiny the particles really are |
+| Why things change state when they are heated | A flat drawing doesn't show movement or depth |
+
+**Using the model: the shrinking balloon.** Put a blown-up balloon in the freezer. After an hour, it's smaller. Why?
+
+1. The gas particles inside get colder, so they move **more slowly**.
+2. They hit the walls of the balloon **less hard and less often**.
+3. The push from inside is weaker, so the balloon **shrinks**.
+
+No air got out. Warm the balloon up and it grows again!
 
 ??? extension "Extension: more than three states"
 
@@ -324,6 +404,35 @@ The stronger the attraction between the particles, the more energy it takes to p
 
         **Actually:** Solid, liquid and gas are the three we meet every day, but there are more. Plasma is actually the most common one in the universe.
 
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Is each one a solid, a liquid or a gas? (a) milk (b) a brick (c) the air in a tyre
+
+    ??? success "Answer 1"
+        (a) **Liquid** (b) **Solid** (c) **Gas**
+
+2. **Developing.** Describe how the particles are packed, and how they move, in a liquid.
+
+    ??? success "Answer 2"
+        The particles are **close together but jumbled**. They **slide past each other**.
+
+3. **Competent.** Explain why you can squash the air in a syringe, but not the water in a syringe.
+
+    ??? success "Answer 3"
+        Gas particles are **far apart**, so they can be pushed closer together. Water particles are **already touching**, so there is no space to push them into.
+
+4. **Proficient.** A pot of water is boiling on the stove. You turn the gas up higher. The water still stays at 100°C. Explain why.
+
+    ??? success "Answer 4"
+        The extra heat is used to **pull the particles apart** and turn the water into gas. It doesn't make the water hotter. The water just boils away faster.
+
+5. **Mastery.** You leave a sealed, half-empty plastic bottle in a hot car. When you come back, its sides are pushed out. Use the particle model to explain why. Then say one thing that the model doesn't show.
+
+    ??? success "Answer 5"
+        The gas particles get energy and move **faster**. They hit the walls **harder and more often**, so the sides push out. The model doesn't show, for example, how tiny the particles are, or that some of the water also evaporated.
+
 ## Key words
 
 | Term | Meaning |
@@ -344,6 +453,8 @@ The stronger the attraction between the particles, the more energy it takes to p
 | Pressure | The push from gas particles hitting the walls of their container. |
 | Melting point | The temperature where a solid turns into a liquid. |
 | Boiling point | The temperature where a liquid boils and turns into a gas. |
+| Heating curve | A graph that shows how the temperature of a substance changes as it is heated. |
+| Model | A simple way of showing something real, so that we can understand it. |
 | Physical change | A change where no new substance is made. |
 | Reversible | Can be changed back again. |
 | Evaporation | A liquid slowly turning into a gas from its surface. |

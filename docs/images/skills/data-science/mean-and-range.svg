@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Two groups, same mean</title>
+  <desc id="d">Dot plots: Group A results close together 20 to 24, Group B spread from 12 to 32. Both have a mean of 22</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Same mean, different range</text>
+  <text x="55" y="157" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Group A</text>
+  <line x1="110" y1="150" x2="888" y2="150" stroke="#b0bec5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="440" y1="178" x2="568" y2="178" stroke="#0072B2" stroke-width="4" stroke-linecap="round"/>
+  <text x="632" y="184" font-size="18" font-weight="bold" fill="#0072B2" text-anchor="middle">range = 4 s</text>
+  <circle cx="440.0" cy="150.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="472.0" cy="150.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="504.0" cy="150.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="536.0" cy="150.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="568.0" cy="150.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <text x="55" y="267" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Group B</text>
+  <line x1="110" y1="260" x2="888" y2="260" stroke="#b0bec5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="184" y1="288" x2="824" y2="288" stroke="#0072B2" stroke-width="4" stroke-linecap="round"/>
+  <text x="632" y="310" font-size="18" font-weight="bold" fill="#0072B2" text-anchor="middle">range = 20 s</text>
+  <circle cx="184.0" cy="260.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="344.0" cy="260.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="504.0" cy="260.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="664.0" cy="260.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <circle cx="824.0" cy="260.0" r="10" fill="#d32f2f" stroke="#fff" stroke-width="2"/>
+  <line x1="504" y1="95" x2="504" y2="300" stroke="#009E73" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6"/>
+  <text x="504" y="84" font-size="18" font-weight="bold" fill="#00695c" text-anchor="middle">both means = 22 s</text>
+  <text x="120" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">10</text>
+  <line x1="120" y1="318" x2="120" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="184" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">12</text>
+  <line x1="184" y1="318" x2="184" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="248" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">14</text>
+  <line x1="248" y1="318" x2="248" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="312" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">16</text>
+  <line x1="312" y1="318" x2="312" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="376" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">18</text>
+  <line x1="376" y1="318" x2="376" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="440" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">20</text>
+  <line x1="440" y1="318" x2="440" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="504" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">22</text>
+  <line x1="504" y1="318" x2="504" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="568" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">24</text>
+  <line x1="568" y1="318" x2="568" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="632" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">26</text>
+  <line x1="632" y1="318" x2="632" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="696" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">28</text>
+  <line x1="696" y1="318" x2="696" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="760" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">30</text>
+  <line x1="760" y1="318" x2="760" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="824" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">32</text>
+  <line x1="824" y1="318" x2="824" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="888" y="345" font-size="17" fill="#1A1A1A" text-anchor="middle">34</text>
+  <line x1="888" y1="318" x2="888" y2="326" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="110" y1="318" x2="898" y2="318" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="504" y="378" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Time for the tablet to dissolve (s)</text>
+</svg>

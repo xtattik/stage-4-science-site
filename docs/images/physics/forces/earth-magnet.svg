@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Earth is a giant magnet</title>
+  <desc id="d">Earth with magnetic field lines. The compass needle lines up with the field and points north</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Earth acts like a giant magnet</text>
+  <path d="M280 120 C124.0 30 124.0 410 280 320" fill="none" stroke="#90a4ae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 120 C436.0 30 436.0 410 280 320" fill="none" stroke="#90a4ae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 120 C59.0 30 59.0 410 280 320" fill="none" stroke="#90a4ae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 120 C501.0 30 501.0 410 280 320" fill="none" stroke="#90a4ae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="280.0" cy="220.0" r="98" fill="#bbdefb" stroke="#1565c0" stroke-width="3"/>
+  <text x="280" y="160" font-size="16" font-weight="bold" fill="#1A1A1A" text-anchor="middle">North Pole</text>
+  <text x="280" y="292" font-size="16" font-weight="bold" fill="#1A1A1A" text-anchor="middle">South Pole</text>
+  <circle cx="720.0" cy="200.0" r="85" fill="#ffffff" stroke="#1A1A1A" stroke-width="4"/>
+  <path d="M720 130 L735 200 L705 200 Z" fill="#e53935" stroke="#b71c1c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M720 270 L735 200 L705 200 Z" fill="#cfd8dc" stroke="#546e7a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="720" y="106" font-size="22" font-weight="bold" fill="#1A1A1A" text-anchor="middle">N</text>
+  <text x="720" y="310" font-size="22" font-weight="bold" fill="#1A1A1A" text-anchor="middle">S</text>
+  <text x="822" y="208" font-size="20" fill="#1A1A1A" text-anchor="middle">E</text>
+  <text x="618" y="208" font-size="20" fill="#1A1A1A" text-anchor="middle">W</text>
+  <text x="720" y="350" font-size="18" fill="#1A1A1A" text-anchor="middle">A compass needle is a tiny magnet.</text>
+  <text x="720" y="376" font-size="18" fill="#1A1A1A" text-anchor="middle">It turns to line up with Earth's field.</text>
+</svg>

@@ -7,6 +7,11 @@
     - Cells are far too small to see without a **microscope**.
     - Your body has **organs** (like your heart and lungs). Each organ has its own job to do.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Cells"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/cells.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What is a cell?
 
 Cells were first spotted way back in the 1600s by a scientist named Robert Hooke. He looked at a thin slice of cork through an early microscope and saw what looked like tiny boxes. We didn't understand much about these boxes back then. Over time, scientists made even stronger microscopes and realised that cells are actually alive and busy carrying out important tasks!
@@ -24,6 +29,82 @@ Over the next 200 years, scientists looked at more and more living things, and f
 <p class="video-caption">🎥 <strong>The wacky history of cell theory</strong> (TED-Ed; 6:12)</p>
 
 Different types of cells have slightly different sets of organelles and are **specialised** for different jobs (see [Specialised cells](#specialised-cells) below). Muscle cells, for instance, have lots of mitochondria to make the energy needed for movement, while nerve cells have long extensions to send messages quickly. The varied but well-coordinated work of all these cells is what makes living things so complex.
+
+## Using a microscope
+
+Cells are too small to see with your eyes. A **light microscope** shines light through a thin slice and uses lenses to make it look bigger.
+
+<figure markdown="span">
+  ![A light microscope labelled: eyepiece, body tube, objective lenses, stage, slide, clips, coarse focus, fine focus, light, arm and base](../images/biology/cells/microscope.svg)
+  <figcaption>Learn these names. You will use them in every microscope prac.</figcaption>
+</figure>
+
+### How to focus
+
+1. Carry the microscope with **two hands**: one on the arm and one under the base.
+2. Turn to the **lowest** objective lens (the shortest one).
+3. Put the slide on the stage. Hold it with the clips.
+4. Look from the **side**. Use the coarse focus to bring the lens and slide close together, without touching.
+5. Look in the eyepiece. Slowly move them **apart** until you see the picture.
+6. Use the **fine focus** to make it sharp.
+7. Now you can turn to a stronger lens. Use only the fine focus from here.
+
+### How to make a wet mount slide
+
+1. Put a very **thin** piece of your sample (such as onion skin) on a clean slide.
+2. Add one drop of water, or a **stain** such as iodine. A stain adds colour, so the parts are easier to see. Iodine stains your skin and clothes, so wear gloves and safety glasses.
+3. Touch one edge of the cover slip to the drop. Lower it slowly, like closing a book. This keeps **air bubbles** out.
+
+### How much bigger? Magnification
+
+You look through two lenses, and both of them make the picture bigger. So you **multiply**.
+
+**total magnification = eyepiece × objective**
+
+???+ example "Worked examples: magnification and size"
+
+    === "1. Follow: total magnification"
+
+        **Question:** The eyepiece is ×10 and the objective is ×40. What is the total magnification?
+
+        1. **Write the rule:** eyepiece × objective
+        2. **Put the numbers in:** 10 × 40 = 400
+
+        **Answer:** ×400. The cell looks 400 times as big as it really is.
+
+    === "2. Less help: estimating the size of a cell"
+
+        **Question:** The circle that you see down the microscope is 2 mm wide. You count 20 cells in a line across it. How long is one cell?
+
+        - Share 2 mm between 20 cells: 2 ÷ 20 = 0.1 mm
+
+        **Answer:** About 0.1 mm
+
+    === "3. Your turn: a pond creature"
+
+        **Question:** With a ×10 eyepiece and a ×4 objective, the circle is 4.5 mm wide. A pond creature stretches one-third of the way across. What is the total magnification? How long is the creature?
+
+        **Step 1.** Find the total magnification.
+
+        ??? success "Check step 1"
+            10 × 4 = **×40**
+
+        **Step 2.** How long is the creature?
+
+        ??? success "Check step 2"
+            4.5 ÷ 3 = **1.5 mm**
+
+        **Step 3.** If you turn to the ×10 objective, will you see more of the creature or less?
+
+        ??? success "Check step 3"
+            **Less.** It looks bigger, so less of it fits in the circle.
+
+### Drawing what you see
+
+- Use a **sharp pencil** and clear single lines. Don't shade or colour.
+- Make it big: at least half a page.
+- Draw only what you **see**, and not what you think should be there.
+- Add a **title**, **labels** and the **magnification** (for example, ×100).
 
 ## Inside a cell: organelles
 
@@ -154,6 +235,61 @@ So, next time you hear about bacteria, remember they're more than just simple bl
 
 <p class="video-caption">🎥 <strong>Prokaryotic vs. Eukaryotic Cells</strong> (Amoeba Sisters; 5:28)</p>
 
+## Fungal cells
+
+Fungi, such as mushrooms, mould and yeast, are a mix. Like plant cells, their cells have a **cell wall**. But it's made of **chitin**, the same tough material that is in an insect's shell. Like animal cells, they have **no chloroplasts**, so fungi can't make their own food.
+
+| | Animal | Plant | Fungus | Bacterium |
+| --- | --- | --- | --- | --- |
+| **Cell membrane** | Yes | Yes | Yes | Yes |
+| **Nucleus** | Yes | Yes | Yes | **No** |
+| **Cell wall** | **No** | Yes (cellulose) | Yes (chitin) | Yes |
+| **Chloroplasts** | No | **Yes** | No | No |
+| **Size** | Medium | Large | Medium | Very small |
+
+???+ example "Worked examples: which kind of cell is it?"
+
+    === "1. Follow: cell W"
+
+        **Question:** What kind of cell is W in the picture below?
+
+        1. **Does it have a nucleus?** Yes, so it isn't a bacterium.
+        2. **Does it have a cell wall?** No. It has a thin edge and a wavy shape. Only animal cells have no wall.
+
+        **Answer:** An **animal** cell
+
+    === "2. Less help: cell X"
+
+        **Question:** What kind of cell is X?
+
+        - It has a nucleus, a thick wall and green chloroplasts.
+
+        **Answer:** A **plant** cell
+
+    === "3. Your turn: cells Y and Z"
+
+        **Question:** What kinds of cell are Y and Z?
+
+        **Step 1.** Does Y have a nucleus?
+
+        ??? success "Check step 1"
+            **No.** Its DNA floats loose, so it's a **bacterium**.
+
+        **Step 2.** Does Z have a nucleus? Does it have a wall?
+
+        ??? success "Check step 2"
+            **Yes** to both, so it's a plant or a fungus.
+
+        **Step 3.** Does Z have chloroplasts? What is it?
+
+        ??? success "Check step 3"
+            **No.** So it's probably a **fungus**. (It's yeast, and a new cell is growing on its side.) Be careful: some plant cells, such as onion skin, have no chloroplasts either.
+
+<figure markdown="span">
+  ![Four unlabelled cells, W, X, Y and Z, seen under a microscope](../images/biology/cells/mystery-cells.svg)
+  <figcaption>Four mystery cells. (They are not drawn to the same scale.)</figcaption>
+</figure>
+
 ## Specialised cells
 
 A human body starts as one cell, the zygote. As the baby grows, its cells divide many times, and then they **differentiate**. This means they change into different types of cells, each one **specialised** (suited) for a particular job. Your body has about 200 different cell types.
@@ -182,6 +318,15 @@ A specialised cell's **structure** (its shape and parts) helps it do its **funct
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wNe6RuK0FfA?rel=0" title="Specialized Cells: Significance and Examples (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Specialized Cells: Significance and Examples</strong> (Amoeba Sisters; 9:11)</p>
+
+!!! tip "Picture it: players in a sports team"
+    A netball team doesn't want seven goal shooters. Each player has a different job, and the team wins because the jobs fit together. A body with only one kind of cell would be like a team of seven goal shooters. Specialised cells let a big living thing do many jobs well at the same time.
+
+**Count the organelles for a clue.** The number of organelles tells you what a cell does.
+
+- Lots of **mitochondria**: the cell needs lots of energy, like a **muscle** cell.
+- Lots of **chloroplasts**: the cell makes lots of food, like a **leaf** cell.
+- **No** chloroplasts: the cell gets no light, like a **root** cell.
 
 ## How cells reproduce: mitosis
 
@@ -215,6 +360,35 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
 
     Some models of mitosis show extra stages. One is **prometaphase**, which fits in between prophase and metaphase. In the last step, the part where the cell pinches in two is called **cytokinesis**. You don't need these for Stage 4, but you may want to add them to your learning.
 
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name three parts that you find in both plant cells and animal cells.
+
+    ??? success "Answer 1"
+        Any three of: **nucleus, cell membrane, cytoplasm, mitochondria, ribosomes**.
+
+2. **Developing.** Which organelle does each job? (a) makes food from sunlight (b) releases energy from food (c) holds the DNA
+
+    ??? success "Answer 2"
+        (a) **Chloroplast** (b) **Mitochondria** (c) **Nucleus**
+
+3. **Competent.** A root hair cell has a long, thin arm. Explain how this shape helps it do its job.
+
+    ??? success "Answer 3"
+        The long arm gives the cell a **bigger surface** that touches the soil. This lets it take in more water and minerals.
+
+4. **Proficient.** The eyepiece is ×10 and the objective is ×10. The circle that you see is 1.8 mm wide, and 30 cells fit across it. Find the magnification and the size of one cell.
+
+    ??? success "Answer 4"
+        Magnification: 10 × 10 = **×100**. Size: 1.8 ÷ 30 = **0.06 mm**.
+
+5. **Mastery.** Predict two things you would see in a cell from the wing muscle of a hummingbird, which beats its wings about 50 times a second. Explain why.
+
+    ??? success "Answer 5"
+        It would have **lots of mitochondria**, because it needs a huge amount of energy. It would be **long and thin**, so that it can shorten and pull. You could also say that it has many blood vessels nearby to bring oxygen and food.
+
 ## Key words
 
 | Term | Meaning |
@@ -224,6 +398,9 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
 | Organ | A part of the body, made of tissues, that has a particular job. |
 | Organism | A whole living thing. |
 | Cell theory | The idea that all living things are made of cells, the cell is the basic unit of life, and all cells come from other cells. |
+| Magnification | How many times bigger something looks. |
+| Stain | A dye that makes the parts of a cell easier to see. |
+| Wet mount | A slide with the sample in a drop of water, under a cover slip. |
 | Specialised | Having a particular shape and set of organelles that suit a particular job. |
 | Differentiate | When a cell changes to become a specialised cell with a particular job. |
 | Organelle | A tiny part inside a cell that has its own job. |

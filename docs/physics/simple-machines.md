@@ -7,6 +7,11 @@
     - **Energy** is moved around and never made or destroyed (see [Energy](energy.md)).
     - A **load** is the thing you want to move. The **effort** is the force you put in to move it.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Simple machines"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/simple-machines.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What is a simple machine?
 
 Imagine lifting a 100 kg motorbike straight up into a ute. Nobody can do that. Now imagine pushing it up a ramp. That is possible, even though the job is the same: the motorbike still ends up in the ute. The ramp is a **simple machine**.
@@ -46,12 +51,67 @@ A handy memory trick is **1, 2, 3 = F, L, E**. The part in the middle is the **F
 
 **Why do levers help?** The further your effort is from the fulcrum, the less force you need. That is why it is easier to open a heavy door by pushing near the handle than near the hinges, and why a long crowbar shifts a rock that your hands could not.
 
+<figure markdown="span">
+  ![Two levers lifting a 600 N rock. With the fulcrum in the middle the effort is 600 N. With the fulcrum close to the rock the effort is 200 N](../images/physics/simple-machines/fulcrum-position.svg)
+  <figcaption>Moving the fulcrum towards the load makes the job easier.</figcaption>
+</figure>
+
+!!! tip "Picture it: a seesaw with your dad"
+    You and your dad sit at the two ends of a seesaw. Dad is heavier, so he goes down and you go up. But if Dad moves in **close to the middle**, you can lift him! You are further from the fulcrum, so your small weight has a bigger turning effect.
+
 Not every lever makes the force smaller. A third class lever, like tweezers, makes the force **bigger** at your fingers but gives you speed and precision at the tip. A lever is useful whenever it changes the force, the distance, or the direction in a way that helps the job.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A machine gives you extra energy, so you get more out than you put in.
 
     **Actually:** A machine only **trades** force for distance (or the other way round). The energy you put in is the same as the energy that comes out, and some is always lost as heat from friction.
+
+### Mechanical advantage: how much does it help?
+
+**Mechanical advantage** tells you how many times a machine multiplies your force.
+
+\[ \text{mechanical advantage} = \dfrac{\text{load}}{\text{effort}} \]
+
+It has no unit. If the answer is 3, the machine makes your push 3 times as strong.
+
+???+ example "Worked examples: mechanical advantage"
+
+    === "1. Follow: a crowbar"
+
+        **Question:** You lift a 600 N rock with a crowbar. You only push with 200 N. What is the mechanical advantage?
+
+        1. **What is the load?** The rock: 600 N
+        2. **What is the effort?** Your push: 200 N
+        3. **Divide the load by the effort:** 600 ÷ 200 = 3
+
+        **Answer:** 3. The crowbar makes your push 3 times as strong. But your end has to move 3 times as far as the rock.
+
+    === "2. Less help: a pulley"
+
+        **Question:** A pulley system lifts a 400 N load with an effort of 100 N.
+
+        - 400 ÷ 100 = 4
+
+        **Answer:** 4. You pull 4 m of rope to lift the load 1 m.
+
+    === "3. Your turn: a wheelbarrow"
+
+        **Question:** A wheelbarrow of soil is a load of 450 N. You lift the handles with 150 N. What is the mechanical advantage? If the soil goes up 10 cm, how far do your hands go up?
+
+        **Step 1.** Find the load and the effort.
+
+        ??? success "Check step 1"
+            Load = **450 N**, effort = **150 N**
+
+        **Step 2.** Divide.
+
+        ??? success "Check step 2"
+            450 ÷ 150 = **3**
+
+        **Step 3.** How far do your hands move?
+
+        ??? success "Check step 3"
+            3 times as far as the soil: 3 × 10 = **30 cm**
 
 ??? extension "Extension: the law of the lever"
 
@@ -92,6 +152,9 @@ Cranes, window blinds, sailing boats and flagpoles all use pulleys. (The numbers
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pxD3SHMp9Es?rel=0" title="Simple Machines – Pulleys (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Simple Machines – Pulleys</strong> (Next Generation Science; 2:27)</p>
+
+!!! tip "Picture it: carrying shopping together"
+    One person who carries a heavy bag holds all of its weight. If two people each take a handle, each one holds **half**. If four people help, each one holds **a quarter**. In a pulley system, the **ropes** are the helpers. Count the ropes that hold up the load.
 
 !!! tip "Try it: Simple Machines Lab (pulleys)"
     Open the **[Simple Machines Lab](https://pulley-simulation.xtattik.workers.dev/){target="_blank" rel="noopener"}** and try 1 to 4 pulleys, fixed or block and tackle. Count the strands holding up the load, then pull the rope. Watch the force you need go down while the rope you pull goes up, and check that work in (F × s) equals work out (W × h). Record your trials in the results table.
@@ -136,6 +199,16 @@ It can work the other way, too. Turning the axle (for example, with a motor in a
 
 Most real tools are **compound machines**: they combine two or more simple machines. A pair of scissors is two levers that each have a wedge (the blade). A bicycle has wheels and axles, levers (the pedals and brakes) and screws. A wheelbarrow is a lever with a wheel and axle.
 
+### Which machine should I choose?
+
+Ask yourself three questions.
+
+1. **Do I need less force?** Try a lever, a ramp or a movable pulley.
+2. **Do I need to change the direction?** Try a fixed pulley.
+3. **Do I need to split or hold something?** Try a wedge or a screw.
+
+Then think about **friction**. Rough ramps and rusty pulleys waste some of your energy as heat. That's why real machines always need a bit more effort than you work out on paper.
+
 ## Simple machines, past and present
 
 Simple machines are some of the oldest technology that humans have. People have used levers and ramps for thousands of years to move heavy things, such as the large stones used to build ancient monuments. The Greek scientist Archimedes studied the lever more than 2000 years ago.
@@ -163,6 +236,35 @@ Aboriginal and Torres Strait Islander Peoples have used forces and simple machin
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_jrJ8c8xx_0?rel=0" title="First Weapons: The Boomerang (ABC Indigenous)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>First Weapons: The Boomerang</strong> (ABC Indigenous; 1:23)</p>
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Which simple machine is each one? (a) a seesaw (b) a wheelchair ramp (c) an axe blade (d) a door knob
+
+    ??? success "Answer 1"
+        (a) **Lever** (b) **Inclined plane** (c) **Wedge** (d) **Wheel and axle**
+
+2. **Developing.** Describe where the load, effort and fulcrum are in a wheelbarrow.
+
+    ??? success "Answer 2"
+        The **fulcrum** is the wheel. The **load** is the soil in the middle. The **effort** is at the handles, where you lift.
+
+3. **Competent.** Explain how a woomera helps to throw a spear further.
+
+    ??? success "Answer 3"
+        A woomera is a **lever**. It makes the thrower's arm **longer**, so the end that pushes the spear moves faster. The spear leaves with more speed and goes further.
+
+4. **Proficient.** A ramp means that you need less force to load a box into a truck. Explain what you have to give up.
+
+    ??? success "Answer 4"
+        You have to push the box over a **longer distance**. The machine swaps force for distance. You also lose some energy to friction.
+
+5. **Mastery.** Your friend says, "I'll build a machine with so many pulleys that I can lift a car with one finger." Would it work? Give one reason for and one reason against.
+
+    ??? success "Answer 5"
+        **For:** more ropes share the load, so the effort gets smaller and smaller. **Against:** you would have to pull a huge length of rope, for example 100 m to lift the car 1 m. Every pulley also adds friction and weight. In the end, extra pulleys don't help much.
 
 ## Key words
 

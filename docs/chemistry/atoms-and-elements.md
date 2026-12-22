@@ -7,6 +7,14 @@
     - All matter is made of tiny **particles**.
     - A **pure substance** is made of only one kind of particle. A **mixture** is two or more substances mixed together but not joined. You can read more on the [Mixtures](mixtures.md) page.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbooks: Atoms and the periodic table and Properties and uses of elements and compounds"
+    Make your own notes as you read. Each printable workbook has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+
+    - [Atoms and the periodic table (PDF)](../files/workbooks/atoms.pdf)
+    - [Properties and uses of elements and compounds (PDF)](../files/workbooks/elements-and-compounds.pdf)
+<!-- /workbook-link -->
+
 ## What is an atom?
 
 Matter is anything that has mass and takes up space. But what is it made of? What *is* mass?
@@ -138,26 +146,114 @@ The number of protons is called the **atomic number**. If you change the number 
 
 The **mass number** is the number of protons + neutrons added together (the heavy stuff in the nucleus). On most periodic tables it's the bigger number, and it often has decimals. Just **round it** to the nearest whole number.
 
-**Worked example: carbon**
+???+ example "Worked examples: protons, neutrons and electrons"
 
-- Atomic number = **6**, so carbon has **6 protons**.
-- Protons = electrons, so carbon has **6 electrons**.
-- Mass number = **12** (12.01 rounded). Neutrons: \(12 - 6 = 6\), so carbon has **6 neutrons**.
+    === "1. Follow: carbon"
+
+        **Question:** Carbon has an atomic number of 6 and a mass number of 12. What is inside one atom?
+
+        1. **Protons** = atomic number = **6**
+        2. **Electrons** = the same as the protons = **6**
+        3. **Neutrons** = mass number − atomic number = 12 − 6 = **6**
+
+        **Answer:** 6 protons, 6 electrons, 6 neutrons
+
+    === "2. Less help: sodium"
+
+        **Question:** Sodium has an atomic number of 11 and a mass number of 23. What is inside one atom?
+
+        - Protons = 11, so electrons = 11
+        - Neutrons = 23 − 11 = 12
+
+        **Answer:** 11 protons, 11 electrons, 12 neutrons
+
+    === "3. Your turn: aluminium"
+
+        **Question:** On the periodic table, aluminium has the numbers 13 and 26.98. What is inside one atom?
+
+        **Step 1.** Which number is the atomic number?
+
+        ??? success "Check step 1"
+            The smaller whole number: **13**. So there are **13 protons**.
+
+        **Step 2.** How many electrons?
+
+        ??? success "Check step 2"
+            The same as the protons: **13**.
+
+        **Step 3.** Round the atomic mass. Then find the neutrons.
+
+        ??? success "Check step 3"
+            26.98 rounds to 27. Neutrons = 27 − 13 = **14**
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Neutrons = atomic number.
 
     **Actually:** Protons and electrons match the atomic number. To find neutrons, you need to do \(\text{mass number} - \text{atomic number}\).
 
-??? extension "Extension: filling the shells"
+### Filling the shells
 
-    Electrons fill up the shells from the inside out. For the first 20 elements:
+Electrons fill the shells **from the inside out**. For the first 18 elements:
 
-    - 1st shell holds up to **2** electrons
-    - 2nd shell holds up to **8** electrons
-    - 3rd shell holds up to **8** electrons
+- the 1st shell holds up to **2** electrons
+- the 2nd shell holds up to **8** electrons
+- the 3rd shell holds up to **8** electrons
 
-    So sodium (11 electrons) is written as **2, 8, 1**. Think of it like filling the seats on a bus: the front row fills first before anyone sits further back.
+We write the shells as a list. Sodium has 11 electrons, so it is **2, 8, 1**.
+!!! tip "Picture it: filling a bus"
+    The front row has 2 seats, and the next two rows have 8 seats each. Everyone has to fill the front row before they can sit further back. When a row is full, the next person starts a new row.
+
+<figure markdown="span">
+  ![Electron shell diagrams for elements 1 to 18 set out as in the periodic table. The number of outer electrons goes up across each row](../images/chemistry/atoms-and-elements/first-18.svg)
+  <figcaption>The first 18 elements. Look down a column: the number of outer electrons is the same.</figcaption>
+</figure>
+
+**Look for the pattern**
+
+- Going **across** a row, each atom has one more electron in its outer shell.
+- When the outer shell is full, a **new row** starts.
+- Going **down** a column, the atoms have the **same number of outer electrons**. That's why elements in a group behave alike!
+
+???+ example "Worked examples: drawing electron shells"
+
+    === "1. Follow: nitrogen"
+
+        **Question:** Nitrogen has an atomic number of 7. Where do its electrons go?
+
+        1. **Count the electrons:** 7 protons, so 7 electrons.
+        2. **Fill the 1st shell:** 2 electrons. There are 7 − 2 = 5 left.
+        3. **Fill the 2nd shell:** it can hold 8, so all 5 fit.
+
+        **Answer:** 2, 5. Draw 2 dots on the inner circle and 5 on the outer one.
+
+    === "2. Less help: magnesium"
+
+        **Question:** Magnesium has 12 electrons. Where do they go?
+
+        - 1st shell: 2 (10 left)
+        - 2nd shell: 8 (2 left)
+        - 3rd shell: 2
+
+        **Answer:** 2, 8, 2
+
+    === "3. Your turn: chlorine"
+
+        **Question:** Chlorine has an atomic number of 17. Where do its electrons go? Which group is it in?
+
+        **Step 1.** How many electrons are there?
+
+        ??? success "Check step 1"
+            **17**
+
+        **Step 2.** Fill the first two shells. How many are left?
+
+        ??? success "Check step 2"
+            2 + 8 = 10, so 17 − 10 = **7** are left.
+
+        **Step 3.** Write the list and look at the outer shell.
+
+        ??? success "Check step 3"
+            **2, 8, 7**. It has 7 outer electrons, like fluorine above it. They are both in **Group 17**, the halogens.
 
 ## Elements
 
@@ -482,6 +578,46 @@ A **chemical formula** tells you which atoms are in a molecule and how many of e
   <figcaption>Four molecules from the table. Count the balls to check each formula!</figcaption>
 </figure>
 
+???+ example "Worked examples: counting atoms in a formula"
+
+    === "1. Follow: water"
+
+        **Question:** How many atoms are in one molecule of \(\ce{H2O}\)?
+
+        1. **Find each symbol:** H and O.
+        2. **Look at the small number after each one:** H has a 2. O has no number, so there is 1.
+        3. **Add them up:** 2 + 1 = 3
+
+        **Answer:** 3 atoms: 2 hydrogen and 1 oxygen
+
+    === "2. Less help: ammonia"
+
+        **Question:** How many atoms are in \(\ce{NH3}\)?
+
+        - N: 1. H: 3.
+        - 1 + 3 = 4
+
+        **Answer:** 4 atoms
+
+    === "3. Your turn: propane"
+
+        **Question:** Barbecue gas has the formula \(\ce{C3H8}\). How many atoms are in one molecule? Is it a compound?
+
+        **Step 1.** How many of each atom?
+
+        ??? success "Check step 1"
+            **3 carbon** and **8 hydrogen**
+
+        **Step 2.** How many altogether?
+
+        ??? success "Check step 2"
+            3 + 8 = **11 atoms**
+
+        **Step 3.** Is it a compound?
+
+        ??? success "Check step 3"
+            **Yes.** It has two different elements joined together.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** In \(\ce{H2O}\), the 2 belongs to the oxygen.
 
@@ -524,6 +660,35 @@ The arrow means **"makes"** or **"turns into"**.
 
 - When two elements join, the second name usually changes its ending to **-ide**: oxygen → ox**ide**, chlorine → chlor**ide**, sulfur → sulf**ide**.
 - Sometimes a prefix tells you how many: **mono** = 1, **di** = 2, **tri** = 3. So carbon **di**oxide (\(\ce{CO2}\)) has **2** oxygens, and carbon **mon**oxide (\(\ce{CO}\)) has **1**.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the three particles inside an atom. Which one is negative?
+
+    ??? success "Answer 1"
+        **Protons, neutrons and electrons.** The **electron** is negative.
+
+2. **Developing.** What is the difference between an element and a compound? Give an example of each.
+
+    ??? success "Answer 2"
+        An **element** has only one kind of atom, such as gold or oxygen. A **compound** has two or more different elements **joined** together, such as water.
+
+3. **Competent.** An atom of fluorine has an atomic number of 9 and a mass number of 19. How many protons, neutrons and electrons does it have? Write its electron shells.
+
+    ??? success "Answer 3"
+        **9 protons, 10 neutrons** (19 − 9) and **9 electrons**. Its shells are **2, 7**.
+
+4. **Proficient.** Lithium, sodium and potassium are in the same group. Explain why they behave in a similar way.
+
+    ??? success "Answer 4"
+        They all have **1 electron in their outer shell**. Atoms with the same number of outer electrons react in similar ways.
+
+5. **Mastery.** Mendeleev left gaps in his periodic table. Explain why this was a good thing to do, and how it helped other scientists to believe him.
+
+    ??? success "Answer 5"
+        He put elements that behave alike in the same column. When nothing fitted, he left a gap instead of forcing the wrong element in. He even **predicted** what the missing elements would be like. When gallium and germanium were found, they **matched his predictions**, so scientists trusted his table.
 
 ## Key words
 

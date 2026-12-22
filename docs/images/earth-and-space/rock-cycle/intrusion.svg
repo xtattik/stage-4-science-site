@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Rock layers with an intrusion</title>
+  <desc id="d">Rock layers P at the bottom, Q, R and S at the top. An igneous rock X cuts through P, Q and R but not S</desc>
+  <rect width="1000" height="470" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">What happened first?</text>
+  <rect x="120" y="80" width="560" height="85" rx="0" fill="#ffe0b2" stroke="#5d4037" stroke-width="2"/>
+  <text x="150" y="130" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">S</text>
+  <text x="700" y="130" font-size="19" fill="#1A1A1A" text-anchor="start">sandstone</text>
+  <rect x="120" y="165" width="560" height="85" rx="0" fill="#cfd8dc" stroke="#5d4037" stroke-width="2"/>
+  <text x="150" y="215" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">R</text>
+  <text x="700" y="215" font-size="19" fill="#1A1A1A" text-anchor="start">shale with fish fossils</text>
+  <rect x="120" y="250" width="560" height="85" rx="0" fill="#fff59d" stroke="#5d4037" stroke-width="2"/>
+  <text x="150" y="300" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Q</text>
+  <text x="700" y="300" font-size="19" fill="#1A1A1A" text-anchor="start">limestone with shells</text>
+  <rect x="120" y="335" width="560" height="85" rx="0" fill="#bcaaa4" stroke="#5d4037" stroke-width="2"/>
+  <text x="150" y="385" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">P</text>
+  <text x="700" y="385" font-size="19" fill="#1A1A1A" text-anchor="start">mudstone with trilobites</text>
+  <path d="M430 420 L440 300 L425 230 L438 165 L500 165 L492 235 L505 300 L500 420 Z" fill="#ef5350" stroke="#b71c1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="465" y="330" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">X</text>
+  <line x1="505" y1="390" x2="692" y2="440" stroke="#546e7a" stroke-width="2" stroke-linecap="round"/>
+  <text x="700" y="446" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="start">granite (igneous)</text>
+</svg>

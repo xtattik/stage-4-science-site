@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Separating sand, salt and iron filings</title>
+  <desc id="d">Flow chart: use a magnet to remove iron, add water and filter to remove sand, then evaporate to get the salt</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="420" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Separating three solids, one property at a time</text>
+  <rect x="30" y="80" width="240" height="70" rx="10" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="150" y="122" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">iron + sand + salt</text>
+  <rect x="380" y="80" width="240" height="70" rx="10" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="500" y="122" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">sand + salt</text>
+  <rect x="730" y="80" width="240" height="70" rx="10" fill="#e3f2fd" stroke="#263238" stroke-width="2"/>
+  <text x="850" y="122" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">salty water</text>
+  <line x1="275" y1="115" x2="372" y2="115" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="625" y1="115" x2="722" y2="115" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="323" y="100" font-size="17" font-weight="bold" fill="#c62828" text-anchor="middle">1. magnet</text>
+  <text x="673" y="72" font-size="17" font-weight="bold" fill="#c62828" text-anchor="middle">2. add water,</text>
+  <text x="673" y="100" font-size="17" font-weight="bold" fill="#c62828" text-anchor="middle">filter</text>
+  <line x1="150" y1="155" x2="150" y2="262" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <rect x="40" y="270" width="220" height="60" rx="10" fill="#cfd8dc" stroke="#263238" stroke-width="2"/>
+  <text x="150" y="307" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">iron filings</text>
+  <line x1="500" y1="155" x2="500" y2="262" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <rect x="390" y="270" width="220" height="60" rx="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+  <text x="500" y="307" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">sand</text>
+  <line x1="850" y1="155" x2="850" y2="262" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <rect x="740" y="270" width="220" height="60" rx="10" fill="#ffffff" stroke="#263238" stroke-width="2"/>
+  <text x="850" y="307" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">salt crystals</text>
+  <text x="162" y="215" font-size="17" fill="#1A1A1A" text-anchor="start">stuck to the magnet</text>
+  <text x="512" y="215" font-size="17" fill="#1A1A1A" text-anchor="start">left in the filter</text>
+  <text x="838" y="215" font-size="17" font-weight="bold" fill="#c62828" text-anchor="end">3. evaporate</text>
+  <text x="500" y="385" font-size="18" fill="#1A1A1A" text-anchor="middle">Property used:  magnetism,  then solubility and particle size,  then boiling point</text>
+</svg>
