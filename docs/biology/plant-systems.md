@@ -9,6 +9,11 @@
     - Plants need water and minerals to survive.
     - A **chemical reaction** makes new substances (see the [Chemical reactions](../chemistry/chemical-reactions.md) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Organ systems in animals and plants"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/organ-systems.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Plant overview
 
 ### Parts of a plant
@@ -197,6 +202,54 @@ A big tree can move **hundreds of litres** of water a day this way. Transpiratio
     **Wrong idea:** Plants have a heart that pumps water up.
 
     **Actually:** There's no pump! Water is **pulled** up by transpiration from the leaves.
+
+### Plants and animals compared
+
+Plants and animals both need to move things around. They do it in different ways.
+
+| | Animals (you) | Plants |
+| --- | --- | --- |
+| **What moves things?** | The heart pumps. | Water is pulled up by transpiration. There's no pump. |
+| **Tubes** | Arteries, veins and capillaries | Xylem and phloem |
+| **What is carried?** | Oxygen, food and waste, all in the blood | Water and minerals in the xylem. Food in the phloem. |
+| **Does it go in a circle?** | Yes, blood goes around and around. | No. Most of the water leaves through the leaves. |
+
+???+ example "Worked examples: working out plant problems"
+
+    === "1. Follow: ring-barking"
+
+        **Question:** A goat eats a full ring of bark off a young tree. The leaves stay green for weeks, and then the tree dies. Why?
+
+        1. **What was in the bark?** The **phloem**, which carries food.
+        2. **What still works?** The **xylem** is deeper in, so water still reaches the leaves. That's why they stay green.
+        3. **What stops?** Food can't get down to the roots.
+        4. **What happens in the end?** The roots starve and die. Then they can't take in water, and the whole tree dies.
+
+    === "2. Less help: a plant in a plastic bag"
+
+        **Question:** You tie a clear plastic bag over a leafy branch. The next day there is water in the bag. Where did it come from?
+
+        - Water left the leaves through the stomata (transpiration).
+        - It condensed on the cool plastic.
+
+    === "3. Your turn: cut flowers"
+
+        **Question:** A florist cuts the ends off the stems of some flowers and puts them in water. One bunch isn't cut, and air bubbles block its xylem. What will happen to each bunch?
+
+        **Step 1.** What is the job of the xylem?
+
+        ??? success "Check step 1"
+            It carries **water** up the stem.
+
+        **Step 2.** What happens to the bunch with blocked xylem?
+
+        ??? success "Check step 2"
+            Water can't get up, but the leaves and petals still lose it. The flowers **wilt**.
+
+        **Step 3.** What happens to the bunch that was cut?
+
+        ??? success "Check step 3"
+            The open xylem carries water up, so they stay **firm and fresh** for longer.
 
 ## Leaves
 
@@ -388,6 +441,35 @@ Notice how they're the **reverse** of each other! In the daytime, plants photosy
 
 !!! tip "Try it: Plant Needs Explorer"
     Open the **[Plant Needs Explorer](https://classroom-sims.xtattik.workers.dev/plant-life/){target="_blank" rel="noopener"}**. Choose a plant, such as a Waratah or a sunflower, and a soil, then change the **light**, **water** and **temperature** and watch it grow (or wilt). Grow plants side by side to compare them.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the four main organs of a flowering plant.
+
+    ??? success "Answer 1"
+        **Roots, stem, leaves and flowers**
+
+2. **Developing.** What does the xylem carry? What does the phloem carry?
+
+    ??? success "Answer 2"
+        **Xylem:** water and minerals. **Phloem:** food (sugar).
+
+3. **Competent.** Explain how a leaf's flat shape, chloroplasts and stomata help it to make food.
+
+    ??? success "Answer 3"
+        The flat shape catches lots of **light**. The chloroplasts use the light to make food by **photosynthesis**. The stomata let **carbon dioxide** in and oxygen out.
+
+4. **Proficient.** Compare the way that water moves up a tree with the way that blood moves around your body.
+
+    ??? success "Answer 4"
+        Both use thin **tubes** to carry things to cells. Blood is **pumped** by the heart and goes around in a circle. Water is **pulled** up by transpiration, and most of it leaves through the leaves.
+
+5. **Mastery.** A farmer's crop is hit by a disease that blocks the xylem. Predict what the farmer will see, and explain why more fertiliser won't help.
+
+    ??? success "Answer 5"
+        The plants will **wilt**, even in wet soil, because water can't reach the leaves. Photosynthesis slows down, so the plants stop growing and may die. Fertiliser (minerals) travels in the xylem too, so it can't get up to the leaves either.
 
 ## Key words
 

@@ -7,6 +7,11 @@
     - Some living things are made of just one cell (**unicellular**) and others are made of many cells (**multicellular**).
     - Living things can be grouped by what they look like, how they behave and what they eat.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Classifying living things"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/classification.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Why classify?
 
 ### What is classification?
@@ -111,6 +116,22 @@ One way to remember this is with a **mnemonic** (a memory trick), like the one s
 
 Each layer of classification is more specific about the features and contains fewer kinds of organisms. Some layers are so large or complex that they have extra layers between them. These are often called sub-layers, such as subfamily and subspecies. Not every classification path has sub-layers though.
 
+!!! tip "Picture it: your address"
+    Think of how a parcel finds you: country, state, city, suburb, street, house number. Each step is a **smaller** group. The country has millions of people, but only your family lives in your house.
+
+    **Kingdom** is like the country. **Species** is like your house. Two houses in the same street are close together, and two animals in the same **genus** are closely related.
+
+**Which animals are closer relatives?** Look for the smallest group that they share. The smaller the group, the closer the relatives.
+
+| Level | Red kangaroo | Eastern grey kangaroo | Koala | Emu |
+| --- | --- | --- | --- | --- |
+| **Kingdom** | Animals | Animals | Animals | Animals |
+| **Class** | Mammals | Mammals | Mammals | Birds |
+| **Order** | Diprotodontia | Diprotodontia | Diprotodontia | Casuariiformes |
+| **Genus** | *Macropus* | *Macropus* | *Phascolarctos* | *Dromaius* |
+
+The two kangaroos share a genus, so they are very close relatives. The koala shares only their order. The emu shares only their kingdom (and phylum), so it's the most distant.
+
 ### Naming species: the binomial system
 
 Common names can be confusing. A "magpie" in Australia is a different animal from a "magpie" in Europe, and one animal can have many names in different languages. So scientists give every species its own **scientific name**.
@@ -137,6 +158,45 @@ For example, the red kangaroo is *Macropus rufus* and the eastern grey kangaroo 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/b9YRjUEJKE4?rel=0" title="Binomial nomenclature: how scientific names work (Stile Education)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Binomial nomenclature: how scientific names work</strong> (Stile Education; 2:37)</p>
+
+### Aboriginal and Torres Strait Islander classification
+
+Aboriginal and Torres Strait Islander Peoples have grouped living things for tens of thousands of years. There are many different Peoples, languages and systems. Many of them group plants and animals by:
+
+- **Use:** Is it food, medicine or a material for tools?
+- **Form:** What does it look like? How does it move?
+- **Function or place:** What does it do? Where does it live?
+
+**An example: the Yolŋu People of Arnhem Land.** The ŋ sounds like the "ng" in "sing". These are some of the groups that they use:
+
+| Yolŋu word | What is in the group | What the group is based on |
+| --- | --- | --- |
+| **dharpa** | Plants with woody stems | Form |
+| **mulmu** | Plants without woody stems, such as grasses | Form |
+| **warrakan** | Land and freshwater animals and birds (but not snakes) | Form and where they live |
+| **miyapunu** | Turtles, dugongs, dolphins and whales | Form and where they live |
+| **guya** | Fish | Form |
+| **borum** | Fruits | Use (food) |
+| **mirritjin** | Medicines | Use |
+
+*Source: [Living Knowledge, Australian National University](https://livingknowledge.anu.edu.au/learningsites/seacountry/09_organising_rudder.htm){ target="_blank" rel="noopener" }*
+
+A turtle is a reptile and a dugong is a mammal, so the Linnaean system puts them far apart. In the Yolŋu system they are together, because both are large sea animals. If you live by the sea and need to know what you can find there, this is very useful.
+
+**Neither system is "better".** Each one sorts knowledge for a **purpose**. The Linnaean system shows how living things are related. A system based on use tells you what you can eat, or which wood makes a good spear.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** There is only one correct way to classify living things.
+
+    **Actually:** The best way depends on what you want to know. A supermarket, a scientist and a cook would all sort the same tomato in different ways!
+
+### Living things that are hard to classify
+
+Some living things don't fit neatly into the boxes.
+
+- **The platypus** has fur and feeds its young milk, like a mammal. But it lays eggs, like a bird or a reptile. It also has a bill and webbed feet! When a dried platypus first arrived in Europe, some scientists thought it was a **fake**. Today we call it a **mammal**, because the fur and the milk are the most important features. It's in a small group of egg-laying mammals called **monotremes**, along with the echidna.
+- **Euglena** is a tiny single cell. It has chloroplasts, like a plant, but it swims and can eat, like an animal. It's put with the **protists**.
+- **Viruses** aren't made of cells, so they don't fit into any kingdom.
 
 ### A brief look at the five kingdoms
 
@@ -293,6 +353,62 @@ These keys are written as a numbered table or list of paired statements. Your an
 
 There are a few other types, but these are the most common.
 
+???+ example "Worked examples: using and making keys"
+
+    === "1. Follow: use a key"
+
+        **Question:** Use the table key above. An animal has no fur and no feathers. Its skin is moist and smooth. What is it?
+
+        1. **Start at step 1.** It doesn't have fur, so choose 1b. Go to 3.
+        2. **Step 3.** It doesn't have feathers, so choose 3b. Go to 5.
+        3. **Step 5.** Its skin is moist and smooth, so choose 5b.
+
+        **Answer:** Green tree frog
+
+    === "2. Less help: work backwards"
+
+        **Question:** What does the key tell you about an emu?
+
+        - Find "Emu": step 4b, *cannot fly*. Step 4 comes from 3a, *has feathers*. Step 3 comes from 1b, *does not have fur*.
+
+        **Answer:** An emu has no fur, has feathers and can't fly.
+
+    === "3. Your turn: make a key"
+
+        **Question:** Make a key for these four: shark, dolphin, crab and sea turtle.
+
+        **Step 1.** Find a feature that splits them into two pairs.
+
+        ??? success "Check step 1"
+            For example: **Does it have a shell?** Yes: crab, turtle. No: shark, dolphin.
+
+        **Step 2.** Now split the crab and the turtle.
+
+        ??? success "Check step 2"
+            For example: **Does it have claws at the front (pincers)?** Yes: crab. No: sea turtle.
+
+        **Step 3.** Now split the shark and the dolphin.
+
+        ??? success "Check step 3"
+            For example: **Does it have gills?** Yes: shark. No: dolphin.
+
+        **Step 4.** Write the key as a table.
+
+        ??? success "Check step 4"
+            1a Has a shell: go to 2. 1b No shell: go to 3.
+
+            2a Has pincers: **crab**. 2b No pincers: **sea turtle**.
+
+            3a Has gills: **shark**. 3b No gills: **dolphin**.
+
+**Good key questions use features that everyone can see and agree on.**
+
+| Weak question | Why it's weak | Better question |
+| --- | --- | --- |
+| Is it big? | Big compared with what? | Is it longer than 30 cm? |
+| Is it cute? | People don't agree. | Does it have fur? |
+| Is it asleep? | It changes. | Does it have four legs? |
+
 ### How to build a dichotomous key
 
 Some great help on how to use and build keys can be found at the Nagwa link in [Explore more](#explore-more).
@@ -314,6 +430,35 @@ How you set out your key depends on the type of key you are creating, but they n
 
     You can play with the finished product here: [Interactive Mr Men Key](../files/interactive-key-mr-men.ppsx){ download } (a PowerPoint show: open it and click your way through the key).
 
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name three groups (kingdoms) of living things, and give an example of each.
+
+    ??? success "Answer 1"
+        For example: **animals** (kangaroo), **plants** (gum tree), **fungi** (mushroom). You could also have protists (amoeba) or Monera (bacteria).
+
+2. **Developing.** Which is written correctly? (a) Homo Sapiens (b) *homo sapiens* (c) *Homo sapiens*
+
+    ??? success "Answer 2"
+        **(c)** The genus has a capital letter, the species doesn't, and both are in italics (or underlined if you write by hand).
+
+3. **Competent.** Yolŋu People group turtles, dugongs and dolphins together. Explain what this grouping is based on, and why it's useful.
+
+    ??? success "Answer 3"
+        It's based on their **form** and **where they live**: they are all large sea animals. It's useful for people who live by the sea and need to know which animals are there.
+
+4. **Proficient.** Explain why two animals in the same genus are more closely related than two in the same class.
+
+    ??? success "Answer 4"
+        Genus is a much **smaller** group than class. Animals in the same genus share many more features, so they must have a more recent common ancestor. A class, such as mammals, has everything from bats to whales.
+
+5. **Mastery.** The echidna lays eggs, but scientists call it a mammal. Do you agree? Use its features to justify your answer.
+
+    ??? success "Answer 5"
+        Yes. It has **fur** and feeds its young **milk**. Only mammals do both. Birds and reptiles lay eggs, but so do fish, frogs and insects, so eggs aren't a good way to pick one group. The echidna is in a special group of mammals called **monotremes**.
+
 ## Key words
 
 | Term | Meaning |
@@ -330,6 +475,7 @@ How you set out your key depends on the type of key you are creating, but they n
 | Genus | The group that each family is split into. |
 | Species | The smallest group in classification. Each species is its own kind of organism. |
 | Binomial system | The way of naming a species with two parts: the genus (capital letter) then the species (small letter), such as *Homo sapiens*. |
+| Monotreme | A mammal that lays eggs, such as the platypus or echidna. |
 | Mnemonic | A memory trick, such as a sentence that helps you remember a list in order. |
 | Animals | The kingdom of multicellular organisms that mostly move around and eat other organisms. |
 | Plants | The kingdom of multicellular organisms that make their own food using sunlight. |

@@ -10,6 +10,11 @@
     - **Pathogens** (like bacteria and viruses) cause infectious diseases (see the [Microbes and disease](microbes-and-disease.md) page).
     - You can feel your heartbeat in your chest and your pulse in your wrist.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Organ systems in animals and plants"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/organ-systems.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Levels of organisation
 
 ### From cells to systems
@@ -600,6 +605,18 @@ No body system works alone. They're like players in a **sports team**. Each has 
 | ❤️ **Circulatory** | Your heart beats faster to deliver oxygen and glucose to your muscles |
 | 🍽️ **Digestive** | Provided the glucose (from your breakfast!) that your muscles are using for energy |
 
+<figure markdown="span">
+  ![Lungs pass oxygen to the blood, small intestine passes food to the blood, blood delivers to cells and carries waste to the lungs and kidneys](../images/biology/body-systems/four-systems.svg)
+  <figcaption>The blood links all the other systems together.</figcaption>
+</figure>
+
+You can measure this team at work. Count your pulse before, during and after a run.
+
+<figure markdown="span">
+  ![Line graph of heart rate over 10 minutes: 72 at rest, rising to 150 while running from minute 2 to 5, then falling back to 76](../images/biology/body-systems/heart-rate.svg)
+  <figcaption>Heart rate rises as the muscles need more oxygen. Then it slowly goes back to normal. (Practice data)</figcaption>
+</figure>
+
 **Key partnerships**
 
 - **Respiratory + circulatory:** the lungs get oxygen into the blood; the heart pumps it to the cells.
@@ -632,6 +649,53 @@ Because the systems depend on each other, taking out or damaging one part affect
 
 If one part of a system is damaged, the other systems feel it too. For example, if the heart does not pump well, the cells in the lungs, kidneys and muscles get less oxygen and food.
 
+**What happens in some common diseases?**
+
+| Disease | What goes wrong | How it affects the body |
+| --- | --- | --- |
+| **Asthma** | The airways get tight and swollen, so less air gets in. | It's hard to breathe, and cells get less oxygen. A puffer relaxes the airways. |
+| **Heart disease** | Fat builds up in the arteries that feed the heart, so less blood gets through. | The heart muscle gets less oxygen. If an artery blocks, it causes a heart attack. |
+| **Coeliac disease** | Gluten (in wheat) makes the body damage its own villi. | The small intestine absorbs less food, so the person can feel tired and lose weight. |
+| **Kidney disease** | The kidneys can't filter the blood well. | Waste builds up in the blood and makes the person very sick. |
+
+???+ example "Worked examples: what happens if a part is damaged?"
+
+    === "1. Follow: smoking and alveoli"
+
+        **Question:** Years of smoking destroy many of a person's alveoli. How does this affect the whole body?
+
+        1. **What is the job of this part?** Alveoli pass oxygen into the blood.
+        2. **What changes?** Fewer alveoli means less surface area, so less oxygen gets in.
+        3. **Which other systems need this?** The blood carries less oxygen to every cell.
+        4. **What does the person notice?** Cells release less energy, so the person gets tired and out of breath quickly.
+
+    === "2. Less help: a leaking heart valve"
+
+        **Question:** A heart valve doesn't close properly. How does this affect the body?
+
+        - Job: valves stop blood from flowing backwards.
+        - Change: some blood leaks back, so each beat moves less blood.
+        - Effect: cells get less oxygen and food. The person feels tired, and the heart has to work harder.
+
+    === "3. Your turn: coeliac disease"
+
+        **Question:** Coeliac disease flattens the villi in the small intestine. Explain why the person can eat a lot and still be tired.
+
+        **Step 1.** What is the job of the villi?
+
+        ??? success "Check step 1"
+            They give the small intestine a huge **surface area** to absorb food.
+
+        **Step 2.** What changes when they are flat?
+
+        ??? success "Check step 2"
+            There is less surface area, so **less food gets into the blood**.
+
+        **Step 3.** How does this affect the cells?
+
+        ??? success "Check step 3"
+            They get less glucose, so they release **less energy** in respiration. The person feels tired.
+
 ### Other body systems
 
 There are a few more body systems you may hear about:
@@ -646,6 +710,16 @@ There are a few more body systems you may hear about:
 
     **Actually:** It's your **skin**! (The liver is the biggest organ *inside* the body.)
 
+### Helping a system that has failed
+
+When an organ stops working, doctors can sometimes do its job in another way. Each treatment has good and bad points.
+
+| | Dialysis | Kidney transplant |
+| --- | --- | --- |
+| **What it is** | A machine cleans the blood. | A healthy kidney from another person is put in. |
+| **Good points** | It keeps the person alive. There's no need to wait for a kidney. | It works all day and night. The person can live a more normal life. |
+| **Bad points** | It often takes hours, three times a week. | It needs an operation, and there may be a long wait. The person must take medicine so their immune system doesn't attack the new kidney. |
+
 ### Quick summary of all the systems
 
 | System | In one sentence |
@@ -659,6 +733,35 @@ There are a few more body systems you may hear about:
 | Immune | Defends the body against pathogens. |
 | Lymphatic | Drains fluid back to the blood and filters out pathogens. |
 | Excretory | Filters waste from the blood and removes it as urine. |
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the main organ in each system: (a) circulatory (b) respiratory (c) excretory
+
+    ??? success "Answer 1"
+        (a) **Heart** (b) **Lungs** (c) **Kidneys**
+
+2. **Developing.** Put these in order, from smallest to biggest: organ, cell, organism, tissue, system. Give an example of a tissue.
+
+    ??? success "Answer 2"
+        **Cell, tissue, organ, system, organism.** Example of a tissue: muscle tissue.
+
+3. **Competent.** Explain how the alveoli are suited to their job. Give three features.
+
+    ??? success "Answer 3"
+        They have **very thin walls**, so gases pass through easily. There are **hundreds of millions** of them, which gives a huge surface area. They are wrapped in **capillaries**, so blood is always there to pick up oxygen.
+
+4. **Proficient.** Explain how the respiratory and circulatory systems depend on each other.
+
+    ??? success "Answer 4"
+        The lungs put oxygen into the blood, but they can't send it to the cells. The heart pumps the blood, but it needs the lungs to fill it with oxygen. Without either one, the cells would run out of oxygen. The blood also brings carbon dioxide back to the lungs.
+
+5. **Mastery.** You run up a big hill. Analyse what the circulatory, respiratory, digestive and excretory systems each do to help you.
+
+    ??? success "Answer 5"
+        **Respiratory:** you breathe faster and deeper to take in more oxygen and remove more carbon dioxide. **Circulatory:** your heart beats faster to send oxygen and glucose to your leg muscles. **Digestive:** it already gave your blood the glucose from breakfast, and slows down while you run. **Excretory:** the kidneys clean the blood and save water, because you lose water in sweat.
 
 ## Key words
 

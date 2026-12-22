@@ -126,6 +126,44 @@ That's why leaving food out on a warm day is risky. A few bacteria can quickly b
 
 <p class="video-caption">🎥 <strong>Bacteria (Updated)</strong> (Amoeba Sisters; 7:30)</p>
 
+???+ example "Worked examples: how fast do bacteria grow?"
+
+    === "1. Follow: one hour"
+
+        **Question:** There are 5 bacteria on a piece of chicken. They split every 20 minutes. How many are there after 1 hour?
+
+        1. **How many times do they split?** 60 ÷ 20 = 3 times
+        2. **Double the number each time:** 5 → 10 → 20 → 40
+
+        **Answer:** 40 bacteria
+
+    === "2. Less help: two hours"
+
+        **Question:** How many are there after 2 hours?
+
+        - They split 6 times: 40 → 80 → 160 → 320
+
+        **Answer:** 320 bacteria
+
+    === "3. Your turn: in the fridge"
+
+        **Question:** In the fridge, the same bacteria split only every 8 hours. How many of the 5 bacteria are there after 24 hours? What does this tell you about storing food?
+
+        **Step 1.** How many times do they split?
+
+        ??? success "Check step 1"
+            24 ÷ 8 = **3 times**
+
+        **Step 2.** Double three times.
+
+        ??? success "Check step 2"
+            5 → 10 → 20 → **40**
+
+        **Step 3.** What does this tell you?
+
+        ??? success "Check step 3"
+            In the fridge it takes a whole **day** to reach the number that takes one **hour** on a warm bench. Cold food stays safe for longer, but not forever.
+
 ### How bacteria make us sick
 
 - They **multiply** very quickly inside the body, crowding out healthy cells.
@@ -506,6 +544,35 @@ Soap breaks apart the outer layer of many bacteria and viruses, and helps lift t
 **A bit of history**
 
 Until the 1800s, nobody knew that tiny living things caused disease. Scientists like **Louis Pasteur** showed that microbes were the cause. This is called **germ theory**, and it changed medicine forever. It led to better hygiene in hospitals, clean water, vaccines and antibiotics.
+
+## Test yourself
+
+The questions get harder as you go. Try each one before you open its answer.
+
+1. **Emerging.** Name three kinds of microbe.
+
+    ??? success "Answer 1"
+        **Bacteria, viruses and fungi**
+
+2. **Developing.** Which medicine works on bacteria: an antibiotic or an antiviral?
+
+    ??? success "Answer 2"
+        An **antibiotic**. It does nothing to viruses.
+
+3. **Competent.** Explain why a doctor won't give you antibiotics for a cold.
+
+    ??? success "Answer 3"
+        A cold is caused by a **virus**. Antibiotics only kill **bacteria**. Using them when you don't need them also helps **resistant** bacteria to spread.
+
+4. **Proficient.** Explain how a vaccine protects you from a disease that you have never had.
+
+    ??? success "Answer 4"
+        The vaccine shows your immune system a **harmless** version of the pathogen. Your body makes antibodies and **memory cells**. If the real pathogen arrives, the memory cells act quickly and destroy it before you get sick.
+
+5. **Mastery.** Half of a class has a stomach bug. All of the sick students ate the chicken at a party, and most of the well students didn't. What does this suggest? Is it proof?
+
+    ??? success "Answer 5"
+        The chicken probably carried a **pathogen**. It isn't proof, because the sick students might also have shared a drink, or touched the same surfaces. Scientists would test the leftover chicken for bacteria and check everything else that the students ate.
 
 ## Key words
 

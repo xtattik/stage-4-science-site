@@ -9,6 +9,15 @@ Print a workbook, or download it and write on it on your device. Each one has:
 - **a self-check**, so you can see where you are now and what to do next
 - **answers** at the back.
 
+## Biology
+
+| Workbook | Goes with |
+| --- | --- |
+| [Classifying living things (PDF)](../files/workbooks/classification.pdf) | [Living things](../biology/living-things.md), [Classification](../biology/classification.md) |
+| [Cells (PDF)](../files/workbooks/cells.pdf) | [Cells](../biology/cells.md) |
+| [Organ systems in animals and plants (PDF)](../files/workbooks/organ-systems.pdf) | [Body systems](../biology/body-systems.md), [Plant systems](../biology/plant-systems.md) |
+| [Ecosystems (PDF)](../files/workbooks/ecosystems.pdf) | [Ecosystems](../biology/ecosystems.md), [Biomes](../earth-and-space/biomes.md) |
+
 ## Chemistry
 
 | Workbook | Goes with |
@@ -28,3 +37,9 @@ Print a workbook, or download it and write on it on your device. Each one has:
 | [Magnets and electromagnets (PDF)](../files/workbooks/magnets.pdf) | [Forces](../physics/forces.md) |
 | [Energy transfer and transformation (PDF)](../files/workbooks/energy.pdf) | [Energy](../physics/energy.md) |
 | [Simple machines (PDF)](../files/workbooks/simple-machines.pdf) | [Simple machines](../physics/simple-machines.md) |
+
+## Earth and space
+
+| Workbook | Goes with |
+| --- | --- |
+| [Ecosystems (PDF)](../files/workbooks/ecosystems.pdf) | [Ecosystems](../biology/ecosystems.md), [Biomes](../earth-and-space/biomes.md) |
