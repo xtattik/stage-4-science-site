@@ -13,6 +13,11 @@
     - Fungi include **mushrooms, moulds and yeasts**. You've probably seen fuzzy mould growing on old bread or fruit.
     - Your body is made of **body systems**: groups of organs that work together. Your **immune system** fights infections (see the [Body systems](body-systems.md) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Extension workbook: Microbes and disease"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/microbes-and-disease.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
+
 ## What are microbes?
 
 ### What is a microbe?

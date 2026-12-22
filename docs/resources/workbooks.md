@@ -53,3 +53,14 @@ Print a workbook, or download it and write on it on your device. Each one has:
 | [How scientists observe and measure (PDF)](../files/workbooks/observe-and-measure.pdf) | [How science works](../skills/how-science-works.md) |
 | [Data and scientific inquiry (PDF)](../files/workbooks/data-and-inquiry.pdf) | [Data science and models](../skills/data-science.md), [How science works](../skills/how-science-works.md) |
 | [Scientific models (PDF)](../files/workbooks/scientific-models.pdf) | [Data science and models](../skills/data-science.md) |
+
+## Extension
+
+These topics go beyond Stage 4, so they have no Stage 4 rubric of their own. You don't have to do them for Year 7 or 8 Science, but they will help you get ready for Stage 5 (Years 9 and 10).
+
+| Workbook | Goes with | How it fits |
+| --- | --- | --- |
+| [Climate (PDF)](../files/workbooks/climate.pdf) | [Climate](../earth-and-space/climate.md) | Climate and climate change are in the Stage 5 syllabus (Years 9 and 10). You don't need this workbook for Year 7 or 8 Science. |
+| [Electrical circuits (PDF)](../files/workbooks/electrical-circuits.pdf) | [Electrical circuits](../physics/electrical-circuits.md) | Circuits are in the Stage 5 syllabus (Years 9 and 10). You don't need this workbook for Year 7 or 8 Science. |
+| [Microbes and disease (PDF)](../files/workbooks/microbes-and-disease.pdf) | [Microbes and disease](../biology/microbes-and-disease.md) | Disease is in the Stage 5 syllabus (Years 9 and 10). You don't need this workbook for Year 7 or 8 Science. |
+| [The water cycle (PDF)](../files/workbooks/water-cycle.pdf) | [The water cycle](../earth-and-space/water-cycle.md) | The parts marked ★ are in Year 7 and 8 Science: the three states of water, and how water moves around the Earth. The rest is extra. It gets you ready for Stage 5 (Years 9 and 10). |

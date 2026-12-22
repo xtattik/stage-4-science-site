@@ -1,6 +1,6 @@
 # Printable workbooks
 
-One workbook for each topic rubric: note scaffolds, key words, a summary, an investigation, practice questions at every rubric level, a self-check and answers. Students print them or write on the PDF.
+One workbook for each topic rubric, plus four extension workbooks (circuits, climate, microbes, water cycle): note scaffolds, key words, a summary, an investigation, practice questions at every rubric level, a self-check and answers. Students print them or write on the PDF.
 
 ```powershell
 venv\Scripts\python.exe workbooks/build.py                 # every workbook
@@ -51,6 +51,7 @@ A: Its answer.
 ```
 
 - `rubric` is the exact title in `docs/resources/rubrics.md`, without the outcome code.
+- For an extension topic (no Stage 4 rubric), leave out `rubric` and add `extension:` with one or two sentences that say how the topic fits. It goes on the cover and in the list. Then add a `# Self-check` part at the end, with `- I can ...` statements under all five levels.
 - `words` (optional) lists the key words to include. Pages here have long key words tables, so keep it to about 10 to 16.
 - Write for Years 7 and 8: short sentences, plain words, one idea at a time.
 - `# Practice` needs all five levels, Emerging to Mastery, in order. Number the questions straight through.

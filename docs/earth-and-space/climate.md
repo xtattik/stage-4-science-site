@@ -1,5 +1,8 @@
 # Climate
 
+!!! abstract "Extension page"
+    This page goes **beyond Stage 4**. Climate and climate change are part of the Stage 5 syllabus (Years 9 and 10). Explore it if you want a challenge or you're curious, but you don't need it for Year 7 or 8 Science.
+
 **Weather is what is happening in the sky today. Climate is the usual pattern of weather over many years.** A place's climate depends on things like how close it is to the equator and the ocean. The whole planet's climate depends on the balance of gases in the atmosphere.
 
 !!! info "Before you start"
@@ -9,6 +12,11 @@
     - The Sun gives off light and heat. **Infrared** is a type of light we feel as heat (see the [Stars, galaxies and exploring space](stars-and-exploration.md) page).
     - Burning fuels is a chemical reaction that makes carbon dioxide (see the [Chemical reactions](../chemistry/chemical-reactions.md) page).
     - Plants take in carbon dioxide in **photosynthesis**, and living things release it in **respiration** (see the [Plant systems](../biology/plant-systems.md) page).
+
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Extension workbook: Climate"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/climate.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
 
 ## Weather and climate
 

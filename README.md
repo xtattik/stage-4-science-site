@@ -54,7 +54,7 @@ If you add a custom domain in Cloudflare, update `site_url` to match.
 
 ## Printable workbooks
 
-There is one workbook for each topic rubric. After you change a workbook, a page's key words or a rubric, rebuild:
+There is one workbook for each topic rubric, plus four extension workbooks (circuits, climate, microbes, water cycle). After you change a workbook, a page's key words or a rubric, rebuild:
 
 ```powershell
 venv\Scripts\python.exe workbooks/build.py          # every workbook

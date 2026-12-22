@@ -1,4 +1,5 @@
-"""Build the printable student workbooks (PDF) for the site: one per rubric topic.
+"""Build the printable student workbooks (PDF) for the site: one per rubric topic,
+plus extension topics that have no Stage 4 rubric.
 
 Usage (from the repo root):
     venv\\Scripts\\python.exe workbooks/build.py                 # every workbook
@@ -51,6 +52,12 @@ def read_workbook(path):
             key, _, value = line.partition(':')
             wb[key.strip()] = value.strip()
     wb['parts'] = split_on(text[m.end():], '#')
+    if wb.get('extension'):
+        # No Stage 4 rubric covers an extension topic, so the workbook brings its own self-check.
+        body = dict(wb['parts']).get('Self-check', '')
+        wb['levels'] = {level: re.findall(r'^- (.+)$', text, re.M) for level, text in split_on(body, '##')}
+        if list(wb['levels']) != LEVELS:
+            sys.exit(f'{path.name}: an extension workbook needs a "# Self-check" part with all five levels')
     return wb
 
 
@@ -208,8 +215,10 @@ def investigation_part(title, body, answers):
 
 
 def practice_part(wb, body, answers):
+    groups = ('There are five levels, from Emerging to Mastery. ' if wb.get('extension')
+              else 'Each group matches one level of the topic rubric. ')
     out = ['<section>', band('Practice questions', wb['title'],
-           'The questions get harder as you go. Each group matches one level of the topic rubric. '
+           f'The questions get harder as you go. {groups}'
            'You don\'t have to do them all. Start where you feel comfortable, then try the next level.'
            '')]
     n = 0
@@ -235,10 +244,15 @@ def practice_part(wb, body, answers):
 
 
 def self_check(wb):
-    levels = rubric_levels(wb['rubric'])
+    if wb.get('extension'):
+        levels = wb['levels']
+        source = 'This is an extension workbook, so these statements are only for you to check your own learning. They are not from a Stage 4 rubric.'
+    else:
+        levels = rubric_levels(wb['rubric'])
+        source = 'These statements come from the topic rubric.'
     out = ['<section>', band('Self-check', 'Where am I now?',
            'Mark your practice questions first. Then tick the box that is true for you today.'),
-           '<p>These statements come from the topic rubric. The level where <b>most</b> of the statements are true for you is where you are now. '
+           f'<p>{source} The level where <b>most</b> of the statements are true for you is where you are now. '
            'The next level is your next step.</p>']
     for level in LEVELS:
         a, b = wb['ranges'][level]
@@ -262,16 +276,19 @@ def render(wb):
         elif kind == 'Investigation':
             sections.append(investigation_part(rest, body, answers))
             contents.append(f'Investigation: {rest}')
+        elif kind == 'Self-check':
+            continue
         elif kind == 'Practice':
             sections.append(practice_part(wb, body, answers))
             sections.append(self_check(wb))
-            contents += ['Practice questions, from Emerging to Mastery', 'Where am I now? Self-check against the rubric']
+            contents += ['Practice questions, from Emerging to Mastery', 'Where am I now? Self-check' + ('' if wb.get('extension') else ' against the rubric')]
         else:
             sys.exit(f'{wb["name"]}: unknown part "{heading}"')
     contents.append('Answers')
+    extra = f'<div class="extra"><b>Extension workbook</b><br>{html.escape(wb["extension"])}</div>' if wb.get('extension') else ''
     cover = f'''<section class="cover"><div class="cover-band"><div>Stage 4 Science · Student workbook</div>
 <h1>{html.escape(wb["title"])}</h1><div>{html.escape(wb["outcome"])}</div></div>
-<div class="who"><div>Name<span></span></div><div>Class<span></span></div><div>Teacher<span></span></div></div>
+<div class="who"><div>Name<span></span></div><div>Class<span></span></div><div>Teacher<span></span></div></div>{extra}
 <h2 class="plain">How to use this workbook</h2>
 <ol class="howto">
 <li><b>Read, then write.</b> Read one part of the website page. Then fill in that part of your notes. If you get stuck, use the word bank.</li>
@@ -304,6 +321,7 @@ h2.plain { margin: 6mm 0 2mm; border-bottom: 1.5px solid #00796b; padding-bottom
 .cover-band h1 { font-size: 29pt; margin: 3mm 0; }
 .who { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8mm; font-weight: bold; }
 .who span { display: block; border-bottom: 1px solid #1a1a1a; height: 9mm; }
+.extra { border: 1.5px solid #6a4fa3; background: #f3effa; border-radius: 2.5mm; padding: 3mm 5mm; margin-top: 7mm; }
 .howto li { margin-bottom: 2mm; } .contents li { margin-bottom: 1mm; } .site { margin-top: 8mm; color: #444; }
 .band { background: #e0f2f1; border-left: 3mm solid #00796b; border-radius: 2mm; padding: 4mm 6mm; margin-bottom: 5mm; }
 .band p { margin: 1.5mm 0 0; } .kicker { font-size: 9.5pt; font-weight: bold; color: #00796b; }
@@ -374,7 +392,11 @@ def link_pages(wb):
         # A page can have more than one workbook, when it covers more than one rubric topic.
         mine = [b for b in books if page in b['pages']]
         rubric = f'practice questions at every level of the [rubric]({up}resources/rubrics.md), a self-check and answers.'
-        if len(mine) == 1:
+        if len(mine) == 1 and mine[0].get('extension'):
+            title = f'Extension workbook: {mine[0]["title"]}'
+            body = (f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{mine[0]["name"]}.pdf) '
+                    'has note scaffolds, practice questions at five levels, a self-check and answers.')
+        elif len(mine) == 1:
             title = f'Workbook: {mine[0]["title"]}'
             body = (f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{mine[0]["name"]}.pdf) '
                     f'has note scaffolds, {rubric}')
@@ -405,7 +427,7 @@ def write_list():
            '- **answers** at the back.', '']
     for branch in BRANCHES:
         here = [(b, next((p for p in b['pages'] if p.startswith(branch + '/')), None)) for b in books]
-        mine = [(b, p) for b, p in here if p]
+        mine = [(b, p) for b, p in here if p and not b.get('extension')]
         if not mine:
             continue
         order = re.findall(r'\]\(([a-z0-9-]+\.md)\)', (DOCS / branch / 'index.md').read_text(encoding='utf-8'))
@@ -415,6 +437,15 @@ def write_list():
             pages = ', '.join(f'[{page_title(p)}](../{p})' for p in b['pages'])
             out.append(f'| [{b["title"]} (PDF)](../files/workbooks/{b["name"]}.pdf) | {pages} |')
         out.append('')
+    out += ['## Extension', '',
+            'These topics go beyond Stage 4, so they have no Stage 4 rubric of their own. You don\'t have to do them for Year 7 or 8 Science, '
+            'but they will help you get ready for Stage 5 (Years 9 and 10).', '',
+            '| Workbook | Goes with | How it fits |', '| --- | --- | --- |']
+    for b in books:
+        if b.get('extension'):
+            pages = ', '.join(f'[{page_title(p)}](../{p})' for p in b['pages'])
+            out.append(f'| [{b["title"]} (PDF)](../files/workbooks/{b["name"]}.pdf) | {pages} | {b["extension"]} |')
+    out.append('')
     (DOCS / 'resources' / 'workbooks.md').write_text('\n'.join(out), encoding='utf-8', newline='\n')
 
 
