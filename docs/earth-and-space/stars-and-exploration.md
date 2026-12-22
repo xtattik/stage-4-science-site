@@ -9,6 +9,11 @@
     - Lenses and mirrors can bend or reflect light.
     - The Solar System contains planets, moons, asteroids and comets (see the [Solar System](solar-system.md) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: The Sun, Earth and Moon"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sun-earth-moon.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Stars
 
 A **star** is a giant ball of hot gas that makes its own light and heat. Deep in its core, **nuclear fusion** squeezes hydrogen into helium. This is when small atoms join together to make bigger ones, and it releases enormous energy.
@@ -194,6 +199,42 @@ That is about 9.5 trillion km. Here are some distances in light-years:
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Op3AYaJc0Xw?rel=0" title="Light seconds, light years, light centuries (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Light seconds, light years, light centuries</strong> (TED-Ed; 5:29)</p>
+
+???+ example "Worked examples: looking back in time"
+
+    === "1. Follow: light from the Sun"
+
+        **Question:** Sunlight takes 8 minutes to reach us. If the Sun stopped shining, when would we know?
+
+        1. **What do we see?** The light that has already left the Sun.
+        2. **How long does it take?** 8 minutes.
+
+        **Answer:** 8 minutes later. Until then, everything would look normal.
+
+    === "2. Less help: Proxima Centauri"
+
+        **Question:** Proxima Centauri is 4.2 light-years away. How old is the light that we see?
+
+        - One light-year takes one year, so the light is 4.2 years old. You were 4 years younger when it left!
+
+    === "3. Your turn: an alien with a telescope"
+
+        **Question:** An alien 66 million light-years away looks at Earth with a super telescope today. What might it see?
+
+        **Step 1.** How long did the light from Earth take to get there?
+
+        ??? success "Check step 1"
+            **66 million years**
+
+        **Step 2.** So what time in Earth's history does the alien see?
+
+        ??? success "Check step 2"
+            Earth as it was **66 million years ago**
+
+        **Step 3.** What was on Earth then?
+
+        ??? success "Check step 3"
+            The last of the big **dinosaurs**!
 
 ## Telescopes
 
@@ -417,6 +458,35 @@ Australia set up the **Australian Space Agency** in 2018. Australian scientists 
   ![Several large white dish antennas at the Canberra Deep Space Communication Complex](../images/earth-and-space/stars/canberra-deep-space.jpg){ width="560" }
   <figcaption>The Canberra Deep Space Communication Complex at Tidbinbilla, ACT.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Canberra_Deep_Space_Communication_Complex_-_general_view_%282174403243%29.jpg">Ryan Wick</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Is the Sun a planet, a star or a galaxy?
+
+    ??? success "Answer 1"
+        A **star**
+
+2. **Developing.** Describe the difference between a rover and an orbiter.
+
+    ??? success "Answer 2"
+        A **rover** lands and drives around on the surface. An **orbiter** goes around a planet or moon and studies it from above.
+
+3. **Competent.** Explain why astronomers put some telescopes in space.
+
+    ??? success "Answer 3"
+        Earth's **atmosphere** blurs light and blocks some kinds, such as most infrared and X-rays. Above the atmosphere, the pictures are sharper and all kinds of light can be seen.
+
+4. **Proficient.** Explain how the James Webb Space Telescope lets us see things that Hubble can't.
+
+    ??? success "Answer 4"
+        Its mirror is much **bigger** (6.5 m), so it collects more light from faint objects. It sees **infrared**, which passes through dust clouds. Light from the most distant galaxies has also been stretched into infrared.
+
+5. **Mastery.** Should we send people to Mars, or only robots? Give one reason for each side, then your own opinion.
+
+    ??? success "Answer 5"
+        **People** can think quickly, solve problems and do many jobs. **Robots** are cheaper and safer, don't need food or air, and don't have to come home. For example: send robots first, to find water and a safe landing place, and send people only when it's safe enough.
 
 ## Key words
 

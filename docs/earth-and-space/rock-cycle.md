@@ -9,6 +9,11 @@
     - A **mixture** is two or more substances mixed together but not joined (see the [Mixtures](../chemistry/mixtures.md) page).
     - A physical change does not make a new substance, but a chemical change does (see the [Chemical reactions](../chemistry/chemical-reactions.md) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Changing Earth"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/changing-earth.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Inside the Earth
 
 ### Earth's layers
@@ -137,6 +142,17 @@ Today, scientists can measure plate movement directly. **GPS** stations show Aus
 
 <p class="video-caption">🎥 <strong>Evidence for Continental Drift</strong> (MooMooMath and Science; 3:06)</p>
 
+### Stories of a changing land
+
+Aboriginal and Torres Strait Islander Peoples have lived on this land for so long that they have seen volcanoes erupt and seas rise. Their stories have been passed on, very carefully, for hundreds of generations.
+
+- **Volcanoes.** The **Gunditjmara** People of south-west Victoria have stories about **Budj Bim**, an ancient volcano. Scientists have dated its lava to about **37 000 years ago**. If the stories remember this eruption, they may be some of the oldest stories in the world. A stone axe was also found under the ash of Tower Hill, a volcano nearby of about the same age. So people were living there before it erupted.
+- **Rising seas.** After the last ice age, ice melted and the sea rose by more than 100 metres. It reached today's level about 7000 years ago. Many Aboriginal Peoples around the coast have stories of a time when the sea came in and covered the land.
+
+The stories tell us what people saw. The rocks help to tell us **when** it happened. Together, they give a fuller picture.
+
+*Sources: [Pursuit, University of Melbourne](https://pursuit.unimelb.edu.au/articles/victoria-s-volcanic-history-confirms-the-state-s-aboriginal-inhabitation-before-34-000-years){ target="_blank" rel="noopener" } and [Scientific American](https://www.scientificamerican.com/article/ancient-sea-rise-tale-told-accurately-for-10-000-years/){ target="_blank" rel="noopener" }*
+
 ## Weathering and erosion
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/R-Iak3Wvh9c?rel=0" title="Weathering and Erosion (Crash Course Kids)" loading="lazy" allowfullscreen></iframe></div>
@@ -223,6 +239,54 @@ Today, scientists can measure plate movement directly. **GPS** stations show Aus
     **Wrong idea:** Rocks and minerals are the same thing.
 
     **Actually:** Minerals are the ingredients. Rocks are made of minerals.
+
+**How do you identify a mineral?** Test its properties, one at a time.
+
+| Property | What it means | How to test it |
+| --- | --- | --- |
+| **Hardness** | How hard it is to scratch | Try to scratch it with a fingernail (2.5), a copper coin (about 3.5) and a steel nail (about 5.5). The numbers come from the **Mohs scale**, from 1 (talc) to 10 (diamond). |
+| **Lustre** | How it shines | Does it look like metal, glass, wax or dirt? |
+| **Streak** | The colour of its powder | Rub it on a white tile |
+| **Reaction with acid** | Whether it fizzes | Add a drop of weak acid. Calcite fizzes. |
+
+Colour alone can trick you. Quartz can be clear, pink, purple or brown!
+
+???+ example "Worked examples: identifying minerals"
+
+    === "1. Follow: scratch tests"
+
+        **Question:** A nail scratches a mineral, but a fingernail doesn't. How hard is it?
+
+        1. **A fingernail has a hardness of 2.5.** It doesn't scratch the mineral, so the mineral is harder than 2.5.
+        2. **A steel nail has a hardness of about 5.5.** It scratches the mineral, so the mineral is softer than 5.5.
+
+        **Answer:** Between 2.5 and 5.5
+
+    === "2. Less help: calcite or quartz?"
+
+        **Question:** Two clear crystals look the same. One is calcite (3) and one is quartz (7). How can you tell?
+
+        - Try to scratch each one with a steel nail. It scratches the calcite only.
+        - Or add a drop of weak acid. Only the calcite fizzes.
+
+    === "3. Your turn: fool's gold"
+
+        **Question:** You find a shiny gold-coloured lump. It could be gold (hardness 2.5 to 3, yellow streak) or pyrite, "fool's gold" (hardness 6 to 6.5, greenish-black streak). How can you find out?
+
+        **Step 1.** Which property looks the same in both?
+
+        ??? success "Check step 1"
+            The **colour** (and they both shine like metal)
+
+        **Step 2.** What does the streak test show?
+
+        ??? success "Check step 2"
+            Rub it on a white tile. Gold leaves a **yellow** streak. Pyrite leaves a **dark** one.
+
+        **Step 3.** What does the scratch test show?
+
+        ??? success "Check step 3"
+            A steel nail scratches **gold**, but not pyrite.
 
 There are **three main types of rock**, grouped by **how they formed**: igneous, sedimentary and metamorphic.
 
@@ -399,6 +463,44 @@ The rock cycle is **very slow**. Most changes take thousands to millions of year
 
 Just like real rocks, you can jump around the cycle. Melted chocolate could be grated straight away (igneous to sedimentary), or pressed chocolate could be melted (sedimentary to igneous).
 
+???+ example "Worked examples: which type of rock is it?"
+
+    === "1. Follow: big crystals"
+
+        **Question:** A rock has large crystals of three colours, locked together. There are no layers. How did it form?
+
+        1. **Does it have crystals or grains?** Locked crystals, so it cooled from melted rock: it's **igneous**.
+        2. **How big are they?** Large, so it cooled **slowly**, deep underground.
+
+        **Answer:** An intrusive igneous rock, such as granite.
+
+    === "2. Less help: sandy layers"
+
+        **Question:** A rock has sandy layers, and a shell in one of them.
+
+        - Layers, grains and a fossil all point to **sedimentary**. It formed from sand at the bottom of the sea.
+
+        **Answer:** Sandstone
+
+    === "3. Your turn: stripes"
+
+        **Question:** A hard rock has wavy light and dark stripes, made of flat crystals. There are no fossils. How did it form?
+
+        **Step 1.** Is it made of loose grains or locked crystals?
+
+        ??? success "Check step 1"
+            **Crystals**, so it isn't sedimentary.
+
+        **Step 2.** What made the crystals line up in bands?
+
+        ??? success "Check step 2"
+            **Pressure** squashed them, with heat.
+
+        **Step 3.** Name the type of rock and give an example.
+
+        ??? success "Check step 3"
+            **Metamorphic**, such as gneiss.
+
 ## Rocks in our lives
 
 ### Soil
@@ -482,6 +584,52 @@ Scientists use this to work out the **relative age** of rocks and fossils. This 
 
 <p class="video-caption">🎥 <strong>Law of Superposition</strong> (MooMooMath and Science; 3:09)</p>
 
+<figure markdown="span">
+  ![Rock layers P at the bottom, Q, R and S at the top. An igneous rock X cuts through P, Q and R but not S](../images/earth-and-space/rock-cycle/intrusion.svg)
+  <figcaption>Use the clues to put P, Q, R, S and X in order.</figcaption>
+</figure>
+
+???+ example "Worked examples: putting layers in order"
+
+    === "1. Follow: the four layers"
+
+        **Question:** Look at the picture. Put layers P, Q, R and S in order, from oldest to youngest.
+
+        1. **Find the bottom layer.** The oldest layer is at the bottom: P.
+        2. **Move up, one layer at a time:** Q, then R, then S.
+
+        **Answer:** P, Q, R, S
+
+    === "2. Less help: the fossils"
+
+        **Question:** Which is older: the trilobites or the fish?
+
+        - The trilobites are in P, and the fish are in R. P is below R.
+
+        **Answer:** The trilobites
+
+    === "3. Your turn: the red rock"
+
+        **Question:** Rock X is granite. It cuts through P, Q and R, but not S. When did it form?
+
+        **Step 1.** Can melted rock push through a layer that isn't there yet?
+
+        ??? success "Check step 1"
+            **No.** So P, Q and R were there first.
+
+        **Step 2.** Does X cut through S?
+
+        ??? success "Check step 2"
+            **No.** So S was laid down after X.
+
+        **Step 3.** Write the full order.
+
+        ??? success "Check step 3"
+            **P, Q, R, X, S**
+
+!!! tip "Picture it: a pile of clothes"
+    Your bedroom floor has a pile of clothes. Monday's shirt is at the bottom, and Friday's is on top. Nobody told you the dates, but you know the **order**. If a coat hanger pokes through Monday's, Tuesday's and Wednesday's shirts, it must have been pushed in after Wednesday.
+
 ### Mining and using rocks
 
 We use rocks and minerals every day:
@@ -503,6 +651,35 @@ We use rocks and minerals every day:
 </figure>
 
 An **ore** is a rock with enough of a useful mineral in it to be worth mining. Mining is very important to Australia's economy, but it also affects the environment. Mines must be planned carefully, and the land repaired (**rehabilitated**) when they close.
+
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the four layers of the Earth, from the outside to the centre.
+
+    ??? success "Answer 1"
+        **Crust, mantle, outer core, inner core**
+
+2. **Developing.** Describe how each type of rock forms: igneous, sedimentary and metamorphic.
+
+    ??? success "Answer 2"
+        **Igneous:** melted rock cools and hardens. **Sedimentary:** bits of rock are pressed and glued together in layers. **Metamorphic:** heat and pressure change a rock without melting it.
+
+3. **Competent.** Give two pieces of evidence that the continents were once joined. Explain what each one shows.
+
+    ??? success "Answer 3"
+        For example: the **coastlines** of Africa and South America fit together like a jigsaw. The **same fossils** are found on both sides of an ocean that the animals couldn't swim across. Both show that the land was once in one piece.
+
+4. **Proficient.** Two igneous rocks are made of the same minerals. One has big crystals and one has tiny crystals. Explain how this happened.
+
+    ??? success "Answer 4"
+        The one with **big** crystals cooled **slowly** underground, so the crystals had time to grow. The one with **tiny** crystals cooled **quickly** on the surface.
+
+5. **Mastery.** Fossils of sea shells are found near the top of a mountain. Propose how they got there.
+
+    ??? success "Answer 5"
+        The shells were buried in sediment on the **sea floor**, and turned into rock and fossils. Then two **plates** pushed together and lifted the sea floor up to make a mountain. Weathering and erosion removed the rock above, so now we can see them. This took millions of years.
 
 ## Key words
 

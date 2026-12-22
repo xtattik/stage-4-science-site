@@ -93,6 +93,42 @@ Water is not made or used up. It just keeps moving around. The water in your dri
 
     **Actually:** It is a **cycle**, so it never stops. You can start describing it from any stage.
 
+???+ example "Worked examples: following a water drop"
+
+    === "1. Follow: from the sea to a tap"
+
+        **Question:** A water drop starts in the ocean and ends up in a dam. Name each step.
+
+        1. **It leaves the sea.** The Sun heats it: **evaporation**.
+        2. **It becomes part of a cloud.** It cools: **condensation**.
+        3. **It falls.** **Precipitation** (rain)
+        4. **It flows down a hill to the dam.** **Run-off**
+
+    === "2. Less help: through a tree"
+
+        **Question:** A water drop soaks into the soil and later joins a cloud, without going to the sea. How?
+
+        - Infiltration into the soil → roots → stem → leaves → **transpiration** → condensation in a cloud
+
+    === "3. Your turn: a hot shower"
+
+        **Question:** After a hot shower, the mirror is covered in water. Explain why, with words from the water cycle.
+
+        **Step 1.** What happens to some of the hot water?
+
+        ??? success "Check step 1"
+            It **evaporates** and becomes water vapour in the air.
+
+        **Step 2.** What happens when the vapour touches the cold mirror?
+
+        ??? success "Check step 2"
+            It cools and **condenses** into tiny drops.
+
+        **Step 3.** Which part of the water cycle is this like?
+
+        ??? success "Check step 3"
+            A **cloud** forming when vapour cools high in the sky.
+
 ### A mini water cycle
 
 You can see the water cycle in action in a **sealed clear bag** or jar with a little water in it, taped to a sunny window:
@@ -202,6 +238,17 @@ Water that goes down drains and toilets (**sewage**) is cleaned at a **sewage tr
 - 🧪 **Pollution:** litter, oil, chemicals and fertilisers wash into waterways and harm living things.
 - 🚰 **Taking too much:** removing too much water from rivers and groundwater for farms and towns can leave too little for the environment.
 
+**How much water do you use?** Try the maths.
+
+| Activity | About how much water |
+| --- | --- |
+| Shower | 9 L each minute (15 L with an old shower head) |
+| Toilet flush | 4 L (full flush) |
+| Tap left on | 10 L each minute |
+| Washing machine | 60 L each load |
+
+A person who cuts their shower from 10 minutes to 4 minutes saves 6 × 9 = **54 L** every day. That's almost 20 000 L in a year!
+
 **Saving water at home**
 
 - Take shorter showers (try to keep them under 4 minutes).
@@ -216,6 +263,35 @@ Water that goes down drains and toilets (**sewage**) is cleaned at a **sewage tr
 - Never put rubbish, paint or oil down stormwater drains.
 - Pick up litter. Remember: "only rain down the drain".
 - Plant native plants along creeks to hold soil in place.
+
+## Test yourself
+
+The questions get harder as you go. Try each one before you open its answer.
+
+1. **Emerging.** Is it evaporation or condensation? (a) a puddle dries up (b) drops form on a cold can of drink
+
+    ??? success "Answer 1"
+        (a) **Evaporation** (b) **Condensation**
+
+2. **Developing.** What two things drive the water cycle?
+
+    ??? success "Answer 2"
+        The **Sun's energy** and **gravity**
+
+3. **Competent.** Sea water is salty. Explain why rain isn't.
+
+    ??? success "Answer 3"
+        When sea water evaporates, only the **water** goes into the air. The **salt stays behind** in the sea.
+
+4. **Proficient.** A forest on a hill is cut down. Predict two changes to the water cycle there.
+
+    ??? success "Answer 4"
+        There is less **transpiration**, so less water goes into the air. Rain isn't slowed down by plants, so there is more **run-off** and more soil is washed into rivers.
+
+5. **Mastery.** A dry town can build a desalination plant or a plant that recycles waste water. Compare the two. Which would you choose?
+
+    ??? success "Answer 5"
+        **Desalination** never runs out of sea water, but it uses lots of energy, costs a lot and must be near the sea. **Recycling** uses less energy and works far from the sea, but some people don't like the idea, and it must be cleaned very carefully. For an inland town, recycling is the better choice.
 
 ## Key words
 

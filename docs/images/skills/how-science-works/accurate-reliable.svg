@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Reliable and accurate</title>
+  <desc id="d">Four targets: accurate and reliable, reliable but not accurate, accurate on average but not reliable, neither</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Accurate? Reliable?</text>
+  <circle cx="130.0" cy="190.0" r="95" fill="#ffffff" stroke="#00695c" stroke-width="2"/>
+  <circle cx="130.0" cy="190.0" r="64" fill="#b2dfdb" stroke="#00695c" stroke-width="2"/>
+  <circle cx="130.0" cy="190.0" r="32" fill="#00897b" stroke="#00695c" stroke-width="2"/>
+  <circle cx="130.0" cy="190.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="138.0" cy="184.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="123.0" cy="195.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="135.0" cy="199.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="126.0" cy="181.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <text x="130" y="325" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Accurate</text>
+  <text x="130" y="351" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">and reliable</text>
+  <circle cx="377.0" cy="190.0" r="95" fill="#ffffff" stroke="#00695c" stroke-width="2"/>
+  <circle cx="377.0" cy="190.0" r="64" fill="#b2dfdb" stroke="#00695c" stroke-width="2"/>
+  <circle cx="377.0" cy="190.0" r="32" fill="#00897b" stroke="#00695c" stroke-width="2"/>
+  <circle cx="425.0" cy="148.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="433.0" cy="142.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="427.0" cy="136.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="419.0" cy="140.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="435.0" cy="152.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <text x="377" y="325" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Reliable,</text>
+  <text x="377" y="351" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">not accurate</text>
+  <circle cx="624.0" cy="190.0" r="95" fill="#ffffff" stroke="#00695c" stroke-width="2"/>
+  <circle cx="624.0" cy="190.0" r="64" fill="#b2dfdb" stroke="#00695c" stroke-width="2"/>
+  <circle cx="624.0" cy="190.0" r="32" fill="#00897b" stroke="#00695c" stroke-width="2"/>
+  <circle cx="569.0" cy="210.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="664.0" cy="140.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="644.0" cy="250.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="594.0" cy="135.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="684.0" cy="220.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <text x="624" y="325" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Not reliable</text>
+  <text x="624" y="351" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">(spread out)</text>
+  <circle cx="871.0" cy="190.0" r="95" fill="#ffffff" stroke="#00695c" stroke-width="2"/>
+  <circle cx="871.0" cy="190.0" r="64" fill="#b2dfdb" stroke="#00695c" stroke-width="2"/>
+  <circle cx="871.0" cy="190.0" r="32" fill="#00897b" stroke="#00695c" stroke-width="2"/>
+  <circle cx="946.0" cy="200.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="901.0" cy="260.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="951.0" cy="250.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="921.0" cy="210.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="881.0" cy="272.0" r="8" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/>
+  <text x="871" y="325" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Neither</text>
+  <text x="871" y="351" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">one</text>
+</svg>

@@ -42,4 +42,14 @@ Print a workbook, or download it and write on it on your device. Each one has:
 
 | Workbook | Goes with |
 | --- | --- |
+| [The Sun, Earth and Moon (PDF)](../files/workbooks/sun-earth-moon.pdf) | [Gravity, Earth, Moon and Sun](../earth-and-space/space.md), [The Solar System](../earth-and-space/solar-system.md), [Stars, galaxies and exploring space](../earth-and-space/stars-and-exploration.md) |
+| [Changing Earth (PDF)](../files/workbooks/changing-earth.pdf) | [The rock cycle](../earth-and-space/rock-cycle.md) |
 | [Ecosystems (PDF)](../files/workbooks/ecosystems.pdf) | [Ecosystems](../biology/ecosystems.md), [Biomes](../earth-and-space/biomes.md) |
+
+## Skills
+
+| Workbook | Goes with |
+| --- | --- |
+| [How scientists observe and measure (PDF)](../files/workbooks/observe-and-measure.pdf) | [How science works](../skills/how-science-works.md) |
+| [Data and scientific inquiry (PDF)](../files/workbooks/data-and-inquiry.pdf) | [Data science and models](../skills/data-science.md), [How science works](../skills/how-science-works.md) |
+| [Scientific models (PDF)](../files/workbooks/scientific-models.pdf) | [Data science and models](../skills/data-science.md) |

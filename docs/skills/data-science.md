@@ -6,6 +6,14 @@
     - You have made and recorded observations (see [Perceiving](perceiving.md) and [Performing](performing.md)).
     - You have graphed and described a trend (see [Processing](processing.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbooks: Data and scientific inquiry and Scientific models"
+    Make your own notes as you read. Each printable workbook has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+
+    - [Data and scientific inquiry (PDF)](../files/workbooks/data-and-inquiry.pdf)
+    - [Scientific models (PDF)](../files/workbooks/scientific-models.pdf)
+<!-- /workbook-link -->
+
 ## What is data science?
 
 **Data** is information collected from observations and measurements. **Data science** is the field that finds patterns in large amounts of data and uses them to answer questions.
@@ -90,6 +98,72 @@ In [Proposing](proposing.md) you learned to ask a testable question. A **data qu
 
 A good data question tells you what data to collect, and where to find it.
 
+## How good is my data? Mean, range and outliers
+
+You should always repeat a test. But then you have lots of numbers! These three tools help you to make sense of them. (There is more help with means and graphs on the [Processing](processing.md) page.)
+
+- The **mean** (average) is one number that stands for them all. **Add them up, then divide by how many there are.**
+- The **range** tells you how spread out they are. **Biggest take away smallest.** A small range means that your results are **reliable**.
+- An **outlier** is a result that is far away from all the others. It's often caused by a mistake.
+
+<figure markdown="span">
+  ![Dot plots: Group A results close together 20 to 24, Group B spread from 12 to 32. Both have a mean of 22](../images/skills/data-science/mean-and-range.svg)
+  <figcaption>Both groups got the same mean. Which group would you trust more?</figcaption>
+</figure>
+
+!!! tip "Picture it: two basketball players"
+    Two players both score a mean of 10 points a game. Ava scores 9, 10 or 11 every time. Ben scores 0 one week and 20 the next. If you need someone to score 10 tonight, you pick Ava. Her **range** is small, so you can **rely** on her.
+
+???+ example "Worked examples: mean, range and outliers"
+
+    === "1. Follow: three trials"
+
+        **Question:** A toy car takes 4 s, 5 s and 6 s to roll down a ramp. Find the mean and the range.
+
+        1. **Add them up:** 4 + 5 + 6 = 15
+        2. **Divide by how many there are:** 15 ÷ 3 = 5. The mean is 5 s.
+        3. **Range = biggest − smallest:** 6 − 4 = 2 s
+
+        **Answer:** Mean 5 s, range 2 s
+
+    === "2. Less help: who is more reliable?"
+
+        **Question:** Group 1 measured 30, 31 and 32 cm. Group 2 measured 25, 31 and 37 cm. Whose results are more reliable?
+
+        - Both means are 31 cm.
+        - Range: Group 1 is 2 cm. Group 2 is 12 cm.
+
+        **Answer:** Group 1, because its range is smaller.
+
+    === "3. Your turn: an odd result"
+
+        **Question:** A student times a pendulum: 12 s, 13 s, 12 s, 27 s, 11 s. Which one is the outlier? Find the mean with it and without it.
+
+        **Step 1.** Which result doesn't fit?
+
+        ??? success "Check step 1"
+            **27 s**. All the others are between 11 and 13 s.
+
+        **Step 2.** Find the mean of all five.
+
+        ??? success "Check step 2"
+            12 + 13 + 12 + 27 + 11 = 75. 75 ÷ 5 = **15 s**
+
+        **Step 3.** Find the mean without the outlier.
+
+        ??? success "Check step 3"
+            12 + 13 + 12 + 11 = 48. 48 ÷ 4 = **12 s**
+
+        **Step 4.** Which mean is better? What should the student do?
+
+        ??? success "Check step 4"
+            **12 s**, because it's close to most of the results. The student should say that they left out 27 s and why (perhaps they counted extra swings), and then repeat that trial.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** I can delete any result that I don't like.
+
+    **Actually:** Leave out a result only if you have a **good reason**, and always say that you did it. Sometimes the odd result is the most interesting one!
+
 ## What is a scientific model?
 
 A **scientific model** is a **representation** of an object, system or idea. It is built from **data and observations**, and it is simpler than the real thing so we can understand it, explain it or make predictions about it.
@@ -132,6 +206,54 @@ You can **analyse** a model to find the data and trends in it, and then use it t
 3. **Make a prediction:** at a temperature between two measured points, you can read the value from the line. The model predicts that more sugar will dissolve in hot water than in cold water.
 4. **Check the limits:** the model is only based on data between 0 °C and 100 °C. You cannot trust it outside that range.
 
+### Strengths and limits
+
+Every model is good at some things and bad at others. Ask yourself two questions: "What does it show well?" and "What does it leave out or get wrong?"
+
+| Model | Shows well | Leaves out or gets wrong |
+| --- | --- | --- |
+| **A globe** | The shape of Earth, where the countries are | The inside of Earth, clouds, how big it really is |
+| **A plastic model of the heart** | The chambers and the valves | It doesn't beat, and it has no blood |
+| **Balls for particles** | How particles are arranged in a solid, liquid and gas | Real particles aren't hard balls and don't have colours |
+| **A weather app** | The likely weather for the next few days | It's less and less reliable after about a week |
+
+???+ example "Worked examples: judging a model"
+
+    === "1. Follow: a model volcano"
+
+        **Question:** You make a volcano from clay, vinegar and bicarb soda. How good is this model?
+
+        1. **What does it show well?** The shape, and that something comes out of the top and flows down.
+        2. **What does it get wrong?** The "lava" is a cold, bubbly liquid. It's made by a chemical reaction. Real lava is melted rock from deep underground.
+
+        **Answer:** It's good for the shape and the flow, but not for **why** volcanoes erupt.
+
+    === "2. Less help: a map or a globe?"
+
+        **Question:** Which is better for planning a walk to school: a street map or a globe?
+
+        - The street map. It shows the small details that you need. A globe shows the whole Earth, so your street is far too small to see.
+        - The best model depends on the **purpose**.
+
+    === "3. Your turn: a graph of a plant"
+
+        **Question:** A plant was 2 cm tall in week 1, 4 cm in week 2, 6 cm in week 3 and 8 cm in week 4. Use this as a model. How tall will it be in week 6? In week 200?
+
+        **Step 1.** What is the trend?
+
+        ??? success "Check step 1"
+            It grows **2 cm every week**.
+
+        **Step 2.** Predict its height in week 6.
+
+        ??? success "Check step 2"
+            8 + 2 + 2 = **12 cm**
+
+        **Step 3.** What does the model say for week 200? Is this sensible?
+
+        ??? success "Check step 3"
+            2 × 200 = 400 cm, or **4 metres**! That isn't sensible. Plants stop growing. The model works only **near** the data that it was made from.
+
 ### Computer models
 
 A **computer model** uses a set of rules and a lot of data to **simulate** something. The big advantage is that you can **change the variables** and see what happens, without running a real experiment. This is useful when the real thing is too big, too slow, too dangerous or too expensive to test.
@@ -165,11 +287,43 @@ When a model has been tested many times, by many scientists, and keeps working, 
 !!! info "Example: the model of the atom"
     The model of the atom has changed many times as scientists collected new data. Each new model explained everything the old model did, plus something it could not. See [atomic models](../chemistry/atoms-and-elements.md) on the Chemistry pages.
 
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name three types of model that scientists use.
+
+    ??? success "Answer 1"
+        Any three of: **physical**, **diagram**, **mathematical**, **analogy**, **computer**.
+
+2. **Developing.** Find the mean and the range of these results: 8 s, 10 s, 12 s.
+
+    ??? success "Answer 2"
+        Mean: 30 ÷ 3 = **10 s**. Range: 12 − 8 = **4 s**.
+
+3. **Competent.** Explain why scientists use computer models to study climate.
+
+    ??? success "Answer 3"
+        They can't do an experiment on the whole Earth. In a computer model, they can **change one variable**, such as carbon dioxide, and see what might happen over 100 years, quickly and safely.
+
+4. **Proficient.** Two groups measured the same thing. Group A got 14, 15 and 16. Group B got 9, 15 and 21. Which group's data is more reliable? Justify your answer.
+
+    ??? success "Answer 4"
+        **Group A.** Both means are 15, but the range of Group A is only 2, and the range of Group B is 12. A smaller range means that the results agree with each other.
+
+5. **Mastery.** An app asks for your name, birthday, location and contacts so that you can play a free game. Evaluate whether you should agree.
+
+    ??? success "Answer 5"
+        A game doesn't need this data to work, so ask **why** the company wants it. It could sell the data or show you ads, or it could be stolen. The benefit is a free game. The risk is that people learn who you are and where you live, and you can't take it back. It's safer to say no, or to turn off location and contacts.
+
 ## Key words
 
 | Term | Meaning |
 | --- | --- |
 | Data | Information collected from observations and measurements |
+| Mean | The average: add up the values, then divide by how many there are. |
+| Range (of data) | The biggest value take away the smallest value. |
+| Outlier | A result that is far away from all the others. |
 | Data science | Using statistics, scientific methods and computing to find patterns in data |
 | Algorithm | A set of step-by-step instructions that a computer follows |
 | Database | An organised collection of data that you can sort and filter |
