@@ -335,6 +335,46 @@ In a **parallel circuit**, the components are on **separate branches**. There is
 
 <p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
 
+???+ example "Worked examples: will the lamp light up?"
+
+    === "1. Follow: a gap in series"
+
+        **Question:** Two lamps, A and B, are in one loop with a cell. Lamp A breaks. What happens to lamp B?
+
+        1. **Is it series or parallel?** There is one loop, so it's **series**.
+        2. **Follow the path with your finger.** Start at the cell and try to get back to it. You hit a gap at lamp A.
+        3. **Is there another path?** No.
+
+        **Answer:** Lamp B goes out. The circuit isn't complete.
+
+    === "2. Less help: a gap in parallel"
+
+        **Question:** Lamps A and B are on separate branches. Lamp A breaks. What happens to lamp B?
+
+        - The path through A has a gap.
+        - The path through B still goes from the cell and back again.
+
+        **Answer:** Lamp B stays on, just as bright.
+
+    === "3. Your turn: two switches"
+
+        **Question:** A house has a main switch next to the battery. Each lamp is on its own branch, with its own switch. The main switch is **open**. The switch for lamp A is **closed**. Is lamp A on?
+
+        **Step 1.** Trace the path from the battery to lamp A. What do you meet first?
+
+        ??? success "Check step 1"
+            The **main switch**
+
+        **Step 2.** Is it open or closed?
+
+        ??? success "Check step 2"
+            **Open**, so there is a gap.
+
+        **Step 3.** Is lamp A on?
+
+        ??? success "Check step 3"
+            **No.** The main switch cuts off every branch, even if the lamp's own switch is closed.
+
 ## Current, voltage and resistance
 
 ### The big three
@@ -408,7 +448,7 @@ Circuits are hard to picture because you can't see electrons. Analogies help! He
 
     **Actually:** Resistance is useful! It makes heaters and toasters get hot, and resistors protect delicate components.
 
-*Everything from here to the Key words is optional extension content, in the collapsible boxes below. You don't need it for Stage 4 science, but it is here for anyone who wants to go further, especially if you like robotics, Arduino, coding or electronics. (An Arduino is a small, cheap computer board that people use to build robots and gadgets.)*
+*The collapsible boxes below are optional extension content. You don't need it for Stage 4 science, but it is here for anyone who wants to go further, especially if you like robotics, Arduino, coding or electronics. (An Arduino is a small, cheap computer board that people use to build robots and gadgets.)*
 
 ??? extension "Extension: Ohm's law"
 
@@ -584,6 +624,35 @@ Circuits are hard to picture because you can't see electrons. Analogies help! He
         **Wrong idea:** Impedance and resistance are exactly the same.
 
         **Actually:** They're measured in the same unit, but impedance also includes the effects of capacitors and coils in AC circuits.
+
+## Test yourself
+
+The questions get harder as you go. Try each one before you open its answer.
+
+1. **Emerging.** What three things does a circuit need so that current can flow?
+
+    ??? success "Answer 1"
+        An **energy source**, a **complete loop** and **conductors**.
+
+2. **Developing.** Sort these into conductors and insulators: copper, plastic, rubber, aluminium, glass.
+
+    ??? success "Answer 2"
+        **Conductors:** copper, aluminium. **Insulators:** plastic, rubber, glass.
+
+3. **Competent.** Explain why the lights in a house are wired in parallel.
+
+    ??? success "Answer 3"
+        Each light is on its own **branch**. You can turn one off, or one can break, and the others **stay on**. Each one also gets the full voltage, so they are all bright.
+
+4. **Proficient.** You add a second lamp in series to a circuit. Both lamps are now dim. Explain why.
+
+    ??? success "Answer 4"
+        In a series circuit, the lamps **share** the push (voltage) of the battery. Two lamps also resist the current more than one, so less current flows.
+
+5. **Mastery.** A string of 50 old Christmas lights goes dark. Work out how they are wired. Then explain how you could find the broken globe, and how you would design a better string.
+
+    ??? success "Answer 5"
+        One broken globe turned them all off, so they are in **series**. Swap each globe, one at a time, with one that you know works. When the string lights up, you have found the broken one. A better design puts the lights in **parallel**, so that the rest stay on.
 
 ## Key words
 

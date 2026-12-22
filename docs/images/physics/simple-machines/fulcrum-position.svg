@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Move the fulcrum, change the effort</title>
+  <desc id="d">Two levers lifting a 600 N rock. With the fulcrum in the middle the effort is 600 N. With the fulcrum close to the rock the effort is 200 N</desc>
+  <defs>
+    <marker id="arrow-weight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker>
+  </defs>
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Move the fulcrum closer to the load</text>
+  <rect x="40" y="250" width="420" height="14" rx="4" fill="#a1887f" stroke="#4e342e" stroke-width="2"/>
+  <path d="M250.0 264 l-26 46 h52 Z" fill="#ffcc80" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="250" y="334" font-size="17" fill="#1A1A1A" text-anchor="middle">fulcrum</text>
+  <path d="M44 250 q4 -58 36 -58 q34 4 34 58 Z" fill="#b0bec5" stroke="#455a64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="178" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">load 600 N</text>
+  <line x1="444" y1="120" x2="444" y2="244" stroke="#D55E00" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <text x="426" y="140" font-size="19" font-weight="bold" fill="#A84A00" text-anchor="end">effort 600 N</text>
+  <text x="250" y="95" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Fulcrum in the middle</text>
+  <text x="250" y="380" font-size="18" fill="#1A1A1A" text-anchor="middle">Both arms are the same length.</text>
+  <text x="250" y="406" font-size="18" fill="#1A1A1A" text-anchor="middle">No force saved.</text>
+  <rect x="530" y="250" width="420" height="14" rx="4" fill="#a1887f" stroke="#4e342e" stroke-width="2"/>
+  <path d="M635.0 264 l-26 46 h52 Z" fill="#ffcc80" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="635" y="334" font-size="17" fill="#1A1A1A" text-anchor="middle">fulcrum</text>
+  <path d="M534 250 q4 -58 36 -58 q34 4 34 58 Z" fill="#b0bec5" stroke="#455a64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="568" y="178" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">load 600 N</text>
+  <line x1="934" y1="188" x2="934" y2="244" stroke="#D55E00" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <text x="916" y="200" font-size="19" font-weight="bold" fill="#A84A00" text-anchor="end">effort 200 N</text>
+  <text x="740" y="95" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Fulcrum near the rock</text>
+  <text x="740" y="380" font-size="18" fill="#1A1A1A" text-anchor="middle">Your arm is 3 times as long.</text>
+  <text x="740" y="406" font-size="18" fill="#1A1A1A" text-anchor="middle">You need only a third of the force.</text>
+</svg>

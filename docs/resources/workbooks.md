@@ -19,3 +19,12 @@ Print a workbook, or download it and write on it on your device. Each one has:
 | [Mixtures and separating them (PDF)](../files/workbooks/separating-mixtures.pdf) | [Mixtures](../chemistry/mixtures.md) |
 | [Solutions (PDF)](../files/workbooks/solutions.pdf) | [Mixtures](../chemistry/mixtures.md) |
 | [Physical and chemical change (PDF)](../files/workbooks/physical-and-chemical-change.pdf) | [Chemical reactions](../chemistry/chemical-reactions.md) |
+
+## Physics
+
+| Workbook | Goes with |
+| --- | --- |
+| [Forces, gravity and weight (PDF)](../files/workbooks/forces.pdf) | [Forces](../physics/forces.md) |
+| [Magnets and electromagnets (PDF)](../files/workbooks/magnets.pdf) | [Forces](../physics/forces.md) |
+| [Energy transfer and transformation (PDF)](../files/workbooks/energy.pdf) | [Energy](../physics/energy.md) |
+| [Simple machines (PDF)](../files/workbooks/simple-machines.pdf) | [Simple machines](../physics/simple-machines.md) |

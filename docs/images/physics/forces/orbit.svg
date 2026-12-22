@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 495" width="1000" height="495" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Why the Moon and satellites stay in orbit</title>
+  <desc id="d">A ball thrown sideways from a tall tower. Slow lands close, faster lands further, fast enough keeps falling around Earth</desc>
+  <defs>
+    <marker id="arrow-applied" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0072B2"/></marker>
+    <marker id="arrow-weight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker>
+    <marker id="arrow-tension" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker>
+  </defs>
+  <rect width="1000" height="495" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#00695c" text-anchor="middle">Orbit: falling, but always missing</text>
+  <circle cx="300.0" cy="300.0" r="135" fill="#90caf9" stroke="#1565c0" stroke-width="3"/>
+  <text x="300" y="308" font-size="22" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Earth</text>
+  <rect x="293" y="131" width="14" height="36" rx="0" fill="#8d6e63" stroke="#4e342e" stroke-width="2"/>
+  <path d="M308 131 Q360 133 380 192" fill="none" stroke="#555555" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-tension)" stroke-dasharray="7 6"/>
+  <path d="M308 131 Q450 131 434 290" fill="none" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-weight)" stroke-dasharray="7 6"/>
+  <circle cx="300" cy="300" r="169" fill="none" stroke="#009E73" stroke-width="4"/>
+  <circle cx="419.5" cy="419.5" r="9" fill="#009E73" stroke="#004d40" stroke-width="1.5"/>
+  <line x1="413.483" y1="413.483" x2="371.483" y2="371.483" stroke="#0072B2" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-applied)"/>
+  <text x="437.483" y="449.483" font-size="17" font-weight="bold" fill="#0072B2" text-anchor="start">gravity pulls towards Earth</text>
+  <line x1="530" y1="124" x2="570" y2="124" stroke="#555555" stroke-width="5" stroke-linecap="round"/>
+  <text x="585" y="130" font-size="18" fill="#1A1A1A" text-anchor="start">Slow throw: it falls and lands close by.</text>
+  <line x1="530" y1="174" x2="570" y2="174" stroke="#D55E00" stroke-width="5" stroke-linecap="round"/>
+  <text x="585" y="180" font-size="18" fill="#1A1A1A" text-anchor="start">Faster throw: it falls and lands further away.</text>
+  <line x1="530" y1="224" x2="570" y2="224" stroke="#009E73" stroke-width="5" stroke-linecap="round"/>
+  <text x="585" y="230" font-size="18" fill="#1A1A1A" text-anchor="start">Very fast: it falls, but Earth curves away</text>
+  <text x="585" y="256" font-size="18" fill="#1A1A1A" text-anchor="start">just as quickly. It never lands. It is in orbit!</text>
+</svg>

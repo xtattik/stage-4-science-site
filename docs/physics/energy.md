@@ -7,6 +7,11 @@
     - Everything is made of tiny **particles** that are always moving. Hotter things have faster-moving particles (see [States of matter](../chemistry/states-of-matter.md)).
     - Energy comes in different forms, such as light, heat, sound and movement. You may have met this in [Electrical circuits](electrical-circuits.md).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Energy transfer and transformation"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/energy.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What is energy?
 
 **Energy** is the ability to make something change. A rolling ball can knock over a bottle. A hot stove can boil water. The food you eat lets you run, think and grow. In every case, energy is involved.
@@ -124,6 +129,53 @@ You will also hear the word **energy transfer**. A transfer is when energy **mov
 
 <p class="video-caption">🎥 <strong>Energy Transformations</strong> (Next Generation Science; 4:11)</p>
 
+???+ example "Worked examples: energy flow diagrams"
+
+    === "1. Follow: a torch"
+
+        **Question:** Draw a flow diagram of the energy changes in a torch.
+
+        1. **Where is the energy stored at the start?** In the battery: **chemical** energy.
+        2. **What does it change into first?** The battery pushes a current: **electrical** energy.
+        3. **What comes out?** **Light**, and some **heat**.
+        4. **Join them with arrows.** Put the useful form first.
+
+        **Answer:** chemical → electrical → light (+ heat)
+
+    === "2. Less help: a wind turbine"
+
+        **Question:** Draw a flow diagram for a wind turbine.
+
+        - Start: moving air has **kinetic** energy.
+        - The blades turn a generator, which makes **electrical** energy.
+        - Some is wasted as **heat** and **sound**.
+
+        **Answer:** kinetic → electrical (+ heat + sound)
+
+    === "3. Your turn: a slingshot"
+
+        **Question:** You stretch a slingshot and fire a ball straight up. Draw a flow diagram, from your muscles to the top of the ball's flight.
+
+        **Step 1.** Which kind of energy is in your muscles?
+
+        ??? success "Check step 1"
+            **Chemical** (from food)
+
+        **Step 2.** Which kind is in the stretched rubber?
+
+        ??? success "Check step 2"
+            **Elastic** potential energy
+
+        **Step 3.** Which kind does the ball have when it leaves, and when it is at the top?
+
+        ??? success "Check step 3"
+            **Kinetic** as it leaves, then **gravitational** potential at the top
+
+        **Step 4.** Write the whole chain.
+
+        ??? success "Check step 4"
+            **chemical → elastic → kinetic → gravitational**
+
 ### The Sun powers almost everything
 
 Nearly all the energy we use began as **light energy from the Sun**. Plants turn it into chemical energy (photosynthesis, see [Plant systems](../biology/plant-systems.md)). Animals eat the plants (or other animals that ate plants) and release that energy by respiration. Sunlight also heats the oceans, which drives the water cycle and the wind. Coal, oil and gas are the stored energy of ancient plants and animals, so they are really ancient sunlight.
@@ -190,6 +242,13 @@ Convection can't happen in solids, because the particles can't flow.
 
 <p class="video-caption">🎥 <strong>Heat Transfer: Conduction, Convection and Radiation</strong> (Next Generation Science; 3:15)</p>
 
+!!! tip "Picture it: passing a note in class"
+    You want to get a note to a friend on the other side of the room.
+
+    - **Conduction:** you pass it from desk to desk. Nobody leaves their seat.
+    - **Convection:** you get up and **carry** the note over there.
+    - **Radiation:** you **throw** it across the room. Nobody in between needs to help.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Cold flows into things, and "heat rises".
 
@@ -215,6 +274,54 @@ An LED lamp turns more of the electrical energy into light and less into heat, s
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Um04eHOqGlM?rel=0" title="Conservation of Energy (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Conservation of Energy</strong> (FuseSchool; 3:33)</p>
+
+### Drawing the energy: Sankey diagrams
+
+A **Sankey diagram** uses arrows of different **widths**. A wide arrow means a lot of energy, and a thin arrow means a little. Useful energy goes straight ahead, and wasted energy bends away.
+
+<figure markdown="span">
+  ![100 J of electrical energy in. 60 J heat, 30 J kinetic energy of air are useful. 10 J sound is wasted](../images/physics/energy/hair-dryer-sankey.svg)
+  <figcaption>A hair dryer. The three arrows add up to the energy that went in: 60 + 30 + 10 = 100 J.</figcaption>
+</figure>
+
+???+ example "Worked examples: finding the missing energy"
+
+    === "1. Follow: a fan"
+
+        **Question:** A fan uses 50 J of electrical energy. 35 J becomes moving air and 5 J becomes sound. The rest is heat. How much heat is there?
+
+        1. **Remember the rule:** energy in = energy out.
+        2. **Add up what you know:** 35 + 5 = 40 J
+        3. **Subtract from the total:** 50 − 40 = 10 J
+
+        **Answer:** 10 J of heat
+
+    === "2. Less help: an LED lamp"
+
+        **Question:** An LED lamp uses 20 J. It gives out 9 J of light. How much is wasted as heat?
+
+        - 20 − 9 = 11 J
+
+        **Answer:** 11 J
+
+    === "3. Your turn: a kettle"
+
+        **Question:** A kettle uses 2000 J. The water gets 1700 J of heat, and 50 J becomes sound. The rest heats the kettle and the air. How much energy is wasted?
+
+        **Step 1.** How much is useful?
+
+        ??? success "Check step 1"
+            **1700 J**, because we want hot water.
+
+        **Step 2.** How much is wasted altogether?
+
+        ??? success "Check step 2"
+            2000 − 1700 = **300 J**
+
+        **Step 3.** How much of this heats the kettle and the air?
+
+        ??? success "Check step 3"
+            300 − 50 = **250 J**
 
 ??? extension "Extension: efficiency"
 
@@ -281,6 +388,35 @@ Energy and forces are linked. When a force **moves an object through a distance*
 
 A **chain reaction machine** (sometimes called a Rube Goldberg machine) is a long chain of energy transfers: a ball rolls and knocks a domino, the dominoes topple a lever, the lever drops a weight, and so on, until something simple happens at the end, such as ringing a bell. In each step, stored energy becomes movement, which is transferred to the next part. Along the way, some becomes heat and sound at every collision. Next time you see one, try to name the energy forms at each step.
 
+## Test yourself
+
+There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
+
+1. **Emerging.** Name the kind of energy in each one: (a) a moving bus (b) a stretched rubber band (c) a sandwich
+
+    ??? success "Answer 1"
+        (a) **Kinetic** (b) **Elastic** potential (c) **Chemical**
+
+2. **Developing.** Is each one conduction, convection or radiation? (a) a spoon gets hot in soup (b) the Sun warms your face (c) hot air rises above a heater
+
+    ??? success "Answer 2"
+        (a) **Conduction** (b) **Radiation** (c) **Convection**
+
+3. **Competent.** A ball is dropped and bounces. Each bounce is lower than the last. Where does the energy go?
+
+    ??? success "Answer 3"
+        Some of the kinetic energy changes into **heat and sound** at each bounce, and a little heats the air. It isn't destroyed. It spreads out into the ground and the air.
+
+4. **Proficient.** Explain why the Sun's heat can reach us, but the sound of the Sun can't.
+
+    ??? success "Answer 4"
+        Heat travels from the Sun by **radiation**, which doesn't need any particles. Sound needs **particles** to carry it, and space is almost empty.
+
+5. **Mastery.** An inventor says, "Push my wheel once and it will spin forever. It can even charge your phone!" Use the law of conservation of energy to explain why this can't work.
+
+    ??? success "Answer 5"
+        The only energy the wheel has is from the first push. **Friction** and air resistance change some of it into heat every second, so the wheel slows down and stops. Charging a phone takes even more energy out. The wheel can't **make** energy.
+
 ## Key words
 
 | Term | Meaning |
@@ -304,6 +440,7 @@ A **chain reaction machine** (sometimes called a Rube Goldberg machine) is a lon
 | System | The object or group of objects being studied. |
 | Open system | A system where energy can cross the boundary. |
 | Closed system | A system where energy cannot cross the boundary. |
+| Sankey diagram | A diagram that shows energy as arrows. The wider the arrow, the more energy. |
 | Efficiency | How much of the energy put in comes out as useful energy. |
 
 ## Explore more
