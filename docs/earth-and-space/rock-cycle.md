@@ -41,6 +41,9 @@
 
 <p class="video-caption">🎥 <strong>Structure of the Earth</strong> (The Dr. Binocs Show; 3:13)</p>
 
+!!! tip "Try it: how do we know? (extension)"
+    Nobody has been inside the Earth. In the **[Earthquake Lab](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=earth&part=speed){target="_blank" rel="noopener"}**, time waves in different materials, find where a quake happened, then work out [what is inside the Earth](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=earth&part=inside){target="_blank" rel="noopener"} from the waves that arrive on the far side.
+
 ### What is Earth made of?
 
 Everything on Earth is made of **elements** (see [Atoms and elements](../chemistry/atoms-and-elements.md)). Four elements make up about 90% of the whole planet: **iron, oxygen, silicon and magnesium**.
@@ -116,6 +119,9 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kwfNGatxUJI?rel=0" title="Plate Tectonics Explained (MinuteEarth)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Plate Tectonics Explained</strong> (MinuteEarth; 2:37)</p>
+
+!!! tip "Try it: earthquake waves and safer buildings"
+    In the **[Earthquake Lab](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=waves&part=motion){target="_blank" rel="noopener"}**, watch how four kinds of earthquake wave move the ground. Then try to **[protect a house or a skyscraper](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=buildings&part=house){target="_blank" rel="noopener"}** on a shake table.
 
 ### The evidence for plate tectonics
 
