@@ -123,6 +123,9 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 !!! tip "Try it: earthquake waves and safer buildings"
     In the **[Earthquake Lab](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=waves&part=motion){target="_blank" rel="noopener"}**, watch how four kinds of earthquake wave move the ground. Then try to **[protect a house or a skyscraper](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=buildings&part=house){target="_blank" rel="noopener"}** on a shake table.
 
+!!! tip "Try it: move the plates"
+    In the **[Plate Boundary Lab](https://classroom-sims.xtattik.workers.dev/plate-lab/?mode=edges){target="_blank" rel="noopener"}**, use 52 years of real earthquakes to find the edges of the plates. Then **[pull plates apart, push them together and slide them past each other](https://classroom-sims.xtattik.workers.dev/plate-lab/?mode=move){target="_blank" rel="noopener"}**. Can you predict which ones make volcanoes? After that, use the clues to solve **[seven mystery places](https://classroom-sims.xtattik.workers.dev/plate-lab/?mode=mystery){target="_blank" rel="noopener"}**.
+
 ### The evidence for plate tectonics
 
 In 1912, a German scientist called **Alfred Wegener** proposed that all the continents were once joined together in one giant landmass, which we now call **Pangaea**, and have slowly drifted apart. This idea was called **continental drift**. Many scientists did not believe it at first, because Wegener could not explain **how** whole continents could move. Over the next 50 years, more and more evidence was found. By the 1960s it was built into the **theory of plate tectonics**.
