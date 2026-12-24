@@ -34,6 +34,7 @@ These were made for NSW Science classes. They are all free, with no ads and no a
 - ⭐ **[Graphing Lab](https://classroom-sims.xtattik.workers.dev/graphing-lab/){target="_blank" rel="noopener"}**: see why scientists use graphs, learn when to use column, line and scatter graphs and pie charts, choose the right graph for real data, then build your own and check it against the graph checklist. Topic: [Processing](../skills/processing.md).
 - ⭐ **[Circulation Lab](https://classroom-sims.xtattik.workers.dev/circulation-lab/){target="_blank" rel="noopener"}**: travel as a red blood cell through the heart, lungs and body, swapping oxygen and carbon dioxide, then see what clogged arteries, a weak heart and blood pressure problems do to the journey. Topic: [Body systems](../biology/body-systems.md).
 - ⭐ **[Breathing Lab](https://classroom-sims.xtattik.workers.dev/breathing-lab/){target="_blank" rel="noopener"}**: travel as an oxygen molecule from the nose to the alveoli (and a carbon dioxide molecule back out), learning what the epiglottis, cilia and mucus do, then see how asthma, emphysema and bronchitis change breathing. Topic: [Body systems](../biology/body-systems.md).
+- ⭐ **[Mitosis Lab](https://classroom-sims.xtattik.workers.dev/mitosis-lab/){target="_blank" rel="noopener"}**: watch a cell copy its DNA and split into two, order and name the stages, then find out what happens when a step goes wrong. Topic: [Cells](../biology/cells.md).
 
 ## Chemistry
 
