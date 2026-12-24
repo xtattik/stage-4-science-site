@@ -123,6 +123,9 @@ Australia sits in the **middle** of a plate (the Indo-Australian Plate). That is
 !!! tip "Try it: earthquake waves and safer buildings"
     In the **[Earthquake Lab](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=waves&part=motion){target="_blank" rel="noopener"}**, watch how four kinds of earthquake wave move the ground. Then try to **[protect a house or a skyscraper](https://classroom-sims.xtattik.workers.dev/earthquake-lab/?mode=buildings&part=house){target="_blank" rel="noopener"}** on a shake table.
 
+!!! tip "Try it: move the plates"
+    In the **[Plate Boundary Lab](https://classroom-sims.xtattik.workers.dev/plate-lab/?mode=edges){target="_blank" rel="noopener"}**, use 52 years of real earthquakes to find the edges of the plates. Then **[pull plates apart, push them together and slide them past each other](https://classroom-sims.xtattik.workers.dev/plate-lab/?mode=move){target="_blank" rel="noopener"}**. Can you predict which ones make volcanoes? After that, use the clues to solve **[seven mystery places](https://classroom-sims.xtattik.workers.dev/plate-lab/?mode=mystery){target="_blank" rel="noopener"}**.
+
 ### The evidence for plate tectonics
 
 In 1912, a German scientist called **Alfred Wegener** proposed that all the continents were once joined together in one giant landmass, which we now call **Pangaea**, and have slowly drifted apart. This idea was called **continental drift**. Many scientists did not believe it at first, because Wegener could not explain **how** whole continents could move. Over the next 50 years, more and more evidence was found. By the 1960s it was built into the **theory of plate tectonics**.
@@ -428,6 +431,9 @@ Metamorphic rocks are usually harder than the rock they came from, and often hav
 
     **Actually:** If a rock **melts** and then cools, it becomes **igneous**. Metamorphic rocks change while still **solid**.
 
+!!! tip "Try it: rock detective"
+    Can you tell how a rock formed just by looking closely? Work out the story of **[eight mystery rocks](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=read){target="_blank" rel="noopener"}** in the Rock Cycle Lab.
+
 ## The rock cycle
 
 ### How rocks change
@@ -462,6 +468,9 @@ The rock cycle is **very slow**. Most changes take thousands to millions of year
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vp_S3BDiR-I?rel=0" title="The Rock Cycle (Learning Made Fun)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>The Rock Cycle</strong> (Learning Made Fun; 6:40)</p>
+
+!!! tip "Try it: take a rock on a journey"
+    In the **[Rock Cycle Lab](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=explore){target="_blank" rel="noopener"}**, choose a rock, then weather it, bury it, squeeze it, melt it or lift it up. Can you find all 12 arrows of the rock cycle? Next, **[predict and test](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=predict){target="_blank" rel="noopener"}** six ideas, such as what happens to shells when limestone turns into marble. Then plan **[12 journeys](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=missions){target="_blank" rel="noopener"}**: can you turn lava into a slate roof?
 
 ### The chocolate rock cycle
 
