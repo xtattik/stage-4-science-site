@@ -138,6 +138,9 @@ If the net force is **zero**, the forces are balanced. An object that is still s
 !!! tip "Picture it: a tug of war with numbers"
     Imagine that every newton is one person pulling on a rope. Count the people on each side. Take away the pairs that cancel out. The people who are left over are the **net force**, and the rope moves their way.
 
+!!! tip "Try it: Push and Pull Lab"
+    Open the **[Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}** and [push a crate](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=push){target="_blank" rel="noopener"} across ice, tiles and carpet. Can you make it glide at a steady speed? Next, [predict what happens](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=predict){target="_blank" rel="noopener"} when everyone lets go, practise [adding up the forces](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=net){target="_blank" rel="noopener"}, then try to [park the crate](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=park){target="_blank" rel="noopener"}.
+
 ## Drawing and measuring forces
 
 ### Drawing forces
@@ -199,6 +202,9 @@ Friction is probably the most common force you meet in a day.
   ![Close-up of a mountain bike tyre with deep, knobbly tread](../images/physics/forces/tyre-tread.jpg){ width="480" }
   <figcaption>Helpful friction: knobbly tyres grip the ground.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mountain_bike_tyre_tread_maxxis_assegai.jpg">Alextredz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+!!! tip "Try it: what makes friction bigger?"
+    In the [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=friction){target="_blank" rel="noopener"}, pull a crate with a force meter. Change the floor, the weight or the side that is down, **one at a time**, and find out which ones matter. Then [fix five friction problems](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=real){target="_blank" rel="noopener"}.
 
 **Helpful friction:** This is the most-used force in everyday life. Friction between the ground and our feet or tyres lets us walk, cycle and drive. It is also what makes the brakes on most vehicles work. (Maglev trains, which float above the track, mostly brake in a different way.)
 
@@ -716,6 +722,7 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 - 🖥️ PhET: [Friction](https://phet.colorado.edu/en/simulations/friction). Rub surfaces together and watch the particles heat up.
 - 🖥️ PhET: [Gravity Force Lab: Basics](https://phet.colorado.edu/en/simulations/gravity-force-lab-basics). Change the masses and distance to see how the gravitational force changes.
 - 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.
+- 🖥️ Interactive: [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}. Push a crate, measure friction, find the net force and park the crate.
 - 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
 - 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}. Launch shots between planets and watch gravity pull them off course.
