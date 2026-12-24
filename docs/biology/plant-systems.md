@@ -446,6 +446,9 @@ Notice how they're the **reverse** of each other! In the daytime, plants photosy
 - Enough **water**
 - A warm (but not too hot) **temperature**
 
+!!! tip "Try it: Photosynthesis Lab"
+    Open the **[Photosynthesis Lab](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/){target="_blank" rel="noopener"}**. [Go inside a leaf](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/?mode=leaf){target="_blank" rel="noopener"} to find out what it can't do without, then [count the bubbles](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/?mode=pond){target="_blank" rel="noopener"} from pondweed to see what speeds photosynthesis up. [Predict where a leaf stores starch](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/?mode=predict){target="_blank" rel="noopener"}, [balance the air in a sealed jar](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/?mode=jar){target="_blank" rel="noopener"}, and use what you know to [fix a greenhouse](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/?mode=grow){target="_blank" rel="noopener"}.
+
 !!! tip "Try it: Plant Needs Explorer"
     Open the **[Plant Needs Explorer](https://classroom-sims.xtattik.workers.dev/plant-life/){target="_blank" rel="noopener"}**. Choose a plant, such as a Waratah or a sunflower, and a soil, then change the **light**, **water** and **temperature** and watch it grow (or wilt). Grow plants side by side to compare them.
 

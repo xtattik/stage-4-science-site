@@ -414,6 +414,9 @@ Two chemical reactions keep nearly every living thing on Earth alive.
 
     **Actually:** Plants do **both**. They need the energy from respiration too, day and night.
 
+!!! tip "Try it: life in a jar"
+    In the **[Photosynthesis Lab](https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/?mode=jar){target="_blank" rel="noopener"}**, a plant is sealed in a jar. Change the light and find out when photosynthesis is faster than respiration, and when the two are balanced.
+
 You can read more about how plants do this on the [Plant systems](../biology/plant-systems.md) page.
 
 ## Test yourself
