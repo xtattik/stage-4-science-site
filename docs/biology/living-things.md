@@ -66,6 +66,9 @@ To use MRS GREN, ask each question about the thing you are testing. Here it is u
 | **Excretion** | Does it get rid of waste? | Yes, the dog gets rid of waste (urine and faeces). | No, the rock does not excrete waste. |
 | **Nutrition** | Does it take in food or energy? | Yes, the dog needs food and water for energy. | No, the rock does not need food. |
 
+!!! tip "Try it: test 18 things"
+    Open **[Is It Alive?](https://classroom-sims.xtattik.workers.dev/is-it-alive/?mode=test){target="_blank" rel="noopener"}**. Make a first guess, test each thing with MRS GREN, then decide: living, dead or non-living. It starts with a dog and ends with some very strange ones.
+
 ## When MRS GREN goes wrong
 
 MRS GREN works really well for things like dogs and rocks. But scientists have found that it runs into trouble with some things. There are **three big problems**:
@@ -143,11 +146,17 @@ So is a virus alive? It only does **R** (reproduction) from MRS GREN, and it can
 
     **Actually:** Bacteria are living cells. Viruses aren't cells at all. That's also why **antibiotics** (medicines that kill bacteria) don't work on colds or the flu, which are caused by viruses.
 
+!!! tip "Try it: does MRS GREN work?"
+    Which scores higher on MRS GREN: a living seed or a campfire? Make a prediction, then **[look at all the scores](https://classroom-sims.xtattik.workers.dev/is-it-alive/?mode=score){target="_blank" rel="noopener"}**. Can you find a pass mark that sorts everything correctly?
+
 ### So what do we do?
 
 MRS GREN is a useful **starting point**, especially for animals. But because it doesn't always work, scientists use a **simpler, stronger test**. It comes next.
 
 ## A better test: two questions
+
+!!! tip "Try it: build your own rule first"
+    Before you read on, try to **[build a better rule](https://classroom-sims.xtattik.workers.dev/is-it-alive/?mode=rule){target="_blank" rel="noopener"}**. Choose the tests you want, and see which things your rule gets wrong.
 
 ### Is it made of cells, and can it reproduce?
 
@@ -251,6 +260,9 @@ By the two-question test, viruses are **not living things**, because they aren't
 
         ??? success "Check step 3"
             **Non-living.** It passes some of the MRS GREN tests, but it isn't made of cells, can't reproduce and was never alive.
+
+!!! tip "Try it: argue it out"
+    Is a virus alive? What about a robot that builds copies of itself? Choose a side with a partner in **[Argue it out](https://classroom-sims.xtattik.workers.dev/is-it-alive/?mode=debate){target="_blank" rel="noopener"}**, then write your own definition of a living thing.
 
 ## Test yourself
 
