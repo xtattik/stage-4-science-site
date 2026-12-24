@@ -49,11 +49,17 @@ Cells are too small to see with your eyes. A **light microscope** shines light t
 6. Use the **fine focus** to make it sharp.
 7. Now you can turn to a stronger lens. Use only the fine focus from here.
 
+!!! tip "Try it: focus a microscope"
+    Practise before your prac in the **[Microscope Lab](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=start){target="_blank" rel="noopener"}**. Learn the **[parts](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=parts){target="_blank" rel="noopener"}**, then **[focus on a letter e](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=focus){target="_blank" rel="noopener"}** and work up to onion cells. If you crack a slide here, a new one is free.
+
 ### How to make a wet mount slide
 
 1. Put a very **thin** piece of your sample (such as onion skin) on a clean slide.
 2. Add one drop of water, or a **stain** such as iodine. A stain adds colour, so the parts are easier to see. Iodine stains your skin and clothes, so wear gloves and safety glasses.
 3. Touch one edge of the cover slip to the drop. Lower it slowly, like closing a book. This keeps **air bubbles** out.
+
+!!! tip "Try it: make a slide"
+    **[Make a wet mount](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=slide){target="_blank" rel="noopener"}** in the Microscope Lab. Choose the sample, the drop and how to lower the cover slip, then look down the microscope to see how it turned out.
 
 ### How much bigger? Magnification
 
@@ -99,12 +105,18 @@ You look through two lenses, and both of them make the picture bigger. So you **
         ??? success "Check step 3"
             **Less.** It looks bigger, so less of it fits in the circle.
 
+!!! tip "Try it: size it up"
+    In **[Size it up](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=size){target="_blank" rel="noopener"}**, find the total magnification, then work out how long a cell is and how thick a hair is. There is a worked example if you get stuck.
+
 ### Drawing what you see
 
 - Use a **sharp pencil** and clear single lines. Don't shade or colour.
 - Make it big: at least half a page.
 - Draw only what you **see**, and not what you think should be there.
 - Add a **title**, **labels** and the **magnification** (for example, ×100).
+
+!!! tip "Try it: fix the drawing, then go hunting"
+    What should these students **[fix in their drawings](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=drawing){target="_blank" rel="noopener"}**? Then try the **[slide hunt](https://classroom-sims.xtattik.workers.dev/microscope-lab/?mode=hunt){target="_blank" rel="noopener"}**: find a nucleus, a cell wall, a chloroplast and something that swims.
 
 ## Inside a cell: organelles
 
