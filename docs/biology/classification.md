@@ -351,6 +351,9 @@ These keys are written as a numbered table or list of paired statements. Your an
 | 5a | Dry, scaly skin | **Blue-tongue lizard** |
 | 5b | Moist, smooth skin | **Green tree frog** |
 
+!!! tip "Try it: the same key, seven ways"
+    Open the **[Dichotomous Key Lab](https://classroom-sims.xtattik.workers.dev/key-lab/?mode=same){target="_blank" rel="noopener"}**. Identify a bug, then change the layout and watch the same key turn into a table, a nested list, a circle and more. Then **[use a key](https://classroom-sims.xtattik.workers.dev/key-lab/?mode=use){target="_blank" rel="noopener"}** to identify some space critters.
+
 There are a few other types, but these are the most common.
 
 ???+ example "Worked examples: using and making keys"
@@ -409,6 +412,9 @@ There are a few other types, but these are the most common.
 | Is it cute? | People don't agree. | Does it have fur? |
 | Is it asleep? | It changes. | Does it have four legs? |
 
+!!! tip "Try it: good questions"
+    Which question should come first? **[Test some questions](https://classroom-sims.xtattik.workers.dev/key-lab/?mode=ask){target="_blank" rel="noopener"}** and see how each one splits the group.
+
 ### How to build a dichotomous key
 
 Some great help on how to use and build keys can be found at the Nagwa link in [Explore more](#explore-more).
@@ -421,6 +427,9 @@ How you set out your key depends on the type of key you are creating, but they n
   ![A poor question, Is it a kangaroo?, splits eight animals 1 and 7. A good question, Does it have fur?, splits them 4 and 4](../images/biology/classification/good-vs-poor-key-questions.svg)
   <figcaption>Good questions split the group roughly in half.</figcaption>
 </figure>
+
+!!! tip "Try it: build your own key"
+    Choose what to sort (bugs, critters, leaves or lab equipment) and which layout to use, then **[build and test your own key](https://classroom-sims.xtattik.workers.dev/key-lab/?mode=build){target="_blank" rel="noopener"}**. There is a worked example if you get stuck.
 
 ??? extension "Extension: make a digital key"
 
@@ -485,6 +494,8 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 | Dichotomous key | A key that uses a series of questions, each with two answers, to identify an organism. |
 
 ## Explore more
+
+⭐ Interactive: [Dichotomous Key Lab](https://classroom-sims.xtattik.workers.dev/key-lab/){target="_blank" rel="noopener"}. Made for this site. Use one key in seven layouts, then build your own.
 
 Escape rooms: there are several digital escape rooms on dichotomous keys and classification. Some of the puzzles are hard, so it's OK if you get stuck, but writing clues down on a piece of paper will help you solve the puzzles. Also click on things (like the alien images in the dichotomous keys escape room) to find where the puzzles are. If you finish, you should get either a certificate or a code that you can record in a document to prove you escaped successfully.
 
