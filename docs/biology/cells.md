@@ -139,6 +139,9 @@ Cells are like tiny, busy **factories**. But unlike factories that might seem ch
 
 <p class="video-caption">🎥 <strong>Introduction to Cells: The Grand Cell Tour</strong> (Amoeba Sisters, 0:00 to 8:15; about 8 min)</p>
 
+!!! tip "Try it: Cell Explorer"
+    Open the **[Cell Explorer](https://classroom-sims.xtattik.workers.dev/cell-explorer/?mode=explore){target="_blank" rel="noopener"}**. Click each part of an animal or plant cell to find out what it does, then press **See it working** to watch it. Next, try to **[build a cell](https://classroom-sims.xtattik.workers.dev/cell-explorer/?mode=build){target="_blank" rel="noopener"}**. Parts that don't belong bounce out!
+
 ## Animal cells
 
 Animal cells are the building blocks of animals, just like bricks are to a house. They come in a variety of shapes and sizes, and can do specialised jobs depending on the tissue they are found in. However, most animal cells have some standard features in common: a **cell membrane** and the **organelles** you met above (such as a nucleus, mitochondria and ribosomes).
@@ -334,6 +337,9 @@ A specialised cell's **structure** (its shape and parts) helps it do its **funct
 !!! tip "Picture it: players in a sports team"
     A netball team doesn't want seven goal shooters. Each player has a different job, and the team wins because the jobs fit together. A body with only one kind of cell would be like a team of seven goal shooters. Specialised cells let a big living thing do many jobs well at the same time.
 
+!!! tip "Try it: special jobs"
+    In the **[Cell Explorer](https://classroom-sims.xtattik.workers.dev/cell-explorer/?mode=special){target="_blank" rel="noopener"}**, choose the best cell for each job and explain how its shape helps. Then look for clues to work out some **[mystery cells](https://classroom-sims.xtattik.workers.dev/cell-explorer/?mode=mystery){target="_blank" rel="noopener"}**.
+
 **Count the organelles for a clue.** The number of organelles tells you what a cell does.
 
 - Lots of **mitochondria**: the cell needs lots of energy, like a **muscle** cell.
@@ -373,6 +379,9 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
     Some models of mitosis show extra stages. One is **prometaphase**, which fits in between prophase and metaphase. In the last step, the part where the cell pinches in two is called **cytokinesis**. You don't need these for Stage 4, but you may want to add them to your learning.
 
 ## Test yourself
+
+!!! tip "Try it: cell quiz"
+    How well do you know the parts of a cell? Take the **[Cell Explorer quiz](https://classroom-sims.xtattik.workers.dev/cell-explorer/?mode=quiz){target="_blank" rel="noopener"}**. Start by spotting parts by name, then move up to working them out from their jobs. Can you beat your best score?
 
 There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.
 
@@ -441,5 +450,6 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 
 - 🖥️ Interactive: [Animal Cell Tutorial (Sheppard Software)](https://www.sheppardsoftware.com/science/cell/animal/tutorial/). Includes links to a game and a quiz.
 - 🖥️ Interactive: [Plant Cell Tutorial (Sheppard Software)](https://www.sheppardsoftware.com/science/cell/plant/tutorial/). Includes links to a game.
+- ⭐ Interactive: [Cell Explorer](https://classroom-sims.xtattik.workers.dev/cell-explorer/){target="_blank" rel="noopener"}. Made for this site. Explore, build and identify cells, then take the quiz.
 - 🎮 Game: [Cell Viewer Game (Ask A Biologist)](https://askabiologist.asu.edu/cell-viewer-game/). Test your knowledge of different cell types and their organelles.
 - 🎮 Game: [Cell Size Game (Ask A Biologist)](https://askabiologist.asu.edu/cell-size-sim/)
