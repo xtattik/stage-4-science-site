@@ -215,6 +215,9 @@ The stories tell us what people saw. The rocks help to tell us **when** it happe
 
     **Actually:** **Weathering** breaks rock down where it is. **Erosion** carries the pieces away.
 
+!!! tip "Try it: make a storm"
+    On the **[Erosion Table](https://classroom-sims.xtattik.workers.dev/erosion-lab/?mode=table){target="_blank" rel="noopener"}**, change the slope, the rain and the plants on a hill of soil, then watch what washes away. Next, **[predict what will happen](https://classroom-sims.xtattik.workers.dev/erosion-lab/?mode=predict){target="_blank" rel="noopener"}** in five tests, and see if you can [keep the soil out of a creek](https://classroom-sims.xtattik.workers.dev/erosion-lab/?mode=protect){target="_blank" rel="noopener"}.
+
 **Australian examples**
 
 - The **Twelve Apostles** in Victoria are limestone stacks carved out of the cliffs by waves.
@@ -361,6 +364,9 @@ There are **three main types of rock**, grouped by **how they formed**: igneous,
 </figure>
 
 *Think of it like this:* 🥪 Sedimentary rock is like a **stack of sandwiches** squashed under a heavy book. The layers get pressed together, and the bottom layers are the oldest.
+
+!!! tip "Try it: build the layers"
+    In **[Where does it drop?](https://classroom-sims.xtattik.workers.dev/erosion-lab/?mode=river){target="_blank" rel="noopener"}**, slow down a river to drop its pebbles, sand and mud. Then work out what the layers in a sedimentary rock tell you about the water that made them.
 
 **Examples**
 
