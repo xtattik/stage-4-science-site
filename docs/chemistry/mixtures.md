@@ -387,6 +387,9 @@ Imagine a shoebox full of **feathers** and the same shoebox full of **rocks**. S
 
 <p class="video-caption">🎥 <strong>How to Separate Solutions, Mixtures and Emulsions</strong> (FuseSchool; 4:07)</p>
 
+!!! tip "Try it: Separation Lab"
+    Open the **[Separation Lab](https://classroom-sims.xtattik.workers.dev/separation-lab/){target="_blank" rel="noopener"}** and [test each technique](https://classroom-sims.xtattik.workers.dev/separation-lab/?mode=explore){target="_blank" rel="noopener"}. Predict which jars it can separate, and which it can't. Turn on **Particles** to see why filter paper catches sand but not dissolved salt.
+
 ### Sieving
 
 **Property used:** Particle size
@@ -636,6 +639,9 @@ Real mixtures often have more than two parts. Take them out **one at a time**. E
 
         ??? success "Check step 3"
             A **separating funnel**. Let the water out of the bottom, then close the tap.
+
+!!! tip "Try it: does the order matter?"
+    In the **[Separation Lab](https://classroom-sims.xtattik.workers.dev/separation-lab/?mode=order){target="_blank" rel="noopener"}**, compare plans that use the same steps in a different order. Then try the [missions](https://classroom-sims.xtattik.workers.dev/separation-lab/?mode=missions){target="_blank" rel="noopener"}: choose every step yourself to separate mixtures with up to five parts. Watch out, because one step can spoil the next one. When you finish, copy the flow chart of your method into your book.
 
 ### How Aboriginal and Torres Strait Islander Peoples separate mixtures
 
