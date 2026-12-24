@@ -258,6 +258,12 @@ The same idea applies to anything moving through a **fluid**. A fluid is a liqui
 
 <p class="video-caption">🎥 <strong>Terminal Velocity and Air Resistance</strong> (Next Generation Science; 2:29)</p>
 
+??? extension "Go further: jump out of a plane and push a row of crates"
+    These two activities use ideas you'll meet again in Years 9 to 12. The maths is only adding, subtracting and sharing.
+
+    - **[Skydiver](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=skydiver){target="_blank" rel="noopener"}:** jump, change your body shape and open the parachute. Watch weight, air resistance and the net force the whole way down.
+    - **[Crates in a row](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=crates){target="_blank" rel="noopener"}:** push one crate, and the whole row moves. How big is the force on each crate?
+
 ### Tension
 
 **Tension** is the pulling force along a stretched rope, string or cable. Imagine a rubber band. When you stretch it, there is tension in it.
@@ -722,7 +728,7 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 - 🖥️ PhET: [Friction](https://phet.colorado.edu/en/simulations/friction). Rub surfaces together and watch the particles heat up.
 - 🖥️ PhET: [Gravity Force Lab: Basics](https://phet.colorado.edu/en/simulations/gravity-force-lab-basics). Change the masses and distance to see how the gravitational force changes.
 - 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.
-- 🖥️ Interactive: [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}. Push a crate, measure friction, find the net force and park the crate.
+- 🖥️ Interactive: [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}. Push a crate, measure friction, find the net force and park the crate. Extension: crates in a row and a skydiver.
 - 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
 - 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}. Launch shots between planets and watch gravity pull them off course.
