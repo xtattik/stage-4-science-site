@@ -422,6 +422,9 @@ Metamorphic rocks are usually harder than the rock they came from, and often hav
 
     **Actually:** If a rock **melts** and then cools, it becomes **igneous**. Metamorphic rocks change while still **solid**.
 
+!!! tip "Try it: rock detective"
+    Can you tell how a rock formed just by looking closely? Work out the story of **[eight mystery rocks](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=read){target="_blank" rel="noopener"}** in the Rock Cycle Lab.
+
 ## The rock cycle
 
 ### How rocks change
@@ -456,6 +459,9 @@ The rock cycle is **very slow**. Most changes take thousands to millions of year
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vp_S3BDiR-I?rel=0" title="The Rock Cycle (Learning Made Fun)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>The Rock Cycle</strong> (Learning Made Fun; 6:40)</p>
+
+!!! tip "Try it: take a rock on a journey"
+    In the **[Rock Cycle Lab](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=explore){target="_blank" rel="noopener"}**, choose a rock, then weather it, bury it, squeeze it, melt it or lift it up. Can you find all 12 arrows of the rock cycle? Next, **[predict and test](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=predict){target="_blank" rel="noopener"}** six ideas, such as what happens to shells when limestone turns into marble. Then plan **[12 journeys](https://classroom-sims.xtattik.workers.dev/rock-cycle/?mode=missions){target="_blank" rel="noopener"}**: can you turn lava into a slate roof?
 
 ### The chocolate rock cycle
 
