@@ -374,6 +374,11 @@ Mitosis is super important because it allows our bodies to grow from a tiny one-
   <figcaption>Real cells dividing: onion root tip cells, stained so the chromosomes show up dark. Can you spot cells at different stages?<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Onion_root_mitosis.jpg">staticd</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: Mitosis Lab"
+    In the **[Mitosis Lab](https://classroom-sims.xtattik.workers.dev/mitosis-lab/?mode=start){target="_blank" rel="noopener"}**, watch one cell become two. Follow each coloured chromosome, and switch the labels and explanations on or off.
+
+    When you know the stages, **[put them in order](https://classroom-sims.xtattik.workers.dev/mitosis-lab/?mode=order){target="_blank" rel="noopener"}** or **[name the stage](https://classroom-sims.xtattik.workers.dev/mitosis-lab/?mode=name){target="_blank" rel="noopener"}** from pictures, clues and a drawing of an onion root slide.
+
 ??? extension "Extension: more stages of mitosis"
 
     Some models of mitosis show extra stages. One is **prometaphase**, which fits in between prophase and metaphase. In the last step, the part where the cell pinches in two is called **cytokinesis**. You don't need these for Stage 4, but you may want to add them to your learning.
