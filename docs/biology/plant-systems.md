@@ -175,6 +175,9 @@ If you stand a stick of **celery** (or a white flower) in water with food colour
 
 If a full ring of bark is stripped from around a tree trunk, the **phloem** is cut. Food made in the leaves can no longer reach the roots. The roots slowly starve, and the whole tree dies, even though the xylem (and the water supply) is still fine.
 
+!!! tip "Try it: Plant Transport Lab"
+    Open the **[Plant Transport Lab](https://classroom-sims.xtattik.workers.dev/plant-transport/){target="_blank" rel="noopener"}**. [Follow the dye](https://classroom-sims.xtattik.workers.dev/plant-transport/?mode=follow){target="_blank" rel="noopener"} to see which tubes carry water and which carry sugar, then [build each tube](https://classroom-sims.xtattik.workers.dev/plant-transport/?mode=tubes){target="_blank" rel="noopener"} yourself. Next, [predict what happens](https://classroom-sims.xtattik.workers.dev/plant-transport/?mode=predict){target="_blank" rel="noopener"} when a tree loses a ring of bark, and use evidence to work out what is wrong with [six sick plants](https://classroom-sims.xtattik.workers.dev/plant-transport/?mode=doctor){target="_blank" rel="noopener"}.
+
 ### Transpiration
 
 How does water get all the way from the roots to the top of a tall tree, with no heart to pump it?
@@ -202,6 +205,10 @@ A big tree can move **hundreds of litres** of water a day this way. Transpiratio
     **Wrong idea:** Plants have a heart that pumps water up.
 
     **Actually:** There's no pump! Water is **pulled** up by transpiration from the leaves.
+
+??? extension "Extension: test what pulls the water up"
+
+    In the [Plant Transport Lab](https://classroom-sims.xtattik.workers.dev/plant-transport/?mode=pull){target="_blank" rel="noopener"}, measure how fast a leafy shoot drinks. Change the light, wind, temperature or dampness of the air **one at a time**, and find out what makes water move faster.
 
 ### Plants and animals compared
 
