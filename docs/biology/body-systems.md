@@ -302,6 +302,9 @@ Some organs help digestion without food passing through them:
 
 The whole journey from mouth to toilet usually takes about **1 to 3 days**.
 
+!!! tip "Try it: Digestion Lab"
+    Open the **[Digestion Lab](https://classroom-sims.xtattik.workers.dev/digestion-lab/){target="_blank" rel="noopener"}**. Find the organs, then follow a sandwich from your mouth to the toilet and choose what your body does at each stop. Next, find out [where each food goes](https://classroom-sims.xtattik.workers.dev/digestion-lab/?mode=track){target="_blank" rel="noopener"}, and use evidence to solve the [mystery patients](https://classroom-sims.xtattik.workers.dev/digestion-lab/?mode=patients){target="_blank" rel="noopener"}. Last, plan and judge a [model digestive system](https://classroom-sims.xtattik.workers.dev/digestion-lab/?mode=model){target="_blank" rel="noopener"} that you could make in class.
+
 ## The excretory system
 
 ### Getting rid of waste
