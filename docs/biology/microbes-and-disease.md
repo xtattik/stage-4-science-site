@@ -127,6 +127,9 @@ That's why leaving food out on a warm day is risky. A few bacteria can quickly b
   <figcaption>Binary fission: the number of bacteria doubles every 20 minutes.</figcaption>
 </figure>
 
+!!! tip "Try it: Microbe Lab, grow them"
+    Open **[Grow them](https://classroom-sims.xtattik.workers.dev/microbe-lab/?mode=grow){target="_blank" rel="noopener"}** in the Microbe Lab. Make 100 bacteria pass 1 million in 6 hours, then find out how to stop them. Can you get a virus to multiply?
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ORB866QSGv8?rel=0" title="Bacteria (Updated) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Bacteria (Updated)</strong> (Amoeba Sisters; 7:30)</p>
@@ -443,6 +446,9 @@ A **vector** is a living thing that **carries a pathogen** from one host to anot
     **Wrong idea:** Mosquitoes make the disease.
 
     **Actually:** Mosquitoes are **vectors**: they carry the pathogen. The pathogen (a virus or protist) causes the disease.
+
+!!! tip "Try it: Microbe Lab, follow the germs"
+    Open **[Follow the germs](https://classroom-sims.xtattik.workers.dev/microbe-lab/?mode=spread){target="_blank" rel="noopener"}**. Watch four diseases move around a school, work out how each one travels, and choose the protection that blocks its path. Then use evidence to trace five outbreaks in the **[Outbreak detective](https://classroom-sims.xtattik.workers.dev/microbe-lab/?mode=detective){target="_blank" rel="noopener"}**.
 
 !!! tip "Try it: Disease Spread Simulator"
     Open the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**. Pick a disease, such as measles or COVID-19, and watch it spread through a town. Then turn on masks, distancing or vaccination and see how much they slow it down.
