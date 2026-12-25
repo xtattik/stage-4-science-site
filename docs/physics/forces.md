@@ -475,6 +475,9 @@ When a scientist says "weight", they mean this force in newtons. In everyday lif
 
 <p class="video-caption">🎥 <strong>Introduction to Gravity: Gravity, Weight and Mass</strong> (FreeSchool; 4:41)</p>
 
+!!! tip "Try it: Gravity Lab"
+    In the **[Gravity Lab](https://classroom-sims.xtattik.workers.dev/gravity-lab/){target="_blank" rel="noopener"}**, weigh a bag of rice [on ten different worlds](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=weigh){target="_blank" rel="noopener"}, then [drop things and jump](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=move){target="_blank" rel="noopener"} on them. You can also practise [weight sums](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=sums){target="_blank" rel="noopener"}.
+
 !!! tip "Try it: Gravity Wars"
     Use **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}** as a gravity explorer. Choose a launch angle and speed, and watch how the pull of each planet bends the shot's path. Which planets pull hardest? What happens when the shot passes close to a planet?
 
@@ -498,6 +501,9 @@ So two things keep the Moon in orbit:
     **Wrong idea:** Astronauts float because there is no gravity in space.
 
     **Actually:** At the International Space Station, gravity is about **90%** as strong as on the ground. The station and the astronauts are all **falling around Earth together**, so they float inside it.
+
+!!! tip "Try it: make an orbit"
+    [Throw a ball from a very tall tower](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=orbit){target="_blank" rel="noopener"}. How fast must it go so that it never lands? What happens if you switch gravity off?
 
 #### What makes gravity stronger or weaker?
 
@@ -527,11 +533,6 @@ The **electrostatic force** is the part of the electromagnetic force that deals 
   <figcaption>Opposite charges attract; like charges repel.</figcaption>
 </figure>
 
-**Everyday examples**
-
-- **Static electricity:** When you rub a balloon on your hair, electrons move from your hair to the balloon. Your hair becomes positively charged and the balloon becomes negatively charged. They attract each other. That's why the balloon sticks to your hair, and why your hair might stand up.
-- **Electric shocks:** You might get a tiny shock when you touch a metal doorknob after walking on carpet. That's static electricity building up and then discharging.
-
 **What makes it stronger or weaker?** More **charge** makes the force stronger. More **distance** makes it weaker. Hold a rubbed balloon near small bits of paper. They jump up when it's close, but nothing happens when it's far away.
 
 | | Gravity | Electrostatic force |
@@ -544,8 +545,101 @@ The **electrostatic force** is the part of the electromagnetic force that deals 
 
 In a nutshell, the electrostatic force is the force between charged objects. Like charges repel, and opposite charges attract.
 
-!!! tip "Try it: three forces that don't touch"
-    [Test a rubbed balloon, a magnet and the Earth](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=others){target="_blank" rel="noopener"} on the same three things. Which force only pulls?
+#### Static electricity
+
+**Neutral objects**
+
+Most objects have the **same number** of protons (+) and electrons (−). The charges cancel out, so the object is **neutral** (it has no overall charge).
+
+**Charging by rubbing**
+
+Protons are locked tightly in the nucleus, but **electrons** on the outside can be **rubbed off** one object and onto another.
+
+- The object that **gains** electrons has extra negative charge, so it becomes **negatively charged (−)**.
+- The object that **loses** electrons has more protons than electrons, so it becomes **positively charged (+)**.
+
+For example, rub a balloon on your hair. Electrons move from your hair onto the balloon. The balloon becomes negative, and your hair becomes positive.
+
+<figure markdown="span">
+  ![Before rubbing, a balloon and hair each have equal plus and minus charges. After rubbing, the balloon has extra minus charges and the hair has extra plus charges](../images/physics/electricity/charging-by-rubbing.svg)
+  <figcaption>Rubbing moves electrons from your hair onto the balloon.</figcaption>
+</figure>
+
+*Think of it like this:* 🏷️ Electrons are like **stickers** that can be rubbed off one thing and end up stuck on another. Whoever ends up with extra stickers is negative. Whoever lost stickers is positive.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Positive charges move when you rub things.
+
+    **Actually:** Only **electrons** (negative) move. An object becomes positive by **losing** electrons, not by gaining protons.
+
+This build-up of charge that stays in one place is called **static electricity**. *Static* means "not moving".
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Static electricity is a different kind of electricity.
+
+    **Actually:** It's the same charges. They are just **sitting still** instead of flowing.
+
+**Static electricity in action**
+
+- 🎈 A rubbed balloon **sticks to a wall**. Its negative charge pushes the wall's electrons back a little. That leaves the wall's positive charges closer to the balloon, so the pull wins.
+- 💇 Your hair **stands on end** after you take off a woolly jumper or bounce on a trampoline. Each hair has the same charge, so the hairs repel each other.
+- ⚡ You get a small **zap** when you touch a car door or metal handle. The built-up charge jumps across all at once.
+
+<div class="figure-row" markdown>
+
+<figure markdown="span">
+  ![A rubbed red balloon held near someone's hair, with strands of hair lifting up towards it](../images/physics/forces/balloon-hair-static.jpg)
+  <figcaption>A charged balloon pulls hair towards it<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Attractive-electric-force-between-hair-and-balloon.jpg">MikeRun</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A man touching a Van de Graaff generator, his long hair standing out from his head](../images/physics/electricity/van-de-graaff-hair.jpg)
+  <figcaption>Same charge on every hair, so they all repel<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Muller_Van_de_Graaff_generator_demonstration.jpg">Drbaker171</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+</div>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yc2-363MIQs?rel=0" title="The science of static electricity (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The science of static electricity</strong> (TED-Ed; 3:39)</p>
+
+#### Discharge and lightning
+
+When enough charge builds up, it can suddenly jump to another object to balance out. This is called a **discharge**. You might see a tiny **spark** or hear a crackle.
+
+**Lightning: static on a giant scale**
+
+- Inside storm clouds, ice and water droplets crash into each other, rubbing electrons around.
+- The bottom of the cloud builds up a huge **negative** charge.
+- When the charge gets big enough, it jumps to the ground (or another cloud) as a giant spark. That is **lightning**!
+- Lightning heats the air so fast that the air expands with a boom. That is **thunder**.
+
+<figure markdown="span">
+  ![Several bright lightning bolts against a dark night sky](../images/chemistry/states-of-matter/lightning.jpg){ width="520" }
+  <figcaption>Lightning: a giant discharge of static electricity.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg">C. Clark, NOAA</a>, public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Lightning never strikes the same place twice.
+
+    **Actually:** It often does! Tall buildings like the Sydney Tower are struck many times a year.
+
+**Staying safe**
+
+- In a storm, go indoors or into a car. Stay away from tall trees, open fields and water.
+- **Lightning rods** on tall buildings give lightning a safe path to the ground.
+- Fuel trucks are **earthed** (connected to the ground by a wire) so a static spark doesn't set off the fuel.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqXnN_FQfrc?rel=0" title="What Causes Lightning? (NOAA SciJinks)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Causes Lightning?</strong> (NOAA SciJinks; 2:46)</p>
+
+!!! tip "Try it: Static Electricity Lab"
+    In the **[Static Electricity Lab](https://classroom-sims.xtattik.workers.dev/static-lab/){target="_blank" rel="noopener"}**, rub things together and [count the electrons that move](https://classroom-sims.xtattik.workers.dev/static-lab/?mode=rub){target="_blank" rel="noopener"}. Then find out [why a balloon sticks to a wall](https://classroom-sims.xtattik.workers.dev/static-lab/?mode=wall){target="_blank" rel="noopener"}, and [build up a spark](https://classroom-sims.xtattik.workers.dev/static-lab/?mode=zap){target="_blank" rel="noopener"}.
+
+#### Comparing the three forces
+
+Gravity, magnetic force and electrostatic force all work without touching. [Test a rubbed balloon, a magnet and the Earth](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=compare){target="_blank" rel="noopener"} on the same three things. Which force only pulls?
 
 ### Magnetic force
 
@@ -585,8 +679,8 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
   <figcaption>A compass shows the direction of a magnetic field.</figcaption>
 </figure>
 
-!!! tip "Try it: Magnets and Fields Lab"
-    In the **[Magnets and Fields Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}**, find the [push and pull rule](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=magnets){target="_blank" rel="noopener"}, then [map a magnetic field](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=field){target="_blank" rel="noopener"} with a compass and iron filings. Can you find a [hidden magnet](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=field&part=4){target="_blank" rel="noopener"} with only a few compasses?
+!!! tip "Try it: Magnetic Forces Lab"
+    In the **[Magnetic Forces Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}**, find the [push and pull rule](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=magnets){target="_blank" rel="noopener"}, then [map a magnetic field](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=field){target="_blank" rel="noopener"} with a compass and iron filings. Can you find a [hidden magnet](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=field&part=4){target="_blank" rel="noopener"} with only a few compasses?
 
     Then use what you know to steer a puck through the **[magnetic maze](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=maze){target="_blank" rel="noopener"}**.
 
@@ -726,6 +820,9 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 | Electromagnet | A magnet made by passing an electric current through a coil of wire, usually around an iron core. |
 | Electromagnetic force | The force between electric charges and between magnets. It has two parts, electrostatic and magnetic. |
 | Electrostatic force | The force between electric charges that are not moving. |
+| Static electricity | A build-up of charge that stays in one place. |
+| Neutral | Having the same amount of positive and negative charge, so there is no overall charge. |
+| Discharge | When built-up charge suddenly jumps to another object, such as a spark or lightning. |
 | Magnetic force | The force between magnets, and between magnets and magnetic materials. |
 | Magnetic domain | A tiny region inside a magnetic material that acts like a tiny magnet. |
 | Magnetic field line | A line that shows the direction of the magnetic force around a magnet. |
@@ -742,5 +839,7 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 - 🖥️ Interactive: [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}. Push a crate, measure friction, find the net force and park the crate. Extension: crates in a row and a skydiver.
 - 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
-- 🖥️ Interactive: [Magnets and Fields Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}. Map magnetic fields, build an electromagnet and beat the magnetic maze.
+- 🖥️ Interactive: [Static Electricity Lab](https://classroom-sims.xtattik.workers.dev/static-lab/){target="_blank" rel="noopener"}. Rub things together, test mystery objects and make a spark.
+- 🖥️ Interactive: [Gravity Lab](https://classroom-sims.xtattik.workers.dev/gravity-lab/){target="_blank" rel="noopener"}. Weigh things on ten worlds, jump on other planets and make an orbit.
+- 🖥️ Interactive: [Magnetic Forces Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}. Map magnetic fields, build an electromagnet and beat the magnetic maze.
 - 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}. Launch shots between planets and watch gravity pull them off course.
