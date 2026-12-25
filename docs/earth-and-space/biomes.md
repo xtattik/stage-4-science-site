@@ -331,6 +331,9 @@ In real life, most animals eat (and are eaten by) more than one thing, so food c
   <figcaption>An Australian food web.</figcaption>
 </figure>
 
+!!! tip "Try it: draw a food web"
+    Open the **[Food Web Lab](https://classroom-sims.xtattik.workers.dev/food-web/?mode=draw){target="_blank" rel="noopener"}**. Use the clues to draw the arrows, find the level of each animal, then fix five webs that have mistakes in them.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** The arrows in a food chain point to what an animal eats.
 
