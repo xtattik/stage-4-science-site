@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">Electric current flowing in a simple circuit (animated)</title>
-  <desc id="d">Animated. A cell connected by copper wire in a complete loop to a lamp. Blue dots representing electrons move steadily around the loop, and the lamp glows.</desc>
-  <defs><style>@keyframes flow{to{stroke-dashoffset:-30}}.e{fill:none;stroke:#1565c0;stroke-width:6;stroke-linecap:round;stroke-dasharray:0.1 30;animation:flow .9s linear infinite}@keyframes glow{0%,100%{opacity:.75}50%{opacity:1}}.g{animation:glow 1.2s ease-in-out infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+  <desc id="d">Animated. A cell connected by copper wire in a complete loop to a lamp. Blue dots representing electrons leave the negative end of the cell and move steadily around the loop to the positive end, and the lamp glows.</desc>
+  <defs><style>@keyframes flow{to{stroke-dashoffset:30}}.e{fill:none;stroke:#1565c0;stroke-width:6;stroke-linecap:round;stroke-dasharray:0.1 30;animation:flow .9s linear infinite}@keyframes glow{0%,100%{opacity:.75}50%{opacity:1}}.g{animation:glow 1.2s ease-in-out infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
   <rect width="800" height="400" rx="16" fill="#fafafa"/>
 <text x="400" y="34" font-size="21" font-weight="700" fill="#00695c" text-anchor="middle">Current: charge flowing around a complete loop</text>
   <path d="M200 120H600V340H200z" fill="none" stroke="#b87333" stroke-width="10" stroke-linejoin="round"/>

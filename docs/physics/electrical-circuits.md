@@ -288,6 +288,9 @@ In a **parallel circuit**, the components are on **separate branches**. There is
         ??? success "Check step 3"
             **No.** The main switch cuts off every branch, even if the lamp's own switch is closed.
 
+!!! tip "Try it: Circuit Lab"
+    Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/circuit-lab/){target="_blank" rel="noopener"}**, then **[fix five circuits that won’t light](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=light){target="_blank" rel="noopener"}**. After that, **[add lamps in series and in parallel](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=add){target="_blank" rel="noopener"}** and predict which ones get dimmer. The later activities use meters, and you'll do more of that in Stage 5.
+
 ## Current, voltage and resistance
 
 ### The big three
