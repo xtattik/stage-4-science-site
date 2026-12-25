@@ -68,6 +68,10 @@ A **nebula** is a giant cloud of gas and dust in space. Gravity pulls clumps of 
 
 For most of its life, a star steadily fuses hydrogen. Our Sun is about halfway through its life of roughly 10 billion years.
 
+**Bigger stars live shorter lives.** A star with 15 times the Sun's mass lasts only about 10 million years. It has more fuel, but it uses it up much faster.
+
+*Think of it like this:* 🚛 A road train has a much bigger fuel tank than a small hybrid car, but it burns through its fuel far faster.
+
 ### 3. Death
 
 | Sun-like star | Massive star (much bigger than the Sun) |
@@ -83,6 +87,9 @@ For most of its life, a star steadily fuses hydrogen. Our Sun is about halfway t
     **Wrong idea:** The Sun will explode as a supernova.
 
     **Actually:** The Sun is not massive enough. It will become a red giant and then a white dwarf, in about 5 billion years.
+
+!!! tip "Try it: make a star"
+    In the **[Star Life Lab](https://classroom-sims.xtattik.workers.dev/star-life/?mode=make){target="_blank" rel="noopener"}**, make three stars with different masses. Predict how each one will end, then watch its whole life. After that, [put a photo of the sky in order](https://classroom-sims.xtattik.workers.dev/star-life/?mode=photo){target="_blank" rel="noopener"} to work out both life stories yourself.
 
 ### Supernovae
 
@@ -112,6 +119,9 @@ A **black hole** forms when a huge amount of mass is crushed into a tiny space. 
     **Wrong idea:** Black holes suck everything in like a vacuum cleaner.
 
     **Actually:** A black hole's gravity is only overwhelming when you get very close. If the Sun were replaced by a black hole of the same mass, Earth would keep orbiting just the same (though it would get very cold!).
+
+!!! tip "Try it: shine a torch near a black hole"
+    [Move closer and closer to a black hole](https://classroom-sims.xtattik.workers.dev/star-life/?mode=hole&part=2){target="_blank" rel="noopener"} with a lamp that shines in every direction. How much of the light gets away at each distance?
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kOEDG3j1bjs?rel=0" title="Black Holes 101 (National Geographic)" loading="lazy" allowfullscreen></iframe></div>
 
