@@ -590,6 +590,11 @@ The pure liquid you collect is called the **distillate**.
 
     **Actually:** Use **pencil**. Pen ink would run up the paper and mix with your results!
 
+!!! tip "Try it: Chromatography Lab"
+    Missed the prac, or want more practice? In the **[Chromatography Lab](https://classroom-sims.xtattik.workers.dev/chromatography-lab/){target="_blank" rel="noopener"}**, [set up your own strip](https://classroom-sims.xtattik.workers.dev/chromatography-lab/?mode=setup){target="_blank" rel="noopener"}, then [find the dyes hiding in black pens, coloured pens and Smarties](https://classroom-sims.xtattik.workers.dev/chromatography-lab/?mode=prac){target="_blank" rel="noopener"}. You can print your results.
+
+    Next, work out [why some dyes travel further](https://classroom-sims.xtattik.workers.dev/chromatography-lab/?mode=why){target="_blank" rel="noopener"}, and [use a strip to find out whose pen wrote a letter](https://classroom-sims.xtattik.workers.dev/chromatography-lab/?mode=case){target="_blank" rel="noopener"}.
+
 ### Separating a mixture with three parts
 
 Real mixtures often have more than two parts. Take them out **one at a time**. Each time, look for a property that only **one** part has.
