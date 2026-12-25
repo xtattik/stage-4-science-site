@@ -60,6 +60,9 @@ Together these decide which **plants** can grow. And because animals depend on p
 | **Mild** | Temperate grassland | Temperate forest / woodland | Temperate rainforest |
 | **Cold** | Tundra | Taiga (coniferous forest) | – |
 
+!!! tip "Try it: grow a biome"
+    In the **[Biomes and Habitats Lab](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=grow){target="_blank" rel="noopener"}**, choose a temperature and an amount of rain, plant eight kinds of seed and see which ones survive. The lab splits "cold" into cold and freezing, so you can see where trees stop growing. Then [read real climate graphs](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=climate){target="_blank" rel="noopener"} and work out which plants grow in each town.
+
 <figure markdown="span">
   ![World map coloured by biome: rainforest, savanna, desert, grassland, temperate forest, taiga and tundra, with a key](../images/earth-and-space/biomes/world-biomes-map.png)
   <figcaption>The world's biomes.<br><span class="credit">Map: <a href="https://commons.wikimedia.org/wiki/File:Vegetation.png">Ville Koistinen</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
@@ -193,6 +196,9 @@ Freshwater biomes have very little salt. They include:
   <figcaption>A coral outcrop on Flynn Reef, part of the Great Barrier Reef.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg">Toby Hudson</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: survey a rocky shore"
+    [Lay hoops on a rocky shore](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=shore){target="_blank" rel="noopener"} at four heights and count what is inside. Which animals can cope with long, dry hours? Use your results to write a short report.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Coral is a plant (or a rock).
 
@@ -245,6 +251,9 @@ An **adaptation** is a feature that helps a living thing **survive and reproduce
 
 <p class="video-caption">🎥 <strong>How Adaptation in Animals Works</strong> (The Dr. Binocs Show; 6:54)</p>
 
+!!! tip "Try it: find a safe spot"
+    [Plan a day](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=spot){target="_blank" rel="noopener"} for a hopping mouse, a koala and a mountain pygmy-possum. Move each one around its habitat so it doesn't get too hot, too cold or too thirsty. Which type of adaptation are you using?
+
 ### Adaptations by biome
 
 | Biome | Challenge | Adaptations |
@@ -292,6 +301,9 @@ An **adaptation** is a feature that helps a living thing **survive and reproduce
 
         ??? success "Check step 3"
             It reaches into thin tunnels, **so** the echidna can eat ants and termites.
+
+!!! tip "Try it: the wrong place"
+    What would happen to an Arctic fox in Alice Springs? [Swap their homes](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=swap){target="_blank" rel="noopener"}, predict what goes wrong first, then choose the feature that would help. After that, use the clues to work out [where six mystery creatures live](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=mystery){target="_blank" rel="noopener"}.
 
 ### Fire-adapted Australia
 

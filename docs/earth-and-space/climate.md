@@ -165,6 +165,9 @@ A **climate graph** shows two things at once. The **bars** show rainfall. The **
         ??? success "Check step 3"
             The **tropical north**
 
+!!! tip "Try it: which town is it?"
+    [Read real climate graphs](https://classroom-sims.xtattik.workers.dev/biome-lab/?mode=climate){target="_blank" rel="noopener"} and match each town to the plants that grow there. Then compare two hot, wet towns. Why does one have rainforest and the other doesn't?
+
 ### Climate drivers: El Niño and La Niña
 
 Changes in the temperature of the **Pacific Ocean** have a huge effect on Australia's rainfall:
