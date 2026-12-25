@@ -52,6 +52,9 @@ Memory trick: "**M**y **V**ery **E**xcellent **M**other **J**ust **S**erved **U*
   <figcaption>The Solar System. Planet sizes are roughly right compared with each other, but the distances are far too short!</figcaption>
 </figure>
 
+!!! tip "Try it: walk the Solar System"
+    In the **[Solar System Scale Walk](https://classroom-sims.xtattik.workers.dev/scale-walk/){target="_blank" rel="noopener"}**, the Sun is a basketball at a school gate. [Guess where the planets go](https://classroom-sims.xtattik.workers.dev/scale-walk/?mode=guess){target="_blank" rel="noopener"}, then [walk past them](https://classroom-sims.xtattik.workers.dev/scale-walk/?mode=walk){target="_blank" rel="noopener"} and count your steps. After that, find out why [no page can show the real sizes and distances together](https://classroom-sims.xtattik.workers.dev/scale-walk/?mode=page){target="_blank" rel="noopener"}.
+
 !!! tip "Try it: The Scale of the Universe"
     Open **[The Scale of the Universe 2](https://htwins.net/scale2/){target="_blank" rel="noopener"}** and zoom out from Earth. How many Earths fit across Jupiter? Across the Sun? Keep going to see where the Solar System sits among the stars.
 
@@ -349,6 +352,9 @@ The Sun-centred model explains more, and it's **simpler**. That's why it won.
 
         ??? success "Check step 3"
             384 ÷ 13 is about **30**. Most drawings show the Moon far too close!
+
+!!! tip "Try it: plan a real walk"
+    [Plan a scale walk](https://classroom-sims.xtattik.workers.dev/scale-walk/?mode=plan){target="_blank" rel="noopener"} for your school oval. Choose a ball for the Sun or type in how much space you have, then print the bead sizes and steps. Then decide what your model shows well and what it shows badly.
 
 ### New discoveries
 
