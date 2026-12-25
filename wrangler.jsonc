@@ -6,5 +6,7 @@
   "preview_urls": false,
   "assets": {
     "directory": "./site"
-  }
+  },
+  // Lets Cloudflare build pull request branches (npx wrangler preview).
+  "previews": {}
 }
