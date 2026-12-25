@@ -532,6 +532,9 @@ The **electrostatic force** is the part of the electromagnetic force that deals 
 
 In a nutshell, the electrostatic force is the force between charged objects. Like charges repel, and opposite charges attract.
 
+!!! tip "Try it: three forces that don't touch"
+    [Test a rubbed balloon, a magnet and the Earth](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=others){target="_blank" rel="noopener"} on the same three things. Which force only pulls?
+
 ### Magnetic force
 
 **Magnetism** is a special kind of force that can pull things together from a distance. Certain materials, like iron and steel, have this special property.
@@ -570,6 +573,11 @@ In a nutshell, the electrostatic force is the force between charged objects. Lik
   <figcaption>A compass shows the direction of a magnetic field.</figcaption>
 </figure>
 
+!!! tip "Try it: Magnets and Fields Lab"
+    In the **[Magnets and Fields Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}**, find the [push and pull rule](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=magnets){target="_blank" rel="noopener"}, then [map a magnetic field](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=field){target="_blank" rel="noopener"} with a compass and iron filings. Can you find a [hidden magnet](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=field&part=4){target="_blank" rel="noopener"} with only a few compasses?
+
+    Then use what you know to steer a puck through the **[magnetic maze](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=maze){target="_blank" rel="noopener"}**.
+
 #### Electromagnets
 
 A magnet does not have to be made of a magnetic material. An **electromagnet** is a magnet that works only when an electric current flows. It is made by wrapping a coil of wire around an iron core, such as a nail, and connecting the wire to a battery or power supply.
@@ -597,6 +605,9 @@ A scrapyard crane must be able to **let go** of the car. That's why it uses an e
   ![An iron nail wrapped in a coil of wire connected to a battery, with paperclips hanging from the nail and three boxes: more turns, more current and an iron core each make the electromagnet stronger](../images/physics/forces/electromagnet.svg)
   <figcaption>An electromagnet: a coil of wire, a current, and an iron core.</figcaption>
 </figure>
+
+!!! tip "Try it: build an electromagnet"
+    [Change the turns of wire, the batteries and the rod](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=strong&part=2){target="_blank" rel="noopener"}, and count how many paper clips it lifts. Change only one thing at a time. Then [use it in a crane](https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=strong&part=3){target="_blank" rel="noopener"}.
 
 Electromagnets are used in scrapyard cranes that lift cars, electric doorbells and locks, speakers, MRI scanners, and maglev trains.
 
@@ -718,4 +729,5 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 - 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.
 - 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
+- 🖥️ Interactive: [Magnets and Fields Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}. Map magnetic fields, build an electromagnet and beat the magnetic maze.
 - 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}. Launch shots between planets and watch gravity pull them off course.
