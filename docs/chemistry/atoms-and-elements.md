@@ -638,7 +638,7 @@ Compounds are made in **chemical reactions**. In a chemical reaction, atoms **br
 
 **How can you tell a chemical reaction has happened?**
 
-- 🌈 A **colour change** (like a nail going rusty)
+- 🌈 A **permanent colour change** (like a nail going rusty)
 - 🫧 **Bubbles** of gas
 - 🔥 **Heat or light** is given off (like burning)
 - 👃 A new **smell**

@@ -177,7 +177,7 @@ We can't see particles, so we can't actually *watch* new substances forming. So 
 
 | Sign | What you notice | Examples |
 | --- | --- | --- |
-| 🌈 **Colour change** | A new colour appears that wasn't there before | Toast going brown, a nail going rusty orange, a cut apple browning, leaves changing colour |
+| 🌈 **Permanent colour change** | A new colour appears, and it **stays** after everything has cooled down | Toast going brown, a nail going rusty orange, a cut apple browning, leaves changing colour |
 | 🫧 **Gas (fizzing or bubbles)** | Bubbles, fizzing or foaming appear when substances are mixed | Bicarb soda and vinegar, a fizzy vitamin tablet in water, sherbet fizzing on your tongue |
 | 🔥 **Heat given off** | The mixture gets warmer or hot | A campfire, a hand warmer pack, a match |
 | ❄️ **Getting cold** | The mixture takes in heat and feels colder | Bicarb soda and vinegar: the cup gets a little colder as it fizzes |
@@ -304,13 +304,17 @@ Some **physical** changes show these signs too! A good detective doesn't jump to
 | --- | --- |
 | 🫧 **Bubbles** in boiling water | The bubbles are just water turning into a gas. It's still water. |
 | 🫧 **Fizz** when you open a soft drink | The gas was already dissolved in the drink. It's just escaping. |
+| 🌈 **Colour change** that goes away again | Some substances change colour while they're hot, then change back as they cool. Always let it cool, then look again. |
 | 🌈 **Colour change** when you add cordial to water | The coloured cordial is just mixing and spreading out. |
 | 💡 **Light** from a light bulb | Electricity makes the bulb glow, but the bulb doesn't turn into a new substance. |
 | 🔥 **Heat** from a hot pan | The pan is just getting hot. It's still the same metal. |
 
-**The detective's rule**
+**The detective's guide**
 
-- Look for **more than one sign**. The more clues, the stronger the case.
+This is a guide to help you think. It isn't a rule that always works.
+
+- Look for **more than one sign**. The more clues, the stronger the case. But a strong case can still be wrong: boiling water bubbles, makes a sound and gets hot, and it's still water.
+- Ask yourself, "What else could explain this? How could I check?"
 - Always come back to the big question: **"Has a new substance been made?"**
 
 !!! misconception "Common mix-up"
@@ -348,7 +352,7 @@ Some **physical** changes show these signs too! A good detective doesn't jump to
 ### How to decide: 3 questions
 
 1. **Has a new substance been made?** Does it look, smell or behave like something completely different?
-2. **Are there signs of a reaction?** Colour change, gas, heat or cold, light, sound, smell, a solid forming?
+2. **Are there signs of a reaction?** Permanent colour change, gas, heat or cold, light, sound, smell, a solid forming?
 3. **Can you easily get back what you started with?**
 
 New substance + signs + hard to reverse = **chemical**. Same substance + easy to reverse = **physical**.
@@ -435,7 +439,7 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 1. **Emerging.** Name three signs that a chemical change might have happened.
 
     ??? success "Answer 1"
-        Any three of: a **new colour**, **bubbles**, **heat or cold**, **light**, a **new smell**, or a **solid forming**.
+        Any three of: a **permanent colour change**, **bubbles**, **heat or cold**, **light**, a **new smell**, or a **solid forming**.
 
 2. **Developing.** Is each change physical or chemical? (a) melting chocolate (b) burning wood (c) tearing paper (d) a nail going rusty
 
