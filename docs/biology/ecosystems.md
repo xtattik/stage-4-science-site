@@ -119,6 +119,9 @@ This explains why food chains are short, usually with only four or five levels. 
 
 <p class="video-caption">🎥 <strong>Food Webs and Energy Pyramids: Bedrocks of Biodiversity</strong> (Amoeba Sisters; 5:49)</p>
 
+!!! tip "Try it: why are there so few levels?"
+    In the **[Food Web Lab](https://classroom-sims.xtattik.workers.dev/food-web/?mode=energy){target="_blank" rel="noopener"}**, feed each level and watch where the energy goes. Then [work out how much land](https://classroom-sims.xtattik.workers.dev/food-web/?mode=energy&part=2){target="_blank" rel="noopener"} the hunters at each level would need.
+
 ## Matter is cycled
 
 Unlike energy, matter does not leave the ecosystem. The atoms in a living thing were once part of other living things, and the air, water and soil. When an organism dies, **decomposers** break its body down and return nutrients to the soil, where plants can take them up again.
@@ -232,6 +235,9 @@ In a food web, a change to one species spreads to many others. Follow the arrows
 - What is the trend (going up, going down or steady)?
 - What happened at the time of any big change?
 - Why might the numbers have risen again afterwards? (Hint: some rabbits survived the disease and passed on their resistance to their young.)
+
+!!! tip "Try it: pull a string"
+    In the **[Food Web Lab](https://classroom-sims.xtattik.workers.dev/food-web/?mode=pull){target="_blank" rel="noopener"}**, change one species a little or a lot, predict what the others will do, and see why each one moved. [Predict and test](https://classroom-sims.xtattik.workers.dev/food-web/?mode=predict){target="_blank" rel="noopener"} has five changes to explain. Then play [Foodweb Frenzy](https://classroom-sims.xtattik.workers.dev/foodweb-frenzy/){target="_blank" rel="noopener"}: release species and play event cards to keep your own animal alive. New to the game? Start with the [eight-turn tutorial](https://classroom-sims.xtattik.workers.dev/foodweb-frenzy/?mode=learn){target="_blank" rel="noopener"}.
 
 ### Introduced species
 
