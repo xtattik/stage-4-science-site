@@ -174,6 +174,9 @@ When particles spread out from where there are lots of them to where there are f
 
 <p class="video-caption">🎥 <strong>States of Matter: Solids, Liquids and Gases</strong> (FuseSchool; 2:43)</p>
 
+!!! tip "Try it: build the particles"
+    In the **[States of Matter Lab](https://classroom-sims.xtattik.workers.dev/states-lab/?mode=squash){target="_blank" rel="noopener"}**, squash copper, water and air. Then [build your own particles](https://classroom-sims.xtattik.workers.dev/states-lab/?mode=build){target="_blank" rel="noopener"}. How close are they? How do they move? Test your model next to the real thing, and see if it acts the same way.
+
 ### Forces between particles
 
 Particles attract each other, a bit like tiny magnets. The **strength of this attraction** decides which state a substance is in at a given temperature.
@@ -267,6 +270,9 @@ Heat some ice slowly and write down the temperature every minute. You might expe
 
     Melting is the same. The heat has to finish pulling the particles out of their places before the temperature can move again.
 
+!!! tip "Try it: heat some ice"
+    In the **[States of Matter Lab](https://classroom-sims.xtattik.workers.dev/states-lab/?mode=heat){target="_blank" rel="noopener"}**, draw what you think the graph will look like. Then turn on the hotplate. Look inside to see where the heat goes while the graph is flat.
+
 ???+ example "Worked examples: reading a heating curve"
 
     === "1. Follow: water"
@@ -325,6 +331,9 @@ Heat some ice slowly and write down the temperature every minute. You might expe
     **Wrong idea:** The bubbles in boiling water are air.
 
     **Actually:** They're bubbles of **water vapour** (water as a gas) forming inside the liquid.
+
+!!! tip "Try it: predict and test"
+    What is in the bubbles? Where does the water on a cold can come from? [Predict seven everyday surprises](https://classroom-sims.xtattik.workers.dev/states-lab/?mode=predict){target="_blank" rel="noopener"}, then find out if you were right.
 
 ### How good is the particle model?
 
@@ -403,6 +412,9 @@ No air got out. Warm the balloon up and it grows again!
         **Wrong idea:** There are only three states of matter.
 
         **Actually:** Solid, liquid and gas are the three we meet every day, but there are more. Plasma is actually the most common one in the universe.
+
+!!! tip "Try it: mystery curves"
+    Find out [why some substances melt more easily than others](https://classroom-sims.xtattik.workers.dev/states-lab/?mode=pull){target="_blank" rel="noopener"}. Then [work out what four mystery substances are](https://classroom-sims.xtattik.workers.dev/states-lab/?mode=curves){target="_blank" rel="noopener"} from their heating and cooling curves.
 
 ## Test yourself
 
