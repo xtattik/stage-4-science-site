@@ -51,6 +51,9 @@ A **mixture** is **two or more substances mixed together**, but **not joined** t
 
     **Actually:** The label means nothing else has been added. But orange juice is still a mixture of water, sugars, acids and more.
 
+!!! tip "Try it: pure or mixed?"
+    Is orange juice pure? What about air? [Predict the answers to four everyday puzzles](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=predict){target="_blank" rel="noopener"}, then [try to pull salt water, water and copper apart](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=apart){target="_blank" rel="noopener"}. Ready for a challenge? [Work out what six mystery samples are](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=mystery){target="_blank" rel="noopener"} with only three tests for each one.
+
 ### The 3 rules of a mixture
 
 | Rule | What it means | Example |
