@@ -164,4 +164,4 @@ A: The vacuum has no particles, so it stops conduction and convection. The shiny
 A: For example: the gaps around the doors, because strips cost very little and save up to 15%. Next, put insulation in the roof. It loses the most heat, and the cost is medium. Insulation traps air, which is a poor conductor. New windows cost a lot, so thick curtains are a cheap first step.
 17. In a chain reaction machine, a marble rolls down a ramp and knocks over dominoes. The last domino never falls. Use energy to explain why. Suggest two improvements.
 {5}
-A: At each step, some energy changes into heat and sound, so less is passed on. By the end, there isn't enough. Start the marble higher up to give it more potential energy, use a smoother ramp to cut friction, or put the dominoes closer together.
+A: Each standing domino has its own potential energy, and it only needs a big enough tap to fall. The last domino didn't get one. Its neighbour may have been too far away, or some of its energy may have changed into heat and sound. Put the dominoes closer together, so that each one hits the next harder. Make sure that the last domino isn't too wide or heavy to tip.
