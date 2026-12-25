@@ -535,6 +535,11 @@ When elements join to make a compound, the compound is **completely different** 
 - 🎂 A **compound** is like a **baked cake**. Once the eggs, flour and sugar are baked, they've changed into something new. You can't pick the eggs back out of a cake!
 - 🧱 In Lego terms: a **mixture** is a pile of loose bricks of different colours. A **compound** is bricks of different colours **clicked together** into the same model, following the same instructions every time.
 
+!!! tip "Try it: Elements, Compounds and Mixtures Lab"
+    In the **[Elements, Compounds and Mixtures Lab](https://classroom-sims.xtattik.workers.dev/elements-lab/){target="_blank" rel="noopener"}**, [test iron and sulfur](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=iron){target="_blank" rel="noopener"} when they are separate, stirred together and heated. Will a magnet still pull the iron out? Then [build a particle picture](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=build){target="_blank" rel="noopener"} that passes the same tests.
+
+    Next, [sort particle pictures](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=sort){target="_blank" rel="noopener"} and tap the particle that proves your answer, and find out [why water always has the same recipe](https://classroom-sims.xtattik.workers.dev/elements-lab/?mode=recipe){target="_blank" rel="noopener"}.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Salt and salt water are both compounds.
 
