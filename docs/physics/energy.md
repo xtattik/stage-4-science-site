@@ -176,6 +176,9 @@ You will also hear the word **energy transfer**. A transfer is when energy **mov
         ??? success "Check step 4"
             **chemical → elastic → kinetic → gravitational**
 
+!!! tip "Try it: Where Did the Energy Go?"
+    In **[Where Did the Energy Go?](https://classroom-sims.xtattik.workers.dev/energy-hunt/){target="_blank" rel="noopener"}**, energy is shown as coloured blocks. [Name the energy chain](https://classroom-sims.xtattik.workers.dev/energy-hunt/?mode=chain){target="_blank" rel="noopener"} in six devices, from a toaster to a solar garden light.
+
 ### The Sun powers almost everything
 
 Nearly all the energy we use began as **light energy from the Sun**. Plants turn it into chemical energy (photosynthesis, see [Plant systems](../biology/plant-systems.md)). Animals eat the plants (or other animals that ate plants) and release that energy by respiration. Sunlight also heats the oceans, which drives the water cycle and the wind. Coal, oil and gas are the stored energy of ancient plants and animals, so they are really ancient sunlight.
@@ -189,6 +192,9 @@ Nearly all the energy we use began as **light energy from the Sun**. Plants turn
     **Wrong idea:** Energy gets used up.
 
     **Actually:** Energy is **never used up**. When your phone battery goes flat, the energy has not disappeared. It has been changed into other forms, mostly heat, that spread out into the surroundings and can't easily be used again.
+
+!!! tip "Try it: back to the Sun"
+    [Trace six things backwards](https://classroom-sims.xtattik.workers.dev/energy-hunt/?mode=sun){target="_blank" rel="noopener"}, from a kicked footy to a tidal power station. Which ones start at the Sun, and which two don't?
 
 ## Heat: how thermal energy moves
 
@@ -275,6 +281,9 @@ An LED lamp turns more of the electrical energy into light and less into heat, s
 
 <p class="video-caption">🎥 <strong>Conservation of Energy</strong> (FuseSchool; 3:33)</p>
 
+!!! tip "Try it: find the missing energy"
+    A ball, a swing and a sliding box all come to rest. [Hunt for their energy](https://classroom-sims.xtattik.workers.dev/energy-hunt/?mode=hunt){target="_blank" rel="noopener"} with a heat camera, a microphone and an air detector. Then find out if any of these [four "forever" machines](https://classroom-sims.xtattik.workers.dev/energy-hunt/?mode=forever){target="_blank" rel="noopener"} could really work.
+
 ### Drawing the energy: Sankey diagrams
 
 A **Sankey diagram** uses arrows of different **widths**. A wide arrow means a lot of energy, and a thin arrow means a little. Useful energy goes straight ahead, and wasted energy bends away.
@@ -353,6 +362,9 @@ Inside a system, energy keeps **cycling**: changing form again and again. In the
   <figcaption>Open and closed systems.</figcaption>
 </figure>
 
+!!! tip "Try it: draw the boundary"
+    [Drop the same ball three times](https://classroom-sims.xtattik.workers.dev/energy-hunt/?mode=line){target="_blank" rel="noopener"} and draw the boundary in a different place each time. When does the total inside change?
+
 ## Energy and forces
 
 Energy and forces are linked. When a force **moves an object through a distance**, energy is **transferred** to the object. Pushing a box across the floor moves your chemical energy to the box as kinetic energy. But there is also friction, a force that resists the movement. Friction turns some of that movement energy into **heat** (and sometimes sound), which is why rubbing your hands together warms them.
@@ -387,6 +399,9 @@ Energy and forces are linked. When a force **moves an object through a distance*
 ## Energy chains in action
 
 A **chain reaction machine** (sometimes called a Rube Goldberg machine) is a long chain of energy transfers: a ball rolls and knocks a domino, the dominoes topple a lever, the lever drops a weight, and so on, until something simple happens at the end, such as ringing a bell. In each step, stored energy becomes movement, which is transferred to the next part. Along the way, some becomes heat and sound at every collision. Next time you see one, try to name the energy forms at each step.
+
+!!! tip "Try it: build a chain reaction machine"
+    [Build a machine that rings a bell](https://classroom-sims.xtattik.workers.dev/energy-hunt/?mode=machine){target="_blank" rel="noopener"} from ramps, dominoes, springs, levers and a battery motor. Some parts only pass energy on. Others hold energy of their own, waiting for a tap. Can you ring the bell from the lowest possible start?
 
 ## Test yourself
 
@@ -445,5 +460,6 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 
 ## Explore more
 
+- 🖥️ Interactive: [Where Did the Energy Go?](https://classroom-sims.xtattik.workers.dev/energy-hunt/){target="_blank" rel="noopener"}. Find the missing energy, draw system boundaries, build a chain reaction machine and test forever machines.
 - 🖥️ PhET: [Energy Forms and Changes](https://phet.colorado.edu/en/simulations/energy-forms-and-changes). Heat things up, cool them down and watch energy move between objects.
 - 🖥️ PhET: [Energy Skate Park: Basics](https://phet.colorado.edu/en/simulations/energy-skate-park-basics). Watch stored and moving energy swap as a skater rolls around a track.
