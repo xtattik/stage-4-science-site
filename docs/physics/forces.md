@@ -138,6 +138,9 @@ If the net force is **zero**, the forces are balanced. An object that is still s
 !!! tip "Picture it: a tug of war with numbers"
     Imagine that every newton is one person pulling on a rope. Count the people on each side. Take away the pairs that cancel out. The people who are left over are the **net force**, and the rope moves their way.
 
+!!! tip "Try it: Push and Pull Lab"
+    Open the **[Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}** and [push a crate](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=push){target="_blank" rel="noopener"} across ice, tiles and carpet. Can you make it glide at a steady speed? Next, [predict what happens](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=predict){target="_blank" rel="noopener"} when everyone lets go, practise [adding up the forces](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=net){target="_blank" rel="noopener"}, then try to [park the crate](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=park){target="_blank" rel="noopener"}.
+
 ## Drawing and measuring forces
 
 ### Drawing forces
@@ -200,6 +203,9 @@ Friction is probably the most common force you meet in a day.
   <figcaption>Helpful friction: knobbly tyres grip the ground.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mountain_bike_tyre_tread_maxxis_assegai.jpg">Alextredz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: what makes friction bigger?"
+    In the [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=friction){target="_blank" rel="noopener"}, pull a crate with a force meter. Change the floor, the weight or the side that is down, **one at a time**, and find out which ones matter. Then [fix five friction problems](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=real){target="_blank" rel="noopener"}.
+
 **Helpful friction:** This is the most-used force in everyday life. Friction between the ground and our feet or tyres lets us walk, cycle and drive. It is also what makes the brakes on most vehicles work. (Maglev trains, which float above the track, mostly brake in a different way.)
 
 Friction is also useful for grinding and sharpening things, and for holding fasteners such as nails, tent pegs and knots in place. We couldn't function without it.
@@ -251,6 +257,12 @@ The same idea applies to anything moving through a **fluid**. A fluid is a liqui
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ElpqPZd1RJU?rel=0" title="Terminal Velocity and Air Resistance (Next Generation Science)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Terminal Velocity and Air Resistance</strong> (Next Generation Science; 2:29)</p>
+
+??? extension "Go further: jump out of a plane and push a row of crates"
+    These two activities use ideas you'll meet again in Years 9 to 12. The maths is only adding, subtracting and sharing.
+
+    - **[Skydiver](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=skydiver){target="_blank" rel="noopener"}:** jump, change your body shape and open the parachute. Watch weight, air resistance and the net force the whole way down.
+    - **[Crates in a row](https://classroom-sims.xtattik.workers.dev/push-pull/?mode=crates){target="_blank" rel="noopener"}:** push one crate, and the whole row moves. How big is the force on each crate?
 
 ### Tension
 
@@ -727,6 +739,7 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 - 🖥️ PhET: [Friction](https://phet.colorado.edu/en/simulations/friction). Rub surfaces together and watch the particles heat up.
 - 🖥️ PhET: [Gravity Force Lab: Basics](https://phet.colorado.edu/en/simulations/gravity-force-lab-basics). Change the masses and distance to see how the gravitational force changes.
 - 🖥️ PhET: [Magnets and Electromagnets](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets). Build an electromagnet and see what makes it stronger.
+- 🖥️ Interactive: [Push and Pull Lab](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}. Push a crate, measure friction, find the net force and park the crate. Extension: crates in a row and a skydiver.
 - 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are in tension or compression.
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"} (extension). Spin a coil near magnets to make electricity.
 - 🖥️ Interactive: [Magnets and Fields Lab](https://classroom-sims.xtattik.workers.dev/magnet-lab/){target="_blank" rel="noopener"}. Map magnetic fields, build an electromagnet and beat the magnetic maze.
