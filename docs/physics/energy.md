@@ -201,6 +201,9 @@ There are three ways thermal energy can be transferred: **conduction, convection
   <figcaption>Three ways heat moves.</figcaption>
 </figure>
 
+!!! tip "Try it: block the path"
+    How can you find out which way heat travelled? Block its path, and see if it still gets there. Try it in the **[Heat Transfer Lab](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=block){target="_blank" rel="noopener"}**, before you read about the three ways.
+
 ### Conduction
 
 **Conduction** is the transfer of heat **through direct contact**. The particles at the hot end vibrate faster. They bump into their neighbours and make them vibrate faster too, and so the energy passes along, particle by particle. The particles themselves do not travel.
@@ -213,6 +216,9 @@ Conduction works best in **solids**, especially **metals**. Metals are good **co
 - Pot handles are made of plastic or wood so they don't burn you.
 - A wool jumper traps air, which is a poor conductor, so it keeps your body heat in.
 
+!!! tip "Try it: race along the rod"
+    Which metal passes heat along fastest? [Race heat along five rods](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=rods){target="_blank" rel="noopener"}, or try the [conducting cross](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=rods&part=2){target="_blank" rel="noopener"} with wax and nails. Then [look inside the rod](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=rods&part=3){target="_blank" rel="noopener"} to see what the particles do.
+
 ### Convection
 
 **Convection** is the transfer of heat by the **movement of a liquid or gas** (together called **fluids**). When part of a fluid is heated, its particles spread out, so that part becomes **less dense** (see [Density](../chemistry/density.md)). The warm, less dense fluid **rises**. Cooler, denser fluid **sinks** to take its place. The warm fluid cools as it rises and sinks again, so a loop forms, called a **convection current**.
@@ -223,6 +229,9 @@ Conduction works best in **solids**, especially **metals**. Metals are good **co
 - Hot air balloons rise because the hot air inside is less dense than the cool air outside.
 
 Convection can't happen in solids, because the particles can't flow.
+
+!!! tip "Try it: make a current"
+    Put a heater under a tank of water and [predict where the dye will go](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=current){target="_blank" rel="noopener"}. What happens if you put the heater at the top?
 
 ### Radiation
 
@@ -248,6 +257,12 @@ Convection can't happen in solids, because the particles can't flow.
     - **Conduction:** you pass it from desk to desk. Nobody leaves their seat.
     - **Convection:** you get up and **carry** the note over there.
     - **Radiation:** you **throw** it across the room. Nobody in between needs to help.
+
+!!! tip "Try it: predict, test and design"
+    - [Leave a shiny can and a black can in the sun](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=shine){target="_blank" rel="noopener"}, then let them cool down.
+    - Would a coat melt a snowman, or save him? [Predict seven surprises](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=predict){target="_blank" rel="noopener"}.
+    - [Design a flask](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=design){target="_blank" rel="noopener"} that keeps soup hot and icy poles frozen.
+    - Ready for more? [Keep a tent and a house cool](https://classroom-sims.xtattik.workers.dev/heat-lab/?mode=house){target="_blank" rel="noopener"} on a hot summer day.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Cold flows into things, and "heat rises".
