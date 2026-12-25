@@ -18,108 +18,13 @@
 
 ## Static electricity
 
-### Electric charge
+Here is a quick recap. The full explanation, with a simulation, is in [Electrostatic force](forces.md#electrostatic-force) on the Forces page.
 
-**Neutral objects**
-
-Most objects have the **same number** of protons (+) and electrons (−). The charges cancel out, so the object is **neutral** (it has no overall charge).
-
-**Charging by rubbing**
-
-Protons are locked tightly in the nucleus, but **electrons** on the outside can be **rubbed off** one object and onto another.
-
-- The object that **gains** electrons has extra negative charge, so it becomes **negatively charged (−)**.
-- The object that **loses** electrons has more protons than electrons, so it becomes **positively charged (+)**.
-
-For example, rub a balloon on your hair. Electrons move from your hair onto the balloon. The balloon becomes negative, and your hair becomes positive.
-
-<figure markdown="span">
-  ![Before rubbing, a balloon and hair each have equal plus and minus charges. After rubbing, the balloon has extra minus charges and the hair has extra plus charges](../images/physics/electricity/charging-by-rubbing.svg)
-  <figcaption>Rubbing moves electrons from your hair onto the balloon.</figcaption>
-</figure>
-
-*Think of it like this:* 🏷️ Electrons are like **stickers** that can be rubbed off one thing and end up stuck on another. Whoever ends up with extra stickers is negative. Whoever lost stickers is positive.
-
-!!! misconception "Common mix-up"
-    **Wrong idea:** Positive charges move when you rub things.
-
-    **Actually:** Only **electrons** (negative) move. An object becomes positive by **losing** electrons, not by gaining protons.
-
-This build-up of charge that stays in one place is called **static electricity**. *Static* means "not moving".
-
-!!! misconception "Common mix-up"
-    **Wrong idea:** Static electricity is a different kind of electricity.
-
-    **Actually:** It's the same charges. They are just **sitting still** instead of flowing.
-
-**The rule of charges**
-
-| Charges | What happens |
-| --- | --- |
-| **Opposite** charges (+ and −) | **Attract** (pull together) |
-| **Same** charges (+ and +, or − and −) | **Repel** (push apart) |
-
-Memory trick: **"Opposites attract, likes repel."** It works just like the ends of magnets.
-
-<figure markdown="span">
-  ![Hanging charged balls: a positive and a negative swing together; two negatives swing apart; two positives swing apart](../images/physics/forces/charges-attract-repel.svg)
-  <figcaption>Opposite charges attract; like charges repel.</figcaption>
-</figure>
-
-**Static electricity in action**
-
-- 🎈 A rubbed balloon **sticks to a wall**. Its negative charge attracts the wall.
-- 💇 Your hair **stands on end** after you take off a woolly jumper or bounce on a trampoline. Each hair has the same charge, so the hairs repel each other.
-- ⚡ You get a small **zap** when you touch a car door or metal handle. The built-up charge jumps across all at once.
-
-<div class="figure-row" markdown>
-
-<figure markdown="span">
-  ![A rubbed red balloon held near someone's hair, with strands of hair lifting up towards it](../images/physics/forces/balloon-hair-static.jpg)
-  <figcaption>A charged balloon pulls hair towards it<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Attractive-electric-force-between-hair-and-balloon.jpg">MikeRun</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
-</figure>
-
-<figure markdown="span">
-  ![A man touching a Van de Graaff generator, his long hair standing out from his head](../images/physics/electricity/van-de-graaff-hair.jpg)
-  <figcaption>Same charge on every hair, so they all repel<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Muller_Van_de_Graaff_generator_demonstration.jpg">Drbaker171</a>, public domain, via Wikimedia Commons</span></figcaption>
-</figure>
-
-</div>
-
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yc2-363MIQs?rel=0" title="The science of static electricity (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🎥 <strong>The science of static electricity</strong> (TED-Ed; 3:39)</p>
-
-### Discharge and lightning
-
-When enough charge builds up, it can suddenly jump to another object to balance out. This is called a **discharge**. You might see a tiny **spark** or hear a crackle.
-
-**Lightning: static on a giant scale**
-
-- Inside storm clouds, ice and water droplets crash into each other, rubbing electrons around.
-- The bottom of the cloud builds up a huge **negative** charge.
-- When the charge gets big enough, it jumps to the ground (or another cloud) as a giant spark. That is **lightning**!
-- Lightning heats the air so fast that the air expands with a boom. That is **thunder**.
-
-<figure markdown="span">
-  ![Several bright lightning bolts against a dark night sky](../images/chemistry/states-of-matter/lightning.jpg){ width="520" }
-  <figcaption>Lightning: a giant discharge of static electricity.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg">C. Clark, NOAA</a>, public domain, via Wikimedia Commons</span></figcaption>
-</figure>
-
-!!! misconception "Common mix-up"
-    **Wrong idea:** Lightning never strikes the same place twice.
-
-    **Actually:** It often does! Tall buildings like the Sydney Tower are struck many times a year.
-
-**Staying safe**
-
-- In a storm, go indoors or into a car. Stay away from tall trees, open fields and water.
-- **Lightning rods** on tall buildings give lightning a safe path to the ground.
-- Fuel trucks are **earthed** (connected to the ground by a wire) so a static spark doesn't set off the fuel.
-
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqXnN_FQfrc?rel=0" title="What Causes Lightning? (NOAA SciJinks)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🎥 <strong>What Causes Lightning?</strong> (NOAA SciJinks; 2:46)</p>
+- Most objects are **neutral**. They have the same number of protons (+) and electrons (−).
+- Rubbing can move **electrons** from one object to another. The object that gains electrons becomes **negative (−)**. The object that loses them becomes **positive (+)**.
+- **Opposite** charges attract. **Like** charges repel.
+- A build-up of charge that stays in one place is called **static electricity**. *Static* means "not moving".
+- If enough charge builds up, it can jump across a gap all at once. This is a **discharge**, such as a spark or lightning.
 
 ## Making charge flow
 
