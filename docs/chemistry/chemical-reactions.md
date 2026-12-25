@@ -293,6 +293,9 @@ Every chemical reaction involves **energy**. Scientists sort reactions by which 
 
     **Actually:** Some reactions are very slow (like rusting, which takes days) and some give off clues you can only smell or feel.
 
+!!! tip "Try it: be the detective"
+    In **[Same Stuff or New Stuff?](https://classroom-sims.xtattik.workers.dev/change-lab/?mode=watch){target="_blank" rel="noopener"}**, watch eight changes and write down the signs. Make a first guess, then [test what is left](https://classroom-sims.xtattik.workers.dev/change-lab/?mode=test){target="_blank" rel="noopener"}. Which ones fooled you?
+
 ### Careful: clues aren't proof!
 
 Some **physical** changes show these signs too! A good detective doesn't jump to conclusions from one clue.
@@ -355,6 +358,9 @@ New substance + signs + hard to reverse = **chemical**. Same substance + easy to
 
     **Actually:** Heating a pan of water is a physical change. Heat is only a sign when it's **given off by** a change, like a fire burning.
 
+!!! tip "Try it: build a rule that is never fooled"
+    Can you write a rule for spotting a chemical change? [Build one](https://classroom-sims.xtattik.workers.dev/change-lab/?mode=rule){target="_blank" rel="noopener"} and see what breaks it. Then [zoom in on the particles](https://classroom-sims.xtattik.workers.dev/change-lab/?mode=zoom){target="_blank" rel="noopener"} to see why.
+
 ### Everyday pairs
 
 The same thing can go through a physical change **or** a chemical change, depending on what happens to it:
@@ -381,6 +387,9 @@ A candle does **both**! The wax near the flame **melts** (a physical change: it'
 **Tricky one: dry ice "smoke"**
 
 Dry ice bubbles and makes spooky fog, so it looks like a reaction. But dry ice is just frozen carbon dioxide turning straight into a gas (sublimation). It's still carbon dioxide, so it's a **physical** change. The fog you can see is tiny water droplets condensing from the air around the cold dry ice. The dry ice itself becomes invisible carbon dioxide gas.
+
+!!! tip "Try it: tricky cases"
+    Some ice melted and warmed up to room temperature. Is that a chemical change, because the temperature changed? [Judge four claims](https://classroom-sims.xtattik.workers.dev/change-lab/?mode=cases){target="_blank" rel="noopener"}, but you only have time for two tests. You can also [predict seven everyday changes](https://classroom-sims.xtattik.workers.dev/change-lab/?mode=predict){target="_blank" rel="noopener"}, from a brown apple to a melted gold ring.
 
 ## Reactions that keep you alive
 
