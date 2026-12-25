@@ -91,7 +91,7 @@ A: 1. Heat in: vinegar + bicarb soda, and water + Epsom salts. Heat out: vinegar
 A: Burning toast, and an egg frying.
 2. Name two signs of a chemical change.
 {1}
-A: For example: bubbles, a new colour, a new smell, heat, light.
+A: For example: bubbles, a colour change (a permanent one is stronger evidence), a new smell, heat, light.
 3. Finish the sentence: A chemical change makes a [[ ]] substance.
 A: new
 4. What two things do your cells need to get energy? [[ ]] and [[ ]]
