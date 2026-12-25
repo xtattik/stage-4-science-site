@@ -855,6 +855,7 @@ Open a topic and read the levels from left to right, starting at Emerging. The l
         **Knowledge and understanding**
 
         - I can justify whether a change is physical or chemical using several pieces of evidence.
+        - I can explain why a permanent colour change is stronger evidence of a chemical change than a temporary one.
         - I can explain a reaction as particles rearranging to form new substances.
         - I can explain why photosynthesis takes in energy and respiration gives out energy.
 
@@ -868,7 +869,7 @@ Open a topic and read the levels from left to right, starting at Emerging. The l
 
         **Knowledge and understanding**
 
-        - I can evaluate evidence for a chemical change where the signs are unclear, such as dissolving with a colour change.
+        - I can evaluate evidence for a chemical change where the signs are unclear, such as a temporary colour change, or dissolving with a colour change.
         - I can assess how exothermic and endothermic reactions are useful, such as in hand warmers and cold packs.
         - I can analyse how the balance of photosynthesis and respiration affects carbon dioxide in the air.
 

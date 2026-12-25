@@ -439,7 +439,7 @@ There is one question for each level of the topic [rubric](../resources/rubrics.
 1. **Emerging.** Name three signs that a chemical change might have happened.
 
     ??? success "Answer 1"
-        Any three of: a **permanent colour change**, **bubbles**, **heat or cold**, **light**, a **new smell**, or a **solid forming**.
+        Any three of: a **colour change** (a permanent one is stronger evidence), **bubbles**, **heat or cold**, **light**, a **new smell**, or a **solid forming**.
 
 2. **Developing.** Is each change physical or chemical? (a) melting chocolate (b) burning wood (c) tearing paper (d) a nail going rusty
 
