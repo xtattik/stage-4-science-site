@@ -90,7 +90,7 @@ Water is not made or used up. It just keeps moving around. The water in your dri
 <p class="video-caption">🎥 <strong>The Water Cycle</strong> (The Dr. Binocs Show; 3:09)</p>
 
 !!! tip "Try it: follow a drop"
-    In the [Water Cycle Lab](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=drop){target="_blank" rel="noopener"} you are one drop of water: choose where to go and name each process. Then [predict and test](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=predict){target="_blank" rel="noopener"} how evaporation, condensation and run-off work.
+    In the [Water Cycle Lab](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=drop){target="_blank" rel="noopener"} you are one drop of water: choose where to go and name each process. Then [predict and test](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=predict){target="_blank" rel="noopener"} how evaporation, condensation and run-off work. With friends, play the [Drop Race](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=race){target="_blank" rel="noopener"}: roll a die and be the first drop to visit all nine places.
 
 ### What drives the water cycle?
 
