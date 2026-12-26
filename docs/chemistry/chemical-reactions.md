@@ -279,6 +279,9 @@ Every chemical reaction involves **energy**. Scientists sort reactions by which 
         ??? success "Check step 3"
             **Exothermic**. The steel wool is rusting.
 
+!!! tip "Try it: hot or cold?"
+    In the **[Hot or Cold Lab](https://classroom-sims.xtattik.workers.dev/hot-cold/?mode=measure){target="_blank" rel="noopener"}**, predict then measure six reactions. Run a [fair test](https://classroom-sims.xtattik.workers.dev/hot-cold/?mode=fair){target="_blank" rel="noopener"}, then [design a hand warmer and a cold pack](https://classroom-sims.xtattik.workers.dev/hot-cold/?mode=design){target="_blank" rel="noopener"}. **Extension:** [energy curves](https://classroom-sims.xtattik.workers.dev/hot-cold/?mode=curves){target="_blank" rel="noopener"}.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Reactions always get hot.
 
