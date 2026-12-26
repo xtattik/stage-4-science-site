@@ -89,6 +89,9 @@ Water is not made or used up. It just keeps moving around. The water in your dri
 
 <p class="video-caption">🎥 <strong>The Water Cycle</strong> (The Dr. Binocs Show; 3:09)</p>
 
+!!! tip "Try it: follow a drop"
+    In the [Water Cycle Lab](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=drop){target="_blank" rel="noopener"} you are one drop of water: choose where to go and name each process. Then [predict and test](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=predict){target="_blank" rel="noopener"} how evaporation, condensation and run-off work. With friends, play the [Drop Race](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=race){target="_blank" rel="noopener"}: roll a die and be the first drop to visit all nine places.
+
 ### What drives the water cycle?
 
 - The **Sun's energy** heats water so it evaporates and rises.
@@ -188,6 +191,9 @@ A **catchment** (or **basin**) is an area of land where all the rain drains into
     **Wrong idea:** Desalination can solve all our water problems.
 
     **Actually:** It is useful, especially in droughts, but it uses a lot of energy and is expensive, so it works best alongside saving water.
+
+!!! tip "Try it: keep a town in water"
+    See [where 100 drops of rain go](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=rain){target="_blank" rel="noopener"} on bushland, farms and cities, then choose how to [keep a town in water through a drought](https://classroom-sims.xtattik.workers.dev/water-cycle/?mode=town){target="_blank" rel="noopener"}.
 
 ### Aboriginal and Torres Strait Islander water knowledge
 
