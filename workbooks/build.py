@@ -54,12 +54,13 @@ def read_workbook(path):
             key, _, value = line.partition(':')
             wb[key.strip()] = value.strip()
     wb['parts'] = split_on(text[m.end():], '#')
-    if wb.get('extension'):
-        # No Stage 4 rubric covers an extension topic, so the workbook brings its own self-check.
+    wb['own_check'] = 'rubric' not in wb
+    if wb['own_check']:
+        # No Stage 4 rubric covers this topic, so the workbook brings its own self-check.
         body = dict(wb['parts']).get('Self-check', '')
         wb['levels'] = {level: re.findall(r'^- (.+)$', text, re.M) for level, text in split_on(body, '##')}
         if list(wb['levels']) != LEVELS:
-            sys.exit(f'{path.name}: an extension workbook needs a "# Self-check" part with all five levels')
+            sys.exit(f'{path.name}: a workbook with no rubric needs a "# Self-check" part with all five levels')
     return wb
 
 
@@ -103,7 +104,7 @@ def ruled(n):
 def directive(line):
     """{3} = ruled lines, {box 60: caption} = drawing space, {grid 70: caption} = graph paper,
     {boxes 40: one | two} = drawing spaces side by side,
-    {tall} = more room to write in the table that comes next."""
+    {tall} = more room to write in the table that comes next, {wide} = a wide first column in it."""
     m = re.match(r'^\{(\d+)\}$', line.strip())
     if m:
         return ruled(int(m.group(1)))
@@ -111,8 +112,8 @@ def directive(line):
     if m:
         cap = f'<span>✎ {md_line(m.group(3))}</span>' if m.group(3) else ''
         return f'<div class="{m.group(1)}" style="height:{m.group(2)}mm">{cap}</div>'
-    if line.strip() == '{tall}':
-        return '<div class="tall"></div>'
+    if line.strip() in ('{tall}', '{wide}'):
+        return f'<div class="{line.strip()[1:-1]}"></div>'
     m = re.match(r'^\{boxes (\d+): (.*)\}$', line.strip())
     if m:
         caps = [c.strip() for c in m.group(2).split('|')]
@@ -148,7 +149,7 @@ def fill(text, blanks):
             return '<span class="gap"></span>'
         blanks.append(word)
         size = len(re.sub(r'<[^>]+>', '', word))
-        width = max(16, min(60, int(size * 3.2) + 8))
+        width = max(26, min(85, int(size * 4.5) + 10))  # handwriting takes about twice the room of print
         # in a table the blank fills the cell, and a longer answer gets a second line
         return f'<span class="gap{" long" if size > 13 else ""}" style="width:{width}mm"><sup>{len(blanks)}</sup></span>'
     return re.sub(r'\[\[(.*?)\]\]', blank, text)
@@ -157,7 +158,7 @@ def fill(text, blanks):
 def word_bank(words):
     """The answers to a part of the notes, in alphabetical order. Only for short answers."""
     short = sorted({w for w in words if len(re.sub(r'<[^>]+>', '', w)) <= 24}, key=str.lower)
-    if len(short) < 3:
+    if len(short) < 3 or all(w.isdigit() for w in short):  # numbers are for putting steps in order
         return ''
     return '<p class="bank"><b>Word bank:</b> ' + ' &nbsp;·&nbsp; '.join(md_line(w) for w in short) + '</p>'
 
@@ -211,19 +212,25 @@ def band(kicker, title, note=''):
 def notes_part(page, body, answers, only=''):
     """`only`: the key words to include, separated by commas, when a page serves two workbooks."""
     title = page_title(page)
-    blanks, labels = [], []
+    blanks, labels, worked = [], [], []
     out = ['<section>', band('Notes', title,
            f'Read each part on the website first: <b>{SITE}/{page[:-3]}/</b>')]
     for heading, text in split_on(body, '##'):
         first, drawn = len(blanks), len(labels)
+        text, _, answer = text.partition('\nA: ')
+        if answer:
+            worked.append((heading.removeprefix('Extension: '), answer.strip()))
         inner = body_html(text, blanks, labels)
         extension = heading.startswith('Extension: ')
         heading = heading.removeprefix('Extension: ')
         labels[drawn:] = [(heading, words) for _, words in labels[drawn:]]
         tag = '<span class="tag">Extension: only if you want to</span>' if extension else ''
-        out.append(f'<div class="note{" ext" if extension else ""}"><h2>{tag}{md_line(heading)}</h2>{word_bank(blanks[first:])}{inner}</div>')
+        bank = '' if heading.startswith('Try it: ') else word_bank(blanks[first:])  # the answers would give a skill practice away
+        out.append(f'<div class="note{" ext" if extension else ""}"><h2>{tag}{md_line(heading)}</h2>{bank}{inner}</div>')
     if blanks:
         answers.append((f'Notes: {title}', '<ol class="blanks">' + ''.join(f'<li>{md_line(b)}</li>' for b in blanks) + '</ol>'))
+    if worked:
+        answers.append((f'Longer answers: {title}', ''.join(f'<p><b>{md_line(h)}:</b> {md_line(a)}</p>' for h, a in worked)))
     if labels:
         answers.append((f'Labels: {title}', ''.join(
             f'<p><b>{md_line(h)}:</b> ' + ', '.join(f'{i} {w}' for i, w in enumerate(words, 1)) + '</p>' for h, words in labels)))
@@ -255,7 +262,7 @@ def investigation_part(title, body, answers):
 
 
 def practice_part(wb, body, answers):
-    groups = ('There are five levels, from Emerging to Mastery. ' if wb.get('extension')
+    groups = ('There are five levels, from Emerging to Mastery. ' if wb['own_check']
               else 'Each group matches one level of the topic rubric. ')
     out = ['<section>', band('Practice questions', wb['title'],
            f'The questions get harder as you go. {groups}'
@@ -284,9 +291,10 @@ def practice_part(wb, body, answers):
 
 
 def self_check(wb):
-    if wb.get('extension'):
+    if wb['own_check']:
         levels = wb['levels']
-        source = 'This is an extension workbook, so these statements are only for you to check your own learning. They are not from a Stage 4 rubric.'
+        source = (('This is an extension workbook, so these' if wb.get('extension') else 'These')
+                  + ' statements are only for you to check your own learning. They are not from a Stage 4 rubric.')
     else:
         levels = rubric_levels(wb['rubric'])
         source = 'These statements come from the topic rubric.'
@@ -321,7 +329,7 @@ def render(wb):
         elif kind == 'Practice':
             sections.append(practice_part(wb, body, answers))
             sections.append(self_check(wb))
-            contents += ['Practice questions, from Emerging to Mastery', 'Where am I now? Self-check' + ('' if wb.get('extension') else ' against the rubric')]
+            contents += ['Practice questions, from Emerging to Mastery', 'Where am I now? Self-check' + ('' if wb['own_check'] else ' against the rubric')]
         else:
             sys.exit(f'{wb["name"]}: unknown part "{heading}"')
     contents.append('Answers')
@@ -370,30 +378,31 @@ p:has(+ .lines), ol:has(+ .lines), p:has(+ .box), p:has(+ .grid), p:has(+ table)
 .hint { color: #444; font-size: 10pt; }
 .note { border: 1.3px solid #00796b; border-radius: 2.5mm; padding: 0 4mm 3mm; margin-bottom: 5mm; break-inside: avoid; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .note > h2 { background: #eff8f7; margin: 0 -4mm 3mm; padding: 2mm 4mm; border-bottom: 1px solid #b2dfdb; border-radius: 2.5mm 2.5mm 0 0; }
-.keep { break-inside: avoid; }
+.keep { break-inside: avoid; } .band + .note { break-inside: auto; }  .words tr:last-child { break-before: avoid; }
 .ext { border-color: #6a4fa3; } .ext > h2 { background: #f3effa; border-color: #d3c7ea; } .tag { float: right; font-size: 9pt; color: #6a4fa3; padding-top: .8mm; }
 .boxes { display: grid; gap: 3mm; margin: 2mm 0 3mm; break-inside: avoid; } .boxes .box { margin: 0; padding: 1.5mm 2mm; line-height: 1.3; }
 .fig { margin: 2mm 0; break-inside: avoid; } .labels { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 2mm; break-inside: avoid; }
-.labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 9mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
-.ln { height: 9.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
-.gap { display: inline-block; min-width: 24mm; border-bottom: 1px solid #1a1a1a; height: 6mm; vertical-align: baseline; }
-.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; }
-td .gap.long { height: 14mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 7mm/100% 1px no-repeat; }
+.labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 11mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
+.ln { height: 10.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
+.gap { display: inline-block; min-width: 30mm; border-bottom: 1px solid #1a1a1a; height: 8mm; vertical-align: baseline; }
+.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; height: 11mm; }
+td .gap.long { height: 21mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 11mm/100% 1px no-repeat; }
 td .gap:not(:first-child) { margin-top: 1mm; }
-table:has(.gap) { table-layout: fixed; } table:has(.gap) th:first-child { width: 22%; }
+table:has(.gap), table:has(td:empty) { table-layout: fixed; } table:has(.gap) th:first-child, table:has(td:empty) th:first-child { width: 22%; }
 .box, .grid { border: 1.3px dashed #777; border-radius: 2mm; margin: 2mm 0 3mm; padding: 2mm 3mm; font-size: 9.5pt; color: #444; break-inside: avoid; }
 .grid { border: 1px solid #999; border-radius: 0; background: linear-gradient(#dcdcdc 1px, transparent 1px) 0 0/5mm 5mm, linear-gradient(90deg, #dcdcdc 1px, transparent 1px) 0 0/5mm 5mm; }
 .grid span { background: #fff; padding: 0 1mm; }
 table { border-collapse: collapse; width: 100%; overflow-wrap: break-word; margin: 2mm 0 4mm; font-size: 10.5pt; }
 th, td { border: 1px solid #555; padding: 1.8mm 2.2mm; text-align: left; vertical-align: top; } th { background: #e0f2f1; }
-tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 10mm; }
-.tall + table { table-layout: fixed; } .tall + table td:empty { height: 15mm; } .tall + table th:first-child { width: 20%; }
-.words td { height: 12mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
+tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 18mm; }
+.tall + table { table-layout: fixed; } .tall + table td:empty { height: 24mm; } .tall + table th:first-child { width: 20%; }
+.wide + table { table-layout: fixed; } .wide + table th:first-child { width: 50% !important; }
+.words tr:first-child { break-after: avoid; } .words td, .words td:empty { height: 16mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
 img { display: block; max-width: 100%; max-height: 82mm; margin: 2mm auto; break-inside: avoid; }
 .three { display: grid; gap: 1mm; margin-bottom: 2mm; } .three > div { display: grid; grid-template-columns: 7mm 1fr; }
 .qa { display: flex; gap: 2mm; margin-bottom: 4mm; break-inside: avoid; } .qnum { font-weight: bold; min-width: 8mm; } .qbody { flex: 1; min-width: 0; }
 .qbody ul { list-style: none; padding-left: 3mm; } .qbody li { margin-bottom: 1mm; }
-p:has(.gap), li:has(.gap) { line-height: 1.85; }
+p:has(.gap), li:has(.gap) { line-height: 2.35; }
 .level { padding: 1.8mm 4mm; border-radius: 1.5mm; margin: 6mm 0 3mm; }
 .l1, .l1 th { background: #fdf3d7; } .l2, .l2 th { background: #fbe3cf; } .l3, .l3 th { background: #dcefe4; } .l4, .l4 th { background: #d8e8f6; } .l5, .l5 th { background: #e8dff3; }
 .check { break-inside: avoid; margin: 0 0 2.5mm; font-size: 9.5pt; line-height: 1.3; } .check th span { font-weight: normal; }
@@ -437,8 +446,8 @@ def link_pages(wb):
         # A page can have more than one workbook, when it covers more than one rubric topic.
         mine = [b for b in books if page in b['pages']]
         rubric = f'practice questions at every level of the [rubric]({up}resources/rubrics.md), a self-check and answers.'
-        if len(mine) == 1 and mine[0].get('extension'):
-            title = f'Extension workbook: {mine[0]["title"]}'
+        if len(mine) == 1 and mine[0]['own_check']:
+            title = f'{"Extension workbook" if mine[0].get("extension") else "Workbook"}: {mine[0]["title"]}'
             body = (f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{mine[0]["name"]}.pdf) '
                     'has note scaffolds, practice questions at five levels, a self-check and answers.')
         elif len(mine) == 1:
@@ -454,9 +463,9 @@ def link_pages(wb):
             text = re.sub(re.escape(START) + '.*?' + re.escape(END), lambda _: block, text, count=1, flags=re.S)
         else:
             m = re.search(r'^!!! info "Before you start"\n(?:    .*\n|\n(?=    ))+', text, re.M)
-            if not m:
-                sys.exit(f'{page}: no "Before you start" box to put the workbook link under')
-            text = text[:m.end()] + '\n' + block + '\n' + text[m.end():]
+            # Pages with no "Before you start" box get the link above their first heading.
+            at = m.end() if m else text.index('\n## ') + 1
+            text = text[:at] + ('\n' if m else '') + block + '\n' + ('' if m else '\n') + text[at:]
         path.write_text(text, encoding='utf-8', newline='\n')
 
 

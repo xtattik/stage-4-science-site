@@ -6,6 +6,11 @@
     - You have a method to follow (see [Planning](planning.md)).
     - You know what your **independent**, **dependent** and **controlled** variables are.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Conducting investigations"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/conducting-investigations.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## The order to work in
 
 1. Be aware of the **precautions and protections** for the method you are following. Double-check the risk assessment and the safety sections to make sure you haven't missed anything. See [Lab safety](lab-safety.md).

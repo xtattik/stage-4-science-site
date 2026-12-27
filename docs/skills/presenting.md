@@ -5,6 +5,11 @@
 !!! info "Before you start"
     - You have worked through an investigation: [Proposing](proposing.md), [Planning](planning.md), [Performing](performing.md) and [Processing](processing.md).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Communicating"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/communicating.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Science reports
 
 The details for most parts of a report are covered in the earlier pages:

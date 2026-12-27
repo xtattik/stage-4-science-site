@@ -15,8 +15,8 @@
   <g transform="translate(550,220)"><path d="M30 20V90M50 20V90M30 60H50M10 104H70V90H10z" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="590" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Bunsen burner</text>
   <g transform="translate(720,220)"><path d="M36 6V84M44 6V84M36 6A4 4 0 0 1 44 6M40 96m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g><text x="760" y="350" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">Thermometer</text>
   <text x="450" y="390" font-size="16" font-weight="800" fill="#00695c" text-anchor="middle">A labelled set-up: heating water in a beaker</text>
-  <path d="M380 560V630M400 560V630M360 644H420V630H360z" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M390 560q-12-18 0-30q12 12 0 30" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M380 582V630M400 582V630M360 644H420V630H360z" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M390 580q-9-13 0-25q9 12 0 25" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M320 550H460M330 550L318 644M450 550L462 644" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M316 544H464" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M340 450V544H440V450M334 444L340 450" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>

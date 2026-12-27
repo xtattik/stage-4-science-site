@@ -5,6 +5,11 @@
 !!! info "Before you start"
     - An **observation** is something you notice using your senses or measuring tools (see [Perceiving](perceiving.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Questioning and predicting"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/questioning-and-predicting.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Asking a good question
 
 So you've noticed something, and now you've got a question. Anyone can ask a question, but a scientist knows how to ask a **good** one!

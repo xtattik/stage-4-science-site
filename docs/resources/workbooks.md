@@ -50,9 +50,19 @@ Print a workbook, or download it and write on it on your device. Each one has:
 
 | Workbook | Goes with |
 | --- | --- |
+| [Observing (PDF)](../files/workbooks/observing.pdf) | [Perceiving: make observations](../skills/perceiving.md) |
+| [Questioning and predicting (PDF)](../files/workbooks/questioning-and-predicting.pdf) | [Proposing: ask questions and make predictions](../skills/proposing.md) |
+| [Planning investigations (PDF)](../files/workbooks/planning-investigations.pdf) | [Planning: design a fair test](../skills/planning.md) |
+| [Conducting investigations (PDF)](../files/workbooks/conducting-investigations.pdf) | [Performing: carry out the experiment](../skills/performing.md) |
+| [Processing data and information (PDF)](../files/workbooks/processing-data.pdf) | [Processing: make sense of your results](../skills/processing.md) |
+| [Analysing data and information (PDF)](../files/workbooks/results-analysis.pdf) | [Processing: make sense of your results](../skills/processing.md) |
+| [Problem-solving (PDF)](../files/workbooks/problem-solving.pdf) | [Problem solving: work out what to do](../skills/problem-solving.md) |
+| [Communicating (PDF)](../files/workbooks/communicating.pdf) | [Presenting: share your work](../skills/presenting.md) |
+| [Lab safety (PDF)](../files/workbooks/lab-safety.pdf) | [Lab safety: precautions](../skills/lab-safety.md) |
 | [How scientists observe and measure (PDF)](../files/workbooks/observe-and-measure.pdf) | [How science works](../skills/how-science-works.md) |
 | [Data and scientific inquiry (PDF)](../files/workbooks/data-and-inquiry.pdf) | [Data science and models](../skills/data-science.md), [How science works](../skills/how-science-works.md) |
 | [Scientific models (PDF)](../files/workbooks/scientific-models.pdf) | [Data science and models](../skills/data-science.md) |
+| [Using equipment (PDF)](../files/workbooks/using-equipment.pdf) | [Using equipment](../skills/using-equipment.md) |
 
 ## Extension
 
