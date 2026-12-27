@@ -81,4 +81,9 @@ A `{...}` line stands alone. A practice question with none gets ruled lines auto
 
 ## Room for handwriting
 
-Student handwriting takes about twice the room of print. The sizes are set once in `build.py`: empty table cells are 18 mm high (24 mm after `{tall}`), ruled lines are 10.5 mm apart, and gaps are wider than the printed answer. They apply to every workbook the next time it is built.
+Student handwriting takes about twice the room of print. `build.py` sets the space, and it applies to every workbook the next time it is built:
+
+- Empty table cells are 18 mm high (24 mm after `{tall}`, 23 mm in the key words tables). Ruled lines are 10.5 mm apart.
+- A gap is sized from its answer. In a table, it gets one to four lines to suit the width of the column.
+- A practice question gets enough lines to handwrite its sample answer. `{3}` means at least three lines.
+- Avoid tables with seven or more narrow columns of words. Turn the table on its side instead. To draw small pictures, use `{boxes}`.

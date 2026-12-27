@@ -50,7 +50,7 @@ I think this happened because…
 
 One result that surprised me was…
 
-{1}
+{2}
 
 ## Accurate and reliable
 
@@ -60,7 +60,7 @@ Accurate means close to the [[true]] value. Reliable means that repeated results
 
 I'll remember the difference by…
 
-{1}
+{2}
 
 ## Can we trust the results?
 

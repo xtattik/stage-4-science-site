@@ -295,7 +295,7 @@ carbon dioxide + [[water]] → [[glucose]] + [[oxygen]]
 2. Why didn't it go back to normal straight away?
 {2}
 3. How could you make your results more reliable?
-{1}
+{2}
 
 A: 1. Your muscles needed more oxygen and glucose, so your heart pumped blood faster.
 2. Your body still had to bring in extra oxygen and remove the extra carbon dioxide and heat.

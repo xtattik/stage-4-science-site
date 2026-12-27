@@ -76,11 +76,11 @@ Stirring makes a solid dissolve [[faster]], but it doesn't change [[how much]] c
 1. What did we change? What did we measure?
 {2}
 2. Name two things that we kept the same.
-{1}
+{2}
 3. What pattern does the graph show?
 {2}
 4. How could we make our results more exact?
-{1}
+{2}
 
 A: 1. We changed the temperature. We measured how many teaspoons dissolved.
 2. For example: the amount of water, the size of the spoon, the kind of salt.

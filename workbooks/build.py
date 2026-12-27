@@ -141,6 +141,34 @@ def figure(name, width, labels_out):
     return out
 
 
+def gap(lines, width, first, size=None):
+    """The start of a blank with one or more lines to write on. The last line is its bottom border."""
+    data = '' if size is None else f' data-size="{size}"'
+    return (f'<span class="gap"{data} style="width:{width}mm;height:{first + 10 * (lines - 1)}mm">'
+            + ''.join(f'<i style="top:{first + 10 * k}mm"></i>' for k in range(lines - 1)))
+
+
+def table_room(page):
+    """Give each blank in a table enough lines for a handwritten answer in a column of that width."""
+    def table(m):
+        cols = len(re.findall(r'<th\b', m.group(0)))
+        blank_first = re.search(r'<tr[^>]*>\s*<td[^>]*>(?:[^<]*<span class="gap"|</td>)', m.group(0))
+        share = 1 / max(1, cols) if blank_first and not m.group(1) else {'wide': .5, 'tall': .2}.get(m.group(1), .17 if cols > 5 else .22)
+
+        def cell(c):
+            first = c.start() == 0 or '<tr' in m.group(0)[max(0, c.start() - 8):c.start()]
+            room = 173 * (share if first else (1 - share) / max(1, cols - 1)) - 5
+
+            def resize(g):
+                size = int(g.group(1))
+                # a short answer, such as a reading with its unit, always fits on one line
+                lines = 1 if size < 7 else max(2 if size > 13 else 1, min(4, -(-size * 4 // int(room))))
+                return gap(lines, 100, 11)
+            return re.sub(r'<span class="gap" data-size="(\d+)" style="[^"]*">(?:<i [^>]*></i>)*', resize, c.group(0))
+        return re.sub(r'<td\b.*?</td>', cell, m.group(0), flags=re.S)
+    return re.sub(r'(?:<div class="(tall|wide)"></div>\s*)?<table>.*?</table>', table, page, flags=re.S)
+
+
 def fill(text, blanks):
     """[[word]] becomes a numbered blank, and the word goes into the answers. [[ ]] is a plain blank."""
     def blank(m):
@@ -149,9 +177,11 @@ def fill(text, blanks):
             return '<span class="gap"></span>'
         blanks.append(word)
         size = len(re.sub(r'<[^>]+>', '', word))
-        width = max(26, min(85, int(size * 4.5) + 10))  # handwriting takes about twice the room of print
-        # in a table the blank fills the cell, and a longer answer gets a second line
-        return f'<span class="gap{" long" if size > 13 else ""}" style="width:{width}mm"><sup>{len(blanks)}</sup></span>'
+        # Handwriting takes about twice the room of print. A blank wider than the page gets a second line.
+        # In a table, table_room() sets the lines to suit the column.
+        need = int(size * 4.2) + 10
+        lines = min(3, -(-need // 160))
+        return f'{gap(lines, max(26, min(160, need)), 8, size)}<sup>{len(blanks)}</sup></span>'
     return re.sub(r'\[\[(.*?)\]\]', blank, text)
 
 
@@ -183,7 +213,7 @@ def body_html(text, blanks, labels_out=None):
             flush()
             out.append(d)
     flush()
-    return re.sub(r'src="(images/[^"]+)"', lambda m: f'src="{(DOCS / m.group(1)).as_uri()}"', '\n'.join(out))
+    return re.sub(r'src="(images/[^"]+)"', lambda m: f'src="{(DOCS / m.group(1)).as_uri()}"', table_room('\n'.join(out)))
 
 
 def questions(text):
@@ -198,10 +228,13 @@ def questions(text):
 
 
 def question_html(n, ask, answer):
-    body = body_html(ask, [])
-    if not re.search(r'^\{', ask, re.M) and '[[' not in ask:
-        body += ruled(max(2, min(8, len(answer) // 65 + 2)))
-    return f'<div class="qa"><div class="qnum">{n}</div><div class="qbody">{body}</div></div>'
+    """A question with only ruled lines gets at least enough of them to handwrite the sample answer."""
+    need = min(12, -(-len(answer) // 45))
+    if not re.search(r'^\{', ask, re.M) and '[[' not in ask and '☐' not in ask:
+        ask += f'\n\n{{{max(2, need)}}}'
+    elif len(re.findall(r'^\s*\{', ask, re.M)) == 1:
+        ask = re.sub(r'^\s*\{(\d+)\}\s*$', lambda m: f'{{{max(int(m.group(1)), need)}}}', ask, flags=re.M)
+    return f'<div class="qa"><div class="qnum">{n}</div><div class="qbody">{body_html(ask, [])}</div></div>'
 
 
 def band(kicker, title, note=''):
@@ -384,11 +417,13 @@ p:has(+ .lines), ol:has(+ .lines), p:has(+ .box), p:has(+ .grid), p:has(+ table)
 .fig { margin: 2mm 0; break-inside: avoid; } .labels { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 2mm; break-inside: avoid; }
 .labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 11mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
 .ln { height: 10.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
-.gap { display: inline-block; min-width: 30mm; border-bottom: 1px solid #1a1a1a; height: 8mm; vertical-align: baseline; }
-.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; height: 11mm; }
-td .gap.long { height: 21mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 11mm/100% 1px no-repeat; }
+.gap i { position: absolute; left: 0; right: 0; border-top: 1px solid #1a1a1a; }
+.gap { position: relative; display: inline-block; min-width: 30mm; border-bottom: 1px solid #1a1a1a; height: 8mm; vertical-align: baseline; }
+.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; min-height: 11mm; }
 td .gap:not(:first-child) { margin-top: 1mm; }
 table:has(.gap), table:has(td:empty) { table-layout: fixed; } table:has(.gap) th:first-child, table:has(td:empty) th:first-child { width: 22%; }
+table:has(td:first-child > .gap):not(.wide + *) th:first-child, table:has(td:first-child:empty):not(.wide + *) th:first-child { width: auto !important; }
+table:has(th:nth-child(6)):not(.wide + *) th:first-child { width: 17%; } p > .gap:not([style]), li > .gap:not([style]) { min-width: 45mm; }
 .box, .grid { border: 1.3px dashed #777; border-radius: 2mm; margin: 2mm 0 3mm; padding: 2mm 3mm; font-size: 9.5pt; color: #444; break-inside: avoid; }
 .grid { border: 1px solid #999; border-radius: 0; background: linear-gradient(#dcdcdc 1px, transparent 1px) 0 0/5mm 5mm, linear-gradient(90deg, #dcdcdc 1px, transparent 1px) 0 0/5mm 5mm; }
 .grid span { background: #fff; padding: 0 1mm; }
@@ -397,7 +432,7 @@ th, td { border: 1px solid #555; padding: 1.8mm 2.2mm; text-align: left; vertica
 tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 18mm; }
 .tall + table { table-layout: fixed; } .tall + table td:empty { height: 24mm; } .tall + table th:first-child { width: 20%; }
 .wide + table { table-layout: fixed; } .wide + table th:first-child { width: 50% !important; }
-.words tr:first-child { break-after: avoid; } .words td, .words td:empty { height: 16mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
+.words tr:first-child { break-after: avoid; } .words td, .words td:empty { height: 23mm; } .words td:first-child { width: 21%; } .words td:last-child { width: 29%; }
 img { display: block; max-width: 100%; max-height: 82mm; margin: 2mm auto; break-inside: avoid; }
 .three { display: grid; gap: 1mm; margin-bottom: 2mm; } .three > div { display: grid; grid-template-columns: 7mm 1fr; }
 .qa { display: flex; gap: 2mm; margin-bottom: 4mm; break-inside: avoid; } .qnum { font-weight: bold; min-width: 8mm; } .qbody { flex: 1; min-width: 0; }

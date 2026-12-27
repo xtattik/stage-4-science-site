@@ -23,7 +23,7 @@ pages:
 
 My trick to remember the order:
 
-{1}
+{2}
 
 ## Which part is it?
 

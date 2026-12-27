@@ -75,7 +75,7 @@ You need a tray of flour (5 cm deep) with a thin layer of cocoa on top, a marble
 ### Thinking about the results
 
 1. What pattern do you see?
-{1}
+{2}
 2. Predict the width from 100 cm. How sure are you?
 {2}
 3. Name one thing this model shows well, and one thing it gets wrong.

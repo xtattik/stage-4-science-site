@@ -82,7 +82,7 @@ You need a 30 cm ruler, a pencil (the fulcrum), a 100 g mass (the load) and lots
 2. What did you have to give up when the effort got smaller?
 {2}
 3. Why might your results not be exact?
-{1}
+{2}
 
 A: 1. …smaller the effort you need.
 2. The effort end had to move further, and the load didn't go up as high.

@@ -39,7 +39,7 @@ The curved top of a liquid is called the [[meniscus]]. For water, read the [[bot
 
 The marks on a beaker are only a rough guide. When I need an accurate volume, I should…
 
-{1}
+{2}
 
 ## Try it: read the measuring cylinders
 
@@ -57,7 +57,7 @@ Put the bulb in the [[middle]] of the liquid. Don't let it touch the [[bottom]] 
 
 Never stir with a thermometer, because…
 
-{1}
+{2}
 
 ## Try it: read the thermometers
 
@@ -145,7 +145,7 @@ Before you start, make sure that the power pack is switched [[off]] and set to t
 
 If you want to change something in your circuit, first…
 
-{1}
+{2}
 
 If the power pack cuts out, I should…
 
@@ -161,7 +161,7 @@ If the power pack cuts out, I should…
 
 If the needle goes backwards, or the number has a minus sign, it means that…
 
-{1}
+{2}
 
 ## Try it: read the meters
 

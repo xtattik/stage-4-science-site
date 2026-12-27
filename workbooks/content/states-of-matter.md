@@ -108,7 +108,7 @@ Two things that surface tension explains:
 1. In the sample, when was the ice melting? How can you tell?
 {2}
 2. What was happening after 14 minutes?
-{1}
+{2}
 3. Why didn't the water get hotter than 100 °C?
 {2}
 

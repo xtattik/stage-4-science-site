@@ -110,7 +110,7 @@ You need two cups that are the same, dry sand, water, two thermometers, a lamp a
 2. Which one cooled down faster?
 {1}
 3. Name two things that must be the same for both cups.
-{1}
+{2}
 4. Use the results to explain why Sydney has milder summers than Alice Springs.
 {3}
 

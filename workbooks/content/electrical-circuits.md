@@ -108,7 +108,7 @@ You need a 1.5 V cell in a holder, a 1.5 V lamp, three wires with clips and some
 ### Thinking about the results
 
 1. What do most of the conductors have in common?
-{1}
+{2}
 2. Why did you touch the clips together before you tested anything?
 {2}
 3. Sam's lamp didn't light up with a pencil lead. Sam says, "Pencil lead is an insulator." The lamp needs a big enough current to glow. Could Sam be wrong? Explain.

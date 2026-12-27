@@ -29,7 +29,7 @@ Write *yes* or *no*. For each *no*, rewrite the question so that you can test it
 
 The word "best" is a problem because…
 
-{1}
+{2}
 
 A: *Best* could mean anything, so you can't measure it. Better questions: Which paper plane flies the furthest? How many people in our class choose blue over red?
 
@@ -85,7 +85,7 @@ then…
 
 because…
 
-{1}
+{2}
 
 ## Check it
 
@@ -134,7 +134,7 @@ Scientists do an experiment to [[test]] an idea, not to prove that they are righ
 2. Did your results match your own prediction? If not, suggest why.
 {2}
 3. Write a new question to test next.
-{1}
+{2}
 
 A: 1. Yes. Every throw with a paper clip went further (5.5 to 7.0 m) than every throw without one (3.0 to 4.5 m).
 2. Your answer depends on your results. A result that doesn't match is fine if you say so honestly.
