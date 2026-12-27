@@ -19,6 +19,8 @@ pages:
 | Discussion | [[what my results mean]] |
 | Conclusion | [[the answer to my aim]] |
 
+## Remember the order
+
 My trick to remember the order:
 
 {1}
@@ -43,8 +45,8 @@ Be [[clear]] and exact. Use [[scientific]] words, and give [[numbers]] with unit
 | Not clear | Better |
 | --- | --- |
 | It got really hot. | The water reached 80 °C. |
-| We put in some sugar. | <br> |
-| The plant grew heaps. | <br> |
+| We put in some sugar. | |
+| The plant grew heaps. | |
 
 ## Joining ideas
 

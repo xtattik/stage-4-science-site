@@ -91,6 +91,8 @@ because…
 
 Tick each one that is true for your hypothesis. Fix any that you can't tick.
 
+{wide}
+
 | Check | ✓ |
 | --- | --- |
 | I used something that I know or looked up. | |

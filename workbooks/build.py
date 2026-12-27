@@ -149,7 +149,7 @@ def fill(text, blanks):
             return '<span class="gap"></span>'
         blanks.append(word)
         size = len(re.sub(r'<[^>]+>', '', word))
-        width = max(16, min(60, int(size * 3.2) + 8))
+        width = max(26, min(85, int(size * 4.5) + 10))  # handwriting takes about twice the room of print
         # in a table the blank fills the cell, and a longer answer gets a second line
         return f'<span class="gap{" long" if size > 13 else ""}" style="width:{width}mm"><sup>{len(blanks)}</sup></span>'
     return re.sub(r'\[\[(.*?)\]\]', blank, text)
@@ -378,31 +378,31 @@ p:has(+ .lines), ol:has(+ .lines), p:has(+ .box), p:has(+ .grid), p:has(+ table)
 .hint { color: #444; font-size: 10pt; }
 .note { border: 1.3px solid #00796b; border-radius: 2.5mm; padding: 0 4mm 3mm; margin-bottom: 5mm; break-inside: avoid; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .note > h2 { background: #eff8f7; margin: 0 -4mm 3mm; padding: 2mm 4mm; border-bottom: 1px solid #b2dfdb; border-radius: 2.5mm 2.5mm 0 0; }
-.keep { break-inside: avoid; }
+.keep { break-inside: avoid; } .band + .note { break-inside: auto; }  .words tr:last-child { break-before: avoid; }
 .ext { border-color: #6a4fa3; } .ext > h2 { background: #f3effa; border-color: #d3c7ea; } .tag { float: right; font-size: 9pt; color: #6a4fa3; padding-top: .8mm; }
 .boxes { display: grid; gap: 3mm; margin: 2mm 0 3mm; break-inside: avoid; } .boxes .box { margin: 0; padding: 1.5mm 2mm; line-height: 1.3; }
 .fig { margin: 2mm 0; break-inside: avoid; } .labels { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 2mm; break-inside: avoid; }
-.labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 9mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
-.ln { height: 9.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
-.gap { display: inline-block; min-width: 24mm; border-bottom: 1px solid #1a1a1a; height: 6mm; vertical-align: baseline; }
-.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; }
-td .gap.long { height: 14mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 7mm/100% 1px no-repeat; }
+.labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 11mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
+.ln { height: 10.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
+.gap { display: inline-block; min-width: 30mm; border-bottom: 1px solid #1a1a1a; height: 8mm; vertical-align: baseline; }
+.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; height: 11mm; }
+td .gap.long { height: 21mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 11mm/100% 1px no-repeat; }
 td .gap:not(:first-child) { margin-top: 1mm; }
-table:has(.gap) { table-layout: fixed; } table:has(.gap) th:first-child { width: 22%; }
+table:has(.gap), table:has(td:empty) { table-layout: fixed; } table:has(.gap) th:first-child, table:has(td:empty) th:first-child { width: 22%; }
 .box, .grid { border: 1.3px dashed #777; border-radius: 2mm; margin: 2mm 0 3mm; padding: 2mm 3mm; font-size: 9.5pt; color: #444; break-inside: avoid; }
 .grid { border: 1px solid #999; border-radius: 0; background: linear-gradient(#dcdcdc 1px, transparent 1px) 0 0/5mm 5mm, linear-gradient(90deg, #dcdcdc 1px, transparent 1px) 0 0/5mm 5mm; }
 .grid span { background: #fff; padding: 0 1mm; }
 table { border-collapse: collapse; width: 100%; overflow-wrap: break-word; margin: 2mm 0 4mm; font-size: 10.5pt; }
 th, td { border: 1px solid #555; padding: 1.8mm 2.2mm; text-align: left; vertical-align: top; } th { background: #e0f2f1; }
-tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 10mm; }
-.tall + table { table-layout: fixed; } .tall + table td:empty { height: 15mm; } .tall + table th:first-child { width: 20%; }
+tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 18mm; }
+.tall + table { table-layout: fixed; } .tall + table td:empty { height: 24mm; } .tall + table th:first-child { width: 20%; }
 .wide + table { table-layout: fixed; } .wide + table th:first-child { width: 50% !important; }
-.words tr:first-child { break-after: avoid; } .words td { height: 12mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
+.words tr:first-child { break-after: avoid; } .words td, .words td:empty { height: 16mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
 img { display: block; max-width: 100%; max-height: 82mm; margin: 2mm auto; break-inside: avoid; }
 .three { display: grid; gap: 1mm; margin-bottom: 2mm; } .three > div { display: grid; grid-template-columns: 7mm 1fr; }
 .qa { display: flex; gap: 2mm; margin-bottom: 4mm; break-inside: avoid; } .qnum { font-weight: bold; min-width: 8mm; } .qbody { flex: 1; min-width: 0; }
 .qbody ul { list-style: none; padding-left: 3mm; } .qbody li { margin-bottom: 1mm; }
-p:has(.gap), li:has(.gap) { line-height: 1.85; }
+p:has(.gap), li:has(.gap) { line-height: 2.35; }
 .level { padding: 1.8mm 4mm; border-radius: 1.5mm; margin: 6mm 0 3mm; }
 .l1, .l1 th { background: #fdf3d7; } .l2, .l2 th { background: #fbe3cf; } .l3, .l3 th { background: #dcefe4; } .l4, .l4 th { background: #d8e8f6; } .l5, .l5 th { background: #e8dff3; }
 .check { break-inside: avoid; margin: 0 0 2.5mm; font-size: 9.5pt; line-height: 1.3; } .check th span { font-weight: normal; }

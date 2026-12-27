@@ -78,3 +78,7 @@ Start a notes heading with `Try it: ` for practice that shouldn't have a word ba
 Start a notes heading with `Extension: ` to print its box in purple with an "only if you want to" tag.
 
 A `{...}` line stands alone. A practice question with none gets ruled lines automatically.
+
+## Room for handwriting
+
+Student handwriting takes about twice the room of print. The sizes are set once in `build.py`: empty table cells are 18 mm high (24 mm after `{tall}`), ruled lines are 10.5 mm apart, and gaps are wider than the printed answer. They apply to every workbook the next time it is built.
