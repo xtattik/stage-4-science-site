@@ -10,6 +10,11 @@ Safety also appears at other stages of an investigation:
 - In [Performing](performing.md), you check your safety before you begin, work safely the whole time, and pack up safely.
 - For how to light and use heating equipment, see [Using equipment](using-equipment.md#using-heating-equipment).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Lab safety"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/lab-safety.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
+
 ## Handling hot equipment
 
 Where possible, let the equipment cool before you handle it. If you have to handle hot equipment:

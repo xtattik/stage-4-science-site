@@ -5,6 +5,11 @@
 !!! info "Before you start"
     - You have a question, an aim and a hypothesis (see [Proposing](proposing.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Planning investigations"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/planning-investigations.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## Variables
 
 A **variable** in science is anything in an experiment that can change or be changed.

@@ -176,6 +176,160 @@ def reflex():
     return svg.replace('cx="282" cy="334"', 'cx="282" cy="296"').replace('x="282" y="339"', 'x="282" y="301"')
 
 
+# ------------------------------------------------------------------ scales to read and graphs to use
+def text(x, y, t, size=14, anchor='middle', weight=400, col='#1a1a1a', extra=''):
+    return f'<text x="{x:g}" y="{y:g}" {FONT} font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{col}"{extra}>{html.escape(str(t))}</text>'
+
+
+def rule(x1, y1, x2, y2, w=1.6, col='#1a1a1a', dash=''):
+    return f'<line x1="{x1:g}" y1="{y1:g}" x2="{x2:g}" y2="{y2:g}" stroke="{col}" stroke-width="{w}"{f" stroke-dasharray={chr(34)}{dash}{chr(34)}" if dash else ""}/>'
+
+
+def canvas(w, h, parts):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">' + ''.join(parts) + '</svg>'
+
+
+def scale_marks(x, low, high, small, big, y_of, side, unit=1):
+    """Marks up a vertical scale: every `small`, longer and numbered every `big`."""
+    out = []
+    # Numbers go beside a cylinder (marks inside the glass), but past the end of a thermometer's marks (outside it).
+    number_x = x - 8 if side > 0 else x - 28
+    for i in range(round((high - low) / small) + 1):
+        v = low + i * small
+        numbered = abs(v / big - round(v / big)) < 1e-6
+        out.append(rule(x, y_of(v), x + side * (22 if numbered else 12), y_of(v)))
+        if numbered:
+            out.append(text(number_x, y_of(v) + 5, f'{v:g}', 15, 'end'))
+    return ''.join(out)
+
+
+def cylinders(items):
+    """Close-up measuring cylinders side by side. items: (letter, low, high, small, big, reading) in mL."""
+    def run():
+        out = []
+        for i, (letter, low, high, small, big, reading) in enumerate(items):
+            x, top, foot = 80 + i * 230, 60, 330
+            def y_of(v, low=low, high=high):
+                return foot - 15 - (v - low) / (high - low) * (foot - top - 45)
+            y = y_of(reading)
+            out += [f'<path d="M{x} {y - 9:g} Q{x + 45} {y + 9:g} {x + 90} {y - 9:g} V{foot} H{x} Z" fill="#cfe8f7"/>',
+                    f'<path d="M{x} {y - 9:g} Q{x + 45} {y + 9:g} {x + 90} {y - 9:g}" fill="none" stroke="#1565c0" stroke-width="2"/>',
+                    rule(x, top, x, foot, 2.5), rule(x + 90, top, x + 90, foot, 2.5),
+                    scale_marks(x, low, high, small, big, y_of, 1), text(x + 45, 34, letter, 20, weight=700), text(x - 8, 52, 'mL', 13, 'end')]
+        return canvas(230 * len(items), 345, out)
+    return run
+
+
+def thermometers(items):
+    """Close-up thermometers side by side, in degrees Celsius. items as for cylinders()."""
+    def run():
+        out = []
+        for i, (letter, low, high, small, big, reading) in enumerate(items):
+            x, top, foot = 95 + i * 230, 60, 320
+            def y_of(v, low=low, high=high):
+                return foot - 12 - (v - low) / (high - low) * (foot - top - 30)
+            out += [f'<rect x="{x + 28}" y="{top}" width="22" height="{foot - top}" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>',
+                    f'<rect x="{x + 34}" y="{y_of(reading):g}" width="10" height="{foot - y_of(reading):g}" fill="#d32f2f"/>',
+                    scale_marks(x + 28, low, high, small, big, y_of, -1),
+                    text(x + 39, 34, letter, 20, weight=700), text(x + 62, 52, '°C', 13, 'start')]
+        return canvas(230 * len(items), 335, out)
+    return run
+
+
+def rulers(items):
+    """Bars on rulers. items: (letter, start, end) in cm."""
+    def run():
+        out, cm = [], 72
+        for i, (letter, start, end) in enumerate(items):
+            y = 40 + i * 115
+            out += [text(18, y + 24, letter, 20, weight=700),
+                    f'<rect x="{60 + start * cm:g}" y="{y}" width="{(end - start) * cm:g}" height="26" rx="4" fill="#ffcc80" stroke="#1a1a1a" stroke-width="1.5"/>',
+                    f'<rect x="42" y="{y + 28}" width="{10 * cm + 36}" height="54" fill="#fffdf0" stroke="#1a1a1a" stroke-width="1.5"/>']
+            for k in range(101):
+                x = 60 + k * cm / 10
+                out.append(rule(x, y + 28, x, y + 28 + (22 if k % 10 == 0 else 16 if k % 5 == 0 else 10), 1.2))
+                if k % 10 == 0:
+                    out.append(text(x, y + 70, k // 10, 14))
+            out.append(text(44 + 10 * cm + 30, y + 98, 'cm', 13, 'end'))
+        return canvas(820, 40 + 115 * len(items), out)
+    return run
+
+
+def dials(items):
+    """Needle meters side by side. items: (letter, top of the scale, small, big, reading, unit)."""
+    def run():
+        out = []
+        for i, (letter, high, small, big, reading, unit) in enumerate(items):
+            cx, cy, r = 160 + i * 320, 190, 125
+            def at(v, radius, high=high, cx=cx):
+                a = math.radians(160 - 140 * v / high)
+                return cx + radius * math.cos(a), cy - radius * math.sin(a)
+            out.append(f'<rect x="{cx - 148}" y="34" width="296" height="196" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>')
+            for k in range(round(high / small) + 1):
+                v = k * small
+                numbered = abs(v / big - round(v / big)) < 1e-6
+                out.append(rule(*at(v, r - (16 if numbered else 9)), *at(v, r)))
+                if numbered:
+                    x, y = at(v, r - 30)
+                    out.append(text(x, y + 5, f'{v:g}', 14))
+            out += [rule(cx, cy, *at(reading, r - 6), 2.5, '#c62828'), f'<circle cx="{cx}" cy="{cy}" r="6" fill="#1a1a1a"/>',
+                    text(cx, cy + 28, unit, 18, weight=700), text(cx, 22, letter, 20, weight=700)]
+        return canvas(320 * len(items), 236, out)
+    return run
+
+
+def axes(title, x_label, y_label, y_low, y_high, y_step, w=640, h=360):
+    """The frame of a graph. Returns (svg parts, function from a y value to its height on the page)."""
+    left, foot, top = 75, h - 62, 48
+    def y_of(v):
+        return foot - (v - y_low) / (y_high - y_low) * (foot - top)
+    out = [text((left + w) / 2, 24, title, 16, weight=700), text((left + w) / 2, h - 10, x_label, 14, weight=700),
+           text(20, (top + foot) / 2, y_label, 14, weight=700, extra=f' transform="rotate(-90 20 {(top + foot) / 2:g})"')]
+    for k in range(round((y_high - y_low) / y_step) + 1):
+        v = y_low + k * y_step
+        out += [rule(left, y_of(v), w - 15, y_of(v), 1, '#d5d5d5'), text(left - 8, y_of(v) + 5, f'{v:g}', 13, 'end')]
+    return out + [rule(left, top, left, foot, 2), rule(left, foot, w - 15, foot, 2)], y_of
+
+
+def points(title, x_label, y_label, data, x_high, x_step, y_high, y_step, joined=False, fit=None):
+    """A scatter or line graph from zero. fit: (x1, y1, x2, y2) of a line of best fit."""
+    def run():
+        out, y_of = axes(title, x_label, y_label, 0, y_high, y_step)
+        def x_of(v):
+            return 75 + v / x_high * 530
+        for k in range(round(x_high / x_step) + 1):
+            out += [rule(x_of(k * x_step), 48, x_of(k * x_step), 298, 1, '#d5d5d5'), text(x_of(k * x_step), 318, f'{k * x_step:g}', 13)]
+        if joined:
+            out.append(line([(x_of(x), y_of(y)) for x, y in data], '#00796b', 2.5))
+        if fit:
+            out.append(rule(x_of(fit[0]), y_of(fit[1]), x_of(fit[2]), y_of(fit[3]), 2.5, '#c62828'))
+        for x, y in data:
+            a, b = x_of(x), y_of(y)
+            out.append(f'<path d="M{a - 5:g} {b - 5:g}l10 10m0 -10l-10 10" stroke="#1a1a1a" stroke-width="2.4"/>')
+        return canvas(640, 360, out)
+    return run
+
+
+def columns(title, x_label, y_label, data, y_low, y_high, y_step):
+    def run():
+        out, y_of = axes(title, x_label, y_label, y_low, y_high, y_step)
+        gap = 530 / len(data)
+        for i, (name, v) in enumerate(data):
+            x = 75 + gap * (i + .5)
+            out += [f'<rect x="{x - gap * .28:g}" y="{y_of(v):g}" width="{gap * .56:g}" height="{298 - y_of(v):g}" fill="#80cbc4" stroke="#1a1a1a" stroke-width="1.5"/>',
+                    text(x, 318, name, 13)]
+        return canvas(640, 360, out)
+    return run
+
+
+def lab_setup():
+    """The bottom half of the site's equipment picture: one set-up, numbered."""
+    svg = swap('skills/planning/lab-equipment-symbols.svg', {
+        1: [('Thermometer', 10, 0)], 2: [('Water', 10, 0)], 3: [('Beaker', 10, 0)], 4: [('Gauze mat', 10, 0)], 5: [('Tripod', 10, 0)], 6: [('Bunsen burner@596', 10, 0)]},
+        r=11, drop=('A labelled set-up: heating water in a beaker', 'Label lines are ruled, touch the item, never cross, and have no arrowheads.'))()
+    return re.sub(r'viewBox="[^"]*"( width="\d+" height="\d+")?', 'viewBox="250 400 400 265"', svg, count=1)
+
+
 FIGURES = {
     'heart': (swap('biology/body-systems/double-circulation-animated.svg', {
         1: [('Lungs', 0, 6)], 2: [('Right@364', 0, 10)] , 3: [('Left@436', 0, 10)], 4: [('Body cells', 0, 6)]},
@@ -207,4 +361,35 @@ FIGURES = {
         1: [('Nebula', 0, 6)], 2: [('Red giant', 0, 8)], 3: [('White dwarf', 0, 8)], 4: [('Red supergiant', 0, 4)], 5: [('Supernova!', 0, 4)],
         6: [('Neutron star', 0, 6)], 7: [('Black hole', 0, 0)]}, r=14, drop=('The life cycle of a star depends on its mass', '(star nursery)'), light=True),
         ['nebula', 'red giant', 'white dwarf', 'red supergiant', 'supernova', 'neutron star', 'black hole']),
+    'bunsen': (swap('skills/using-equipment/bunsen-burner.svg', {
+        1: [('Flame', 12, 0)], 2: [('Barrel (chimney)', -12, 0)], 3: [('Air hole', 12, 0)], 4: [('Collar', 12, 4)], 5: [('Base', -12, 0)], 6: [('Gas hose', 12, 0)]},
+        r=15, drop=('Parts of a Bunsen burner', 'open it for a blue flame', 'turn it to open or close the hole', 'hold it here',
+                    'yellow SAFETY flame', 'easy to see; use it when not heating', 'blue', 'hot, for heating')),
+        ['flame', 'barrel', 'air hole', 'collar', 'base', 'gas hose']),
+    'symbols': (swap('skills/planning/lab-equipment-symbols.svg', {
+        i: [(name + ('@590' if name == 'Bunsen burner' else '@760' if name == 'Thermometer' else ''), 0, 2)] for i, name in enumerate((
+            'Beaker@80', 'Conical flask', 'Test tube', 'Measuring cylinder', 'Filter funnel', 'Evaporating basin', 'Tripod@250', 'Gauze mat@420', 'Bunsen burner', 'Thermometer'), 1)},
+        r=14, drop=('Scientific diagrams: standard 2D symbols (pencil, ruler, no shading)',), height=370),
+        ['beaker', 'conical flask', 'test tube', 'measuring cylinder', 'filter funnel', 'evaporating basin', 'tripod', 'gauze mat', 'Bunsen burner', 'thermometer']),
+    'lab-setup': (lab_setup, ['thermometer', 'water', 'beaker', 'gauze mat', 'tripod', 'Bunsen burner']),
+    'darts': (swap('skills/processing/accuracy-reliability-darts.svg', {
+        1: [('Accurate AND reliable', 0, 0)], 2: [('Reliable, NOT accurate', 0, 0)], 3: [('Accurate, NOT reliable', 0, 0)], 4: [('Neither', 0, 0)]},
+        drop=('Accuracy and reliability: think darts',), height=305),
+        ['accurate and reliable', 'reliable, not accurate', 'accurate, not reliable', 'neither']),
+    # Scales to read. The answers are in the workbooks that use them.
+    'cylinders': (cylinders([('A', 38, 52, 1, 10, 46), ('B', 16, 44, 2, 10, 26), ('C', 5.8, 8.2, .2, 1, 7.4)]), []),
+    'thermometers': (thermometers([('A', 18, 32, 1, 5, 23), ('B', 16, 44, 2, 10, 34), ('C', -7, 7, 1, 5, -4)]), []),
+    'rulers': (rulers([('A', 0, 5.3), ('B', 2, 6.5)]), []),
+    'dials': (dials([('A', 5, .5, 1, 3.5, 'V'), ('B', 1, .1, .5, .7, 'A')]), []),
+    'one-cylinder': (cylinders([('', 48, 62, 1, 10, 58)]), []),
+    # Graphs. The data is made up for practice, and the workbooks say so on the cover.
+    'graph-bounce': (points('How high does a ball bounce?', 'Drop height (cm)', 'Bounce height (cm)',
+                            [(20, 12), (40, 25), (60, 36), (80, 28), (100, 61)], 120, 20, 80, 20, fit=(0, 0, 120, 73)), []),
+    'graph-bounce-dots': (points('How high does a ball bounce?', 'Drop height (cm)', 'Bounce height (cm)',
+                                 [(20, 11), (40, 25), (60, 35), (80, 49), (100, 60)], 120, 20, 80, 20), []),
+    'graph-tea': (points('Cooling a cup of tea', 'Time (min)', 'Temperature (°C)',
+                         [(0, 80), (5, 62), (10, 50), (15, 42), (20, 36), (25, 32), (30, 29)], 30, 5, 100, 20, joined=True), []),
+    'graph-ice': (columns('Time for an ice cube to melt', 'Wrapping', 'Time (min)',
+                          [('None', 25), ('Foil', 30), ('Paper', 40), ('Wool', 55)], 0, 60, 10), []),
+    'graph-misleading': (columns('SuperGrip shoes are miles ahead!', 'Shoe', 'Score', [('SuperGrip', 52), ('Brand B', 50), ('Brand C', 49)], 48, 53, 1), []),
 }

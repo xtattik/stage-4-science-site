@@ -6,6 +6,14 @@
     - You have recorded results, ideally from several **trials** (see [Performing](performing.md)).
     - You know what your independent and dependent variables are (see [Planning](planning.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbooks: Processing data and information and Analysing data and information"
+    Make your own notes as you read. Each printable workbook has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+
+    - [Processing data and information (PDF)](../files/workbooks/processing-data.pdf)
+    - [Analysing data and information (PDF)](../files/workbooks/results-analysis.pdf)
+<!-- /workbook-link -->
+
 This is where we work out what useful information (if any) we can get from our experiment. There are three common report sections for this stage: **calculations**, **discussion** and **conclusion**. Calculations can be thought of as part of the discussion, but sometimes people give them their own section, especially if they are long or complicated.
 
 ## Cleaning your data

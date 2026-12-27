@@ -6,6 +6,11 @@ A **problem** is any situation where you want to get from where you are to somew
 
 Think of this page as a **toolbox**. You won't use every tool every time, but the more tools you know, the more problems you can fix.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Problem-solving"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/problem-solving.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What kind of problem is it?
 
 The first step is working out what **type** of problem you have, because different types need different approaches. In science, most problems fit into one of four groups:

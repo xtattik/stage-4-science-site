@@ -2,6 +2,11 @@
 
 **Perceiving means making observations: noticing things using your senses and your measuring tools.** Science nearly always starts with an observation.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Observing"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/observing.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 ## What is an observation?
 
 An **observation** is something you notice about the world. Observation doesn't just mean what you see with your eyes. It's all of your senses, and then some more!

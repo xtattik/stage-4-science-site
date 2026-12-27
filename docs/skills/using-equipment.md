@@ -6,6 +6,11 @@
     - You know the basic safety rules in [Lab safety](lab-safety.md), including when to wear PPE.
     - For power packs and meters, you have met circuits, and you know what **series** and **parallel** mean (see [Electrical circuits](../physics/electrical-circuits.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Using equipment"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/using-equipment.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
+
 !!! tip "Try it: Reading Scales Lab"
     Practise reading the equipment on this page in **[Reading Scales Lab](https://classroom-sims.xtattik.workers.dev/reading-scales/){target="_blank" rel="noopener"}**. You read measuring cylinders, thermometers, rulers, tape measures, spring balances, dials and meters from close-up pictures. There are four levels, from simple digital displays up to meters with several scales.
 
