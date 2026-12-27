@@ -68,7 +68,7 @@ Criteria are what the design [[must do]]. Constraints are the [[limits]], such a
 
 If my first design fails, it's OK because…
 
-{1}
+{2}
 
 ## Calculations: GUESS
 

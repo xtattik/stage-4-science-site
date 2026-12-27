@@ -87,7 +87,7 @@ You need a block with a hook, a spring balance, and three surfaces, such as a de
 2. Why must the block move at a steady speed?
 {2}
 3. Name two things that you kept the same.
-{1}
+{2}
 
 A: 1. Sandpaper. It's the roughest, so its bumps catch on the block the most.
 2. At a steady speed the forces are balanced, so the pull is the same size as the friction.

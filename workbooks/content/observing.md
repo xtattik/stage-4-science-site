@@ -28,7 +28,7 @@ An observation is something that you [[notice]]. You can use your [[senses]] or 
 
 My trick to remember which one is which (hint: look for *quantity*):
 
-{1}
+{2}
 
 ## Observe an object
 
@@ -101,7 +101,7 @@ You need an ice cube, a small plate, a ruler and a clock.
 2. Why is it better to observe the ice cube five times than once?
 {2}
 3. Write a new question that you could investigate.
-{1}
+{2}
 
 A: 1. For example: it was 30 mm long at the start and 11 mm long after 20 minutes.
 2. One look only tells you about one moment. Five looks show how it changes, and how fast.

@@ -94,11 +94,11 @@ Fill in the biome that belongs in each space.
 
 A desert isn't always hot. What makes it a desert is…
 
-{1}
+{2}
 
 The biome that I live in is…
 
-{1}
+{2}
 
 ## My favourite land biome
 

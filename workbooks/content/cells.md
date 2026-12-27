@@ -86,7 +86,7 @@ You need an onion, a slide and cover slip, iodine, forceps, a microscope and a c
 2. Why couldn't you see any chloroplasts?
 {2}
 3. Why must the onion skin be very thin?
-{1}
+{2}
 
 A: 1. The cell wall, the nucleus and the cytoplasm.
 2. An onion grows under the ground, where there is no light. Its cells don't make food, so they have no chloroplasts.

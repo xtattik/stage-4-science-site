@@ -82,7 +82,7 @@ You need small samples (such as copper, zinc, iron, sulfur and graphite), a batt
 2. Which test do you think is the most useful? Give a reason.
 {2}
 3. What would you do to be more certain?
-{1}
+{2}
 
 A: Sulfur is a non-metal. Graphite is a non-metal.
 

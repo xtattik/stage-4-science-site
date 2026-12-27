@@ -76,7 +76,7 @@ Respiration: glucose + [[oxygen]] → [[carbon dioxide]] + water
 2. Epsom salts just dissolves in water. Does getting colder prove that it is a chemical change? Explain.
 {2}
 3. Why did we use the same amount of liquid each time?
-{1}
+{2}
 
 A: 1. Heat in: vinegar + bicarb soda, and water + Epsom salts. Heat out: vinegar + steel wool.
 2. No. No new substance is made, and you can get the salts back by evaporating the water. A temperature change is only a clue.

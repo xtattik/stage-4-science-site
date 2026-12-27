@@ -96,7 +96,7 @@ You need four slices of bread from the same loaf, four clear zip-lock bags, a dr
 2. Which two bags would you compare to see the effect of temperature on damp bread? Why?
 {2}
 3. Name two things that must be the same for all of the bags.
-{1}
+{2}
 4. Use the results to explain why we should dry between our toes after swimming.
 {2}
 
