@@ -21,6 +21,8 @@ from pathlib import Path
 
 import markdown
 
+from diagrams import FIGURES
+
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'docs'
 CONTENT = ROOT / 'workbooks' / 'content'
@@ -99,7 +101,9 @@ def ruled(n):
 
 
 def directive(line):
-    """{3} = ruled lines, {box 60: caption} = drawing space, {grid 70: caption} = graph paper."""
+    """{3} = ruled lines, {box 60: caption} = drawing space, {grid 70: caption} = graph paper,
+    {boxes 40: one | two} = drawing spaces side by side,
+    {tall} = more room to write in the table that comes next."""
     m = re.match(r'^\{(\d+)\}$', line.strip())
     if m:
         return ruled(int(m.group(1)))
@@ -107,7 +111,33 @@ def directive(line):
     if m:
         cap = f'<span>✎ {md_line(m.group(3))}</span>' if m.group(3) else ''
         return f'<div class="{m.group(1)}" style="height:{m.group(2)}mm">{cap}</div>'
+    if line.strip() == '{tall}':
+        return '<div class="tall"></div>'
+    m = re.match(r'^\{boxes (\d+): (.*)\}$', line.strip())
+    if m:
+        caps = [c.strip() for c in m.group(2).split('|')]
+        cols = len(caps) if len(caps) < 4 else 3 if len(caps) % 3 == 0 else 2
+        return f'<div class="boxes" style="grid-template-columns:repeat({cols},1fr)">' + ''.join(
+            f'<div class="box" style="height:{m.group(1)}mm"><span>✎ {md_line(c)}</span></div>' for c in caps) + '</div>'
     return None
+
+
+def figure(name, width, labels_out):
+    """A picture from diagrams.py with numbers for labels, the labels to choose from, and a line for each one."""
+    draw, labels = FIGURES[name]
+    svg = re.sub(r'<svg ', f'<svg style="width:{width}mm;height:auto;display:block;margin:0 auto" ', draw().strip(), count=1)
+    # Two pictures on one page must not share ids or class styles.
+    svg = re.sub(r'\bid="', f'id="{name}-', svg)
+    svg = re.sub(r'url\(#', f'url(#{name}-', svg)
+    svg = re.sub(r'href="#', f'href="#{name}-', svg)
+    svg = re.sub(r'<style>(.*?)</style>', lambda m: '<style>' + re.sub(r'(^|\})\s*([^{}@]+)\{', lambda r: r.group(1) + ','.join(
+        f'.fig-{name} {s.strip()}' for s in r.group(2).split(',')) + '{', m.group(1)) + '</style>', svg, flags=re.S)
+    out = f'<div class="fig fig-{name}">{svg}</div>'
+    if labels:
+        labels_out.append((name, labels))
+        out = ('<p class="bank"><b>Labels to use:</b> ' + ' &nbsp;·&nbsp; '.join(sorted(labels, key=str.lower)) + '</p>' + out
+               + '<div class="labels">' + ''.join(f'<div><b>{i}</b><span></span></div>' for i in range(1, len(labels) + 1)) + '</div>')
+    return out
 
 
 def fill(text, blanks):
@@ -132,7 +162,7 @@ def word_bank(words):
     return '<p class="bank"><b>Word bank:</b> ' + ' &nbsp;·&nbsp; '.join(md_line(w) for w in short) + '</p>'
 
 
-def body_html(text, blanks):
+def body_html(text, blanks, labels_out=None):
     """Markdown with directives. Image paths are relative to docs/."""
     out, chunk = [], []
 
@@ -143,6 +173,9 @@ def body_html(text, blanks):
 
     for line in fill(text, blanks).split('\n'):
         d = directive(line)
+        m = re.match(r'^\{label (\S+) (\d+)\}$', line.strip())
+        if m:
+            d = figure(m.group(1), m.group(2), labels_out)
         if d is None:
             chunk.append(line)
         else:
@@ -178,15 +211,22 @@ def band(kicker, title, note=''):
 def notes_part(page, body, answers, only=''):
     """`only`: the key words to include, separated by commas, when a page serves two workbooks."""
     title = page_title(page)
-    blanks = []
+    blanks, labels = [], []
     out = ['<section>', band('Notes', title,
            f'Read each part on the website first: <b>{SITE}/{page[:-3]}/</b>')]
     for heading, text in split_on(body, '##'):
-        first = len(blanks)
-        inner = body_html(text, blanks)
-        out.append(f'<div class="note"><h2>{md_line(heading)}</h2>{word_bank(blanks[first:])}{inner}</div>')
+        first, drawn = len(blanks), len(labels)
+        inner = body_html(text, blanks, labels)
+        extension = heading.startswith('Extension: ')
+        heading = heading.removeprefix('Extension: ')
+        labels[drawn:] = [(heading, words) for _, words in labels[drawn:]]
+        tag = '<span class="tag">Extension: only if you want to</span>' if extension else ''
+        out.append(f'<div class="note{" ext" if extension else ""}"><h2>{tag}{md_line(heading)}</h2>{word_bank(blanks[first:])}{inner}</div>')
     if blanks:
         answers.append((f'Notes: {title}', '<ol class="blanks">' + ''.join(f'<li>{md_line(b)}</li>' for b in blanks) + '</ol>'))
+    if labels:
+        answers.append((f'Labels: {title}', ''.join(
+            f'<p><b>{md_line(h)}:</b> ' + ', '.join(f'{i} {w}' for i, w in enumerate(words, 1)) + '</p>' for h, words in labels)))
     words = key_words(page)
     if only:
         words = [w for w in words if w in [o.strip() for o in only.split(',')]]
@@ -331,6 +371,10 @@ p:has(+ .lines), ol:has(+ .lines), p:has(+ .box), p:has(+ .grid), p:has(+ table)
 .note { border: 1.3px solid #00796b; border-radius: 2.5mm; padding: 0 4mm 3mm; margin-bottom: 5mm; break-inside: avoid; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .note > h2 { background: #eff8f7; margin: 0 -4mm 3mm; padding: 2mm 4mm; border-bottom: 1px solid #b2dfdb; border-radius: 2.5mm 2.5mm 0 0; }
 .keep { break-inside: avoid; }
+.ext { border-color: #6a4fa3; } .ext > h2 { background: #f3effa; border-color: #d3c7ea; } .tag { float: right; font-size: 9pt; color: #6a4fa3; padding-top: .8mm; }
+.boxes { display: grid; gap: 3mm; margin: 2mm 0 3mm; break-inside: avoid; } .boxes .box { margin: 0; padding: 1.5mm 2mm; line-height: 1.3; }
+.fig { margin: 2mm 0; break-inside: avoid; } .labels { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 2mm; break-inside: avoid; }
+.labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 9mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
 .ln { height: 9.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
 .gap { display: inline-block; min-width: 24mm; border-bottom: 1px solid #1a1a1a; height: 6mm; vertical-align: baseline; }
 .gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; }
@@ -343,6 +387,7 @@ table:has(.gap) { table-layout: fixed; } table:has(.gap) th:first-child { width:
 table { border-collapse: collapse; width: 100%; overflow-wrap: break-word; margin: 2mm 0 4mm; font-size: 10.5pt; }
 th, td { border: 1px solid #555; padding: 1.8mm 2.2mm; text-align: left; vertical-align: top; } th { background: #e0f2f1; }
 tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 10mm; }
+.tall + table { table-layout: fixed; } .tall + table td:empty { height: 15mm; } .tall + table th:first-child { width: 20%; }
 .words td { height: 12mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
 img { display: block; max-width: 100%; max-height: 82mm; margin: 2mm auto; break-inside: avoid; }
 .three { display: grid; gap: 1mm; margin-bottom: 2mm; } .three > div { display: grid; grid-template-columns: 7mm 1fr; }

@@ -64,6 +64,11 @@ A: Its answer.
 | `{3}` | Three ruled lines (`{0}` for none) |
 | `{box 60: caption}` | A drawing box, 60 mm high |
 | `{grid 70: caption}` | Graph paper, 70 mm high |
+| `{boxes 40: one \| two \| three}` | Drawing boxes side by side, 40 mm high |
+| `{tall}` | On the line above a table: taller rows and even columns, for tables that students fill in |
+| `{label heart 110}` | A picture from `diagrams.py`, 110 mm wide, with numbers to label and the answers at the back |
 | `![Alt text](images/...)` | A picture from `docs/images/` |
+
+Start a notes heading with `Extension: ` to print its box in purple with an "only if you want to" tag.
 
 A `{...}` line stands alone. A practice question with none gets ruled lines automatically.
