@@ -1,4 +1,4 @@
-"""Unlabelled diagrams for the note booklets: the same pictures as the site, with numbers in place of the labels.
+"""Unlabelled diagrams for the workbooks: the same pictures as the site, with numbers in place of the labels.
 
 FIGURES maps a name to (function that returns the SVG, list of answers in number order).
 Most take a picture from docs/images/ and swap its label text for numbers. The rest are drawn here.
@@ -8,8 +8,10 @@ import math
 import re
 from pathlib import Path
 
-IMAGES = Path(__file__).resolve().parent.parent / 'docs' / 'images' / 'biology'
+IMAGES = Path(__file__).resolve().parent.parent / 'docs' / 'images'
 FONT = 'font-family="Arial, Helvetica, sans-serif"'
+
+DARKER = {'#eceff1': '#1a1a1a', '#b0bec5': '#455a64', '#ffe082': '#8a5a00', '#ffcc80': '#8a5a00', '#90caf9': '#1565c0'}  # light text, for a pale background
 
 
 def marker(n, x, y, r):
@@ -18,17 +20,17 @@ def marker(n, x, y, r):
             f'font-weight="700" fill="#1a1a1a">{n}</text>')
 
 
-def swap(path, labels, r=15, drop=(), cut='', height=0):
+def swap(path, labels=None, r=15, drop=(), height=0, light=False):
     """The site's SVG with label text swapped for numbers.
 
     labels: {number: [(text, dx, dy), ...]}. The number is drawn at the text's own position, moved by dx, dy.
     drop: text to remove (a picture's title, hints that give the answer away). 'text@x' picks out one of several.
-    cut: a pattern for a shape to remove. height: crop the bottom of the picture to this height.
+    height: crop the bottom of the picture to this height. light: swap a night-sky background for a pale one, to save ink.
     """
     def run():
         svg = (IMAGES / path).read_text(encoding='utf-8')
         svg = re.sub(r'<title.*?</title>|<desc.*?</desc>|<\?xml.*?\?>', '', svg, flags=re.S)
-        find = {t[0]: (n, t[1], t[2]) for n, ts in labels.items() for t in ts}
+        find = {t[0]: (n, t[1], t[2]) for n, ts in (labels or {}).items() for t in ts}
         used = set()
 
         def one(m):
@@ -47,8 +49,10 @@ def swap(path, labels, r=15, drop=(), cut='', height=0):
         missing = (set(find) | set(drop)) - used
         if missing:
             raise SystemExit(f'{path}: label text not found: {sorted(missing)}')
-        if cut:
-            svg = re.sub(cut, '', svg)
+        if light:
+            svg = re.sub(r'<path d="M\d+ 70V310"[^>]*/>', '', svg.replace('#0d1b2a', '#eef2f6'))  # thin guide lines hidden by the dark sky
+            svg = re.sub(r'<text .*?</text>', lambda m: re.sub('|'.join(DARKER), lambda c: DARKER[c.group()], m.group()), svg, flags=re.S)
+            svg = re.sub(r'(r="[58]" fill="#fff")', r'\1 stroke="#455a64" stroke-width="2"', svg)
         if height:
             svg = re.sub(r'viewBox="0 0 (\d+) \d+" width="\d+" height="\d+"', rf'viewBox="0 0 \1 {height}"', svg, count=1)
         return svg
@@ -164,61 +168,16 @@ def line_d(d, col='#a8434f', w=2.5):
     return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round"/>'
 
 
-def leaf():
-    """A slice through a leaf, in the same order as the table on the site."""
-    def cell(x, y, w, h, fill, edge, r):
-        return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" stroke="{edge}" stroke-width="2.5"/>'
-
-    def dots(pts):
-        return ''.join(f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="7" ry="4.5" fill="#4c9a3f"/>' for x, y in pts)
-    out = '<rect x="100" y="40" width="500" height="12" rx="4" fill="#f5e6a8" stroke="#a89030" stroke-width="2"/>'
-    for i in range(6):
-        out += cell(100 + i * 83.3, 54, 81, 34, '#f1f8e9', '#7a9a5a', 7)
-    for i in range(12):
-        x = 101 + i * 41.6
-        out += cell(x, 92, 38, 110, '#cfe8b8', '#4f7a34', 13)
-        out += dots((x + (11 if k % 2 else 27), 108 + k * 15) for k in range(6))
-    for x, y, a, b in ((135, 238, 34, 22), (215, 232, 36, 19), (292, 244, 30, 24), (372, 230, 38, 18), (456, 242, 32, 23), (550, 234, 38, 20),
-                       (170, 292, 38, 20), (252, 298, 32, 20), (440, 298, 34, 19), (522, 290, 38, 22), (342, 284, 22, 16)):
-        out += f'<ellipse cx="{x}" cy="{y}" rx="{a}" ry="{b}" fill="#dff0cf" stroke="#4f7a34" stroke-width="2.5"/>' + dots(((x - 14, y - 5), (x + 13, y + 5), (x + 2, y - 9)))
-    for x, w in ((100, 81), (183, 81), (266, 40), (394, 40), (436, 81), (519, 81)):
-        out += cell(x, 324, w, 32, '#f1f8e9', '#7a9a5a', 7)
-    out += shape('M310 326 Q336 322 340 356 Q318 364 308 350 Z', '#9ccc7a', '#4f7a34') + shape('M390 326 Q364 322 360 356 Q382 364 392 350 Z', '#9ccc7a', '#4f7a34')
-    marks = [(1, 50, 30, 104, 46), (2, 650, 60, 590, 72), (3, 50, 145, 118, 145), (4, 650, 260, 560, 246), (5, 50, 345, 120, 342), (6, 350, 400, 350, 345), (7, 450, 400, 382, 348)]
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 5 650 420">{out}{pointers(marks, 16)}</svg>'
-
-
-def bars(rows, tall=46, wide=700, note=None):
-    """Light bars to write in, stacked. rows: (width as a share, printed text). Used for pyramids and funnels."""
-    def run():
-        out = ''
-        for i, (share, text) in enumerate(rows):
-            w = wide * share
-            out += (f'<rect x="{(wide - w) / 2 + 2:.0f}" y="{i * tall + 2}" width="{w - 4:.0f}" height="{tall - 5}" rx="5" fill="#eff8f7" stroke="#00796b" stroke-width="2"/>'
-                    f'<text x="{(wide - w) / 2 + 14:.0f}" y="{i * tall + tall * .6:.0f}" {FONT} font-size="15" fill="#444">{html.escape(text)}</text>')
-        return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {wide} {len(rows) * tall}">{out}</svg>'
-    return run
-
-
-def four_cells():
-    return swap('cells/mystery-cells.svg', {})()
+def reflex():
+    svg = swap('biology/body-systems/reflex-arc-animated.svg', drop=(
+        'A reflex: the message takes a shortcut through the spinal cord', 'Sensory neuron carries the "HOT!" message in',
+        'Relay neuron passes it straight across', 'Motor neuron carries the order out'))()
+    # The site puts number 1 below its nerve. Without the words beside it, it has to sit on the line.
+    return svg.replace('cx="282" cy="334"', 'cx="282" cy="296"').replace('x="282" y="339"', 'x="282" y="301"')
 
 
 FIGURES = {
-    'microscope': (swap('cells/microscope.svg', {
-        1: [('Eyepiece: look in here', 12, 0)], 2: [('Body tube', -12, 0)], 3: [('Arm: hold here to carry it', 12, 0)],
-        4: [('Objective lenses (turn to', -12, 10)], 5: [('Clips', -12, 0)], 6: [('Stage: the slide sits here', -12, 0)],
-        7: [('Coarse focus: big changes', 12, 0)], 8: [('Fine focus: small changes', 12, 0)], 9: [('Light', -12, 0)], 10: [('Base', 12, 0)]},
-        r=18, drop=('Parts of a light microscope', 'change the magnification)')),
-        ['eyepiece', 'body tube', 'arm', 'objective lenses', 'clips', 'stage', 'coarse focus', 'fine focus', 'light', 'base']),
-    'cells': (swap('cells/plant-vs-animal-cell.svg', {
-        1: [('Nucleus@300', 20, 0), ('Nucleus@770', 25, 0)], 2: [('Cell membrane', 14, 0), ('Cell@424', 25, 12)],
-        3: [('Cytoplasm@30', 50, 0), ('Cytoplasm@615', 40, 0)], 4: [('Mitochondrion@150', 40, 0), ('Mitochondrion@440', 50, 0)],
-        5: [('Chloroplast', 60, 0)], 6: [('Cell@790', 12, 6)], 7: [('Large vacuole', 0, 0)]},
-        r=14, drop=('membrane', 'wall', 'Irregular, flexible shape', 'Green labels = plant cells only · boxy shape')),
-        ['nucleus', 'cell membrane', 'cytoplasm', 'mitochondrion', 'chloroplast', 'cell wall', 'large vacuole']),
-    'mystery-cells': (four_cells, []),
-    'heart': (swap('body-systems/double-circulation-animated.svg', {
+    'heart': (swap('biology/body-systems/double-circulation-animated.svg', {
         1: [('Lungs', 0, 6)], 2: [('Right@364', 0, 10)] , 3: [('Left@436', 0, 10)], 4: [('Body cells', 0, 6)]},
         r=15, drop=('Blood makes two loops: heart → lungs → heart → body', 'atrium', 'ventricle', 'blood picks up oxygen', 'blood drops off oxygen',
                     'to the lungs', 'back from the lungs', 'out to the body', '(aorta)', 'back from the body', '(vena cava)',
@@ -226,46 +185,26 @@ FIGURES = {
         ['lungs', 'right side of the heart', 'left side of the heart', 'body cells']),
     'digestive': (digestive, ['mouth', 'oesophagus', 'stomach', 'small intestine', 'large intestine', 'rectum', 'anus', 'liver', 'gall bladder', 'pancreas']),
     'respiratory': (respiratory, ['nose (nasal cavity)', 'mouth', 'trachea', 'bronchus', 'bronchioles', 'alveoli', 'lung', 'diaphragm']),
-    'excretory': (swap('body-systems/excretory-system.svg', {
+    'excretory': (swap('biology/body-systems/excretory-system.svg', {
         1: [('Kidneys', 45, 8)], 2: [('Ureters', 45, 8)], 3: [('Bladder', 20, 6)], 4: [('Urethra', 20, 6)]},
         r=17, drop=('The excretory (urinary) system', 'filter the blood', 'tubes carry urine down', 'stores the urine', 'urine leaves the body',
                     'Kidneys remove waste (such as urea) and extra water and salt from the blood.', 'Together they make urine, which leaves the body.'), height=480),
         ['kidney', 'ureter', 'bladder', 'urethra']),
-    'muscles': (swap('body-systems/muscle-pair-biceps-triceps.svg', {
+    'muscles': (swap('biology/body-systems/muscle-pair-biceps-triceps.svg', {
         1: [('Biceps contracts', 12, 4)], 2: [('Triceps relaxes', 40, 0)], 3: [('Triceps contracts', 40, 0)], 4: [('Biceps', 14, 0)]},
         r=13, drop=('(shorter and fatter: pulls)', '(pulls)', 'relaxes', 'The biceps pulls the forearm UP', 'The triceps pulls the forearm DOWN')), []),
     'brain': (brain, ['cerebrum', 'cerebellum', 'brain stem', 'spinal cord']),
-    'neuron': (swap('body-systems/neuron-animated.svg', {
+    'neuron': (swap('biology/body-systems/neuron-animated.svg', {
         1: [('Dendrites (pick up messages)', 40, -4)], 2: [('Cell body', 12, 0)], 3: [('Nucleus', 14, 0)], 4: [('Axon (the long "wire")', 70, 0)],
         5: [('Axon endings', 60, 0)]}, r=13, drop=('A neuron: messages travel one way, as electrical signals', '(pass the message on)')),
         ['dendrites', 'cell body', 'nucleus', 'axon', 'axon endings']),
-    'reflex': (swap('body-systems/reflex-arc-animated.svg', {}, drop=(
-        'A reflex: the message takes a shortcut through the spinal cord', 'Sensory neuron carries the "HOT!" message in',
-        'Relay neuron passes it straight across', 'Motor neuron carries the order out')), []),
-    'plant': (swap('plant-systems/plant-parts.svg', {
-        1: [('Flower', 60, 0)], 2: [('Leaf', 38, 4)], 3: [('Stem', 60, 4)], 4: [('Roots', 45, 4)], 5: [('Shoot system', 16, 0)], 6: [('Root system', 16, 0)]},
-        r=17, drop=('above the ground', 'below the ground')),
-        ['flower', 'leaf', 'stem', 'roots', 'shoot system', 'root system']),
-    'stem': (swap('plant-systems/stem-cross-section.svg', {1: [('Phloem', 0, 0)], 2: [('Xylem', -80, -30)]},
-        r=14, drop=('Inside a stem: bundles of transport tubes', 'food, up', 'and down', 'water,', 'up only')), ['phloem', 'xylem']),
-    'photosynthesis': (swap('plant-systems/photosynthesis-animated.svg', {
-        1: [('Light energy', 60, 4)], 2: [('Carbon dioxide', 60, -4)], 3: [('Water', 45, 0)], 4: [('Oxygen', 70, -8)], 5: [('Glucose (sugar)', 70, 0)]},
-        r=17, drop=('from the Sun', 'from the air, in through the stomata', 'from the roots,', 'up the xylem', 'out into the air', 'carried away in the phloem',
-                    'carbon dioxide + water → glucose + oxygen'), cut=r'<rect x="230" y="318"[^>]*/>'),
-        ['light energy', 'carbon dioxide', 'water', 'oxygen', 'glucose']),
-    'leaf': (leaf, ['waxy cuticle', 'upper epidermis', 'palisade layer', 'spongy layer', 'lower epidermis', 'stoma', 'guard cell']),
-    'carbon': (swap('ecosystems/carbon-cycle.svg', {
-        1: [('Photosynthesis', 14, 0)], 2: [('Respiration@98', -14, 0), ('Respiration@492', 14, 0), ('Respiration@616', 14, 0)],
-        3: [('Eating', 0, 0)], 4: [('Waste and death', 14, 0), ('Death and decay', 150, 0)], 5: [('Burning', 14, 0)]},
-        r=15, drop=('The carbon cycle', 'Carbon moves around in a cycle. Burning fossil fuels adds extra carbon dioxide to the air.')),
-        ['photosynthesis', 'respiration', 'eating', 'death and decay', 'burning']),
-    'virus': (swap('microbes-and-disease/virus-copying-steps.svg', {}, drop=(
-        'A virus turns a cell into a virus factory', 'Attach', 'Inject', 'Take over', 'Assemble', 'Burst out', 'sticks to a host cell',
-        'genetic material goes in', 'cell makes virus parts', 'new viruses are built', 'off to infect more cells')), []),
-    'mitosis': (swap('cells/mitosis-stages.svg', {}, drop=(
-        'Mitosis: one cell becomes two identical cells', 'Interphase', 'Prophase', 'Metaphase', 'Anaphase', 'Telophase', 'Two cells', 'DNA is copied',
-        'chromosomes appear', 'line up in the middle', 'copies pulled apart', 'two new nuclei', 'identical twins!')), []),
-    'seven-levels': (bars([(1 - i * .09, t) for i, t in enumerate(['1  K', '2  P', '3  C', '4  O', '5  F', '6  G', '7  S'])], tall=42), []),
-    'five-levels': (bars([(1 - i * .12, t) for i, t in enumerate(['5 (biggest)', '4', '3', '2', '1 (smallest)'])], tall=46), []),
-    'energy-pyramid': (bars([(.46, '4th'), (.64, '3rd'), (.82, '2nd'), (1, '1st level')], tall=58), []),
+    'reflex': (reflex, []),
+    'planets': (swap('earth-and-space/solar-system/solar-system.svg', {
+        i: [(name, 0, 4)] for i, name in enumerate(('Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Asteroid Belt'), 1)},
+        r=13, drop=('The Solar System (sizes roughly to scale, distances NOT to scale)',), light=True),
+        ['Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Asteroid Belt']),
+    'star-life': (swap('earth-and-space/stars/star-life-cycle.svg', {
+        1: [('Nebula', 0, 6)], 2: [('Red giant', 0, 8)], 3: [('White dwarf', 0, 8)], 4: [('Red supergiant', 0, 4)], 5: [('Supernova!', 0, 4)],
+        6: [('Neutron star', 0, 6)], 7: [('Black hole', 0, 0)]}, r=14, drop=('The life cycle of a star depends on its mass', '(star nursery)'), light=True),
+        ['nebula', 'red giant', 'white dwarf', 'red supergiant', 'supernova', 'neutron star', 'black hole']),
 }
