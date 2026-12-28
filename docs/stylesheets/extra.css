@@ -218,3 +218,13 @@
 [data-md-color-scheme="slate"] .md-typeset img[src*="images/physics/electrical-circuits/"] {
   filter: invert(0.9);
 }
+
+/* Silent worked-example clips, self-hosted in docs/videos */
+.md-typeset video.clip {
+  display: block;
+  width: 100%;
+  max-width: 820px;
+  height: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.2rem;
+}

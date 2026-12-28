@@ -85,6 +85,13 @@ Here \(\rho\) (the Greek letter "rho", said "row") is the density, \(m\) is the 
 3. **Put the numbers in** and work it out.
 4. **Add the units** to your answer (for example, \(\text{g/cm}^3\)).
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/density-formula.jpg" aria-label="Animation: a 60 gram block is cut into 20 cubes of 1 cubic centimetre, and each cube has a mass of 3 grams.">
+  <source src="../../videos/chemistry/density-formula.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/density-formula.mp4">Download the clip</a>
+</video>
+
+*Watch (50 s, no sound): a block is cut into 1 cm³ cubes to show what the density formula really does. It's the same block as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: finding density"
 
     === "1. Follow: a block"
