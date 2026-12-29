@@ -67,6 +67,13 @@ You look through two lenses, and both of them make the picture bigger. So you **
 
 **total magnification = eyepiece × objective**
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/biology/magnification.jpg" aria-label="Animation: a cell is magnified 40 times and then 10 times, making 400 times; then 20 cells fit across a 2 millimetre view, so each is about 0.1 millimetres.">
+  <source src="../../videos/biology/magnification.mp4" type="video/mp4">
+  <a href="../../videos/biology/magnification.mp4">Download the clip</a>
+</video>
+
+*Watch (45 s, no sound): why you multiply the two lenses, then how to work out the size of a cell. It uses the same numbers as the first two worked examples below. Pause it whenever you like.*
+
 ???+ example "Worked examples: magnification and size"
 
     === "1. Follow: total magnification"
