@@ -74,6 +74,13 @@ Not every lever makes the force smaller. A third class lever, like tweezers, mak
 
 It has no unit. If the answer is 3, the machine makes your push 3 times as strong.
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/mechanical-advantage.jpg" aria-label="Animation: a crowbar lifts a 600 newton rock with a 200 newton push, a mechanical advantage of 3, and the hands move 3 times as far as the rock.">
+  <source src="../../videos/physics/mechanical-advantage.mp4" type="video/mp4">
+  <a href="../../videos/physics/mechanical-advantage.mp4">Download the clip</a>
+</video>
+
+*Watch (43 s, no sound): what a mechanical advantage of 3 means, and what it costs. It's the same crowbar as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: mechanical advantage"
 
     === "1. Follow: a crowbar"

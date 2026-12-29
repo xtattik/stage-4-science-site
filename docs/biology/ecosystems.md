@@ -59,6 +59,13 @@ When one organism is eaten by another, only about **10%** of its energy ends up 
 - **lost as heat** to the surroundings
 - left in the parts that the animal **did not eat or could not digest**, such as bones, roots or fur
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/biology/energy-pyramid.jpg" aria-label="Animation: 20 000 kilojoules of grass is cut into 10 parts and one part reaches the next level, then again, leaving 200 kilojoules at the third level.">
+  <source src="../../videos/biology/energy-pyramid.mp4" type="video/mp4">
+  <a href="../../videos/biology/energy-pyramid.mp4">Download the clip</a>
+</video>
+
+*Watch (41 s, no sound): only one part in ten moves up each level. It's the same paddock as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: the 10% rule"
 
     === "1. Follow: a paddock"
