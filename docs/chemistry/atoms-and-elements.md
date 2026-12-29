@@ -146,6 +146,13 @@ The number of protons is called the **atomic number**. If you change the number 
 
 The **mass number** is the number of protons + neutrons added together (the heavy stuff in the nucleus). On most periodic tables it's the bigger number, and it often has decimals. Just **round it** to the nearest whole number.
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/inside-an-atom.jpg" aria-label="Animation: a carbon atom is built from 6 protons, 6 neutrons and 6 electrons in two shells.">
+  <source src="../../videos/chemistry/inside-an-atom.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/inside-an-atom.mp4">Download the clip</a>
+</video>
+
+*Watch (52 s, no sound): a carbon atom built one particle at a time. It's the same atom as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: protons, neutrons and electrons"
 
     === "1. Follow: carbon"

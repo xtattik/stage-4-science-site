@@ -95,6 +95,13 @@ If the net force is **zero**, the forces are balanced. An object that is still s
   <figcaption>Add up the forces, find the difference, and predict the motion.</figcaption>
 </figure>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/net-force.jpg" aria-label="Animation: pushes of 40 and 30 newtons and friction of 20 newtons on a trolley give a net force of 50 newtons to the right.">
+  <source src="../../videos/physics/net-force.mp4" type="video/mp4">
+  <a href="../../videos/physics/net-force.mp4">Download the clip</a>
+</video>
+
+*Watch (54 s, no sound): line up the force arrows, then see what the net force does to the trolley. It starts with the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: net force"
 
     === "1. Follow: pushing a trolley"

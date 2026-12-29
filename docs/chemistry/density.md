@@ -342,6 +342,13 @@ A displacement can is a can with a spout sticking out of the side.
 !!! tip "Try it: odd shapes"
     **[Density Lab: odd shapes](https://classroom-sims.xtattik.workers.dev/density-lab/?mode=odd){target="_blank" rel="noopener"}**: choose a measuring cylinder or a displacement can to find the volume. Is that golden lump really gold?
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/water-displacement.jpg" aria-label="Animation: a 45 gram rock is lowered into a measuring cylinder and the water rises from 50 to 65 millilitres.">
+  <source src="../../videos/chemistry/water-displacement.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/water-displacement.mp4">Download the clip</a>
+</video>
+
+*Watch (46 s, no sound): the water rises to make room for the rock. It's the same rock as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: a lumpy object"
 
     === "1. Follow: a rock"
