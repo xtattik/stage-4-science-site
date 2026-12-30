@@ -132,6 +132,13 @@ A good diagram of your equipment set-up can save a lot of words in your method, 
 
     **Actually:** Scientific diagrams are **not** artwork. They have their own rules so that anyone can read them clearly: plain pencil outlines, flat 2D, ruled lines and neat labels.
 
+!!! tip "Try it: Lab Setup Builder"
+    Build your set-up in the **[Lab Setup Builder](https://classroom-sims.xtattik.workers.dev/lab-setup/){target="_blank" rel="noopener"}**. Drag the equipment into place and it draws the flat, labelled diagram for you. Press **3D view** to see the same set-up as real equipment, then save either picture for your prac report.
+
+    - **[Show me how](https://classroom-sims.xtattik.workers.dev/lab-setup/?mode=start){target="_blank" rel="noopener"}**: a short walkthrough.
+    - **[Heating water](https://classroom-sims.xtattik.workers.dev/lab-setup/?setup=heating){target="_blank" rel="noopener"}** and **[filtration](https://classroom-sims.xtattik.workers.dev/lab-setup/?setup=filtering){target="_blank" rel="noopener"}**: ready-made set-ups to change.
+    - **[Test yourself](https://classroom-sims.xtattik.workers.dev/lab-setup/?setup=heating&labels=blank){target="_blank" rel="noopener"}**: name each part on a diagram with blank label lines.
+
 For circuits, use the standard circuit symbols. See the [Electrical circuits](../physics/electrical-circuits.md) page.
 
 ## Planning for safety
