@@ -1,5 +1,29 @@
 # The rock cycle
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Change** (SC4-CHG-01)
+
+    - [Describe the processes associated with tectonic plate movement](#tectonic-plates)
+    - [Identify the evidence used to develop the theory of plate tectonics](#the-evidence-for-plate-tectonics)
+    - [Identify earthquakes and volcanoes as evidence of change in Earth's crust](#tectonic-plates)
+    - [Describe how Aboriginal and Torres Strait Islander accounts record earthquakes and volcanoes on Country or under the sea](#stories-of-a-changing-land) *(partly: volcanoes and rising seas, not earthquakes yet)*
+    - [Compare the properties of minerals and rocks](#minerals-and-rocks)
+    - [Use the rock cycle to explain how rocks form and transform](#how-rocks-change)
+    - [Model fossil formation and explain how fossils show past organisms](#fossils) *(practical)*
+    - [Recognise that the law of superposition gives the relative age of rock strata](#the-law-of-superposition)
+    - [Describe the elemental composition of Earth and at least one other planet](#what-is-earth-made-of)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Rocks might seem like they never change, but over millions of years they are constantly being broken down, moved, squashed, heated, melted and formed again.** This never-ending recycling of rock is called the **rock cycle**.
 
 !!! info "Before you start"

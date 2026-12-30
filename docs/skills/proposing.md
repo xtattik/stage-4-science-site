@@ -1,5 +1,32 @@
 # Proposing: ask questions and make predictions
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-02)
+
+    - [Identify questions and problems that can be investigated scientifically](#asking-a-good-question)
+    - [Make predictions based on scientific knowledge and observations](#hypotheses-and-predictions)
+
+    **Working scientifically** (SC4-WS-03)
+
+    - [Identify the purpose of an investigation](#writing-your-aim)
+
+    **Working scientifically** (SC4-WS-06)
+
+    - [Propose inferences from presented information and observations](#making-an-inference)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Explain how observations lead to inferences and testable predictions](#making-an-inference)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Proposing means putting forward an idea that can be tested: a good question, an aim, a hypothesis and a prediction.** This is where an investigation really begins.
 
 !!! info "Before you start"

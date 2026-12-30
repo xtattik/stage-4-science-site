@@ -1,5 +1,33 @@
 # Forces
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Forces** (SC4-FOR-01)
+
+    - [Explain forces as direct (contact) or indirect (non-contact)](#what-is-a-force)
+    - [Investigate the effects of direct and indirect forces](#contact-forces) *(practical)*
+    - [Use force diagrams to model balanced and unbalanced forces](#drawing-forces)
+    - [Analyse force diagrams to make predictions](#predicting-motion-from-the-forces)
+    - [Describe the electrostatic and gravitational forces between objects](#gravity)
+    - [Use forces to describe the motion of objects in orbit](#gravity-in-orbit)
+    - [Define weight force as mass times the acceleration due to gravity (F = mg)](#gravity)
+    - [Calculate with F = mg to solve for unknowns](#gravity)
+    - [Describe how magnets attract or repel by polarity](#magnetic-force)
+    - [Investigate the effect of distance on a magnet](#magnetic-force) *(practical)*
+    - [Observe and map magnetic fields of magnets](#magnetic-force) *(practical)*
+    - [Construct electromagnets and compare their strength](#electromagnets) *(practical)*
+    - [Investigate forces and magnetism in familiar contexts](#electromagnets)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A force is anything that causes a change in the motion or shape of an object.** Forces are pushes, pulls and twists, and they work in one of two ways: by touching an object, or from a distance.
 
 !!! info "Before you start"

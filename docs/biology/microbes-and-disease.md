@@ -1,5 +1,15 @@
 # Microbes and disease
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    This is an extension page. Disease is in Stage 5: Disease (SC5-DIS-01). No Stage 4 point needs this page.
+
+</div>
+<!-- /syllabus-box -->
+
 !!! abstract "Extension page"
     This page goes **beyond Stage 4**. Microbes and disease are part of the Stage 5 syllabus (Year 9 and 10). It follows on from learning that cells are the building blocks of life and that some living things are just one cell. Explore it if you want a challenge or you're curious, but you won't be assessed on it in Year 7 or 8.
 

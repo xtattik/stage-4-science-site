@@ -1,5 +1,28 @@
 # Using equipment
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-01)
+
+    - [Show competence using scientific equipment to make observations](#measuring-liquid-volume)
+    - [Make observations and measure length, mass, temperature and volume](#measuring-mass)
+
+    **Working scientifically** (SC4-WS-05)
+
+    - [Convert between units of measurement](#converting-units)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Use analogue and digital measuring devices and compare range, sensitivity and accuracy](#comparing-measuring-devices)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Every piece of lab equipment has a right way to be used. Using it properly gives you more accurate readings and keeps you safe.**
 
 !!! info "Before you start"

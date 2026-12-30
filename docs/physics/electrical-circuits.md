@@ -1,5 +1,15 @@
 # Electrical circuits
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    This is an extension page. Circuits are in Stage 5: Energy (SC5-EGY-01). No Stage 4 point needs this page.
+
+</div>
+<!-- /syllabus-box -->
+
 !!! abstract "Extension page"
     This page goes **beyond Stage 4**. Circuits are part of the Stage 5 syllabus (Years 9 and 10). Explore it if you want a challenge or you're curious, but you don't need it for Year 7 or 8 Science.
 

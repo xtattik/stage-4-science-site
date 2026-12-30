@@ -1,5 +1,27 @@
 # Planning: design a fair test
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-03)
+
+    - [Identify independent, dependent and controlled variables](#variables)
+    - [Outline the method and equipment for an investigation](#writing-a-method)
+    - [Outline steps to manage safety risks before, during and after an investigation](#planning-for-safety)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Follow instructions to safely investigate how changing the independent variable changes the dependent variable](#variables) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Planning means working out exactly how you will test your hypothesis fairly and safely: what you will change, what you will measure, what you will keep the same, and the steps you will follow.**
 
 !!! info "Before you start"

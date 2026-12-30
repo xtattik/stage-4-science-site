@@ -1,5 +1,7 @@
 # Syllabus gap audit: Science 7-10 (2023), Stage 4
 
+> This is the audit from 2026-12-08, kept as a record. For what the site covers now, see [the syllabus map](../specs/stage-4-syllabus-map.md).
+
 Audit of the site against the Stage 4 content in the NESA Science 7-10 (2023) syllabus, done 2026-12-08. Content points are listed in [syllabus-content.md](syllabus-content.md).
 
 **Status key**

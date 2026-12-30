@@ -1,5 +1,20 @@
 # The Solar System
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Compare historical and current models of the solar system and how new evidence changed them](#how-our-model-of-the-solar-system-changed)
+    - [Investigate how a recent advance in science has increased knowledge of the world and the Universe](#new-discoveries)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **The Solar System is the Sun and everything that orbits it.** It has eight planets, and also moons, dwarf planets, asteroids, comets and dust. Space is mostly empty, so these objects are very far apart.
 
 !!! info "Before you start"

@@ -1,5 +1,28 @@
 # Gravity, Earth, Moon and Sun
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Explain that Earth phenomena are caused by the relative positions of the Sun, Earth and Moon](#days-years-and-seasons)
+    - [Use physical models or simulations to explain lunar phases and eclipses](#phases-of-the-moon)
+    - [Compare Aboriginal and Torres Strait Islander accounts of Moon phases and tides with mainstream science](#reading-the-sky-aboriginal-and-torres-strait-islander-astronomy)
+    - [Explain how Aboriginal and Torres Strait Islander Peoples use stars to identify weather phenomena](#reading-the-sky-aboriginal-and-torres-strait-islander-astronomy) *(partly: the page links stars to animals and planting, not to weather yet)*
+    - [Describe how Aboriginal and Torres Strait Islander Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides](#reading-the-sky-aboriginal-and-torres-strait-islander-astronomy)
+
+    **Forces** (SC4-FOR-01)
+
+    - [Use forces to describe the motion of objects in orbit](#gravity-and-orbits)
+    - [Define weight force as mass times the acceleration due to gravity (F = mg)](#mass-and-weight)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Gravity shapes everything in space.** It keeps the Moon going around Earth and Earth going around the Sun. Because of the way Earth and the Moon move, we get day and night, years, seasons, the phases of the Moon, tides and eclipses.
 
 !!! info "Before you start"

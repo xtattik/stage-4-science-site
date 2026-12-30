@@ -1,5 +1,24 @@
 # Presenting: share your work
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-04)
+
+    - [Use a range of reliable secondary sources and acknowledge them](#acknowledging-your-sources)
+
+    **Working scientifically** (SC4-WS-08)
+
+    - [Present findings in a range of communication forms using scientific terms, diagrams and graphs](#science-reports)
+    - [Create written texts using conventional scientific text structures](#written-reports)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Presenting means sharing what you did and what you found out, so that other people can follow your investigation and trust it.** You tie all the earlier stages together in one place.
 
 !!! info "Before you start"

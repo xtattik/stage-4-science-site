@@ -1,5 +1,26 @@
 # Problem solving: work out what to do
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-07)
+
+    - [Identify problems and devise possible strategies or solutions](#the-problem-solving-cycle)
+    - [Use strategies to suggest solutions to a familiar problem](#thinking-tools)
+    - [Use given evaluation criteria to select optimal solutions](#design-problems-the-engineering-design-process)
+    - [Evaluate the suitability of strategies for solving a problem using given criteria](#design-problems-the-engineering-design-process)
+
+    **Data science 1** (SC4-DA1-01)
+
+    - [Compare scientific inquiry with non-scientific approaches](#evaluating-claims-and-making-decisions)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Problem solving means getting from where you are to where you want to be when the way isn't obvious yet. There is no single "right" way, but there are tools and steps that make it much easier.**
 
 A **problem** is any situation where you want to get from where you are to somewhere else, and the way to get there isn't obvious yet. Scientists, engineers and doctors solve problems every day. So do you. Working out how to fit a new game into your phone's storage, or how to get to training on time when the bus is late, is problem solving!

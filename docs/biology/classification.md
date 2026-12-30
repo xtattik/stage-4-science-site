@@ -1,5 +1,26 @@
 # Classification
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Cells and classification** (SC4-CLS-01)
+
+    - [Discuss the role and importance of classification](#why-classify)
+    - [Classify species using the binomial system and the seven levels from kingdom to species](#naming-species-the-binomial-system)
+    - [Investigate structural similarities and differences within and between groups of organisms](#how-do-we-classify) *(practical)*
+    - [Interpret dichotomous keys to identify organisms](#dichotomous-keys)
+    - [Explain how Aboriginal and Torres Strait Islander Cultures classify plants and animals by use, form and function](#aboriginal-and-torres-strait-islander-classification)
+    - [Research an organism to explain its classification and how it shows the characteristics of living things](#the-levels-of-classification) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Classification means sorting things into groups of related types.** Biologists use it to place every living thing into a group, and use tools like dichotomous keys (step-by-step yes-or-no questions) to work out which group something belongs to.
 
 !!! info "Before you start"

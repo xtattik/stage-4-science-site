@@ -1,5 +1,39 @@
 # Processing: make sense of your results
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-05)
+
+    - [Organise data using graphs, keys, models, diagrams, tables and spreadsheets](#graphing)
+    - [Include sources, titles, labels and scales when displaying data in a graph](#graph-checklist)
+    - [Select the best graph type for a single dataset and justify the choice](#choosing-the-right-graph)
+    - [Calculate the mean and range of a dataset](#averages-and-other-calculations)
+
+    **Working scientifically** (SC4-WS-06)
+
+    - [Assess the reliability of data by comparing it with other sources, including published science](#compare-your-results-with-other-sources)
+    - [Identify patterns and relationships in graphs, keys, models, diagrams, tables and spreadsheets](#describing-a-trend)
+    - [Identify data that supports or refutes a testable statement or proposed solution](#part-1-how-do-our-results-relate-to-our-aim-or-hypothesis)
+    - [Use scientific understanding to draw conclusions from student data and secondary sources](#conclusion)
+    - [Evaluate the method and data quality and identify improvements](#part-2-can-we-trust-our-results)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Tabulate and graph data to identify trends, patterns and relationships and draw conclusions](#graphing)
+
+    **Data science 1** (SC4-DA1-01)
+
+    - [Run repeated trials, compare mean and range across groups, and discuss accuracy and reliability](#reliability)
+    - [Analyse student datasets for patterns and test consistency with a prediction](#describing-a-trend)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Processing means working out what useful information your experiment gives you: tidy the data, calculate, graph, look for patterns, check whether you can trust the results, and then write your discussion and conclusion.**
 
 !!! info "Before you start"

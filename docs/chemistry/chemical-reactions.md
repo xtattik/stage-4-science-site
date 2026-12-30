@@ -1,5 +1,24 @@
 # Chemical reactions
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Change** (SC4-CHG-01)
+
+    - [Identify indicators of physical and chemical changes](#signs-of-a-reaction)
+    - [Describe changes in a chemical reaction and write a word equation](#reactants-and-products)
+    - [Investigate energy changes in different chemical reactions](#the-clues) *(practical)*
+    - [Model respiration and photosynthesis and report findings](#reactions-that-keep-you-alive) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **The big question is always: "Has a new substance been made?"** If **no**, it's a physical change. If **yes**, it's a chemical change (a chemical reaction).
 
 !!! info "Before you start"

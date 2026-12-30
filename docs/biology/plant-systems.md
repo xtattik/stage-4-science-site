@@ -1,5 +1,30 @@
 # Plant systems
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Cells and classification** (SC4-CLS-01)
+
+    - [Identify respiration (mitochondria) and photosynthesis (chloroplasts) as processes in specialised organelles](#photosynthesis-and-respiration)
+
+    **Living systems** (SC4-LIV-01)
+
+    - [Determine the role, structure and function of plant components, including xylem and phloem](#xylem-and-phloem)
+    - [Use scientific tools to observe specialised plant cells and tissues](#xylem-and-phloem) *(practical)*
+
+    **Change** (SC4-CHG-01)
+
+    - [Model respiration and photosynthesis and report findings](#photosynthesis-and-respiration) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A plant is a team of systems.** The **roots** take in water, the **stem** carries it up, and the **leaves** use sunlight to turn water and carbon dioxide into food (sugar). The food is then carried to every part of the plant.
 
 !!! info "Before you start"

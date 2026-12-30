@@ -1,5 +1,32 @@
 # Energy
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Forces** (SC4-FOR-01)
+
+    - [Examine the relationship between force and energy](#energy-and-forces)
+
+    **Change** (SC4-CHG-01)
+
+    - [Identify conduction, convection and radiation as ways energy is transferred](#conduction)
+    - [Describe stored energy (thermal, elastic, chemical, gravitational) using potential and kinetic energy](#potential-energy-stored-energy)
+    - [Identify examples of energy changing from one form to another](#energy-transformations)
+    - [Use practical investigations to show energy transformations](#energy-transformations) *(practical)*
+    - [Define open and closed systems for energy transfer](#open-and-closed-systems)
+    - [Apply the law of conservation of energy to familiar examples](#the-law-of-conservation-of-energy)
+    - [Illustrate energy transformations, including radiant energy from the Sun](#the-sun-powers-almost-everything)
+    - [Observe or design a chain reaction machine to represent energy stores and transfers](#energy-chains-in-action) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Energy is what makes things happen: it moves things, heats them, lights them up and changes them. Energy is never made or destroyed. It only moves from place to place or changes from one form to another.** That one rule, called the law of conservation of energy, helps explain everything from roller coasters to the Sun.
 
 !!! info "Before you start"
