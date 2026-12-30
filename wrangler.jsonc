@@ -4,6 +4,8 @@
   "compatibility_date": "2026-12-06",
   "workers_dev": true,
   "previews": {},
+  // Wrangler builds the site itself, because pull request previews skip the dashboard build command.
+  "build": { "command": "mkdocs build" },
   "assets": {
     "directory": "./site"
   }
