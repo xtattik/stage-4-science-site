@@ -1,5 +1,27 @@
 # Biomes
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Cells and classification** (SC4-CLS-01)
+
+    - [Investigate how organisms in an Australian habitat are adapted and write a report](#adaptations) *(practical)*
+
+    **Living systems** (SC4-LIV-01)
+
+    - [Identify the components of an ecosystem](#biomes-ecosystems-and-habitats)
+    - [Investigate interactions of biotic and abiotic factors in an ecosystem](#biotic-and-abiotic-factors)
+    - [Create a food web and an ecological energy pyramid from local observations](#food-chains-and-webs) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A biome's climate (mainly its temperature and rainfall) decides which plants can grow there.** The plants then decide which animals can live there. Every living thing has **adaptations** that suit it to its biome.
 
 !!! info "Before you start"

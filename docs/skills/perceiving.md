@@ -1,5 +1,27 @@
 # Perceiving: make observations
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-01)
+
+    - [Make observations with the senses to compare properties of objects, living things and events](#two-kinds-of-observation)
+
+    **Working scientifically** (SC4-WS-03)
+
+    - [Identify the type of data to be collected (qualitative or quantitative)](#two-kinds-of-observation)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Compare accuracy and reliability of senses with measuring equipment](#senses-or-measuring-tools)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Perceiving means making observations: noticing things using your senses and your measuring tools.** Science nearly always starts with an observation.
 
 <!-- workbook-link: managed by workbooks/build.py -->

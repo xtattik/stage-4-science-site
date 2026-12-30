@@ -1,5 +1,24 @@
 # States of matter
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Solutions and mixtures** (SC4-SOL-01)
+
+    - [Identify the three states of matter and how they show up in the movement of water on Earth](#solids-liquids-and-gases-side-by-side)
+    - [Measure and graph water temperature as it is heated to identify changes of state](#heating-curves-why-does-the-graph-go-flat) *(practical)*
+    - [Represent changes of state using particle arrangement and movement](#changing-state)
+    - [Compare properties of the states, including the relative strength of attractive forces between particles](#forces-between-particles)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Everything is made of tiny particles that are always moving.** How close together the particles are, and how much they move, decides whether something is a solid, a liquid or a gas.
 
 !!! info "Before you start"

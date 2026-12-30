@@ -1,5 +1,22 @@
 # Living things
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Cells and classification** (SC4-CLS-01)
+
+    - [Describe the characteristics of living things](#is-it-alive)
+    - [Research an organism to explain its classification and how it shows the characteristics of living things](#using-mrs-gren-to-compare-things) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Scientists decide that something is alive if it is made of cells and can reproduce (make more of its own kind).** The MRS GREN checklist is a good place to start, but it does not always sort things correctly, so we also use this simpler two-question test.
 
 !!! info "Before you start"

@@ -9,7 +9,8 @@ word the first time it is used, keep the good teaching analogies ("Think of it l
 Hard ideas get a `!!! tip "Picture it: ..."` analogy that a NSW student would know, and each skill
 gets worked examples in threes (see below). Just before Key words, `## Test yourself` has five
 questions, one for each level of the topic rubric. More practice belongs in the workbook
-(workbooks/README.md). No tiers or syllabus-mapping boxes.
+(workbooks/README.md). No tiers. The closed "Syllabus mapping" box under the title is made by
+tools/syllabus_boxes.py: add the page to specs/syllabus-map.yaml, don't write the box by hand.
 -->
 
 # Page title

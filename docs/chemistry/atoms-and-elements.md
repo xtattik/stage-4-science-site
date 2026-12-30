@@ -1,5 +1,43 @@
 # Atoms and elements
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Solutions and mixtures** (SC4-SOL-01)
+
+    - [Distinguish atoms, mixtures and compounds using particle theory](#compound-or-mixture)
+
+    **Periodic table and atomic structure** (SC4-PRT-01)
+
+    - [Identify common elements in everyday objects](#what-is-an-element)
+    - [Investigate and compare physical properties of metals, non-metals and metalloids](#metals-and-non-metals) *(practical)*
+    - [Explain how properties of elements, compounds and alloys relate to their uses](#metals-and-non-metals)
+    - [Identify the atom as the smallest unit of an element that keeps its properties](#what-is-an-atom)
+    - [Identify protons, neutrons and electrons as subatomic particles](#inside-an-atom)
+    - [Describe the location, relative charge and mass of subatomic particles in the planetary model](#what-does-an-atom-look-like)
+    - [Outline how models of atomic structure have changed over time](#how-our-model-of-the-atom-has-changed)
+    - [Explain how new technologies led to a more detailed understanding of atomic structure](#how-our-model-of-the-atom-has-changed)
+    - [Outline patterns in the periodic table, including reactivity](#patterns-in-the-periodic-table)
+    - [Predict element properties from position on the periodic table](#patterns-in-the-periodic-table)
+    - [Identify the symbols of a range of elements](#chemical-symbols)
+    - [Use the periodic table to identify the elements in common compounds](#chemical-formulas-the-recipe-for-a-molecule)
+    - [Investigate tests to identify metal and non-metal elements](#metals-and-non-metals) *(practical)*
+    - [Model the atomic structure of the first 18 elements](#what-does-an-atom-look-like)
+    - [Describe how the periodic table developed historically](#putting-the-elements-in-order)
+
+    **Change** (SC4-CHG-01)
+
+    - [Describe changes in a chemical reaction and write a word equation](#word-equations)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Everything is made of tiny pieces called atoms.** There are only about 118 kinds of atom (the elements), and when atoms join together they make molecules and compounds. Atoms are like the Lego blocks of the universe.
 
 !!! info "Before you start"

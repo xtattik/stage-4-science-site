@@ -1,5 +1,31 @@
 # Body systems
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Cells and classification** (SC4-CLS-01)
+
+    - [Describe the role of specialised cells in multicellular organisms and why they are needed](#types-of-tissue)
+    - [Represent the arrangement of specialised cells in tissues and organs](#from-cells-to-systems)
+
+    **Living systems** (SC4-LIV-01)
+
+    - [Explain the interrelationship of cells, tissues and organs](#from-cells-to-systems)
+    - [Identify the role of the digestive, circulatory, respiratory and excretory systems and their major organs](#the-circulatory-system)
+    - [Draw or annotate models of organ systems to describe processes and functions](#the-circulatory-system) *(practical)*
+    - [Describe how structures and specialised cells in organ systems enable their functions](#gas-exchange)
+    - [Explain how a disease or removing a component affects a body system and the organism](#when-a-part-is-damaged-or-removed)
+    - [Describe how components of each body system interact for efficient functioning](#a-team-effort)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Your body is built in levels: cells, then tissues, then organs, then systems, then the whole organism.** Each body system has its own job, but they all depend on each other to keep you alive.
 
 !!! info "Before you start"

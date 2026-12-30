@@ -1,5 +1,22 @@
 # Stars, galaxies and exploring space
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Describe how Aboriginal and Torres Strait Islander Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides](#the-emu-in-the-sky)
+    - [Investigate how a recent advance in science has increased knowledge of the world and the Universe](#space-telescopes-hubble-and-james-webb)
+
+    The life cycle of stars, black holes and types of galaxy go beyond the Stage 4 points. Learning about stars from their light is in Stage 5: Waves and motion (SC5-WAM-01).
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Stars, galaxies and black holes are far too distant to visit, so we learn about them by collecting light with telescopes.** To get up close to our own Solar System, we send robot probes and rovers.
 
 !!! info "Before you start"

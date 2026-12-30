@@ -1,5 +1,19 @@
 # Lab safety: precautions
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-04)
+
+    - [Employ safe work practices and manage risks using WHS practices](#handling-hot-equipment)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Precautions are the steps you take to stop accidents before they happen, and protections are the safety gear you wear. Safe habits matter at every stage of an investigation.**
 
 Below are some basic guidelines and techniques for staying safe around some equipment and some situations in the science lab. Read them as needed, or as your teacher directs.

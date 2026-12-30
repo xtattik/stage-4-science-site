@@ -1,5 +1,32 @@
 # Performing: carry out the experiment
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-01)
+
+    - [Make a series of observations and measurements that answer a posed question](#during-the-experiment)
+
+    **Working scientifically** (SC4-WS-04)
+
+    - [Assemble and use appropriate equipment and resources](#get-ready-checklist)
+    - [Follow the planned procedure, including measuring and controlling variables](#the-order-to-work-in)
+    - [Record observations and measurements accurately with correct units](#recording-your-results)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Follow instructions to safely investigate how changing the independent variable changes the dependent variable](#the-order-to-work-in) *(practical)*
+    - [Make a series of observations over time using scientific tools](#during-the-experiment) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Performing means carrying out your method carefully and safely, and recording what happens as it happens.** Good preparation, careful recording and repeated trials make your results worth trusting.
 
 !!! info "Before you start"

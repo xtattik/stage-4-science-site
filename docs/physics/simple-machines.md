@@ -1,5 +1,25 @@
 # Simple machines
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Forces** (SC4-FOR-01)
+
+    - [Explore the role of simple machines, past and present, in everyday life](#simple-machines-past-and-present)
+    - [Investigate the action of forces using simple machines](#levers) *(practical)*
+    - [Investigate how levers and pulleys change the force needed for a task](#levers) *(practical)*
+    - [Identify examples of Aboriginal and Torres Strait Islander application of knowledge about forces](#aboriginal-and-torres-strait-islander-peoples-and-simple-machines)
+    - [Investigate how simple machines solve everyday problems](#what-is-a-simple-machine)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A simple machine is a tool that makes a job easier by changing the size or the direction of the force you need. It does not give you free energy. A machine that cuts the force you push with makes you push over a longer distance.** There are six kinds, and almost every tool you use is built from one or more of them.
 
 !!! info "Before you start"

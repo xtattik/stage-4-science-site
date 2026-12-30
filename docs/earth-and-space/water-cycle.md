@@ -1,5 +1,24 @@
 # The water cycle
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Solutions and mixtures** (SC4-SOL-01)
+
+    - [Identify the three states of matter and how they show up in the movement of water on Earth](#the-stages)
+    - [Model how water becomes polluted and investigate removing the pollutants](#cleaning-our-drinking-water) *(practical)*
+
+    The rest of this page is extension. How climate change affects the water cycle is in Stage 5: Environmental sustainability (SC5-ENV-01).
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 !!! abstract "Mostly an extension page"
     For Year 7 and 8 Science, you need to know the three **states of matter** and how they show up as **water moves around the Earth**. That's in [The stages](#the-stages). The rest of this page is extra. It will help you in Stage 5 (Years 9 and 10), when you learn how climate change affects the water cycle.
 

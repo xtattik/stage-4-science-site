@@ -52,6 +52,12 @@ If you add a custom domain in Cloudflare, update `site_url` to match.
 | `audit/`, `drafts/` | Syllabus audit, video reviews, image manifest and converter drafts (not published) |
 | `mkdocs.yml` | Site configuration and nav |
 
+## Syllabus mapping
+
+Each topic page has a closed "Syllabus mapping" box under its title, for teachers. It lists the Stage 4 points that the page covers, with a link to each section. The boxes are left out of the site search.
+
+To change what a page covers, edit `specs/syllabus-map.yaml` and run `python tools/syllabus_boxes.py`. It rewrites the boxes and the full list in [specs/stage-4-syllabus-map.md](specs/stage-4-syllabus-map.md). The tests check that every link goes to a real section, so renaming a heading that the map uses fails until the map is updated.
+
 ## Printable workbooks
 
 There is one workbook for each topic rubric, plus four extension workbooks (circuits, climate, microbes, water cycle). After you change a workbook, a page's key words or a rubric, rebuild:

@@ -1,5 +1,37 @@
 # Mixtures
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Solutions and mixtures** (SC4-SOL-01)
+
+    - [Investigate what dissolves in water using the terms soluble, insoluble, solubility, solute, solvent and solution](#solutions)
+    - [Measure the solubility of different solutes and present the data](#solubility-and-temperature) *(practical)*
+    - [Qualitatively investigate the effect of temperature on solubility](#solubility-and-temperature) *(practical)*
+    - [Describe how solutions are modelled by particle theory](#solutions)
+    - [Compare dilute, concentrated, saturated and supersaturated solutions](#solutions)
+    - [Distinguish atoms, mixtures and compounds using particle theory](#pure-substances-and-mixtures)
+    - [Classify matter as pure substances (elements, compounds) or mixtures](#pure-substances-and-mixtures)
+    - [Explain how physical properties are used to separate mixtures](#properties-used-to-separate-mixtures)
+    - [Explore common techniques for separating mixtures](#separation-techniques) *(practical)*
+    - [Investigate techniques Aboriginal and Torres Strait Islander Peoples use to separate mixtures](#how-aboriginal-and-torres-strait-islander-peoples-separate-mixtures)
+    - [Investigate an industrial separation technique](#separation-in-industry)
+    - [Model how water becomes polluted and investigate removing the pollutants](#separation-in-industry) *(practical)*
+
+    **Periodic table and atomic structure** (SC4-PRT-01)
+
+    - [Explain how properties of elements, compounds and alloys relate to their uses](#solids-in-solids)
+    - [Investigate how properties and availability of materials influence their uses](#solids-in-solids)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **In a mixture, the substances are not joined together. They are just mixed.** Each substance keeps its own properties, so we can use those differences to separate them again.
 
 !!! info "Before you start"

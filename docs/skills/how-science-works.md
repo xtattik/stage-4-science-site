@@ -1,5 +1,38 @@
 # How science works
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-06)
+
+    - [Propose inferences from presented information and observations](#observations-and-inferences)
+
+    **Working scientifically** (SC4-WS-07)
+
+    - [Identify cause-and-effect relationships and develop models to explain phenomena](#cause-and-effect)
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Discuss how science builds knowledge of the world and Universe through observation, experiment and analysis](#what-science-is-for)
+    - [Recognise that scientific knowledge sits in branches (biology, chemistry, physics, geology) but is often interdisciplinary](#the-branches-of-science)
+    - [Explore why scientific research is usually collaborative and builds on others' work](#scientists-work-together)
+    - [Identify that theories and laws are based on repeated experiments and observations](#theories-and-laws)
+    - [Use analogue and digital measuring devices and compare range, sensitivity and accuracy](#good-measurements)
+    - [Compare accuracy and reliability of senses with measuring equipment](#good-measurements)
+    - [Explain how observations lead to inferences and testable predictions](#observations-and-inferences)
+    - [Explore different approaches scientists use, including controlled experiments](#different-ways-of-doing-science)
+
+    **Data science 1** (SC4-DA1-01)
+
+    - [Compare scientific inquiry with non-scientific approaches](#scientific-and-non-scientific-ways-of-finding-out)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Science is a way of building knowledge about the world and the Universe, using observations, experiments and evidence that other people can check.** This page is about the big picture: what science is for, how scientists work together, and how a bright idea becomes a theory.
 
 !!! info "Before you start"

@@ -1,0 +1,775 @@
+# Where each Stage 4 syllabus point is taught on this site.
+#
+# After a change here, run: python tools/syllabus_boxes.py
+# It rewrites the closed "Syllabus mapping" box on each page and specs/stage-4-syllabus-map.md.
+#
+# code       our own label (the syllabus doesn't number its points)
+# text       our short summary. Never paste the official wording: it is Crown copyright.
+# outcome    the NESA outcome code
+# at         page#section, one or more. The first is the main place.
+# practical  true if students also have to do something in class
+# partly     what the site doesn't cover yet
+# hard       true for points that need extra scaffolding
+# beyond     pages, or parts of the site, that go past this stage, and what to say about them
+
+stage: 4
+syllabus: https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content
+
+points:
+  'Working scientifically':
+    - code: WS-01
+      text: 'Make observations with the senses to compare properties of objects, living things and events'
+      outcome: SC4-WS-01
+      at: ['skills/perceiving#two-kinds-of-observation']
+    - code: WS-02
+      text: 'Show competence using scientific equipment to make observations'
+      outcome: SC4-WS-01
+      at: ['skills/using-equipment#measuring-liquid-volume']
+    - code: WS-03
+      text: 'Make observations and measure length, mass, temperature and volume'
+      outcome: SC4-WS-01
+      at: ['skills/using-equipment#measuring-mass']
+    - code: WS-04
+      text: 'Make a series of observations and measurements that answer a posed question'
+      outcome: SC4-WS-01
+      at: ['skills/performing#during-the-experiment']
+    - code: WS-05
+      text: 'Identify questions and problems that can be investigated scientifically'
+      outcome: SC4-WS-02
+      at: ['skills/proposing#asking-a-good-question']
+    - code: WS-06
+      text: 'Make predictions based on scientific knowledge and observations'
+      outcome: SC4-WS-02
+      at: ['skills/proposing#hypotheses-and-predictions']
+    - code: WS-07
+      text: 'Identify the purpose of an investigation'
+      outcome: SC4-WS-03
+      at: ['skills/proposing#writing-your-aim']
+    - code: WS-08
+      text: 'Identify independent, dependent and controlled variables'
+      outcome: SC4-WS-03
+      at: ['skills/planning#variables']
+    - code: WS-09
+      text: 'Identify the type of data to be collected (qualitative or quantitative)'
+      outcome: SC4-WS-03
+      at: ['skills/perceiving#two-kinds-of-observation']
+    - code: WS-10
+      text: 'Outline the method and equipment for an investigation'
+      outcome: SC4-WS-03
+      at: ['skills/planning#writing-a-method']
+    - code: WS-11
+      text: 'Outline steps to manage safety risks before, during and after an investigation'
+      outcome: SC4-WS-03
+      at: ['skills/planning#planning-for-safety']
+    - code: WS-12
+      text: 'Employ safe work practices and manage risks using WHS practices'
+      outcome: SC4-WS-04
+      at: ['skills/lab-safety#handling-hot-equipment']
+    - code: WS-13
+      text: 'Assemble and use appropriate equipment and resources'
+      outcome: SC4-WS-04
+      at: ['skills/performing#get-ready-checklist']
+    - code: WS-14
+      text: 'Follow the planned procedure, including measuring and controlling variables'
+      outcome: SC4-WS-04
+      at: ['skills/performing#the-order-to-work-in']
+    - code: WS-15
+      text: 'Record observations and measurements accurately with correct units'
+      outcome: SC4-WS-04
+      at: ['skills/performing#recording-your-results']
+    - code: WS-16
+      text: 'Use a range of reliable secondary sources and acknowledge them'
+      outcome: SC4-WS-04
+      at: ['skills/presenting#acknowledging-your-sources', 'skills/data-science#where-does-scientific-data-come-from']
+    - code: WS-17
+      text: 'Extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia'
+      outcome: SC4-WS-05
+      at: ['skills/data-science#finding-information-in-different-sources']
+    - code: WS-18
+      text: 'Organise data using graphs, keys, models, diagrams, tables and spreadsheets'
+      outcome: SC4-WS-05
+      at: ['skills/processing#graphing']
+    - code: WS-19
+      text: 'Include sources, titles, labels and scales when displaying data in a graph'
+      outcome: SC4-WS-05
+      at: ['skills/processing#graph-checklist']
+    - code: WS-20
+      text: 'Select the best graph type for a single dataset and justify the choice'
+      outcome: SC4-WS-05
+      at: ['skills/processing#choosing-the-right-graph']
+    - code: WS-21
+      text: 'Calculate the mean and range of a dataset'
+      outcome: SC4-WS-05
+      at: ['skills/processing#averages-and-other-calculations', 'skills/data-science#how-good-is-my-data-mean-range-and-outliers']
+    - code: WS-22
+      text: 'Convert between units of measurement'
+      outcome: SC4-WS-05
+      at: ['skills/using-equipment#converting-units']
+    - code: WS-23
+      text: 'Assess the reliability of data by comparing it with other sources, including published science'
+      outcome: SC4-WS-06
+      at: ['skills/processing#compare-your-results-with-other-sources']
+    - code: WS-24
+      text: 'Identify patterns and relationships in graphs, keys, models, diagrams, tables and spreadsheets'
+      outcome: SC4-WS-06
+      at: ['skills/processing#describing-a-trend']
+    - code: WS-25
+      text: 'Identify data that supports or refutes a testable statement or proposed solution'
+      outcome: SC4-WS-06
+      at: ['skills/processing#part-1-how-do-our-results-relate-to-our-aim-or-hypothesis']
+    - code: WS-26
+      text: 'Use scientific understanding to draw conclusions from student data and secondary sources'
+      outcome: SC4-WS-06
+      at: ['skills/processing#conclusion']
+    - code: WS-27
+      text: 'Propose inferences from presented information and observations'
+      outcome: SC4-WS-06
+      at: ['skills/proposing#making-an-inference', 'skills/how-science-works#observations-and-inferences']
+    - code: WS-28
+      text: 'Evaluate the method and data quality and identify improvements'
+      outcome: SC4-WS-06
+      at: ['skills/processing#part-2-can-we-trust-our-results']
+    - code: WS-29
+      text: 'Identify problems and devise possible strategies or solutions'
+      outcome: SC4-WS-07
+      at: ['skills/problem-solving#the-problem-solving-cycle']
+    - code: WS-30
+      text: 'Use strategies to suggest solutions to a familiar problem'
+      outcome: SC4-WS-07
+      at: ['skills/problem-solving#thinking-tools']
+    - code: WS-31
+      text: 'Use given evaluation criteria to select optimal solutions'
+      outcome: SC4-WS-07
+      at: ['skills/problem-solving#design-problems-the-engineering-design-process']
+    - code: WS-32
+      text: 'Identify cause-and-effect relationships and develop models to explain phenomena'
+      outcome: SC4-WS-07
+      at: ['skills/data-science#what-is-a-scientific-model', 'skills/how-science-works#cause-and-effect']
+    - code: WS-33
+      text: 'Evaluate the suitability of strategies for solving a problem using given criteria'
+      outcome: SC4-WS-07
+      at: ['skills/problem-solving#design-problems-the-engineering-design-process']
+    - code: WS-34
+      text: 'Present findings in a range of communication forms using scientific terms, diagrams and graphs'
+      outcome: SC4-WS-08
+      at: ['skills/presenting#science-reports']
+    - code: WS-35
+      text: 'Create written texts using conventional scientific text structures'
+      outcome: SC4-WS-08
+      at: ['skills/presenting#written-reports']
+  'Observing the Universe':
+    - code: OTU-01
+      text: 'Discuss how science builds knowledge of the world and Universe through observation, experiment and analysis'
+      outcome: SC4-OTU-01
+      at: ['skills/how-science-works#what-science-is-for']
+    - code: OTU-02
+      text: 'Recognise that scientific knowledge sits in branches (biology, chemistry, physics, geology) but is often interdisciplinary'
+      outcome: SC4-OTU-01
+      at: ['skills/how-science-works#the-branches-of-science']
+    - code: OTU-03
+      text: 'Explore why scientific research is usually collaborative and builds on others'' work'
+      outcome: SC4-OTU-01
+      at: ['skills/how-science-works#scientists-work-together']
+    - code: OTU-04
+      text: 'Identify that theories and laws are based on repeated experiments and observations'
+      outcome: SC4-OTU-01
+      at: ['skills/how-science-works#theories-and-laws']
+    - code: OTU-05
+      text: 'Identify that practising science means using the Working scientifically processes'
+      outcome: SC4-OTU-01
+      at: ['skills/index#perceiving-make-observations']
+    - code: OTU-06
+      text: 'Use analogue and digital measuring devices and compare range, sensitivity and accuracy'
+      outcome: SC4-OTU-01
+      at: ['skills/using-equipment#comparing-measuring-devices', 'skills/how-science-works#good-measurements']
+    - code: OTU-07
+      text: 'Compare accuracy and reliability of senses with measuring equipment'
+      outcome: SC4-OTU-01
+      at: ['skills/perceiving#senses-or-measuring-tools', 'skills/how-science-works#good-measurements']
+    - code: OTU-08
+      text: 'Explain how observations lead to inferences and testable predictions'
+      outcome: SC4-OTU-01
+      at: ['skills/proposing#making-an-inference', 'skills/how-science-works#observations-and-inferences']
+    - code: OTU-09
+      text: 'Explore different approaches scientists use, including controlled experiments'
+      outcome: SC4-OTU-01
+      at: ['skills/how-science-works#different-ways-of-doing-science']
+    - code: OTU-10
+      text: 'Follow instructions to safely investigate how changing the independent variable changes the dependent variable'
+      outcome: SC4-OTU-01
+      at: ['skills/planning#variables', 'skills/performing#the-order-to-work-in']
+      practical: true
+    - code: OTU-11
+      text: 'Make a series of observations over time using scientific tools'
+      outcome: SC4-OTU-01
+      at: ['skills/performing#during-the-experiment']
+      practical: true
+    - code: OTU-12
+      text: 'Tabulate and graph data to identify trends, patterns and relationships and draw conclusions'
+      outcome: SC4-OTU-01
+      at: ['skills/processing#graphing']
+    - code: OTU-13
+      text: 'Compare historical and current models of the solar system and how new evidence changed them'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/solar-system#how-our-model-of-the-solar-system-changed']
+    - code: OTU-14
+      text: 'Explain that Earth phenomena are caused by the relative positions of the Sun, Earth and Moon'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/space#days-years-and-seasons']
+    - code: OTU-15
+      text: 'Use physical models or simulations to explain lunar phases and eclipses'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/space#phases-of-the-moon']
+    - code: OTU-16
+      text: 'Compare Aboriginal and Torres Strait Islander accounts of Moon phases and tides with mainstream science'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/space#reading-the-sky-aboriginal-and-torres-strait-islander-astronomy']
+    - code: OTU-17
+      text: 'Explain how Aboriginal and Torres Strait Islander Peoples use stars to identify weather phenomena'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/space#reading-the-sky-aboriginal-and-torres-strait-islander-astronomy']
+      partly: 'the page links stars to animals and planting, not to weather yet'
+    - code: OTU-18
+      text: 'Describe how Aboriginal and Torres Strait Islander Peoples used stars and Moon phases to predict seasons, animal behaviour, plants and tides'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/space#reading-the-sky-aboriginal-and-torres-strait-islander-astronomy', 'earth-and-space/stars-and-exploration#the-emu-in-the-sky']
+    - code: OTU-19
+      text: 'Investigate how a recent advance in science has increased knowledge of the world and the Universe'
+      outcome: SC4-OTU-01
+      at: ['earth-and-space/stars-and-exploration#space-telescopes-hubble-and-james-webb', 'earth-and-space/solar-system#new-discoveries']
+  'Forces':
+    - code: FOR-01
+      text: 'Explain forces as direct (contact) or indirect (non-contact)'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#what-is-a-force']
+    - code: FOR-02
+      text: 'Investigate the effects of direct and indirect forces'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#contact-forces']
+      practical: true
+    - code: FOR-03
+      text: 'Use force diagrams to model balanced and unbalanced forces'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#drawing-forces']
+    - code: FOR-04
+      text: 'Analyse force diagrams to make predictions'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#predicting-motion-from-the-forces']
+    - code: FOR-05
+      text: 'Examine the relationship between force and energy'
+      outcome: SC4-FOR-01
+      at: ['physics/energy#energy-and-forces']
+    - code: FOR-06
+      text: 'Describe the electrostatic and gravitational forces between objects'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#gravity']
+    - code: FOR-07
+      text: 'Use forces to describe the motion of objects in orbit'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#gravity-in-orbit', 'earth-and-space/space#gravity-and-orbits']
+    - code: FOR-08
+      text: 'Define weight force as mass times the acceleration due to gravity (F = mg)'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#gravity', 'earth-and-space/space#mass-and-weight']
+    - code: FOR-09
+      text: 'Calculate with F = mg to solve for unknowns'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#gravity']
+    - code: FOR-10
+      text: 'Describe how magnets attract or repel by polarity'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#magnetic-force']
+    - code: FOR-11
+      text: 'Investigate the effect of distance on a magnet'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#magnetic-force']
+      practical: true
+    - code: FOR-12
+      text: 'Observe and map magnetic fields of magnets'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#magnetic-force']
+      practical: true
+    - code: FOR-13
+      text: 'Construct electromagnets and compare their strength'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#electromagnets']
+      practical: true
+    - code: FOR-14
+      text: 'Explore the role of simple machines, past and present, in everyday life'
+      outcome: SC4-FOR-01
+      at: ['physics/simple-machines#simple-machines-past-and-present']
+    - code: FOR-15
+      text: 'Investigate the action of forces using simple machines'
+      outcome: SC4-FOR-01
+      at: ['physics/simple-machines#levers']
+      practical: true
+    - code: FOR-16
+      text: 'Investigate how levers and pulleys change the force needed for a task'
+      outcome: SC4-FOR-01
+      at: ['physics/simple-machines#levers']
+      practical: true
+    - code: FOR-17
+      text: 'Identify examples of Aboriginal and Torres Strait Islander application of knowledge about forces'
+      outcome: SC4-FOR-01
+      at: ['physics/simple-machines#aboriginal-and-torres-strait-islander-peoples-and-simple-machines']
+    - code: FOR-18
+      text: 'Investigate how simple machines solve everyday problems'
+      outcome: SC4-FOR-01
+      at: ['physics/simple-machines#what-is-a-simple-machine']
+    - code: FOR-19
+      text: 'Investigate forces and magnetism in familiar contexts'
+      outcome: SC4-FOR-01
+      at: ['physics/forces#electromagnets']
+  'Cells and classification':
+    - code: CC-01
+      text: 'Describe the characteristics of living things'
+      outcome: SC4-CLS-01
+      at: ['biology/living-things#is-it-alive']
+    - code: CC-02
+      text: 'Discuss the role and importance of classification'
+      outcome: SC4-CLS-01
+      at: ['biology/classification#why-classify']
+    - code: CC-03
+      text: 'Classify species using the binomial system and the seven levels from kingdom to species'
+      outcome: SC4-CLS-01
+      at: ['biology/classification#naming-species-the-binomial-system']
+    - code: CC-04
+      text: 'Investigate structural similarities and differences within and between groups of organisms'
+      outcome: SC4-CLS-01
+      at: ['biology/classification#how-do-we-classify']
+      practical: true
+    - code: CC-05
+      text: 'Investigate how organisms in an Australian habitat are adapted and write a report'
+      outcome: SC4-CLS-01
+      at: ['earth-and-space/biomes#adaptations']
+      practical: true
+    - code: CC-06
+      text: 'Interpret dichotomous keys to identify organisms'
+      outcome: SC4-CLS-01
+      at: ['biology/classification#dichotomous-keys']
+    - code: CC-07
+      text: 'Explain how Aboriginal and Torres Strait Islander Cultures classify plants and animals by use, form and function'
+      outcome: SC4-CLS-01
+      at: ['biology/classification#aboriginal-and-torres-strait-islander-classification']
+    - code: CC-08
+      text: 'Outline cell theory'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#what-is-a-cell']
+    - code: CC-09
+      text: 'Identify structures and organelles common to plant and animal cells'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#inside-a-cell-organelles']
+    - code: CC-10
+      text: 'Describe the functions of membrane, cytoplasm, nucleus with DNA, mitochondria and chloroplasts'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#inside-a-cell-organelles']
+    - code: CC-11
+      text: 'Compare plant and animal cells'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#plant-cells-and-animal-cells-compared']
+    - code: CC-12
+      text: 'Observe and record differences between fungi, bacteria, plant and animal cells using microscopes or images'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#using-a-microscope']
+      practical: true
+    - code: CC-13
+      text: 'Identify respiration (mitochondria) and photosynthesis (chloroplasts) as processes in specialised organelles'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#inside-a-cell-organelles', 'biology/plant-systems#photosynthesis-and-respiration']
+    - code: CC-14
+      text: 'Draw single-celled organisms seen under a microscope'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#drawing-what-you-see']
+      practical: true
+    - code: CC-15
+      text: 'Describe the role of specialised cells in multicellular organisms and why they are needed'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#specialised-cells', 'biology/body-systems#types-of-tissue']
+    - code: CC-16
+      text: 'Represent the arrangement of specialised cells in tissues and organs'
+      outcome: SC4-CLS-01
+      at: ['biology/body-systems#from-cells-to-systems']
+    - code: CC-17
+      text: 'Examine the structure-function relationship for a range of specialised cells'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#specialised-cells']
+    - code: CC-18
+      text: 'Observe and compare prepared slides of specialised cells'
+      outcome: SC4-CLS-01
+      at: ['biology/cells#specialised-cells']
+      practical: true
+    - code: CC-19
+      text: 'Research an organism to explain its classification and how it shows the characteristics of living things'
+      outcome: SC4-CLS-01
+      at: ['biology/classification#the-levels-of-classification', 'biology/living-things#using-mrs-gren-to-compare-things']
+      practical: true
+  'Solutions and mixtures':
+    - code: SM-01
+      text: 'Identify the three states of matter and how they show up in the movement of water on Earth'
+      outcome: SC4-SOL-01
+      at: ['chemistry/states-of-matter#solids-liquids-and-gases-side-by-side', 'earth-and-space/water-cycle#the-stages']
+    - code: SM-02
+      text: 'Measure and graph water temperature as it is heated to identify changes of state'
+      outcome: SC4-SOL-01
+      at: ['chemistry/states-of-matter#heating-curves-why-does-the-graph-go-flat']
+      practical: true
+    - code: SM-03
+      text: 'Represent changes of state using particle arrangement and movement'
+      outcome: SC4-SOL-01
+      at: ['chemistry/states-of-matter#changing-state']
+    - code: SM-04
+      text: 'Compare properties of the states, including the relative strength of attractive forces between particles'
+      outcome: SC4-SOL-01
+      at: ['chemistry/states-of-matter#forces-between-particles']
+    - code: SM-05
+      text: 'Investigate other physical properties of water: density, buoyancy and surface tension'
+      outcome: SC4-SOL-01
+      at: ['chemistry/density#surface-tension-a-skin-on-the-water']
+    - code: SM-06
+      text: 'Measure the density of water and other substances and compare with SI data'
+      outcome: SC4-SOL-01
+      at: ['chemistry/density#measuring-density']
+      practical: true
+    - code: SM-07
+      text: 'Find volume and mass of regular and irregular objects and calculate density'
+      outcome: SC4-SOL-01
+      at: ['chemistry/density#calculating-density']
+    - code: SM-08
+      text: 'Investigate what dissolves in water using the terms soluble, insoluble, solubility, solute, solvent and solution'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#solutions']
+    - code: SM-09
+      text: 'Measure the solubility of different solutes and present the data'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#solubility-and-temperature']
+      practical: true
+    - code: SM-10
+      text: 'Qualitatively investigate the effect of temperature on solubility'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#solubility-and-temperature']
+      practical: true
+    - code: SM-11
+      text: 'Describe how solutions are modelled by particle theory'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#solutions']
+    - code: SM-12
+      text: 'Compare dilute, concentrated, saturated and supersaturated solutions'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#solutions']
+    - code: SM-13
+      text: 'Distinguish atoms, mixtures and compounds using particle theory'
+      outcome: SC4-SOL-01
+      at: ['chemistry/atoms-and-elements#compound-or-mixture', 'chemistry/mixtures#pure-substances-and-mixtures']
+    - code: SM-14
+      text: 'Classify matter as pure substances (elements, compounds) or mixtures'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#pure-substances-and-mixtures']
+    - code: SM-15
+      text: 'Explain how physical properties are used to separate mixtures'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#properties-used-to-separate-mixtures']
+    - code: SM-16
+      text: 'Explore common techniques for separating mixtures'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#separation-techniques']
+      practical: true
+    - code: SM-17
+      text: 'Investigate techniques Aboriginal and Torres Strait Islander Peoples use to separate mixtures'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#how-aboriginal-and-torres-strait-islander-peoples-separate-mixtures']
+    - code: SM-18
+      text: 'Investigate an industrial separation technique'
+      outcome: SC4-SOL-01
+      at: ['chemistry/mixtures#separation-in-industry']
+    - code: SM-19
+      text: 'Model how water becomes polluted and investigate removing the pollutants'
+      outcome: SC4-SOL-01
+      at: ['earth-and-space/water-cycle#cleaning-our-drinking-water', 'chemistry/mixtures#separation-in-industry']
+      practical: true
+  'Living systems':
+    - code: LS-01
+      text: 'Explain the interrelationship of cells, tissues and organs'
+      outcome: SC4-LIV-01
+      at: ['biology/body-systems#from-cells-to-systems']
+    - code: LS-02
+      text: 'Identify the role of the digestive, circulatory, respiratory and excretory systems and their major organs'
+      outcome: SC4-LIV-01
+      at: ['biology/body-systems#the-circulatory-system']
+    - code: LS-03
+      text: 'Draw or annotate models of organ systems to describe processes and functions'
+      outcome: SC4-LIV-01
+      at: ['biology/body-systems#the-circulatory-system']
+      practical: true
+    - code: LS-04
+      text: 'Describe how structures and specialised cells in organ systems enable their functions'
+      outcome: SC4-LIV-01
+      at: ['biology/body-systems#gas-exchange']
+    - code: LS-05
+      text: 'Explain how a disease or removing a component affects a body system and the organism'
+      outcome: SC4-LIV-01
+      at: ['biology/body-systems#when-a-part-is-damaged-or-removed']
+    - code: LS-06
+      text: 'Describe how components of each body system interact for efficient functioning'
+      outcome: SC4-LIV-01
+      at: ['biology/body-systems#a-team-effort']
+    - code: LS-07
+      text: 'Determine the role, structure and function of plant components, including xylem and phloem'
+      outcome: SC4-LIV-01
+      at: ['biology/plant-systems#xylem-and-phloem']
+    - code: LS-08
+      text: 'Use scientific tools to observe specialised plant cells and tissues'
+      outcome: SC4-LIV-01
+      at: ['biology/plant-systems#xylem-and-phloem', 'biology/cells#using-a-microscope']
+      practical: true
+    - code: LS-09
+      text: 'Identify the components of an ecosystem'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#what-is-in-an-ecosystem', 'earth-and-space/biomes#biomes-ecosystems-and-habitats']
+    - code: LS-10
+      text: 'Investigate interactions of biotic and abiotic factors in an ecosystem'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#what-is-in-an-ecosystem', 'earth-and-space/biomes#biotic-and-abiotic-factors']
+    - code: LS-11
+      text: 'Identify how matter and energy are cycled through an ecosystem'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#matter-is-cycled']
+    - code: LS-12
+      text: 'Create a food web and an ecological energy pyramid from local observations'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#energy-pyramids', 'earth-and-space/biomes#food-chains-and-webs']
+      practical: true
+    - code: LS-13
+      text: 'Write texts explaining how energy pyramids show energy or matter at each trophic level'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#energy-pyramids']
+    - code: LS-14
+      text: 'Examine secondary data on what changes populations, including introduced species'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#what-changes-the-size-of-a-population']
+    - code: LS-15
+      text: 'Investigate why a species becomes endangered or extinct and why Australia has high rates of decline'
+      outcome: SC4-LIV-01
+      at: ['biology/ecosystems#why-are-so-many-australian-species-at-risk']
+  'Periodic table and atomic structure':
+    - code: PT-01
+      text: 'Identify common elements in everyday objects'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#what-is-an-element']
+    - code: PT-02
+      text: 'Investigate and compare physical properties of metals, non-metals and metalloids'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#metals-and-non-metals']
+      practical: true
+    - code: PT-03
+      text: 'Explain how properties of elements, compounds and alloys relate to their uses'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#metals-and-non-metals', 'chemistry/mixtures#solids-in-solids']
+    - code: PT-04
+      text: 'Identify the atom as the smallest unit of an element that keeps its properties'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#what-is-an-atom']
+    - code: PT-05
+      text: 'Identify protons, neutrons and electrons as subatomic particles'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#inside-an-atom']
+    - code: PT-06
+      text: 'Describe the location, relative charge and mass of subatomic particles in the planetary model'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#what-does-an-atom-look-like']
+    - code: PT-07
+      text: 'Outline how models of atomic structure have changed over time'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#how-our-model-of-the-atom-has-changed']
+    - code: PT-08
+      text: 'Explain how new technologies led to a more detailed understanding of atomic structure'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#how-our-model-of-the-atom-has-changed']
+    - code: PT-09
+      text: 'Outline patterns in the periodic table, including reactivity'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#patterns-in-the-periodic-table']
+    - code: PT-10
+      text: 'Predict element properties from position on the periodic table'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#patterns-in-the-periodic-table']
+    - code: PT-11
+      text: 'Identify the symbols of a range of elements'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#chemical-symbols']
+    - code: PT-12
+      text: 'Use the periodic table to identify the elements in common compounds'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#chemical-formulas-the-recipe-for-a-molecule']
+    - code: PT-13
+      text: 'Investigate tests to identify metal and non-metal elements'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#metals-and-non-metals']
+      practical: true
+    - code: PT-14
+      text: 'Model the atomic structure of the first 18 elements'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#what-does-an-atom-look-like']
+    - code: PT-15
+      text: 'Describe how the periodic table developed historically'
+      outcome: SC4-PRT-01
+      at: ['chemistry/atoms-and-elements#putting-the-elements-in-order']
+    - code: PT-16
+      text: 'Investigate how properties and availability of materials influence their uses'
+      outcome: SC4-PRT-01
+      at: ['chemistry/mixtures#solids-in-solids']
+  'Change':
+    - code: CH-01
+      text: 'Identify conduction, convection and radiation as ways energy is transferred'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#conduction']
+    - code: CH-02
+      text: 'Describe stored energy (thermal, elastic, chemical, gravitational) using potential and kinetic energy'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#potential-energy-stored-energy']
+    - code: CH-03
+      text: 'Identify examples of energy changing from one form to another'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#energy-transformations']
+    - code: CH-04
+      text: 'Use practical investigations to show energy transformations'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#energy-transformations']
+      practical: true
+    - code: CH-05
+      text: 'Define open and closed systems for energy transfer'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#open-and-closed-systems']
+    - code: CH-06
+      text: 'Apply the law of conservation of energy to familiar examples'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#the-law-of-conservation-of-energy']
+    - code: CH-07
+      text: 'Illustrate energy transformations, including radiant energy from the Sun'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#the-sun-powers-almost-everything']
+    - code: CH-08
+      text: 'Identify indicators of physical and chemical changes'
+      outcome: SC4-CHG-01
+      at: ['chemistry/chemical-reactions#signs-of-a-reaction']
+    - code: CH-09
+      text: 'Describe changes in a chemical reaction and write a word equation'
+      outcome: SC4-CHG-01
+      at: ['chemistry/chemical-reactions#reactants-and-products', 'chemistry/atoms-and-elements#word-equations']
+    - code: CH-10
+      text: 'Investigate energy changes in different chemical reactions'
+      outcome: SC4-CHG-01
+      at: ['chemistry/chemical-reactions#the-clues']
+      practical: true
+    - code: CH-11
+      text: 'Model respiration and photosynthesis and report findings'
+      outcome: SC4-CHG-01
+      at: ['biology/plant-systems#photosynthesis-and-respiration', 'chemistry/chemical-reactions#reactions-that-keep-you-alive']
+      practical: true
+    - code: CH-12
+      text: 'Describe the processes associated with tectonic plate movement'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#tectonic-plates']
+    - code: CH-13
+      text: 'Identify the evidence used to develop the theory of plate tectonics'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#the-evidence-for-plate-tectonics']
+    - code: CH-14
+      text: 'Identify earthquakes and volcanoes as evidence of change in Earth''s crust'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#tectonic-plates']
+    - code: CH-15
+      text: 'Describe how Aboriginal and Torres Strait Islander accounts record earthquakes and volcanoes on Country or under the sea'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#stories-of-a-changing-land']
+      partly: 'volcanoes and rising seas, not earthquakes yet'
+    - code: CH-16
+      text: 'Compare the properties of minerals and rocks'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#minerals-and-rocks']
+    - code: CH-17
+      text: 'Use the rock cycle to explain how rocks form and transform'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#how-rocks-change']
+    - code: CH-18
+      text: 'Model fossil formation and explain how fossils show past organisms'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#fossils']
+      practical: true
+    - code: CH-19
+      text: 'Recognise that the law of superposition gives the relative age of rock strata'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#the-law-of-superposition']
+    - code: CH-20
+      text: 'Describe the elemental composition of Earth and at least one other planet'
+      outcome: SC4-CHG-01
+      at: ['earth-and-space/rock-cycle#what-is-earth-made-of']
+    - code: CH-21
+      text: 'Observe or design a chain reaction machine to represent energy stores and transfers'
+      outcome: SC4-CHG-01
+      at: ['physics/energy#energy-chains-in-action']
+      practical: true
+  'Data science 1':
+    - code: DS-01
+      text: 'Examine a range of data sources and their applications'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#where-does-scientific-data-come-from']
+    - code: DS-02
+      text: 'Examine the digital footprint of online activities and safe engagement with digital systems'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#safe-use-of-data-online-your-digital-footprint']
+    - code: DS-03
+      text: 'Recognise data science as an interdisciplinary field using statistics, scientific methods and algorithms'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#what-is-data-science']
+    - code: DS-04
+      text: 'Compare scientific inquiry with non-scientific approaches'
+      outcome: SC4-DA1-01
+      at: ['skills/how-science-works#scientific-and-non-scientific-ways-of-finding-out', 'skills/problem-solving#evaluating-claims-and-making-decisions']
+    - code: DS-05
+      text: 'Identify that a scientific model is a representation based on data and observations'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#what-is-a-scientific-model']
+    - code: DS-06
+      text: 'Identify examples of types of models used by scientists'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#types-of-models']
+    - code: DS-07
+      text: 'Analyse a model to identify data and trends and generate predictions'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#analysing-a-model']
+    - code: DS-08
+      text: 'Identify that computer-based models simulate phenomena and let variables be changed'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#computer-models']
+    - code: DS-09
+      text: 'Identify the data and observations scientists use to develop a model'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#from-model-to-theory']
+    - code: DS-10
+      text: 'Outline how scientists develop workable theories from models'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#from-model-to-theory']
+    - code: DS-11
+      text: 'Formulate scientific questions that can be addressed with data'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#asking-questions-that-data-can-answer']
+    - code: DS-12
+      text: 'Run repeated trials, compare mean and range across groups, and discuss accuracy and reliability'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#how-good-is-my-data-mean-range-and-outliers', 'skills/processing#reliability']
+    - code: DS-13
+      text: 'Analyse student datasets for patterns and test consistency with a prediction'
+      outcome: SC4-DA1-01
+      at: ['skills/processing#describing-a-trend']
+    - code: DS-14
+      text: 'Create a model that explains an observable phenomenon'
+      outcome: SC4-DA1-01
+      at: ['skills/data-science#types-of-models']
+      practical: true
+
+beyond:
+  physics/electrical-circuits: 'This is an extension page. Circuits are in Stage 5: Energy (SC5-EGY-01). No Stage 4 point needs this page.'
+  biology/microbes-and-disease: 'This is an extension page. Disease is in Stage 5: Disease (SC5-DIS-01). No Stage 4 point needs this page.'
+  earth-and-space/climate: 'This is an extension page. Climate is in Stage 5: Environmental sustainability (SC5-ENV-01). No Stage 4 point needs this page.'
+  earth-and-space/water-cycle: 'The rest of this page is extension. How climate change affects the water cycle is in Stage 5: Environmental sustainability (SC5-ENV-01).'
+  earth-and-space/stars-and-exploration: 'The life cycle of stars, black holes and types of galaxy go beyond the Stage 4 points. Learning about stars from their light is in Stage 5: Waves and motion (SC5-WAM-01).'

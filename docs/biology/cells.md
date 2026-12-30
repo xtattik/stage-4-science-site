@@ -1,5 +1,34 @@
 # Cells
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Cells and classification** (SC4-CLS-01)
+
+    - [Outline cell theory](#what-is-a-cell)
+    - [Identify structures and organelles common to plant and animal cells](#inside-a-cell-organelles)
+    - [Describe the functions of membrane, cytoplasm, nucleus with DNA, mitochondria and chloroplasts](#inside-a-cell-organelles)
+    - [Compare plant and animal cells](#plant-cells-and-animal-cells-compared)
+    - [Observe and record differences between fungi, bacteria, plant and animal cells using microscopes or images](#using-a-microscope) *(practical)*
+    - [Identify respiration (mitochondria) and photosynthesis (chloroplasts) as processes in specialised organelles](#inside-a-cell-organelles)
+    - [Draw single-celled organisms seen under a microscope](#drawing-what-you-see) *(practical)*
+    - [Describe the role of specialised cells in multicellular organisms and why they are needed](#specialised-cells)
+    - [Examine the structure-function relationship for a range of specialised cells](#specialised-cells)
+    - [Observe and compare prepared slides of specialised cells](#specialised-cells) *(practical)*
+
+    **Living systems** (SC4-LIV-01)
+
+    - [Use scientific tools to observe specialised plant cells and tissues](#using-a-microscope) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Cells are the tiny building blocks of all living things, from the simplest bug to the giant blue whale.** Inside each cell are even smaller parts called organelles, and each one has its own job.
 
 !!! info "Before you start"

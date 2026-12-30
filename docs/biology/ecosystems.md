@@ -1,5 +1,27 @@
 # Ecosystems
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Living systems** (SC4-LIV-01)
+
+    - [Identify the components of an ecosystem](#what-is-in-an-ecosystem)
+    - [Investigate interactions of biotic and abiotic factors in an ecosystem](#what-is-in-an-ecosystem)
+    - [Identify how matter and energy are cycled through an ecosystem](#matter-is-cycled)
+    - [Create a food web and an ecological energy pyramid from local observations](#energy-pyramids) *(practical)*
+    - [Write texts explaining how energy pyramids show energy or matter at each trophic level](#energy-pyramids)
+    - [Examine secondary data on what changes populations, including introduced species](#what-changes-the-size-of-a-population)
+    - [Investigate why a species becomes endangered or extinct and why Australia has high rates of decline](#why-are-so-many-australian-species-at-risk)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **An ecosystem is a community of living things and the non-living world around them, all linked together. Energy flows through an ecosystem in one direction and is lost along the way, while matter such as carbon is used again and again.** The numbers of each species also keep changing, and people can change them a lot.
 
 !!! info "Before you start"

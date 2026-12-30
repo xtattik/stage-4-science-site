@@ -1,5 +1,19 @@
 # Science skills
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Observing the Universe** (SC4-OTU-01)
+
+    - [Identify that practising science means using the Working scientifically processes](#perceiving-make-observations)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Science starts with a question. These pages show you how to go from a question to an answer you can trust, one stage at a time.**
 
 When scientists don't know the answer to something, they do an experiment to find out. But first you need a good question, a way to test it, and a way to be sure the test is fair. That is a lot to remember!

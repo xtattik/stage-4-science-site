@@ -1,5 +1,45 @@
 # Data science and models
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Working scientifically** (SC4-WS-04)
+
+    - [Use a range of reliable secondary sources and acknowledge them](#where-does-scientific-data-come-from)
+
+    **Working scientifically** (SC4-WS-05)
+
+    - [Extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia](#finding-information-in-different-sources)
+    - [Calculate the mean and range of a dataset](#how-good-is-my-data-mean-range-and-outliers)
+
+    **Working scientifically** (SC4-WS-07)
+
+    - [Identify cause-and-effect relationships and develop models to explain phenomena](#what-is-a-scientific-model)
+
+    **Data science 1** (SC4-DA1-01)
+
+    - [Examine a range of data sources and their applications](#where-does-scientific-data-come-from)
+    - [Examine the digital footprint of online activities and safe engagement with digital systems](#safe-use-of-data-online-your-digital-footprint)
+    - [Recognise data science as an interdisciplinary field using statistics, scientific methods and algorithms](#what-is-data-science)
+    - [Identify that a scientific model is a representation based on data and observations](#what-is-a-scientific-model)
+    - [Identify examples of types of models used by scientists](#types-of-models)
+    - [Analyse a model to identify data and trends and generate predictions](#analysing-a-model)
+    - [Identify that computer-based models simulate phenomena and let variables be changed](#computer-models)
+    - [Identify the data and observations scientists use to develop a model](#from-model-to-theory)
+    - [Outline how scientists develop workable theories from models](#from-model-to-theory)
+    - [Formulate scientific questions that can be addressed with data](#asking-questions-that-data-can-answer)
+    - [Run repeated trials, compare mean and range across groups, and discuss accuracy and reliability](#how-good-is-my-data-mean-range-and-outliers)
+    - [Create a model that explains an observable phenomenon](#types-of-models) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Data science is using data to answer questions and make predictions. A model is a simplified way of showing how something works, built from data and observations.** This page covers where scientists get data, how to read it, how to stay safe with your own data online, and how models help us explain the world.
 
 !!! info "Before you start"

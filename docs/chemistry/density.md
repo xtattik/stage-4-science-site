@@ -1,5 +1,23 @@
 # Density
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 4, for teachers)"
+
+    **Solutions and mixtures** (SC4-SOL-01)
+
+    - [Investigate other physical properties of water: density, buoyancy and surface tension](#surface-tension-a-skin-on-the-water)
+    - [Measure the density of water and other substances and compare with SI data](#measuring-density) *(practical)*
+    - [Find volume and mass of regular and irregular objects and calculate density](#calculating-density)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Density** tells you **how much mass is packed into a certain amount of space**: how heavy something is for its size. Things that are more dense than water sink, and things that are less dense than water float.
 
 !!! info "Before you start"
