@@ -301,7 +301,7 @@ points:
     - code: FOR-15
       text: 'Investigate the action of forces using simple machines'
       outcome: SC4-FOR-01
-      at: ['physics/simple-machines#levers']
+      at: ['physics/simple-machines#levers', 'physics/simple-machines#investigation-how-does-a-woomera-make-a-spear-faster']
       practical: true
     - code: FOR-16
       text: 'Investigate how levers and pulleys change the force needed for a task'
@@ -311,7 +311,7 @@ points:
     - code: FOR-17
       text: 'Identify examples of Aboriginal and Torres Strait Islander application of knowledge about forces'
       outcome: SC4-FOR-01
-      at: ['physics/simple-machines#aboriginal-and-torres-strait-islander-peoples-and-simple-machines']
+      at: ['physics/simple-machines#aboriginal-and-torres-strait-islander-peoples-and-simple-machines', 'physics/simple-machines#investigation-how-does-a-woomera-make-a-spear-faster']
     - code: FOR-18
       text: 'Investigate how simple machines solve everyday problems'
       outcome: SC4-FOR-01

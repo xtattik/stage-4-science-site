@@ -251,7 +251,7 @@ Today, machines are in every part of life:
 
 Aboriginal and Torres Strait Islander Peoples have used forces and simple machines for tens of thousands of years, long before the words we use today.
 
-- A **woomera** (spear thrower) is a lever. It makes the thrower's arm longer, so the spear is flung faster and further than with the arm alone. Different Nations have different names and designs for spear throwers.
+- A **woomera** (spear thrower) is a lever. It makes the thrower's arm longer, so the spear is flung faster and further than with the arm alone. Different Nations have different names and designs for spear throwers. [Try the investigation below](#investigation-how-does-a-woomera-make-a-spear-faster).
 - A **digging stick** is a lever. It is pushed into the ground and levered to prise out roots and tubers.
 - A **stone axe** with a handle is a wedge on a lever: the sharp stone edge splits wood, and the long handle adds extra force and speed to the swing.
 
@@ -263,6 +263,101 @@ Aboriginal and Torres Strait Islander Peoples have used forces and simple machin
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_jrJ8c8xx_0?rel=0" title="First Weapons: The Boomerang (ABC Indigenous)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>First Weapons: The Boomerang</strong> (ABC Indigenous; 1:23)</p>
+
+### Investigation: how does a woomera make a spear faster?
+
+Aboriginal Peoples in many parts of Australia worked out how to throw a spear faster than the arm alone can. The word **woomera** comes from the language of the Dharug (Darug) people of the Sydney area. Other Nations have their own names and designs.
+
+!!! abstract "Where this activity comes from"
+    This investigation is based on a woomera activity by **David Harrington (Stone and Bones)**, who shared his ideas with us for teaching. The words and diagrams here are our own.
+
+**The big idea.** Your wrist is the fulcrum. When you flick it, everything past it swings around it. The end of a long woomera swings around a much bigger arc than your hand does, **in the same time**. So it has to move faster, and it pushes the spear faster too.
+
+<figure markdown="span">
+  ![Two throws with the same flick of the wrist. With the hand only, the end moves along a short arc and is slow. With a woomera, the peg end moves along a long arc and is fast](../images/physics/simple-machines/woomera-long-arm.svg)
+  <figcaption>The same flick of the wrist, in the same time. The peg at the end of the woomera pushes the spear.</figcaption>
+</figure>
+
+This makes the woomera a **third class lever**: your hand's effort is between the fulcrum (your wrist) and the load (the end of the spear). It doesn't save you force. You push **harder** than the spear is pushed, and you get **speed** in return. That's why it works best with a light spear.
+
+#### Part A: feel it with chalk circles
+
+You need chalk, a tape measure, about 3 m of string and a clear, flat area.
+
+1. Draw a circle with a radius of 1 m. Draw another with a radius of 2 m around the same centre.
+2. Person A stands at the centre. Person B stands on the small circle and Person C on the big circle. All three hold the string in a straight line.
+3. Walk around once, slowly. Keep the string **straight** the whole time.
+4. Swap places so that everyone has a turn on the outside.
+
+<figure markdown="span">
+  ![Three people on two chalk circles, seen from above. A turns at the centre, B walks a circle 1 metre from A, and C walks a circle 2 metres from A, all joined by a straight string](../images/physics/simple-machines/woomera-chalk-circles.svg)
+  <figcaption>A is like your wrist. C is like the end of a woomera.</figcaption>
+</figure>
+
+One lap is about 6.3 m for B and 12.6 m for C. They finish together.
+
+??? question "Who had to walk fastest, and by how much?"
+    C did. C walked **twice as far in the same time**, so C moved **twice as fast** as B. If something is twice as far from the turning point, it moves twice as fast.
+
+#### Part B: test a model
+
+!!! danger "Safety first"
+    - Do this only with your teacher, in a large open space, after they have checked the risks and tried the launcher themselves.
+    - Use a light bamboo spear with a **blunt end**. Never sharpen it. Check it for splits and splinters before every throw.
+    - Everyone else stands **at least 10 m behind the throwing line**. One person throws at a time, always in the same direction.
+    - Nobody walks out to measure or collect until the teacher says "clear". Walk, don't run.
+    - Carry the spear upright. Put a hand over its back end when you pick it up, so it can't poke you or anyone else.
+    - Wear safety glasses and closed shoes. Check that the peg is tight before every throw.
+
+You need a launcher, a bamboo spear, markers and a long tape measure. The launcher is a pine plank with a peg at one end and a wrapped handle at the other. Your teacher will have one ready.
+
+1. **Fit them together:** lay the spear along the launcher. The tip of the peg sits in the hollow end of the bamboo.
+2. **Predict:** will the spear go further from your hand or from the launcher? Why?
+3. Throw the spear **by hand** three times from the line. Measure each distance to where it first lands.
+4. Throw the **same spear** with the launcher three times. Start gently. Hold the spear lightly with your finger and thumb, then flick your wrist and let the spear leave the peg.
+5. Find the average distance for each.
+
+<figure markdown="span">
+  ![A pine plank with a trimmed, wrapped handle at the front and a dowel peg glued through it at an angle at the back. The tip of the dowel sits in the hollow back end of a blunt bamboo spear](../images/physics/simple-machines/woomera-model-launcher.svg)
+  <figcaption>The model launcher and spear. It shows the idea, but it is not made the traditional way.</figcaption>
+</figure>
+
+| How we threw it | Throw 1 (m) | Throw 2 (m) | Throw 3 (m) | Average (m) |
+| --- | --- | --- | --- | --- |
+| By hand | | | | |
+| With the launcher | | | | |
+
+**Think about it**
+
+1. What did you change? What did you measure? Name two things you kept the same.
+
+    ??? success "Answer 1"
+        **Changed:** how the dart was thrown (hand or launcher). **Measured:** the distance. **Kept the same:** for example, the spear, the thrower, the throwing line and the direction.
+
+2. Some people throw no further with the launcher at first. Does that mean the idea is wrong?
+
+    ??? success "Answer 2"
+        Not by itself. Using a spear thrower well is a **skill** that takes a lot of practice. People who hunted with one practised for years. More practice throws would make this a better test.
+
+3. In one real study, 108 people aged 11 to 72 threw two kinds of spear. By hand, a heavy spear (800 g) went at about 10 metres per second on average. With a spear thrower, a light spear (200 g) went at about 16 metres per second. Was this a fair test of the spear thrower alone?
+
+    ??? success "Answer 3"
+        No. **Two** things changed: the thrower and the mass of the spear. Some of the extra speed could come from the lighter spear. It is still useful, because it compares two complete ways of throwing.
+
+4. Where else do people use a longer arm to get more speed?
+
+    ??? success "Answer 4"
+        For example: a dog-ball thrower, a cricket bat, a tennis racquet, a golf club or a fishing rod.
+
+??? note "For teachers: before you run this"
+    - Talk with your Aboriginal Education team or the local AECG first. In some communities, making or throwing spears belongs to particular people or roles. A local Knowledge holder may be able to lead the activity.
+    - **Launcher:** use a pine plank 60 to 90 cm (2 to 3 feet) long, or a recycled fence paling cut to size. Near one end, drill a hole at an angle and glue a dowel through it, so that its tip leans towards the handle. Trim the other end to a comfortable grip, sand it and wrap it so there are no splinters.
+    - **Spear:** use trimmed bamboo, longer than the launcher, with a blunt front end. Leave the back end hollow so the dowel tip fits loosely inside.
+    - **Risk assessment:** base it on your school's PDHPE guidelines for javelin throwing, and trial the equipment yourself first. Part A and the questions work on their own if throwing isn't possible.
+    - The study in question 3 is Bebber and others (2023), [Atlatl use equalizes female and male projectile weapon velocity](https://www.nature.com/articles/s41598-023-40451-8){ target="_blank" rel="noopener" }. It used an American style of spear thrower (an atlatl), not a woomera.
+    - Other source: ACARA, [Spear-throwers as levers](https://www.australiancurriculum.edu.au/support-resources/background-information/science_teacher_background_information_AC9S7U04_E8){ target="_blank" rel="noopener" }.
+
+    Older students can take this further with the launch speed investigation in the [Stage 6 projectile motion page](https://senior-science-website.pages.dev/year12-physics/advanced-mechanics/projectile-motion/#practical-how-a-woomera-raises-the-launch-speed){ target="_blank" rel="noopener" }.
 
 ## Test yourself
 

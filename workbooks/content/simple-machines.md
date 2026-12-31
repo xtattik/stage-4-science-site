@@ -88,6 +88,47 @@ A: 1. …smaller the effort you need.
 2. The effort end had to move further, and the load didn't go up as high.
 3. For example: the masses go up in steps of 10 g, the ruler has its own weight, and the pencil can roll.
 
+# Investigation: How does a woomera make a spear faster?
+
+*Based on a woomera activity by David Harrington (Stone and Bones), used with thanks. The method, the diagrams and the safety rules are on the site.*
+
+**Aim:** To find out how a longer arm changes the speed at its end.
+
+## Part A: chalk circles
+
+A stands at the centre. B walks a circle 1 m from A. C walks a circle 2 m from A. Keep the string straight.
+
+![Three people on two chalk circles, seen from above](images/physics/simple-machines/woomera-chalk-circles.svg)
+
+1. One lap is about 6.3 m for B and 12.6 m for C. Who moved faster? [[C]] How many times as fast? [[2 times]]
+2. Which person is like your wrist? [[A]] Which person is like the end of a woomera? [[C]]
+
+## Part B: a model launcher
+
+**Safety:** Work only with your teacher. Use a blunt bamboo spear. Stand well behind the line. Wait for "clear".
+
+My prediction, and why:
+{2}
+
+{tall}
+| How we threw it | Throw 1 (m) | Throw 2 (m) | Throw 3 (m) | Average (m) |
+| --- | --- | --- | --- | --- |
+| By hand | [[ ]] | [[ ]] | [[ ]] | [[ ]] |
+| With the launcher | [[ ]] | [[ ]] | [[ ]] | [[ ]] |
+
+### Thinking about the results
+
+1. What did you change, what did you measure, and what did you keep the same?
+{3}
+2. A woomera doesn't save force. What do you get instead?
+{2}
+3. Why might someone's first throws with the launcher go no further than their hand throws?
+{2}
+
+A: 1. Changed: hand or launcher. Measured: distance. Kept the same: for example, the spear, the thrower and the line.
+2. Speed. You push harder than the spear is pushed, but the end of the woomera moves faster than your hand.
+3. Using a spear thrower is a skill that takes a lot of practice.
+
 # Practice
 
 ## Emerging

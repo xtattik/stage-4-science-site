@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Three people on two chalk circles, seen from above</title>
+  <desc id="d">Person A stands at the centre. B is on a circle 1 metre from A and C is on a circle 2 metres from A. A straight string joins all three. Arrows show B and C walking the same way around, and C covers a longer arc.</desc>
+  <defs><marker id="arrow-applied" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0072B2"/></marker><marker id="arrow-in" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8F5E00"/></marker></defs>
+  <!-- background (required for dark mode) -->
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <circle cx="300" cy="235" r="90" fill="none" stroke="#888888" stroke-width="3" stroke-dasharray="10 6"/>
+  <circle cx="300" cy="235" r="180" fill="none" stroke="#888888" stroke-width="3" stroke-dasharray="10 6"/>
+  <path d="M373.7,286.6 A90,90 0 0 0 373.7,183.4" fill="none" stroke="#8F5E00" stroke-width="5" marker-end="url(#arrow-in)"/>
+  <path d="M447.4,338.2 A180,180 0 0 0 447.4,131.8" fill="none" stroke="#0072B2" stroke-width="5" marker-end="url(#arrow-applied)"/>
+  <line x1="300.0" y1="235.0" x2="447.4" y2="338.2" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" />
+  <circle cx="300.0" cy="235.0" r="17" fill="#1A1A1A"/>
+  <text x="300.0" y="242.0" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A</text>
+  <circle cx="373.7" cy="286.6" r="17" fill="#8F5E00"/>
+  <text x="373.7" y="293.6" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+  <circle cx="447.4" cy="338.2" r="17" fill="#0072B2"/>
+  <text x="447.4" y="345.2" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">C</text>
+  <text x="540" y="120" font-size="20" fill="#1A1A1A" text-anchor="start" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">A turns on the spot.</text>
+  <text x="540" y="147" font-size="20" fill="#1A1A1A" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="4"></text>
+  <text x="540" y="205" font-size="20" fill="#8F5E00" text-anchor="start" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">B walks the inner circle,</text>
+  <text x="540" y="232" font-size="20" fill="#1A1A1A" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">1 m from A.</text>
+  <text x="540" y="290" font-size="20" fill="#0072B2" text-anchor="start" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">C walks the outer circle,</text>
+  <text x="540" y="317" font-size="20" fill="#1A1A1A" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">2 m from A.</text>
+  <text x="540" y="385" font-size="20" fill="#1A1A1A" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">Keep the string straight.</text>
+</svg>
