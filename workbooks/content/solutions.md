@@ -87,6 +87,46 @@ A: 1. We changed the temperature. We measured how many teaspoons dissolved.
 3. The warmer the water, the more Epsom salts dissolves.
 4. Weigh the salt on a balance, and repeat each test three times.
 
+# Investigation: What makes ochre paint stick?
+
+*Based on an ochre paint activity by David Harrington (Stone and Bones), used with thanks. The full method and safety notes are on the site.*
+
+**Aim:** To find out which binder makes the toughest paint.
+
+**Safety:** Tell your teacher about any egg or honey allergy. Don't taste anything. Use wet paste, not dry powder.
+
+Stir a little pigment into water. What do you see now? What do you see at the end of the lesson?
+{2}
+
+Score each test: **0** = no colour comes off, **1** = a little, **2** = a lot, **3** = nearly all of it.
+
+{tall}
+| Tub | Binder | Rub test (0 to 3) | Water test (0 to 3) |
+| --- | --- | --- | --- |
+| A | None (water) | | |
+| B | PVA glue | | |
+| C | Honey | | |
+| D | Egg yolk | | |
+
+### Analysis
+
+1. How do you know that the paint is a suspension?
+{2}
+2. Why do you need a tub with no binder?
+{2}
+3. Name three things you kept the same.
+{2}
+4. Honey paint often fails the water test. Use the word **soluble** to explain why.
+{2}
+5. Which binder would you choose for a painting that gets wet? Use your results.
+{2}
+
+A: 1. It is cloudy, and the pigment settles to the bottom.
+2. It is the control. You compare the other tubs with it.
+3. Any three of: the amount of paste, the amount of water or binder, the stone, the drying time, the number of rubs, the number of drops.
+4. Honey is mostly sugar, which is soluble. Water dissolves it, so nothing holds the grains.
+5. The one with the lowest score in the water test, often PVA or egg yolk.
+
 # Practice
 
 ## Emerging

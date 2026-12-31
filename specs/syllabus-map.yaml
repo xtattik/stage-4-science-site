@@ -437,7 +437,7 @@ points:
     - code: SM-08
       text: 'Investigate what dissolves in water using the terms soluble, insoluble, solubility, solute, solvent and solution'
       outcome: SC4-SOL-01
-      at: ['chemistry/mixtures#solutions']
+      at: ['chemistry/mixtures#solutions', 'chemistry/mixtures#investigation-what-makes-ochre-paint-stick']
     - code: SM-09
       text: 'Measure the solubility of different solutes and present the data'
       outcome: SC4-SOL-01
