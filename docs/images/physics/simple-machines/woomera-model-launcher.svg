@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A model spear thrower and a soft dart</title>
+  <desc id="d">A flat strip of wood with a taped handle at the front and a short peg at the back. The peg sits inside the open back end of a rolled paper dart, which lies along the strip and has a soft, blunt nose.</desc>
+  <defs><marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker></defs>
+  <!-- background (required for dark mode) -->
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">Side view, ready to throw to the right</text>
+  <rect x="140" y="230" width="330" height="16" rx="4" fill="#D9B382" stroke="#1A1A1A" stroke-width="2"/>
+  <rect x="385" y="226" width="85" height="24" rx="4" fill="#9FB8C8" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M150,230 L172,186 L184,192 L166,230 Z" fill="#8A5A2B" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="172" y="176" width="440" height="22" rx="3" fill="#F5F5F5" stroke="#1A1A1A" stroke-width="2"/>
+  <circle cx="630" cy="187" r="30" fill="#FFF3B0" stroke="#1A1A1A" stroke-width="2"/>
+  <line x1="150.0" y1="133.0" x2="176.0" y2="182.0" stroke="#888888" stroke-width="1.5" stroke-linecap="round" />
+  <text x="150" y="125" font-size="19" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">peg inside the open end</text>
+  <line x1="390.0" y1="133.0" x2="400.0" y2="174.0" stroke="#888888" stroke-width="1.5" stroke-linecap="round" />
+  <text x="390" y="125" font-size="19" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">dart: a rolled paper tube</text>
+  <line x1="640.0" y1="118.0" x2="632.0" y2="154.0" stroke="#888888" stroke-width="1.5" stroke-linecap="round" />
+  <text x="640" y="110" font-size="19" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">soft, blunt nose</text>
+  <line x1="230.0" y1="288.0" x2="250.0" y2="248.0" stroke="#888888" stroke-width="1.5" stroke-linecap="round" />
+  <text x="230" y="310" font-size="19" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">launcher: a flat strip of wood</text>
+  <line x1="520.0" y1="288.0" x2="430.0" y2="252.0" stroke="#888888" stroke-width="1.5" stroke-linecap="round" />
+  <text x="520" y="310" font-size="19" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">taped handle: hold here</text>
+  <line x1="160.0" y1="365.0" x2="428.0" y2="365.0" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" marker-start="url(#arrow-ink)" marker-end="url(#arrow-ink)"/>
+  <text x="294" y="395" font-size="19" fill="#1A1A1A" text-anchor="middle" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">distance from hand to peg</text>
+</svg>
