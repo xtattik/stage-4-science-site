@@ -311,6 +311,87 @@ Shine a torch through the side of a glass. In a **solution**, the light goes str
 
     **Actually:** They mix for a moment, but then separate into layers again. In mayonnaise, egg yolk acts like a "peacemaker" (an **emulsifier**) that keeps the oil drops spread through the liquid.
 
+### Investigation: what makes ochre paint stick?
+
+**Ochre** is a natural pigment, coloured by iron oxides. Aboriginal and Torres Strait Islander Peoples have mined, traded and painted with ochre for tens of thousands of years, and still do today.
+
+Ochre is **insoluble**. It doesn't dissolve in water, so ochre paint is a **suspension**, not a solution. Rain can't dissolve the colour away. But the grains can still rub off! Many artists add a **binder**, a sticky substance that holds the grains together and to the surface.
+
+!!! abstract "Where this activity comes from"
+    This investigation is based on an ochre paint activity by **David Harrington (Stone and Bones)**, who shared his ideas with us for teaching. The words and diagrams here are our own.
+
+<figure markdown="span">
+  ![Close-up side views of paint on rock. Without a binder, loose grains sit on the rock and rub off. With a binder, a dried layer holds the grains to the rock](../images/chemistry/mixtures/paint-binder.svg)
+  <figcaption>What a binder does.</figcaption>
+</figure>
+
+| Binder | Who uses it |
+| --- | --- |
+| Orchid sap | Anindilyakwa People of Groote Eylandt, in bark painting |
+| Beeswax or honey, and turtle egg yolk | Tiwi People, on wooden objects |
+| Emu fat | Ngaatjatjarra People of the Central Desert, in rock painting |
+
+**Your job:** find out which binder makes the toughest paint. We use shop-bought iron oxide pigment, which gets its colour from the same kind of chemical as red ochre.
+
+You need wet red pigment paste (made by your teacher), water, PVA glue, honey, egg yolk, 4 small tubs, stirrers, a teaspoon, 4 brushes, a flat stone or paver, white tissue and a dropper.
+
+!!! danger "Safety first"
+    - **Allergies:** tell your teacher if you are allergic to egg or honey. Your class can leave that tub out.
+    - Don't eat or taste anything. Wash your hands afterwards, as raw egg can carry germs.
+    - Work with **wet paste** only, because dry pigment dust is harmful to breathe in. Pigment stains, so wear an apron.
+    - Don't paint your skin.
+
+1. **Look first.** Stir a little paste into a glass of water. Is it clear or cloudy? Look again at the end of the lesson. What is at the bottom?
+2. **Mix.** Put 2 teaspoons of paste into each tub. Then add 1 teaspoon of water (tub A), PVA (tub B), honey (tub C) or egg yolk (tub D). Stir well.
+3. **Paint.** Paint one plain square with each tub on the same stone, and label them. Leave them to dry overnight.
+4. **Rub test.** Rub each square 10 times with dry tissue. How much colour comes off?
+5. **Water test.** Put 10 drops of water on each square, wait 1 minute, then dab it with clean tissue. How much colour comes off?
+
+Score each test: **0** = no colour comes off, **1** = a little, **2** = a lot, **3** = nearly all of it.
+
+| Tub | Binder | Rub test (0 to 3) | Water test (0 to 3) |
+| --- | --- | --- | --- |
+| A | None (water) | | |
+| B | PVA glue | | |
+| C | Honey | | |
+| D | Egg yolk | | |
+
+**Think about it**
+
+1. How do you know that the paint is a suspension and not a solution?
+
+    ??? success "Answer 1"
+        It is **cloudy**, and the pigment **settles** to the bottom. A solution is clear and never settles. (Very fine pigment can take hours to settle. Shop paint has even finer grains, so it is a **colloid**.)
+
+2. Why do you need a tub with no binder?
+
+    ??? success "Answer 2"
+        It is the **control**. You compare the other tubs with it, to see what the binder changed.
+
+3. Name three things you kept the same to make the test fair.
+
+    ??? success "Answer 3"
+        Any three of: the amount of paste, the amount of water or binder added, the stone, the drying time, the number of rubs, the number of drops of water.
+
+4. Honey is sticky, but honey paint often fails the water test. Use the word **soluble** to explain why.
+
+    ??? success "Answer 4"
+        Honey is mostly sugar, which is **soluble** in water. The water dissolves the honey, so nothing holds the grains. The pigment itself doesn't dissolve.
+
+5. Which binder would you choose for a painting that gets wet? Use your results.
+
+    ??? success "Answer 5"
+        Choose the one with the lowest score in the **water test**. This is often PVA or egg yolk, which don't wash away easily once they have dried. Your results may be different.
+
+??? note "For teachers: preparing the paint, and respect for ochre"
+    - **Don't collect ochre from Country.** Some ochre places are sacred, and there are rules about who can visit them and use the ochre. Use red iron oxide pigment from an art or hardware shop. Check that the label lists **iron oxide** only.
+    - Make the paste yourself: add water to the pigment slowly, away from students and draughts, and avoid raising dust. Trial it first.
+    - Students paint plain squares. Dots, symbols and designs can belong to particular people and stories, so please don't copy them. Body painting has ceremonial meaning and isn't part of this activity.
+    - Talk with your Aboriginal Education team or the local AECG. A local artist or Knowledge holder may be able to share how ochre is used where you are.
+    - Source: Australian Curriculum, [teacher background information on pigments and binders](https://australiancurriculum.edu.au/TeacherBackgroundInfo?id=56646){ target="_blank" rel="noopener" }.
+
+    In Stage 5, students turn yellow ochre red: see [Chemical reactions](https://stage-5-science-help.xtattik.workers.dev/chemistry/chemical-reactions/#investigation-turning-yellow-ochre-red){ target="_blank" rel="noopener" }.
+
 ### Solids in solids
 
 Mixtures don't need a liquid! Solids can be mixed with other solids too.
