@@ -105,7 +105,11 @@ A stands at the centre. B walks a circle 1 m from A. C walks a circle 2 m from A
 
 ## Part B: a model launcher
 
-**Safety:** Work only with your teacher. Use a blunt bamboo spear. Stand well behind the line. Wait for "clear".
+**Safety at home:** Have an adult with you. Use only the soft newspaper spear, outside, away from people and windows.
+
+**Safety at school:** Work only with your teacher. Use a blunt bamboo spear. Stand well behind the line. Wait for "clear".
+
+I used: ☐ the newspaper version (home) ☐ the pine and bamboo version (school)
 
 My prediction, and why:
 {2}
