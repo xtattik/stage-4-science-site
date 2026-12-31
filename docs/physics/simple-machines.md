@@ -301,26 +301,55 @@ One lap is about 6.3 m for B and 12.6 m for C. They finish together.
 
 #### Part B: test a model
 
-!!! danger "Safety first"
-    - Do this only with your teacher, in a large open space, after they have checked the risks and tried the launcher themselves.
-    - Use a light bamboo spear with a **blunt end**. Never sharpen it. Check it for splits and splinters before every throw.
-    - Everyone else stands **at least 10 m behind the throwing line**. One person throws at a time, always in the same direction.
-    - Nobody walks out to measure or collect until the teacher says "clear". Walk, don't run.
-    - Carry the spear upright. Put a hand over its back end when you pick it up, so it can't poke you or anyone else.
-    - Wear safety glasses and closed shoes. Check that the peg is tight before every throw.
+Choose one version. Both work the same way: the peg at the back of the launcher pushes the spear.
 
-You need a launcher, a bamboo spear, markers and a long tape measure. The launcher is a pine plank with a peg at one end and a wrapped handle at the other. Your teacher will have one ready.
+=== "At home: newspaper"
 
-1. **Fit them together:** lay the spear along the launcher. The tip of the peg sits in the hollow end of the bamboo.
-2. **Predict:** will the spear go further from your hand or from the launcher? Why?
-3. Throw the spear **by hand** three times from the line. Measure each distance to where it first lands.
-4. Throw the **same spear** with the launcher three times. Start gently. Hold the spear lightly with your finger and thumb, then flick your wrist and let the spear leave the peg.
-5. Find the average distance for each.
+    !!! danger "Safety first"
+        - Ask an adult to help you and to stay with you.
+        - Use only the **soft-nosed newspaper spear**. Never throw a stick, bamboo or anything hard or sharp.
+        - Throw outside, in a big clear space, away from people, pets, windows and roads.
+        - Everyone stays behind the thrower. Nobody walks out until the throwing has stopped.
+        - Check that the peg is tight before every throw.
 
-<figure markdown="span">
-  ![A pine plank with a trimmed, wrapped handle at the front and a dowel peg glued through it at an angle at the back. The tip of the dowel sits in the hollow back end of a blunt bamboo spear](../images/physics/simple-machines/woomera-model-launcher.svg)
-  <figcaption>The model launcher and spear. It shows the idea, but it is not made the traditional way.</figcaption>
-</figure>
+    You need two sheets of newspaper, strong tape, a soft foam ball, a flat strip of wood about 50 cm long with smooth edges, a short piece of pencil with no point, and a tape measure.
+
+    1. **Spear:** roll the newspaper into a stiff tube about 60 cm long and tape it. Tape the foam ball to the front. Leave the back open.
+    2. **Launcher:** tape the piece of pencil very firmly near one end of the strip, so that it leans towards the other end. This is the peg. Wrap tape around the other end for a handle.
+    3. **Fit them together:** the tip of the peg sits loosely inside the open end of the tube.
+
+    <figure markdown="span">
+      ![A flat strip of wood with a taped handle at the front and a short peg at the back. The peg sits inside the open end of a rolled paper tube with a soft, blunt nose](../images/physics/simple-machines/woomera-newspaper-launcher.svg)
+      <figcaption>The newspaper version.</figcaption>
+    </figure>
+
+=== "At school: pine and bamboo"
+
+    !!! danger "Safety first"
+        - Do this only with your teacher, in a large open space, after they have checked the risks and tried the launcher themselves.
+        - Use a light bamboo spear with a **blunt end**. Never sharpen it. Check it for splits and splinters before every throw.
+        - Everyone else stands **at least 10 m behind the throwing line**. One person throws at a time, always in the same direction.
+        - Nobody walks out to measure or collect until the teacher says "clear". Walk, don't run.
+        - Carry the spear upright. Put a hand over its back end when you pick it up, so it can't poke you or anyone else.
+        - Wear safety glasses and closed shoes. Check that the peg is tight before every throw.
+
+    You need a launcher, a bamboo spear, markers and a long tape measure. The launcher is a pine plank with a peg at one end and a wrapped handle at the other. Your teacher will have one ready.
+
+    **Fit them together:** lay the spear along the launcher. The tip of the peg sits in the hollow end of the bamboo.
+
+    <figure markdown="span">
+      ![A pine plank with a trimmed, wrapped handle at the front and a dowel peg glued through it at an angle at the back. The tip of the dowel sits in the hollow back end of a blunt bamboo spear](../images/physics/simple-machines/woomera-model-launcher.svg)
+      <figcaption>The pine and bamboo version.</figcaption>
+    </figure>
+
+These are models. They show the idea, but they are not made the traditional way.
+
+**Test it**
+
+1. **Predict:** will the spear go further from your hand or from the launcher? Why?
+2. Throw the spear **by hand** three times from the line. Measure each distance to where it first lands.
+3. Throw the **same spear** with the launcher three times. Start gently. Hold the spear lightly with your finger and thumb, then flick your wrist and let the spear leave the peg.
+4. Find the average distance for each.
 
 | How we threw it | Throw 1 (m) | Throw 2 (m) | Throw 3 (m) | Average (m) |
 | --- | --- | --- | --- | --- |
@@ -332,7 +361,7 @@ You need a launcher, a bamboo spear, markers and a long tape measure. The launch
 1. What did you change? What did you measure? Name two things you kept the same.
 
     ??? success "Answer 1"
-        **Changed:** how the dart was thrown (hand or launcher). **Measured:** the distance. **Kept the same:** for example, the spear, the thrower, the throwing line and the direction.
+        **Changed:** how the spear was thrown (hand or launcher). **Measured:** the distance. **Kept the same:** for example, the spear, the thrower, the throwing line and the direction.
 
 2. Some people throw no further with the launcher at first. Does that mean the idea is wrong?
 
@@ -351,8 +380,8 @@ You need a launcher, a bamboo spear, markers and a long tape measure. The launch
 
 ??? note "For teachers: before you run this"
     - Talk with your Aboriginal Education team or the local AECG first. In some communities, making or throwing spears belongs to particular people or roles. A local Knowledge holder may be able to lead the activity.
-    - **Launcher:** use a pine plank 60 to 90 cm (2 to 3 feet) long, or a recycled fence paling cut to size. Near one end, drill a hole at an angle and glue a dowel through it, so that its tip leans towards the handle. Trim the other end to a comfortable grip, sand it and wrap it so there are no splinters.
-    - **Spear:** use trimmed bamboo, longer than the launcher, with a blunt front end. Leave the back end hollow so the dowel tip fits loosely inside.
+    - **School launcher:** use a pine plank 60 to 90 cm (2 to 3 feet) long, or a recycled fence paling cut to size. Near one end, drill a hole at an angle and glue a dowel through it, so that its tip leans towards the handle. Trim the other end to a comfortable grip, sand it and wrap it so there are no splinters.
+    - **School spear:** use trimmed bamboo, longer than the launcher, with a blunt front end. Leave the back end hollow so the dowel tip fits loosely inside.
     - **Risk assessment:** base it on your school's PDHPE guidelines for javelin throwing, and trial the equipment yourself first. Part A and the questions work on their own if throwing isn't possible.
     - The study in question 3 is Bebber and others (2023), [Atlatl use equalizes female and male projectile weapon velocity](https://www.nature.com/articles/s41598-023-40451-8){ target="_blank" rel="noopener" }. It used an American style of spear thrower (an atlatl), not a woomera.
     - Other source: ACARA, [Spear-throwers as levers](https://www.australiancurriculum.edu.au/support-resources/background-information/science_teacher_background_information_AC9S7U04_E8){ target="_blank" rel="noopener" }.
