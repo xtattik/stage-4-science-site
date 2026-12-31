@@ -105,7 +105,7 @@ A stands at the centre. B walks a circle 1 m from A. C walks a circle 2 m from A
 
 ## Part B: a model launcher
 
-**Safety:** Work only with your teacher. Use a soft, blunt dart. Stay behind the line. Wait for "clear".
+**Safety:** Work only with your teacher. Use a blunt bamboo spear. Stand well behind the line. Wait for "clear".
 
 My prediction, and why:
 {2}
@@ -125,7 +125,7 @@ My prediction, and why:
 3. Why might someone's first throws with the launcher go no further than their hand throws?
 {2}
 
-A: 1. Changed: hand or launcher. Measured: distance. Kept the same: for example, the dart, the thrower and the line.
+A: 1. Changed: hand or launcher. Measured: distance. Kept the same: for example, the spear, the thrower and the line.
 2. Speed. You push harder than the spear is pushed, but the end of the woomera moves faster than your hand.
 3. Using a spear thrower is a skill that takes a lot of practice.
 
