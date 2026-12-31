@@ -91,6 +91,42 @@ A: 1. A: granite. B: sandstone. C: gneiss.
 2. Rocks with very small crystals or grains are hard, because you can't see how they are joined.
 3. Many rocks have the same colour, and one kind of rock can have many colours. Several clues together give a stronger answer.
 
+# Investigation: Which rock for which tool?
+
+*Based on a stone tools activity by David Harrington (Stone and Bones), used with thanks. The full method is on the site.*
+
+**Aim:** To test four rocks and match each one to a job.
+
+You need basalt, granite, sandstone and quartzite, a hand lens, a steel nail, white paper and safety glasses.
+
+**Safety:** Wear safety glasses. Don't hit, break or grind the rocks.
+
+{tall}
+| Rock | Crystals or grains? | Did the nail cut it? | Do grains fall off? |
+| --- | --- | --- | --- |
+| Basalt | [[ ]] | [[ ]] | [[ ]] |
+| Granite | [[ ]] | [[ ]] | [[ ]] |
+| Sandstone | [[ ]] | [[ ]] | [[ ]] |
+| Quartzite | [[ ]] | [[ ]] | [[ ]] |
+
+{boxes 40: Basalt | Granite | Sandstone | Quartzite}
+
+### Matching the rock to the job
+
+1. Which rock would you choose for an axe head? Why?
+{2}
+2. Which rock would you choose to grind seeds? Why?
+{2}
+3. Which rock would you choose for a sharp cutting flake? Why?
+{2}
+4. Sandstone and quartzite can both be made of quartz. Why does only one of them crumble?
+{2}
+
+A: 1. Basalt. Its tiny crystals are locked together evenly, so it is tough and keeps a strong edge.
+2. Sandstone. It is rough, and new sharp grains show as old ones wear away.
+3. Quartzite. It breaks smoothly through its grains, which leaves a sharp edge.
+4. The glue between the grains in sandstone is weak. In quartzite, heat and pressure have locked the grains together.
+
 # Practice
 
 ## Emerging
