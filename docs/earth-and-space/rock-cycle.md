@@ -697,6 +697,92 @@ We use rocks and minerals every day:
 
 An **ore** is a rock with enough of a useful mineral in it to be worth mining. Mining is very important to Australia's economy, but it also affects the environment. Mines must be planned carefully, and the land repaired (**rehabilitated**) when they close.
 
+### Investigation: which rock for which tool?
+
+For tens of thousands of years, Aboriginal Peoples have chosen particular rocks for particular jobs. They know which rock keeps an edge, which one grinds and which one cuts, and where to find it. Some stone was traded over hundreds of kilometres.
+
+!!! abstract "Where this activity comes from"
+    This investigation is based on a stone tools activity by **David Harrington (Stone and Bones)**, who shared his ideas with us for teaching. The words and diagrams here are our own.
+
+**Your job:** test four rocks, then match each one to a job. You need labelled samples of **basalt, granite, sandstone and quartzite**, a hand lens, a steel nail, a sheet of white paper and safety glasses.
+
+!!! danger "Safety first"
+    - Wear safety glasses. Scratch away from your fingers.
+    - **Don't hit or break the rocks.** Sharp chips can fly into eyes.
+    - Don't grind or file dry rock. Fine rock dust harms your lungs. Wipe up loose grains with a damp cloth.
+
+1. **Look** at each rock with the hand lens. Can you see crystals or grains? Are they big or small?
+2. **Scratch** each rock gently with the nail. Does the nail cut into the rock, or does it only leave a grey line of metal?
+3. **Rub** each rock gently with your thumb over the white paper. Do any grains fall off?
+4. **Decide** which rock you would choose for each job below, and why.
+
+<figure markdown="span">
+  ![Drawings of four rocks through a hand lens. Basalt: crystals too small to see. Granite: big crystals locked together. Sandstone: sand grains that are weakly glued. Quartzite: small grains locked tightly together](../images/earth-and-space/rock-cycle/rock-textures.svg)
+  <figcaption>What to look for.</figcaption>
+</figure>
+
+| Rock | Crystals or grains? | Did the nail cut it? | Do grains fall off? |
+| --- | --- | --- | --- |
+| Basalt | | | |
+| Granite | | | |
+| Sandstone | | | |
+| Quartzite | | | |
+
+??? success "What you will probably see"
+    | Rock | Crystals or grains? | Did the nail cut it? | Do grains fall off? |
+    | --- | --- | --- | --- |
+    | Basalt | Too small to see | No, or hardly at all | No |
+    | Granite | Big crystals of different colours | Only the softest crystals, such as mica | No |
+    | Sandstone | Sand grains | It knocks grains loose | Often |
+    | Quartzite | Small grains, tightly joined | No | No |
+
+**Match the rock to the job**
+
+1. An **axe head** must survive thousands of hits. Which rock would you choose?
+
+    ??? success "Answer 1"
+        **Basalt.** Its tiny crystals are locked together evenly, so it is tough and can be ground to a strong edge. Aboriginal Peoples made axe heads from basalt and from similar rocks such as **greenstone**.
+
+2. A **grindstone** must crush seeds into flour. Which rock would you choose?
+
+    ??? success "Answer 2"
+        **Sandstone.** Its surface is rough, and new sharp grains show as old ones wear away. Sandstone was also used to grind axe heads to an edge, with water.
+
+3. A **cutting tool** needs a thin, sharp edge. Which rock would you choose?
+
+    ??? success "Answer 3"
+        **Quartzite.** Its grains are joined so tightly that a break goes smoothly **through** them and leaves a sharp flake. **Silcrete**, which is sand or soil glued very hard by silica, was used in the same way.
+
+4. Granite is hard. Why is it a poor choice for a thin, sharp edge?
+
+    ??? success "Answer 4"
+        Its crystals are big, and they are different minerals. It breaks in a rough, bumpy way, so it's hard to make a thin, even edge.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** The smaller the grains, the harder the rock.
+
+    **Actually:** Hardness depends on the **minerals**. Strength also depends on **how the grains are joined**. Sandstone and quartzite can both be made of quartz (hardness 7). Sandstone crumbles because the glue between its grains is weak. Heat and pressure lock the grains together in quartzite.
+
+**All three rock types were used.** Tool makers chose a rock for its properties, not its type.
+
+| Rock | Type | Used for |
+| --- | --- | --- |
+| Basalt | Igneous | Axe heads |
+| Greenstone | Metamorphic (from old volcanic rock) | Axe heads |
+| Sandstone | Sedimentary | Grindstones, sharpening |
+| Silcrete | Sedimentary (glued by silica) | Knives, spear points |
+| Quartzite | Metamorphic (from sandstone) | Cutting tools |
+
+!!! info "If you find a stone tool or grinding grooves"
+    Look, take a photo, and **leave everything where it is**. Don't touch or rub grinding grooves. These places belong to living cultures and are protected by law. Tell a teacher, a ranger or the local Aboriginal community.
+
+??? note "For teachers: before you run this"
+    - Use bought or school rock samples, never real artefacts. Talk with your Aboriginal Education team or the local AECG about local stone, quarries and who can speak for them.
+    - Your samples may differ. Weathered basalt can be soft, and some sandstones are very well cemented.
+    - Sources: First Peoples – State Relations (Victoria), [Aboriginal stone tools fact sheet](https://www.firstpeoplesrelations.vic.gov.au/sites/default/files/2019-04/aboriginal-stone-tools-fact-sheet_0.pdf){ target="_blank" rel="noopener" }; Australian Government, [Mount William stone hatchet quarry](https://www.agriculture.gov.au/sites/default/files/documents/mt-william.pdf){ target="_blank" rel="noopener" }.
+
+    In Stage 5, students test a grindstone for traces of food: see [Earth's resources](https://stage-5-science-help.xtattik.workers.dev/earth-and-space/resources/#investigation-what-was-ground-on-this-stone){ target="_blank" rel="noopener" }.
+
 ## Test yourself
 
 There is one question for each level of the topic [rubric](../resources/rubrics.md). Try each one before you open its answer. The [workbook](../resources/workbooks.md) has more.

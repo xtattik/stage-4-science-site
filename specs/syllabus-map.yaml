@@ -685,7 +685,7 @@ points:
     - code: CH-16
       text: 'Compare the properties of minerals and rocks'
       outcome: SC4-CHG-01
-      at: ['earth-and-space/rock-cycle#minerals-and-rocks']
+      at: ['earth-and-space/rock-cycle#minerals-and-rocks', 'earth-and-space/rock-cycle#investigation-which-rock-for-which-tool']
     - code: CH-17
       text: 'Use the rock cycle to explain how rocks form and transform'
       outcome: SC4-CHG-01
