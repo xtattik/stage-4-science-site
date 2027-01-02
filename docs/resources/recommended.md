@@ -14,6 +14,7 @@ None of them need an account to watch or read.
 
 - 🌐 **[Khan Academy](https://www.khanacademy.org/science){target="_blank" rel="noopener"}**: short videos with practice questions that check your answers. Look for the "middle school" courses for Stage 4 level.
 - 🌐 **[PhET simulations](https://phet.colorado.edu/){target="_blank" rel="noopener"}**: free simulations from the University of Colorado Boulder. Change things and see what happens, like a virtual lab.
+- 🌐 **[Open Lyceum](https://www.openlyceum.com/){target="_blank" rel="noopener"}**: more than 100 free simulations. Most are for older students, but two are good at any age: [Plate Tectonics](https://openlyceum.github.io/PlateTectonics/){target="_blank" rel="noopener"} (spin a globe and switch on real earthquakes, volcanoes and plate edges) and [Optical Illusions](https://openlyceum.github.io/OpticalIllusions/){target="_blank" rel="noopener"} (40 tricks your eyes fall for, and why).
 - 🌐 **[ABC Education](https://www.abc.net.au/education){target="_blank" rel="noopener"}**: Australian videos and articles matched to the Australian Curriculum.
 - 🌐 **[Behind the News (BTN)](https://www.abc.net.au/btn){target="_blank" rel="noopener"}**: the ABC's news show for students. Many stories are about science in Australia.
 - 📺 **[TED-Ed](https://www.youtube.com/@TEDEd){target="_blank" rel="noopener"}**: short animated lessons. Great for "why does that happen?" questions.
@@ -45,4 +46,4 @@ None of them need an account to watch or read.
 - 🌐 **[Bureau of Meteorology: Learn and explore](https://www.bom.gov.au/resources/learn-and-explore){target="_blank" rel="noopener"}**: Australia's weather agency explains climate, floods, heatwaves and severe weather. Good for [Climate](../earth-and-space/climate.md) and the [Water cycle](../earth-and-space/water-cycle.md).
 
 !!! note "Links checked"
-    All links were checked in December 2026. If one stops working, tell your teacher.
+    All links were checked in December 2026 or January 2027. If one stops working, tell your teacher.
