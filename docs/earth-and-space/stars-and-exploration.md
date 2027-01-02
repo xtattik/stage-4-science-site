@@ -300,6 +300,13 @@ A **telescope** collects light from distant objects and makes them look bigger a
   <figcaption>Lenses or mirrors.</figcaption>
 </figure>
 
+!!! tip "Try it: build your own telescope"
+    [![A telescope from the side, with light going through two lenses, and a round view of the Moon 20 times bigger](../images/sims/telescope.jpg){ loading=lazy }](https://classroom-sims.xtattik.workers.dev/light-bench/?mode=scope){target="_blank" rel="noopener"}
+
+    Choose two lenses, then slide them until the Moon is sharp. Can you find four moons next to Jupiter, like Galileo did?
+
+    [Build a telescope (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/light-bench/?mode=scope){ .md-button target="_blank" rel="noopener" }
+
 ### Light we can't see
 
 Visible light is only a tiny part of the **electromagnetic spectrum**. Objects in space also give off **radio waves, microwaves, infrared, ultraviolet, X-rays** and **gamma rays**. Each one shows us something different, so astronomers build different telescopes to "see" each type.
